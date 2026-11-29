@@ -915,7 +915,7 @@
     },
     "https://note.com/tag/K-POP?mode=new": {
       "url": "https://note.com/tag/K-POP?mode=new",
-      "family": "kpop",
+      "family": "culture",
       "channel": "note-related-tag",
       "term": "K-POP"
     },
@@ -945,7 +945,7 @@
     },
     "https://note.com/tag/%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%9D%E3%83%83%E3%83%97?mode=new": {
       "url": "https://note.com/tag/%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%9D%E3%83%83%E3%83%97?mode=new",
-      "family": "culture",
+      "family": "48",
       "channel": "note-related-tag",
       "term": "アジアンポップ"
     },
@@ -1281,7 +1281,7 @@
     },
     "https://note.com/tag/%E3%82%A2%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BA%E3%83%A1%E3%83%B3%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF?mode=new": {
       "url": "https://note.com/tag/%E3%82%A2%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BA%E3%83%A1%E3%83%B3%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF?mode=new",
-      "family": "48",
+      "family": "kpop",
       "channel": "note-related-tag",
       "term": "アミューズメントパーク"
     },
@@ -1338,6 +1338,18 @@
       "family": "kpop",
       "channel": "note-related-tag",
       "term": "鏡よ鏡"
+    },
+    "https://note.com/tag/bmsgfes24?mode=new": {
+      "url": "https://note.com/tag/bmsgfes24?mode=new",
+      "family": "bmsg",
+      "channel": "note-related-tag",
+      "term": "bmsgfes24"
+    },
+    "https://note.com/tag/befirst?mode=new": {
+      "url": "https://note.com/tag/befirst?mode=new",
+      "family": "bmsg",
+      "channel": "note-related-tag",
+      "term": "befirst"
     }
   }
 }

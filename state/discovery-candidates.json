@@ -10130,7 +10130,8 @@
     "additional_articles": [
       "https://note.com/noteaccess/n/nf4b158ca44a4",
       "https://note.com/noteaccess/n/nb5cc6d05a935",
-      "https://note.com/noteaccess/n/n9ba39d328f1e"
+      "https://note.com/noteaccess/n/n9ba39d328f1e",
+      "https://note.com/noteaccess/n/nb702d537ad62"
     ],
     "attempts": 1,
     "last": "2026-11-27T02:02:27.255778+00:00",
@@ -10687,7 +10688,9 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "registered",
     "additional_articles": [
-      "https://note.com/lapislazuli2026/n/n7aed7a7e6d6d"
+      "https://note.com/lapislazuli2026/n/n7aed7a7e6d6d",
+      "https://note.com/lapislazuli2026/n/n33d5a7b41ed8",
+      "https://note.com/lapislazuli2026/n/n467503fd743f"
     ],
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
@@ -10744,7 +10747,12 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
-    "name": "このこの"
+    "name": "このこの",
+    "additional_articles": [
+      "https://note.com/rich_auk791/n/n3511b67081fc",
+      "https://note.com/rich_auk791/n/na9700427cefd",
+      "https://note.com/rich_auk791/n/nb3242fe3441c"
+    ]
   },
   "note.com/sutekinahito": {
     "id": "sutekinahito",
@@ -13786,7 +13794,8 @@
     "additional_articles": [
       "https://note.com/humble_lynx9244/n/n61f97a2042d3",
       "https://note.com/humble_lynx9244/n/n520bb3a8256b",
-      "https://note.com/humble_lynx9244/n/n7b8f37f1591e"
+      "https://note.com/humble_lynx9244/n/n7b8f37f1591e",
+      "https://note.com/humble_lynx9244/n/ne8566cbd5ad6"
     ]
   },
   "note.com/nuinui_0207": {
@@ -18594,7 +18603,10 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "registered",
     "additional_articles": [
-      "https://note.com/funiklaaa115/n/n2215ac1f5a98"
+      "https://note.com/funiklaaa115/n/n2215ac1f5a98",
+      "https://note.com/funiklaaa115/n/n66df37450a6e",
+      "https://note.com/funiklaaa115/n/ncb6d749f5f8e",
+      "https://note.com/funiklaaa115/n/nc4f079e1e990"
     ],
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
@@ -50809,6 +50821,58 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-29T01:55:57.002553+00:00",
+    "status": "unverified"
+  },
+  "facebook.com": {
+    "id": "auto-31193328f8e21dfb",
+    "url": "https://www.facebook.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.facebook.com/sriracha.japan.festival/posts/pfbid0K89hht3EDt7HsgFBjiAeCnXFn3AyDQ2eL7zfXsMirAF9m33FAbfMZzyA7FWmKghBl",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T07:55:24.071757+00:00",
+    "status": "unverified"
+  },
+  "thaich.net": {
+    "id": "auto-b7dbfca81a080508",
+    "url": "https://www.thaich.net",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.thaich.net/wp-content/uploads/2026/11/mikoshi-idol-2026.jpg",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T07:55:24.071757+00:00",
+    "status": "unverified"
+  },
+  "tv-tokyo.co.jp": {
+    "id": "auto-20db54f0cd6ff19f",
+    "url": "https://www.tv-tokyo.co.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.tv-tokyo.co.jp/plus/external-pr/entry/74115.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T07:55:24.071757+00:00",
+    "status": "unverified"
+  },
+  "sanspo.com": {
+    "id": "auto-f846583469e38439",
+    "url": "https://www.sanspo.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.sanspo.com/article/20260406-AG7RC5CSCZJUTAJ6PVYD6RVPQY/?outputType=amp",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T07:55:24.071757+00:00",
     "status": "unverified"
   }
 }
