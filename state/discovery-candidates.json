@@ -3348,7 +3348,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
-    "name": "はわわ"
+    "name": "はわわ",
+    "additional_articles": [
+      "https://note.com/ha_wa_wa/n/n6c7f7107a207"
+    ]
   },
   "note.com/music_anatomy": {
     "id": "music_anatomy",
@@ -6344,7 +6347,8 @@
     "additional_articles": [
       "https://note.com/fond_avocet5022/n/n49deade9fcd8",
       "https://note.com/fond_avocet5022/n/nfbde1bad76b9",
-      "https://note.com/fond_avocet5022/n/n600a4980b7ed"
+      "https://note.com/fond_avocet5022/n/n600a4980b7ed",
+      "https://note.com/fond_avocet5022/n/n643f1b06772a"
     ]
   },
   "note.com/mawnt_lab": {
@@ -20944,7 +20948,11 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
-    "name": "木星堂・海"
+    "name": "木星堂・海",
+    "additional_articles": [
+      "https://note.com/mokuseido/n/n7a931abecccb",
+      "https://note.com/mokuseido/n/n2f0c354248f1"
+    ]
   },
   "note.com/jake_kamijo": {
     "id": "jake_kamijo",
@@ -50881,6 +50889,45 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-29T07:55:24.071757+00:00",
+    "status": "unverified"
+  },
+  "note.com/turara_note___": {
+    "id": "turara_note___",
+    "url": "https://note.com/turara_note___",
+    "feed": "https://note.com/turara_note___/rss",
+    "platform": "note",
+    "article": "https://note.com/turara_note___/n/n365dd037ebb1",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T19:37:37.591273+00:00",
+    "status": "unverified"
+  },
+  "note.com/arayan12": {
+    "id": "arayan12",
+    "url": "https://note.com/arayan12",
+    "feed": "https://note.com/arayan12/rss",
+    "platform": "note",
+    "article": "https://note.com/arayan12/n/nc9c966269842",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T19:37:37.591273+00:00",
+    "status": "unverified"
+  },
+  "ameblo.jp/angerme-ss-shin": {
+    "id": "auto-16cb924c365462c0",
+    "url": "https://ameblo.jp/angerme-ss-shin",
+    "feed": "https://rssblog.ameba.jp/angerme-ss-shin/rss20.xml",
+    "platform": "ameba",
+    "article": "https://ameblo.jp/angerme-ss-shin/entry-12876360857.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-29T19:37:37.591273+00:00",
     "status": "unverified"
   }
 }
