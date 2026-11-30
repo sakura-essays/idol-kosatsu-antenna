@@ -160625,7 +160625,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sakurazaka46"
@@ -160654,7 +160655,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:13:55.274926+00:00",
+      "decided_at": "2026-11-30T08:21:19.480007+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -165641,7 +165642,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sakurazaka46"
@@ -165667,7 +165669,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:13:55.375405+00:00",
+      "decided_at": "2026-11-30T08:21:19.580982+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571182,7 +571184,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sakurazaka46"
@@ -571195,6 +571198,7 @@
       "p-7e3aad077324d59b58",
       "p-0391eb0c8225e9a5a9"
     ],
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "author_id": "auto-715a44afa17340bf",
     "id": "d621f91475fea3492d90",
     "status": "published",
@@ -571206,12 +571210,11 @@
     ],
     "topic_ids": [],
     "auto_candidate": "published",
-    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.386300+00:00",
+      "decided_at": "2026-11-30T08:21:31.583647+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571243,10 +571246,7 @@
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
-    "group_ids": [
-      "nogizaka46",
-      "sakurazaka46"
-    ],
+    "group_ids": [],
     "profile": "ameblo.jp/southcat47",
     "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
     "discovery_channel": "ameba-person",
@@ -571255,20 +571255,18 @@
     ],
     "author_id": "auto-e12e9897d4d1fe2d",
     "id": "b9e407eab38b3308e535",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [
-      "sakamichi"
-    ],
+    "category_ids": [],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.388760+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:21:31.586065+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571310,20 +571308,20 @@
     ],
     "author_id": "auto-7b893f89a9e540e4",
     "id": "ee5a4bc9517f8f510c16",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "sakamichi"
     ],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.391840+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:21:31.588992+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571354,7 +571352,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sakurazaka46"
@@ -571382,7 +571381,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.393355+00:00",
+      "decided_at": "2026-11-30T08:21:31.590479+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571413,9 +571412,7 @@
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
-    "group_ids": [
-      "sakurazaka46"
-    ],
+    "group_ids": [],
     "profile": "ameblo.jp/nogihinasakura-21731",
     "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
     "discovery_channel": "ameba-person",
@@ -571424,20 +571421,18 @@
     ],
     "author_id": "auto-715a44afa17340bf",
     "id": "c95552142ad9bf9a442c",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "pending",
+    "reason": "person_body_recheck_required",
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [
-      "sakamichi"
-    ],
+    "category_ids": [],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
+      "result": "pending",
       "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.396541+00:00",
+      "reason": "person_body_recheck_required",
+      "decided_at": "2026-11-30T08:21:31.593630+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571468,7 +571463,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sakurazaka46"
@@ -571479,6 +571475,7 @@
     "discovery_people": [
       "p-7e3aad077324d59b58"
     ],
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "author_id": "lively_fennel526",
     "id": "8dbd75b0a57a8d6575d7",
     "status": "published",
@@ -571492,12 +571489,11 @@
     ],
     "topic_ids": [],
     "auto_candidate": "published",
-    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.397615+00:00",
+      "decided_at": "2026-11-30T08:21:31.594708+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571533,10 +571529,7 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "group_ids": [
-      "hinatazaka46",
-      "juice",
-      "nogizaka46",
-      "sakurazaka46"
+      "nogizaka46"
     ],
     "profile": "ameblo.jp/motokar",
     "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
@@ -571546,21 +571539,20 @@
     ],
     "author_id": "auto-b8559f4365f894f5",
     "id": "f90d504260759c667f74",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "hello",
       "sakamichi"
     ],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.398780+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:21:31.595844+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571590,7 +571582,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "nogizaka46",
@@ -571617,7 +571610,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.402306+00:00",
+      "decided_at": "2026-11-30T08:21:31.599296+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571655,7 +571648,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48",
@@ -571690,7 +571684,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.405193+00:00",
+      "decided_at": "2026-11-30T08:21:31.602184+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571719,7 +571713,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love"
@@ -571745,7 +571740,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.407985+00:00",
+      "decided_at": "2026-11-30T08:21:31.605011+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571775,7 +571770,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love",
@@ -571802,7 +571798,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.411133+00:00",
+      "decided_at": "2026-11-30T08:21:31.608168+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571831,7 +571827,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love"
@@ -571857,7 +571854,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.414019+00:00",
+      "decided_at": "2026-11-30T08:21:31.611058+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571890,7 +571887,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "cutie-street",
@@ -571920,7 +571918,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.415193+00:00",
+      "decided_at": "2026-11-30T08:21:31.612242+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571949,7 +571947,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love"
@@ -571975,7 +571974,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.416417+00:00",
+      "decided_at": "2026-11-30T08:21:31.613483+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572004,7 +572003,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love"
@@ -572030,7 +572030,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.418483+00:00",
+      "decided_at": "2026-11-30T08:21:31.615559+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572059,7 +572059,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love"
@@ -572085,7 +572086,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.420360+00:00",
+      "decided_at": "2026-11-30T08:21:31.617449+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572115,7 +572116,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love",
@@ -572142,7 +572144,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.423179+00:00",
+      "decided_at": "2026-11-30T08:21:31.620256+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572155,8 +572157,8 @@
     "page_evidence": {
       "version": "eligibility-2.2",
       "title_hash": "591f9924dfb6455ff277c2c857b11c801cc49d02bc5616b597cf197bc307a11c",
-      "body_hash": "57ffff4836d121234b8be023e5702176e4df0111dc9f8f338c0c902e77d004f6",
-      "body_length": 5180,
+      "body_hash": "d5b3d7e224d858ee7275151a4f4f7a26542f3927eace1c4bc683a2455ef8d27e",
+      "body_length": 5143,
       "classification": {
         "group_ids": [
           "equal-love"
@@ -572171,7 +572173,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "equal-love"
@@ -572197,7 +572200,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.424499+00:00",
+      "decided_at": "2026-11-30T08:21:31.621574+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572228,7 +572231,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572239,6 +572243,7 @@
     "discovery_people": [
       "p-f35f862c56a6d60cb9"
     ],
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "author_id": "auto-f6bc2954e81d6397",
     "id": "a4a0cdd2a541b3ebf3ef",
     "status": "published",
@@ -572252,12 +572257,11 @@
     ],
     "topic_ids": [],
     "auto_candidate": "published",
-    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.426262+00:00",
+      "decided_at": "2026-11-30T08:21:31.623357+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572288,7 +572292,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572299,6 +572304,7 @@
     "discovery_people": [
       "p-f35f862c56a6d60cb9"
     ],
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "author_id": "auto-49d9940e97e502b0",
     "id": "8203faa33889c73357b8",
     "status": "published",
@@ -572312,12 +572318,11 @@
     ],
     "topic_ids": [],
     "auto_candidate": "published",
-    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.427564+00:00",
+      "decided_at": "2026-11-30T08:21:31.624682+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572330,8 +572335,8 @@
     "page_evidence": {
       "version": "eligibility-2.2",
       "title_hash": "1c61475dcaad001346bec2e716b717a2000ec96dc07e249e6172354b379cf63c",
-      "body_hash": "23f17ef2b2cdf54f1f2c89c5fa4d7902879e3b6ce7c99bc3521d20fe35c2cc34",
-      "body_length": 2026,
+      "body_hash": "569c1cc05f2f63fcc36ee6e2f510fb77315901599cf2e2bb3232273abd4cdcd1",
+      "body_length": 1976,
       "classification": {
         "group_ids": [
           "akb48",
@@ -572350,7 +572355,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48",
@@ -572380,7 +572386,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.429185+00:00",
+      "decided_at": "2026-11-30T08:21:31.626344+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572411,7 +572417,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572439,7 +572446,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.431192+00:00",
+      "decided_at": "2026-11-30T08:21:31.628474+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572470,7 +572477,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572498,7 +572506,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.432228+00:00",
+      "decided_at": "2026-11-30T08:21:31.629608+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572529,7 +572537,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572557,7 +572566,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.433197+00:00",
+      "decided_at": "2026-11-30T08:21:31.630601+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572588,29 +572597,25 @@
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
-    "group_ids": [
-      "sakurazaka46"
-    ],
+    "group_ids": [],
     "profile": "mezamashi.media",
     "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
     "discovery_channel": "article-link",
     "discovery_people": [],
     "author_id": "auto-b30ce2373bf91a50",
     "id": "0ef16626cc45a8f0636c",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [
-      "sakamichi"
-    ],
+    "category_ids": [],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.434958+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:21:31.632362+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572641,7 +572646,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572669,7 +572675,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.440286+00:00",
+      "decided_at": "2026-11-30T08:21:31.637674+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572713,23 +572719,21 @@
     ],
     "author_id": "yos310akb48",
     "id": "40c230c530d7c29b6242",
-    "status": "published",
-    "reason": "original_idol_commentary",
-    "member_ids": [
-      "maeda-atsuko"
-    ],
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
+    "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "48"
     ],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
-      "result": "published",
-      "method": "automatic",
-      "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.441425+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:21:31.638791+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572760,7 +572764,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "akb48"
@@ -572788,7 +572793,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.442501+00:00",
+      "decided_at": "2026-11-30T08:21:31.639857+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572819,7 +572824,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sixtones"
@@ -572830,6 +572836,7 @@
     "discovery_people": [
       "p-eb0aefb80a1a513d05"
     ],
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "author_id": "proper_zinnia714",
     "id": "b6176fed403d190ff8fa",
     "status": "published",
@@ -572843,12 +572850,11 @@
     ],
     "topic_ids": [],
     "auto_candidate": "published",
-    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.443626+00:00",
+      "decided_at": "2026-11-30T08:21:31.640989+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572881,9 +572887,7 @@
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
-    "group_ids": [
-      "sixtones"
-    ],
+    "group_ids": [],
     "profile": "note.com/amasazubluray",
     "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
     "discovery_channel": "note-person",
@@ -572892,23 +572896,19 @@
     ],
     "author_id": "amasazubluray",
     "id": "9dce2abfa93eb2ff14bb",
-    "status": "published",
-    "reason": "original_idol_commentary",
-    "member_ids": [
-      "matsumura-hokuto"
-    ],
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
+    "member_ids": [],
     "song_ids": [],
-    "category_ids": [
-      "starto"
-    ],
+    "category_ids": [],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "decision": {
-      "result": "published",
-      "method": "automatic",
-      "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:14:07.446782+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:21:31.644136+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572939,7 +572939,8 @@
       "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
     },
     "group_ids": [
       "sixtones"
@@ -572967,7 +572968,1099 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:14:07.449229+00:00",
+      "decided_at": "2026-11-30T08:21:31.646575+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hiru-den.com/archives/10823914.html",
+    "title": "【朗報】AKB48が紅白歌合戦出場決定！前田敦子＆大島優子の黄金期メドレーとは？　 : ひるデンまとめブログ",
+    "published_at": "2025-12-02T22:00:51+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "52ad8859d9e78750de9111fc8e38a94f5c930ece417f40cbb24e79fe881f787d",
+      "body_hash": "58c08c1709cf3751133e84f79f8e7783d153bc49451745c6793b4c29ec442b4e",
+      "body_length": 5219,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "equal-love"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "akb48",
+      "equal-love"
+    ],
+    "profile": "hiru-den.com",
+    "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+    "discovery_channel": "hatena-bookmark-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "auto-e2c589eae3f4bf88",
+    "id": "5fc57f871c8e26913c20",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.649979+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/yaneuranobass/n/nf0ef2458fce0",
+    "title": "アルストロメリアの花言葉。",
+    "published_at": "2026-11-30T07:52:08+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "61103e4cbb99d2bbdb611710840ecc851e4c976a0a671ee7604b9f4063f4aaaa",
+      "body_hash": "aebbdf630b12bad57355ad310b36902db2f3cd202f9444be0d6d1ddd7faffe5f",
+      "body_length": 1564,
+      "classification": {
+        "group_ids": [
+          "sixtones",
+          "smap"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "matsumura-hokuto"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "sixtones",
+      "smap"
+    ],
+    "profile": "note.com/yaneuranobass",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-eb0aefb80a1a513d05"
+    ],
+    "author_id": "yaneuranobass",
+    "id": "d2a774403ad537b8a769",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [
+      "matsumura-hokuto"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:21:16.546961+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:21:31.651081+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/codate/n/n86a3ca2277ba",
+    "title": "アイドルになった人生に、答えは必要か？和田彩花『アイドルになってよかったと言いたい』を読んで",
+    "published_at": "2026-10-10T00:16:43+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "0776573c6044c7aee9648371fbf9f7f9f420d0fa2f1862a51f88e46bb2cac29d",
+      "body_hash": "771286e5b8aab6bf7508e34749bf2f041cc3c5b264adc513a4d51fe58f73bfc7",
+      "body_length": 2734,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "hello-project"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "hello-project"
+    ],
+    "profile": "note.com/codate",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "codate",
+    "id": "2f32a72e647636d1987f",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.654347+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/roxso_3jou/n/n88a04868ebdd",
+    "title": "和田彩花　求められて生きるということ",
+    "published_at": "2026-10-08T11:10:56+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "3fa799a9b4b4029da388eac2541acde45e966e58f4ae1065a46eccce342d71cc",
+      "body_hash": "120fd0efde7ca83d9b5a10028416bf9625404b2621d9abf3e4c3f2de9be58b6d",
+      "body_length": 3302,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "berryz",
+          "c-ute",
+          "hello-project"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "berryz",
+      "c-ute",
+      "hello-project"
+    ],
+    "profile": "note.com/roxso_3jou",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "roxso_3jou",
+    "id": "0fd634a14f05c4fd27b6",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.656207+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/nekomakuranote/n/na9d02af6171d",
+    "title": "美術館に持ち込むもの、持ち帰るものーー梅津庸一＋和田彩花「表現に生きるとはなにか？」 感想（豊田市美術館）",
+    "published_at": "2026-09-22T14:01:26+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "e0daccbd46d56dad369c9658a5e50bd3dd32c975d8193d8435951ae88fab15c4",
+      "body_hash": "2b5b71712df8a331418c372323b05b558951bdb19ab4718ad80ea6efd774a8ff",
+      "body_length": 9948,
+      "classification": {
+        "group_ids": [
+          "angerme"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme"
+    ],
+    "profile": "note.com/nekomakuranote",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "nekomakuranote",
+    "id": "5ea1868838b35365f144",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.659490+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/nadegata_hp/n/n7131e1bfc809",
+    "title": "和田彩花さんの言葉に引っかかっていた理由",
+    "published_at": "2026-05-01T18:06:28+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "65780442e60faa7c8f8e964b46a4a18910ec9cee92864b7d7e86a27d0fd40b3b",
+      "body_hash": "db66e0a2204fdccfeb5fdcd45a706dbb6f8f4fbf84b79c18205293c7fd7a88dd",
+      "body_length": 5805,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "blackpink",
+          "bts",
+          "hana",
+          "hello-project",
+          "me-i"
+        ],
+        "category_ids": [
+          "hello",
+          "jp-female",
+          "kpop"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "blackpink",
+      "bts",
+      "hana",
+      "hello-project",
+      "me-i"
+    ],
+    "profile": "note.com/nadegata_hp",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "nadegata_hp",
+    "id": "51a0e972712887197323",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello",
+      "jp-female",
+      "kpop"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.660628+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/idolpops/n/n38fbfc46e7d3",
+    "title": "和田彩花さんの結婚について思うこと",
+    "published_at": "2026-04-19T03:43:41+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "049c0c1191bdec119ede7c2bab456e5374ac0b166a634a72bb7e9809e199a098",
+      "body_hash": "a9f10392a8cbda8859502404dbb170d8ac82c521c77a8177501e93c5b5b043b2",
+      "body_length": 4736,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "angerme",
+          "hello-project",
+          "juice",
+          "matsuura-aya"
+        ],
+        "category_ids": [
+          "48",
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka",
+          "matsuura-aya"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "akb48",
+      "angerme",
+      "hello-project",
+      "juice",
+      "matsuura-aya"
+    ],
+    "profile": "note.com/idolpops",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "idolpops",
+    "id": "19c2bfda1e27cc4776f4",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka",
+      "matsuura-aya"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.661752+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/dream-rika/entry-12982475693.html",
+    "title": "上國料萌衣ちゃん　VIVA‼薔薇色の27歳",
+    "published_at": "2026-10-23T15:00:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "09a8e30c2b47c5126d5afb5d31b4e070248969a062d0b17ef2f517ae98720031",
+      "body_hash": "e696cb9b169f7a421b0f3a20cd7f0005e375f39c972b12773dd7e89200a47839",
+      "body_length": 868,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "hello-project"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "hello-project"
+    ],
+    "profile": "ameblo.jp/dream-rika",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "auto-c95f01f2f016301f",
+    "id": "13237b80c872396b434a",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.663530+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/tomo72/n/n586d40bcd751",
+    "title": "和田彩花さん新著「アイドルになってよかったと言いたい」についてなど",
+    "published_at": "2026-04-09T00:39:39+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "5d0920d6bdb086e1c87cfbad664229ac358596d761983d89bb78833f32c952dc",
+      "body_hash": "75d074811fe557544750b71bb7087407ea30603b1147cc99d4837ee86fc4a764",
+      "body_length": 1838,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "hello-project",
+          "momoclo"
+        ],
+        "category_ids": [
+          "hello",
+          "jp-female"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "hello-project",
+      "momoclo"
+    ],
+    "profile": "note.com/tomo72",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "tomo72",
+    "id": "cc409cd06c2fdae78474",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello",
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.664797+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/modern_macaw7701/n/n4cbb510f900f",
+    "title": "高見文寧のソロコンに行きたい",
+    "published_at": "2026-08-29T21:29:56+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "035a4a958091afba4100bf45a804472948a84bfbd7e389032498cfc44f34728b",
+      "body_hash": "47a48ed4d469c654c0a51caccca58a3bc37e6f921f96fc5ecc606134cd04e446",
+      "body_length": 2325,
+      "classification": {
+        "group_ids": [
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "me-i"
+    ],
+    "profile": "note.com/modern_macaw7701",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "modern_macaw7701",
+    "id": "01c6ddc1a4d3a9cfe548",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.665889+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/modern_macaw7701/n/n00e5c1d94c14",
+    "title": "高見文寧さんてなんで私たちのことこんなに好きなんでしょうか",
+    "published_at": "2026-06-13T18:47:42+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "bf8260d165ac1375e2cbfc40b4091bd6343120fc20378968fcf25c9cc62c164e",
+      "body_hash": "db6536ec9a1e80b02f4b15d39c27047f18e03428acf8a6d7949c9d680063c613",
+      "body_length": 2035,
+      "classification": {
+        "group_ids": [
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "me-i"
+    ],
+    "profile": "note.com/modern_macaw7701",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "modern_macaw7701",
+    "id": "c2e1c4b7ee7ec5ec9088",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.667113+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/lucky_coot3957/n/n037de5790549",
+    "title": "高見文寧を知っているか",
+    "published_at": "2026-05-15T14:59:20+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "80b3114ca8e669c06a5732583a6ba3ad1fb30983cc2e5911b1da9806991aa6ef",
+      "body_hash": "241f756f81286e4f758416efef5bca83de8f39135a050cae4c5ba6704269c037",
+      "body_length": 938,
+      "classification": {
+        "group_ids": [
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "me-i"
+    ],
+    "profile": "note.com/lucky_coot3957",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "lucky_coot3957",
+    "id": "6b5cc88e2c5eed96a5a5",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.668175+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/babahdkmr/entry-12394758148.html",
+    "title": "和田彩花（1994年8月1日生まれ、歌手、アイドル、女優、元アンジュルム）",
+    "published_at": "2026-08-01T15:31:59+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "8ab964571cb898a5a4eeacda2fa834b2685b8322b768c2c184f4ba024f165c0c",
+      "body_hash": "89bdc675ff50c723d18eaab3a71cf3a496e605833409ab0ebf62eb48f0792a79",
+      "body_length": 6573,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "c-ute",
+          "country-girls",
+          "hello-project",
+          "juice",
+          "kobushi"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "c-ute",
+      "country-girls",
+      "hello-project",
+      "juice",
+      "kobushi"
+    ],
+    "profile": "ameblo.jp/babahdkmr",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "auto-343869a21203b77c",
+    "id": "eeaea954d4c437ad1dd6",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.670661+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kodawariofwaza/n/n16558086dba4",
+    "title": "私の𝓜𝑼𝑺𝑬こと高見文寧さん",
+    "published_at": "2026-05-15T07:35:49+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "488ec49c33d5b9e9a06f58fb13e8689396f99b052cea6d28d58662a8de0e8cda",
+      "body_hash": "5a94f9434491549b43824f7ef09b42c51831ffd7a2653d5410243db08e2695be",
+      "body_length": 3201,
+      "classification": {
+        "group_ids": [
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "me-i"
+    ],
+    "profile": "note.com/kodawariofwaza",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "kodawariofwaza",
+    "id": "1e890949349666d25e6c",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.672187+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/dream-rika/entry-12974478988.html",
+    "title": "和田彩花様32歳　江口紗耶様24歳　お誕生日",
+    "published_at": "2026-08-01T14:48:28+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "bae842a6488823ee7b3b5d4d27e872284276fdc00987f494ff1a9b2d34c7af78",
+      "body_hash": "91f4f9530a6e72f97a6ebedcf70895c5bd6f8d5dda6dab6f822e3c93f465c7ae",
+      "body_length": 2001,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "beyooooonds",
+          "hello-project"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "wada-ayaka"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "angerme",
+      "beyooooonds",
+      "hello-project"
+    ],
+    "profile": "ameblo.jp/dream-rika",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-4e9db497382a5ecd2d",
+      "p-a01ac520e3627dd581"
+    ],
+    "author_id": "auto-c95f01f2f016301f",
+    "id": "8ecce92a1b35beba4cd0",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "wada-ayaka"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.674116+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/jolly_deer4824/n/n82517882d391",
+    "title": "高見文寧さんのモアナ2エンドソング　奥行きを与える声とは",
+    "published_at": "2026-02-05T09:58:29+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "615bbd5f9ff4809fc094529ad930503a09386fcf1527ede2dca2c45a8a987f29",
+      "body_hash": "9d055acf1408e5429f0a5227187392de0482e46d8cc1366aabfc5dbc498fc415",
+      "body_length": 391,
+      "classification": {
+        "group_ids": [
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "me-i"
+    ],
+    "profile": "note.com/jolly_deer4824",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "jolly_deer4824",
+    "id": "7cb6565764febc74cb28",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.676504+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/inai_note/n/n730f99f65ce9",
+    "title": "高見文寧を愛する理由",
+    "published_at": "2025-12-23T14:31:19+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "da706c2dc5b0cb6ac784f9c3e0e2e88c3471bdbf9d53708c469c4bb19d4674ce",
+      "body_hash": "1c3a19b51b5d9e0e72408f12c3c0fd2581bf2233ceef44e7b7b62527ddf84fe9",
+      "body_length": 2260,
+      "classification": {
+        "group_ids": [
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 2
+    },
+    "group_ids": [
+      "me-i"
+    ],
+    "profile": "note.com/inai_note",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "inai_note",
+    "id": "00e8016e47127fe593aa",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:21:31.677552+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
