@@ -12,7 +12,7 @@ from feed import ROOT, read, write
 from network import Deferred, RobotsDenied
 from person_discovery import (CHANNELS, HATENA_GROUP, QUERIES, STATE, Discovery, merge_articles,
                               merge_sources, search_kind, search_query)
-from person_roster import Roster, RosterLinks
+from person_roster import Roster, RosterLinks, RosterTable
 from publication import taxonomy_hash
 
 HOME = 'https://note.com/essaywriter'
@@ -162,6 +162,46 @@ class PersonDiscoveryTests(unittest.TestCase):
                              '<a href="/member/1"><p>稲熊 ひな</p><p>いなぐま ひな</p></a>'.encode(),
                              r'/member/\d+')
         self.assertEqual(next(iter(parser.rows.values()))[0], '稲熊ひな')
+
+    def test_reprint_and_merchandise_cannot_use_a_quote_as_original_voice(self):
+        story = entry(FIRST, '稲熊ひな出演情報',
+                      '稲熊ひなをテレビで見た。表情が好きだと感じる。').decode()
+        self.now_routes[FIRST] = (story.replace('<p>', '<blockquote>以下ニュース記事の転載。')
+                                  .replace('</p>', '</blockquote><p>番組の放送が決まった。</p>')).encode()
+        self.now_routes[THIRD] = entry(THIRD, '稲熊ひな DVD BOX 限定特典',
+                                       '私は表情の切り替わりを見るのが好きだと思いました。稲熊ひな最高。')
+        d = self.discovery()
+        d.roster.refresh = lambda *_: None
+        d.run()
+        self.assertEqual(d.queue[FIRST]['status'], 'excluded')
+        self.assertEqual(d.queue[THIRD]['status'], 'excluded')
+        self.assertFalse(d.writers)
+
+    def test_revalidates_before_rereleasing_previous_person_discovery(self):
+        d = self.discovery()
+        d.roster.refresh = lambda *_: None
+        d.run()
+        d.state.pop('rule_version')
+        d.state['accepted'][FIRST]['page_evidence'].pop('person_rule')
+        d.save()
+        self.now_routes[FIRST] = entry(FIRST, '稲熊ひなの実家はどこ？店の場所と父親の職業',
+                                       '私は稲熊ひなの番組を見た。話し方が好きだと思う。')
+        retry = self.discovery()
+        retry.roster.refresh = lambda *_: None
+        retry.run()
+        self.assertEqual(retry.queue[FIRST]['status'], 'excluded')
+        self.assertNotIn(FIRST, retry.accepted)
+
+    def test_public_roster_keeps_named_history_without_birth_data(self):
+        data = """<h2>元メンバー</h2><table>
+          <tr><th>元</th><th>名前</th><th>ニックネーム</th><th>生年月日</th>
+          <th>最終在籍日</th><th>備考</th></tr>
+          <tr><td>AKB</td><td><a href="/前田敦子">前田敦子</a><br>（まえだ あつこ）</td>
+          <td>あっちゃん</td><td>1991年7月10日</td><td>2012年8月27日</td><td></td></tr>
+        </table>""".encode()
+        [row] = RosterTable(data, 'unknown').rows
+        self.assertEqual(row, ('前田敦子', 'まえだ あつこ', ['あっちゃん'], [],
+                               {'status':'former', 'end':'2012-08-27'}))
 
     def test_one_article_is_publishable_without_a_feed(self):
         del self.now_routes[HOME+'/rss']

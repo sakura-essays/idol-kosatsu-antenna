@@ -192,7 +192,13 @@ def timestamp(value):
 
 def auto_decision(article, source, fingerprint, now):
     page = current(article, 'page_evidence', fingerprint)
-    rss = None if article.get('origin') == 'person' else current(article, 'auto_evidence', fingerprint)
+    if article.get('origin') == 'person':
+        from person_articles import RULE_VERSION
+        if not page or page.get('person_rule') != RULE_VERSION:
+            return 'pending', 'person_body_recheck_required', None
+        rss = None
+    else:
+        rss = current(article, 'auto_evidence', fingerprint)
     ev = page or rss
     state = article.get('retry', {})
     if state.get('cause') == 'source_not_public' and state.get('closed') and state.get('version') == VERSION:

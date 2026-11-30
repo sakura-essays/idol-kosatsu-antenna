@@ -46,8 +46,12 @@ jobs:
       - name: Collect feeds, discover authors and recheck articles
         if: github.event_name != 'push' || steps.migration.outputs.needed == 'yes'
         run: python scripts/collect.py
+      - name: Check person discovery state
+        id: person_discovery
+        run: |
+          PYTHONPATH=scripts python -c 'from pathlib import Path; from feed import read; from person_articles import RULE_VERSION; from person_discovery import STATE; print("needed="+("yes" if read(Path(STATE), {}).get("rule_version") != RULE_VERSION else "no"))' >> "$GITHUB_OUTPUT"
       - name: Discover articles by person name and follow writer archives
-        if: github.event_name != 'push' || hashFiles('state/person-discovery.json') == ''
+        if: github.event_name != 'push' || steps.person_discovery.outputs.needed == 'yes'
         continue-on-error: true
         timeout-minutes: 5
         run: python scripts/person_discovery.py

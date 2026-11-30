@@ -22,6 +22,23 @@ UNSUITABLE = re.compile(r'掲示板まとめ|2chまとめ|5chまとめ|まとめ
                         r'オフィシャルブログ|【妄想】|【創作】|シリーズ小説')
 RUMOUR = re.compile(r'(?:熱愛|不倫|いじめ|暴露|告発|やらかし|整形).{0,15}(?:疑惑|説|リーク|真相|噂)|'
                     r'(?:リーク|噂によると|関係者によると).{0,22}(?:交際|炎上|脱退|確定)')
+RULE_VERSION = 2
+NEWS_PUBLISHERS = frozenset({'realsound.jp', 'mezamashi.media', 'oricon.co.jp', 'natalie.mu',
+                             'mdpr.jp', 'news.yahoo.co.jp', 'thetv.jp', 'mantan-web.jp',
+                             'crank-in.net', 'entamenext.com', 'encount.press', 'prtimes.jp'})
+MERCHANDISE = re.compile(r'アフィリエイト|\bDVD\s*BOX\b|購入はこちら|販売ページ|限定特典|商品紹介|\bAmazonアソシエイト', re.I)
+PERSONAL_SUBJECT = re.compile(r'実家|自宅|自宅住所|親族の|父親|母親|兄弟の|家族構成')
+ANNOUNCEMENT = re.compile(r'発表され[たる]|発売決定|出演決定|発売情報|発売日|放送日程|情報解禁|速報|転載|お知らせ')
+AUTHOR_VOICE = re.compile(r'私(?:は|が|には|にとって|の印象)|僕(?:は|が|には|にとって)|筆者(?:は|が)|個人的|'
+                          r'(?:と|ように)(?:思[うっえ]|感じ[るた]|見え[たる]|聴こえた|聞こえた)|'
+                          r'(?:を|に|が)(?:見入っ|惹かれ|鳥肌|引っかかっ)|違和感|'
+                          r'好き(?:だ|です|で|すぎ)|苦手(?:だ|です)|[惜悔]しい|なるほど|'
+                          r'生で(?:観|見|聴)|観てきた|見てきた|行ってきた|刺さ[るっ]|唸[っる]|'
+                          r'に気づ|に驚い|に納得|を思い出|だったのだろ|じゃない[かかと]|[いな]のでは|'
+                          r'よかった|良かった|面白かっ|楽しかっ|残ってい|気にな[るっ]|気が[しす]|'
+                          r'だと考え|おもった|最高(?:だ|で|やった)|と思いました')
+AGGREGATION = re.compile(r'ニュース(?:を|の|記事)|[※（(]転載|【出典】|報道記事|(?:以上|以下)[は、 ]{0,3}.{0,25}(?:ニュース|引用)|'
+                         r'文[・＝=][^。\n]{1,30}(?:編集部|記者)|出典[:：].{0,40}(?:モデルプレス|ORICON|リアルサウンド)')
 END_OF_LIST = re.compile(r'/(?:tag|category|search|about|page|profile|archive|rss|feed|author)(?:/|$)', re.I)
 
 
@@ -36,7 +53,7 @@ def terms(person):
             safe.append((key, True))
         else:
             safe.append((key, False))
-    return list(dict.fromkeys(safe))
+    return list(dict.fromkeys([*safe, *((name_key(n), False) for n in person.get('nicknames', []))]))
 
 
 @functools.lru_cache(maxsize=4096)
@@ -133,7 +150,7 @@ def entry_metadata(page, data, fallback=''):
 def inspect_entry(task, source, people, classifier, fingerprint, network, ambiguity):
     url = task['url']
     data, _ = network.get(url)
-    page = Page(url, data)
+    page = Page(url, data, exclude_quotations=True)
     actual = page.metadata.get('canonical') or page.metadata.get('og:url')
     if not actual or canonical(actual) != url or not owned(url, source):
         raise ValueError('public article identity not verified')
@@ -141,16 +158,25 @@ def inspect_entry(task, source, people, classifier, fingerprint, network, ambigu
     published = published or task.get('published_at')
     if not body or not title or not valid_date(published) or not page.available:
         raise ValueError('public body, title or date unavailable')
-    if UNSUITABLE.search(' '.join((title, author, site))) or shared_group_blog(author, classifier) or RUMOUR.search(title + '\n' + body[:900]):
+    host = urlsplit(url).hostname.removeprefix('www.')
+    if (host in NEWS_PUBLISHERS or UNSUITABLE.search(' '.join((title, author, site)))
+            or shared_group_blog(author, classifier) or RUMOUR.search(title + '\n' + body[:900])
+            or (task.get('people') and PERSONAL_SUBJECT.search(title) and re.search(r'店|場所|住所|職業|経営|住ん|兄弟|家族構成|出身', title))):
         return 'excluded', 'non_editorial_or_rumour', None, page
-    if re.search(r'商品紹介|アフィリエイト|楽天市場|Amazonで見る|購入はこちら', body, re.I) and not SPECIFIC.search(body):
+    voice_body = re.sub(r'「[^」]*」|『[^』]*』', ' ', body)
+    firsthand = bool(AUTHOR_VOICE.search(voice_body))
+    if MERCHANDISE.search(title) or (MERCHANDISE.search(body) and not firsthand):
         return 'excluded', 'promotion_without_observation', None, page
+    external_news = any(in_body and (urlsplit(link).hostname or '').removeprefix('www.') in NEWS_PUBLISHERS
+                        for link, in_body in page.links)
+    if (ANNOUNCEMENT.search(title) or AGGREGATION.search(body) or external_news) and not firsthand:
+        return 'excluded', 'announcement_or_reprint_without_observation', None, page
     groups = set()
     for ident in task.get('people', []):
         if ident in people:
             groups.update(person_groups(people[ident], body, title, tags, classifier, ambiguity))
     # Newspaper listings and quoted copy do not satisfy article-specific observation.
-    direct = bool(re.search(VOICE, body, re.I) and SPECIFIC.search(body))
+    direct = bool(firsthand and re.search(VOICE, voice_body, re.I) and SPECIFIC.search(voice_body))
     evidence = classifier.assess(title, body, tags, origin='page', person_groups=groups if direct else ())
     if evidence['result'] == 'published' and (not direct or (task.get('people') and not groups)):
         return 'pending', 'unverified_subject_or_observation', None, page
@@ -158,6 +184,7 @@ def inspect_entry(task, source, people, classifier, fingerprint, network, ambigu
     if result != 'published':
         return result, evidence['reason'], None, page
     evidence['taxonomy_hash'] = fingerprint
+    evidence['person_rule'] = RULE_VERSION
     record = {'url': url, 'title': title, 'published_at': published, 'origin': 'person',
               'page_evidence': evidence, 'group_ids': evidence['classification']['group_ids']}
     return 'published', evidence['reason'], (record, author), page

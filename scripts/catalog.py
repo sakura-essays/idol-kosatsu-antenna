@@ -52,6 +52,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
     today=now.isoformat()
     from autopublication import auto_decision,timestamp,VERSION as AUTO_VERSION
+    from person_articles import RULE_VERSION as PERSON_RULE
     rule_version=AUTO_VERSION if autonomous else VERSION
 
     backlog=set(migration.get('backlog_urls',[])); released=set(migration.get('released_urls',[]))
@@ -86,6 +87,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
                 and valid_date(a.get('published_at')) and not a.get('title_changed')
                 and reason not in {'explicit_privacy_or_reprint','fiction','legacy_explicit_exclusion'}
                 and not (status=='excluded' and ev and ev.get('origin')=='page')
+                and (a.get('origin') != 'person' or a.get('page_evidence', {}).get('person_rule') == PERSON_RULE)
                 and source.get('publication_mode')!='manual'):
                 a['status']='published'
                 if status!='published':

@@ -13,7 +13,7 @@ BODY_CLASSES = set('entry-content entryContent entry-body article-body articleBo
 
 
 class Page(HTMLParser):
-    def __init__(self, url, data):
+    def __init__(self, url, data, *, exclude_quotations=False):
         super().__init__()
         self.url = url
         self.stack = []
@@ -25,6 +25,7 @@ class Page(HTMLParser):
         self.structured = []
         self.script = None
         self.available = True
+        self.exclude_quotations = exclude_quotations
         self.feed(data.decode('utf-8', errors='replace') if isinstance(data, bytes) else data)
 
     def handle_starttag(self, tag, attrs):
@@ -37,7 +38,8 @@ class Page(HTMLParser):
                    or attr.get('itemprop') == 'articleBody' or attr.get('data-entry-body') is not None
                    or bool(classes & BODY_CLASSES))
         excluded = (tag in NO_CONTENT or bool(classes & {'advertisement', 'entry-footer', 'hatena-module', 'related-articles', 'blogcard', 'embed-card'})
-                    or attr.get('aria-hidden') == 'true')
+                    or attr.get('aria-hidden') == 'true'
+                    or (self.exclude_quotations and (tag in {'blockquote', 'q'} or 'quote' in classes)))
         if tag not in VOID:
             self.stack.append((tag, any_open or is_body, parent_skip or excluded))
         if tag in LINES and any_open and not parent_skip and not excluded:

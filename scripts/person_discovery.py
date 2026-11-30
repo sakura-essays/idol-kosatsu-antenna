@@ -17,7 +17,7 @@ from discover import (excluded_source, feed_for, get_candidate, primary_family,
                       profile_key, tag_candidates)
 from feed import canonical, parse, read, write
 from network import Deferred, PublicNetwork, RobotsDenied
-from person_articles import article_url, has_name, inspect_entry, terms
+from person_articles import RULE_VERSION, article_url, has_name, inspect_entry, terms
 from person_roster import Roster, error_name, name_key
 
 QUERIES = ('', '考察', '感想', '批評', '魅力', '表現', '歌唱', 'ダンス', '演技',
@@ -25,6 +25,7 @@ QUERIES = ('', '考察', '感想', '批評', '魅力', '表現', '歌唱', 'ダ�
 CHANNELS = ('note-person', 'ameba-person', 'hatena-bookmark-person')
 DAY = dt.timedelta(days=1)
 STATE = 'state/person-discovery.json'
+REPORT = 'state/person-discovery-report.json'
 HATENA_GROUP = 'https://hatena.blog/g/11696248318754550833'
 XML_LIMIT = 600
 
@@ -67,7 +68,7 @@ def search_kind(channel, name, modifier):
 
 def search_query(person, attempt):
     # Alternate plain names with specific topics. Repeat the bare-name lane for each spelling.
-    spellings = list(dict.fromkeys([person['name'], *person['aliases']]))
+    spellings = list(dict.fromkeys([person['name'], *person['aliases'], *person.get('nicknames', [])]))
     variants = [x for x in spellings if 2 <= len(x) <= 45]
     if not variants:
         variants = [person['name']]
@@ -98,8 +99,11 @@ def merge_sources(sources, discovered):
 
 
 def already_handled(row):
-    return bool(row and (row.get('origin') == 'person' or row.get('status') in ('published', 'archive')
-                         or row.get('decision', {}).get('method') in ('block', 'human')))
+    if row and row.get('decision', {}).get('method') in ('block', 'human'):
+        return True
+    if row and row.get('origin') == 'person':
+        return row.get('page_evidence', {}).get('person_rule') == RULE_VERSION
+    return bool(row and row.get('status') in ('published', 'archive'))
 
 
 def merge_articles(records, sources, state, fingerprint):
@@ -113,9 +117,10 @@ def merge_articles(records, sources, state, fingerprint):
         if already_handled(previous) or (previous and previous.get('author_id') != source['id']):
             continue
         evidence = row['page_evidence']
-        if evidence['taxonomy_hash'] != fingerprint:
+        if evidence['taxonomy_hash'] != fingerprint or evidence.get('person_rule') != RULE_VERSION:
             continue
-        records[url] = {**row, 'author_id': source['id']}
+        carry = {k: previous[k] for k in ('site_added_at', 'archive_released_on') if previous and k in previous}
+        records[url] = {**row, **carry, 'author_id': source['id']}
         count += 1
     return count
 
@@ -150,6 +155,7 @@ class Discovery:
                 self.group_counts.update(row.get('discovery_people', []))
         self.group_writers = collections.Counter(g for source in sources for g in source.get('groups', []))
         self.added = []
+        self.reconfirmed = set()
         self.new_writers = set()
         self.group_found = collections.Counter()
         self.media_found = collections.Counter()
@@ -254,7 +260,9 @@ class Discovery:
                            round=row.get('round', 0)+1, next=(self.now + 3*DAY).isoformat(), terms=[name, modifier])
                 row.pop('error', None)
                 person_terms = terms(person)
-                results.sort(key=lambda pair: not any(has_name(pair[1], term) for term in person_terms))
+                results.sort(key=lambda pair: (
+                    channel == 'hatena-bookmark-person' and urlsplit(pair[0]).hostname in ('www.note.com', 'note.com'),
+                    not any(has_name(pair[1], term) for term in person_terms)))
                 for target, title in results[:10 if bootstrap else 7]:
                     self.enqueue(target, title, person=ident, channel=channel)
                 self.save()
@@ -393,7 +401,10 @@ class Discovery:
             self.new_writers.add(key)
         self.accepted[task['url']] = {**record, 'profile': key, 'first_seen_at': task['first_seen_at'],
                                       'discovery_channel': task['channel'], 'discovery_people': task['people']}
-        self.added.append(task['url'])
+        if task.get('revalidate'):
+            self.reconfirmed.add(task['url'])
+        else:
+            self.added.append(task['url'])
         self.media_found[source['platform']] += 1
         self.group_found.update(record['group_ids'])
         archive = self.archives.setdefault(key, {'candidate': candidate, 'qualified': []})
@@ -421,7 +432,7 @@ class Discovery:
                 continue
             buckets[row['candidate']['platform']].append(row)
         for rows in buckets.values():
-            rows.sort(key=lambda r: (not r['people'], r.get('attempts', 0), r['first_seen_at']))
+            rows.sort(key=lambda r: (not r.get('revalidate'), not r['people'], r.get('attempts', 0), r['first_seen_at']))
         choices = [rows[i] for i in range(max(map(len, buckets.values()), default=0))
                    for rows in buckets.values() if i < len(rows)][:limit]
 
@@ -456,12 +467,32 @@ class Discovery:
         if isinstance(self.network, PublicNetwork):
             self.network.end = time.monotonic() + seconds
 
+    def revalidate_prior_discoveries(self):
+        affected = {url: row for url, row in self.accepted.items()
+                    if row['page_evidence'].get('person_rule') != RULE_VERSION}
+        if not affected:
+            return
+        for url in affected:
+            del self.accepted[url]
+            task = self.queue[url]
+            task.update(status='pending', revalidate=True, attempts=0)
+            task.pop('next', None)
+        for key, archive in self.archives.items():
+            archive['qualified'] = [u for u in archive['qualified'] if u not in affected]
+            writer = self.writers.get(key)
+            if writer and len(archive['qualified']) < 2:
+                writer.update(feed=None, continuously_collected=False)
+                writer.pop('auto_class', None)
+
     def run(self):
-        if self.state.get('day') == self.now.date().isoformat():
+        upgrade = self.state.get('rule_version') != RULE_VERSION
+        if self.state.get('day') == self.now.date().isoformat() and not upgrade:
             return self.state.get('report', {})
-        bootstrap = not self.state.get('day')
+        bootstrap = not self.state.get('day') or upgrade
+        if upgrade:
+            self.revalidate_prior_discoveries()
         self.roster.seed(self.taxonomy, self.config)
-        self.set_budget(55)
+        self.set_budget(67)
         self.roster.refresh(self.config, self.network, self.errors)
         for person in self.roster.people.values():
             self.ambiguity.update(set(key for key, _ in terms(person)))
@@ -480,6 +511,12 @@ class Discovery:
         self.review(30 if bootstrap else 12, False)
         for key, archive in self.archives.items():
             self.promote(key, archive)
+        # An invalidated profile becomes eligible for rediscovery after its predecessor
+        # loses all qualifying articles, including any retained by the normal collector.
+        accepted_keys = {article['profile'] for article in self.accepted.values()}
+        for key in set(self.writers) - accepted_keys:
+            if key not in self.archives or not self.archives[key]['qualified']:
+                del self.writers[key]
         if revisit:
             self.state['last_recheck'] = self.now.isoformat()
         checked = sum(any(channel.get('last_success') for channel in row.values()) for row in self.history.values())
@@ -491,6 +528,10 @@ class Discovery:
                   'groups_in_taxonomy': len(self.roster.groups), 'groups_with_people': len(group_coverage),
                   'roster_coverage': dict(group_coverage), 'statuses_cumulative': dict(statuses),
                   'archives_pending': sum(archive.get('next', '') <= self.now.isoformat() for archive in self.archives.values()),
+                  'articles_reconfirmed': len(self.reconfirmed),
+                  'verified_person_writers': [{'name': row['name'], 'url': row['url'],
+                                               'continuous': bool(row.get('continuously_collected'))}
+                                              for row in self.writers.values()],
                   'person_articles_added': sum(bool(self.accepted[url]['discovery_people']) for url in self.added),
                   'archive_articles_added': sum(self.accepted[url]['discovery_channel'] in ('writer-archive', 'writer-feed') for url in self.added),
                   'article_examples': [self.accepted[url] for url in self.added[:15]],
@@ -502,10 +543,11 @@ class Discovery:
         if any(self.route_metrics[channel].get('requests') for channel in CHANNELS):
             self.state['last_success'] = self.now.isoformat()
         report['last_success'] = self.state.get('last_success')
-        self.state.update(day=self.now.date().isoformat(), report=report)
+        self.state.update(day=self.now.date().isoformat(), report=report, rule_version=RULE_VERSION)
         self.save()
+        write(self.path.with_name(Path(REPORT).name), report)
         print('Person discovery: ' + json.dumps({k: v for k, v in report.items() if k not in
-              {'article_examples', 'new_writer_profiles', 'roster_coverage'}}, ensure_ascii=False), flush=True)
+              {'article_examples', 'new_writer_profiles', 'roster_coverage', 'verified_person_writers'}}, ensure_ascii=False), flush=True)
         return report
 
 
