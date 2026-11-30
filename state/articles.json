@@ -160602,67 +160602,8 @@
   {
     "url": "https://note.com/lively_fennel526/n/nfb7fcd031984",
     "title": "ヒーロー村井優は、生写真を分かりやすい場所に置く――櫻坂チャンネル「学校貸し切って隠れ鬼ごっこ！」感想",
-    "author_id": "lively_fennel526",
     "published_at": "2026-11-19T09:00:07+00:00",
-    "origin": "rss",
-    "first_seen_at": "2026-11-19T13:58:07.946601+00:00",
-    "content_warning": null,
-    "rss_evidence": {
-      "version": "rss-1.1",
-      "taxonomy_hash": "75ad6426c7444804be13d7e4b5125aa3b3f4b3d2699ed85ec5a99309ae2d23dd",
-      "title_hash": "e0bacb7cc51bcf8a5c0dce647eb205824824786efef61a0b7407e1bcd6531331",
-      "body_hash": "d21ad99ecfbb5572081f14ee2b77215e96c53e769c6396d5ff6bbb389c961fa2",
-      "body_length": 76,
-      "classification": {
-        "group_ids": [],
-        "member_ids": [],
-        "song_ids": [],
-        "category_ids": []
-      },
-      "result": "pending",
-      "reason": "関連性・文章形式の根拠不足",
-      "title_subject": false,
-      "title_essay": true,
-      "body_subject": false,
-      "body_culture": false,
-      "observed_at": "2026-11-25T02:01:52.559406+00:00"
-    },
-    "id": "152e4507813e8814a1ba",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
-    "member_ids": [],
-    "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
-    "auto_candidate": "pending",
-    "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-25T04:33:53.020615+00:00",
-      "rule_version": "eligibility-2.2"
-    },
-    "migration_cohort": "new",
-    "auto_evidence": {
-      "version": "eligibility-2.2",
-      "title_hash": "e0bacb7cc51bcf8a5c0dce647eb205824824786efef61a0b7407e1bcd6531331",
-      "body_hash": "ee5f311a6bfa06270b0155e11811105cc2c00a443ff279c6afde60890061cf47",
-      "body_length": 71,
-      "classification": {
-        "group_ids": [],
-        "category_ids": [
-          "culture"
-        ],
-        "member_ids": [],
-        "song_ids": []
-      },
-      "result": "pending",
-      "reason": "insufficient_context",
-      "origin": "rss",
-      "truncated": true,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    },
+    "origin": "person",
     "page_evidence": {
       "version": "eligibility-2.2",
       "title_hash": "e0bacb7cc51bcf8a5c0dce647eb205824824786efef61a0b7407e1bcd6531331",
@@ -160680,21 +160621,43 @@
           "sakura-genkyo"
         ]
       },
-      "result": "pending",
-      "reason": "insufficient_context",
+      "result": "published",
+      "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
-    "retry": {
-      "version": "eligibility-2.2",
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "first": "2026-11-25T04:29:46.282858+00:00",
-      "attempts": 3,
-      "last": "2026-11-28T13:47:23.464330+00:00",
-      "cause": "insufficient_context",
-      "next": "2026-12-01T13:47:23.464330+00:00"
-    }
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "note.com/lively_fennel526",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-7e3aad077324d59b58",
+      "p-0391eb0c8225e9a5a9"
+    ],
+    "author_id": "lively_fennel526",
+    "id": "152e4507813e8814a1ba",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [
+      "sakura-genkyo"
+    ],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:13:55.274926+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
   },
   {
     "url": "https://note.com/cule_akihirock/n/n83ddfbaf9ed2",
@@ -165657,67 +165620,8 @@
   {
     "url": "https://note.com/lively_fennel526/n/n634f503fe8f3",
     "title": "藤吉夏鈴は逆張りなのか――酸っぱいチャーハンと『そこさく』の笑い",
-    "author_id": "lively_fennel526",
     "published_at": "2026-11-23T06:03:11+00:00",
-    "origin": "rss",
-    "first_seen_at": "2026-11-23T08:12:16.116579+00:00",
-    "content_warning": null,
-    "rss_evidence": {
-      "version": "rss-1.1",
-      "taxonomy_hash": "75ad6426c7444804be13d7e4b5125aa3b3f4b3d2699ed85ec5a99309ae2d23dd",
-      "title_hash": "f21c694063e950943fdfdddf4483fc81f7ae2cda8c4c2a290ba5375af28dfab0",
-      "body_hash": "d2d3b54d788cd3cf3b43cdaab16c8f9413e5f6dd4e05dc994a01e29b40abe386",
-      "body_length": 57,
-      "classification": {
-        "group_ids": [],
-        "member_ids": [],
-        "song_ids": [],
-        "category_ids": []
-      },
-      "result": "pending",
-      "reason": "関連性・文章形式の根拠不足",
-      "title_subject": false,
-      "title_essay": false,
-      "body_subject": false,
-      "body_culture": false,
-      "observed_at": "2026-11-25T02:01:52.549259+00:00"
-    },
-    "id": "964c0207bf4ec16c657e",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
-    "member_ids": [],
-    "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
-    "auto_candidate": "pending",
-    "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-25T04:33:53.083796+00:00",
-      "rule_version": "eligibility-2.2"
-    },
-    "migration_cohort": "new",
-    "auto_evidence": {
-      "version": "eligibility-2.2",
-      "title_hash": "f21c694063e950943fdfdddf4483fc81f7ae2cda8c4c2a290ba5375af28dfab0",
-      "body_hash": "43e42cf5ca0fe2cf8bb6ad44614a1edddc129cad2a43a76bc466b70f1e37052f",
-      "body_length": 52,
-      "classification": {
-        "group_ids": [],
-        "category_ids": [
-          "culture"
-        ],
-        "member_ids": [],
-        "song_ids": []
-      },
-      "result": "pending",
-      "reason": "insufficient_context",
-      "origin": "rss",
-      "truncated": true,
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    },
+    "origin": "person",
     "page_evidence": {
       "version": "eligibility-2.2",
       "title_hash": "f21c694063e950943fdfdddf4483fc81f7ae2cda8c4c2a290ba5375af28dfab0",
@@ -165733,21 +165637,40 @@
         "member_ids": [],
         "song_ids": []
       },
-      "result": "pending",
-      "reason": "insufficient_context",
+      "result": "published",
+      "reason": "original_idol_commentary",
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
-    "retry": {
-      "version": "eligibility-2.2",
-      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "first": "2026-11-25T04:29:46.282858+00:00",
-      "attempts": 3,
-      "last": "2026-11-28T13:47:23.464330+00:00",
-      "cause": "insufficient_context",
-      "next": "2026-12-01T13:47:23.464330+00:00"
-    }
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "note.com/lively_fennel526",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-7a8cc928f58a312c70"
+    ],
+    "author_id": "lively_fennel526",
+    "id": "964c0207bf4ec16c657e",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:13:55.375405+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
   },
   {
     "url": "https://note.com/light_nerine81/n/n7e56101aeeb8",
@@ -571234,5 +571157,1819 @@
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     }
+  },
+  {
+    "url": "https://ameblo.jp/nogihinasakura-21731/entry-12986031190.html",
+    "title": "田村保乃、最年少メンバー相手に本気モード全開　卒業を前に“番組新記録”へ挑む",
+    "published_at": "2026-11-29T13:18:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "831a378f025f6d705ac2c440ecdc74c09dc3e60a7e7f181b43f3106a5e6bad40",
+      "body_hash": "f2dd93f0ed018db426478513b70c76434ce1fc2b63b36f400a337208f94afb57",
+      "body_length": 2547,
+      "classification": {
+        "group_ids": [
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "ameblo.jp/nogihinasakura-21731",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-7a8cc928f58a312c70",
+      "p-7e3aad077324d59b58",
+      "p-0391eb0c8225e9a5a9"
+    ],
+    "author_id": "auto-715a44afa17340bf",
+    "id": "d621f91475fea3492d90",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.386300+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/southcat47/entry-12985175767.html",
+    "title": "藤吉夏鈴の父親はしゃぶしゃぶ店を経営？実家の店が聖地の理由",
+    "published_at": "2026-11-21T07:35:34+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "85982724bfd92aee8b42f0045392ed2ca0d823fe312603a6ab04f5ba847a4c6f",
+      "body_hash": "aa121821f690c3ec67b34f18c44c5df1676633f59e5737320d2abeb307ac2e76",
+      "body_length": 5156,
+      "classification": {
+        "group_ids": [
+          "nogizaka46",
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "profile": "ameblo.jp/southcat47",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-7a8cc928f58a312c70"
+    ],
+    "author_id": "auto-e12e9897d4d1fe2d",
+    "id": "b9e407eab38b3308e535",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.388760+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/movie/2024/02/post-1584179.html",
+    "title": "櫻坂46 藤吉夏鈴、“食”へのこだわりと思い出を明かす　2024年は俳優業にも積極的に挑戦",
+    "published_at": "2024-02-27T23:00:06+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "48a9189ac507032011c6e81df5d09c37d10a00a861f66db193d1935f814ba831",
+      "body_hash": "3084a3d5ebe900326688f8e1838b985266fe1bc427513d2ee994c62c31f7acd1",
+      "body_length": 1716,
+      "classification": {
+        "group_ids": [
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "realsound.jp",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "hatena-bookmark-person",
+    "discovery_people": [
+      "p-7a8cc928f58a312c70"
+    ],
+    "author_id": "auto-7b893f89a9e540e4",
+    "id": "ee5a4bc9517f8f510c16",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.391840+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/nogihinasakura-21731/entry-12984706391.html",
+    "title": "櫻坂46、大雨のZOZOマリンで6周年ライブ開催 卒業の松田里奈→山﨑天へ“キャプテン”リレー",
+    "published_at": "2026-11-16T12:26:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "55342487d0adb13ee8721d9fa49530f87e00a056c365c135ea9e4515df113894",
+      "body_hash": "4af93042b9f3f4aa1af2387c6a6ef43c287b1c3581d11e398a86e0d23a197ed2",
+      "body_length": 4224,
+      "classification": {
+        "group_ids": [
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": [
+          "sakura-genkyo"
+        ]
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "ameblo.jp/nogihinasakura-21731",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-7a8cc928f58a312c70"
+    ],
+    "author_id": "auto-715a44afa17340bf",
+    "id": "5d85b3e6f1601853abe5",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [
+      "sakura-genkyo"
+    ],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.393355+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/nogihinasakura-21731/entry-12984601925.html",
+    "title": "藤吉夏鈴、山崎天との“完璧”対決で判定に「絶対嘘」　土田晃之も「俺殺される…？」と震える猛抗議",
+    "published_at": "2026-11-15T13:09:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "a968b48b166b8a2ef1b435a9c28d3c472d2bb2337871ddf7e021f44e5892e74e",
+      "body_hash": "f8520fd01f67458e14570dfcdb9e3e44fa27757b2e244377c2bb5a4f063ae5d1",
+      "body_length": 2181,
+      "classification": {
+        "group_ids": [
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "ameblo.jp/nogihinasakura-21731",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-7a8cc928f58a312c70"
+    ],
+    "author_id": "auto-715a44afa17340bf",
+    "id": "c95552142ad9bf9a442c",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.396541+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/lively_fennel526/n/ne8a287c13a56",
+    "title": "稲熊ひなはちいかわなのか",
+    "published_at": "2026-11-30T06:10:38+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "06e91f6df1c9f5c045bd4c1f95f8a53ec0429f1c9540a91965f1c73824b3e34b",
+      "body_hash": "0e68fc31cdbdb2de4c72e5a7f5de0d7cd57edfb4657fa0ed686fd830337b2c8c",
+      "body_length": 2283,
+      "classification": {
+        "group_ids": [
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": [
+          "sakura-genkyo"
+        ]
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "note.com/lively_fennel526",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-7e3aad077324d59b58"
+    ],
+    "author_id": "lively_fennel526",
+    "id": "8dbd75b0a57a8d6575d7",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [],
+    "song_ids": [
+      "sakura-genkyo"
+    ],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.397615+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/motokar/entry-12984246006.html",
+    "title": "乃木坂46『君ロス』の収録内容が発表される",
+    "published_at": "2026-11-24T23:02:44+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "f6aad806f0ab45ca67acb4bef2d9206bec3535a21289496aa96d9e64c51c35e9",
+      "body_hash": "e97618e050a6275f6fb35c4090c2e6f9ad8364cd06ed5c2bf510449c03f1b968",
+      "body_length": 4974,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46",
+          "juice",
+          "nogizaka46",
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "hello",
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "hinatazaka46",
+      "juice",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "profile": "ameblo.jp/motokar",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-7e3aad077324d59b58"
+    ],
+    "author_id": "auto-b8559f4365f894f5",
+    "id": "f90d504260759c667f74",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.398780+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sonkami/n/n2e780fb7947e",
+    "title": "#226 【新規Buddies向け】稲熊ひなってどんな人？――泣きながらも逃げない。“努力の天才の雛”が羽を広げるまで",
+    "published_at": "2026-09-23T22:47:11+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "3a1d5eab71e4730de7a411d9d6eaaf2a96cca69376f7121b1683122d06e758cf",
+      "body_hash": "8be25c5853e5c7ac6b447436daa525249c2ee2ee2d9cbc6f75f0b121521edf93",
+      "body_length": 23072,
+      "classification": {
+        "group_ids": [
+          "nogizaka46",
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "profile": "note.com/sonkami",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-7e3aad077324d59b58"
+    ],
+    "author_id": "sonkami",
+    "id": "d1bdd3e5923593de9f67",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.402306+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/satorui3/entry-12984773260.html",
+    "title": "イコラブ〜さぁ年末だしギスギスするより楽しい未来を考えていこうじゃないか！。",
+    "published_at": "2026-11-17T07:52:27+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "2e9e6e39b9fc2992d66b99189d8fb9b03786c9e58c2538eca1b559d5d1ed81f3",
+      "body_hash": "b84a936c5680926e3d080f0af2f22c02ebe0038eac90157d9206a283cb68e1a4",
+      "body_length": 6301,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "cutie-street",
+          "equal-love",
+          "fruits-zipper",
+          "ilife",
+          "momoclo",
+          "nogizaka46",
+          "not-equal-me"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female",
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48",
+      "cutie-street",
+      "equal-love",
+      "fruits-zipper",
+      "ilife",
+      "momoclo",
+      "nogizaka46",
+      "not-equal-me"
+    ],
+    "profile": "ameblo.jp/satorui3",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "auto-414750b5b78cb839",
+    "id": "09816d844e14a963e32a",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.405193+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/yuko1017/n/ndfba55df4abe",
+    "title": "【＝LOVE】佐々木舞香という才能。「あの子コンプレックス」で証明したセンターの真価",
+    "published_at": "2026-11-07T10:15:25+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "e79734b888ef5e8415455a8bcaf690c4f65a095a5c74a0533fcff37b0c39e3dd",
+      "body_hash": "97c3f76ff35149d1339c160985945d8049cdfb2f0de32898f2d0ba88a57a183e",
+      "body_length": 4137,
+      "classification": {
+        "group_ids": [
+          "equal-love"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love"
+    ],
+    "profile": "note.com/yuko1017",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "yuko1017",
+    "id": "a2a72f8c19b1a4abf3dd",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.407985+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/omotinoimi/entry-12984552104.html",
+    "title": "イコラブ　＝LOVE　佐々木舞香　野口衣織　紅白　アイドル　指原莉乃　大場花菜　東京ドーム",
+    "published_at": "2026-11-16T21:07:11+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "fc0ef5843d2044369f6e89bdcdb354dfeacaa7f2ca16e3dd6daa72a4eb16d461",
+      "body_hash": "c4804d07fea0f06e0a2593c11364c4db6a5183bb3f62811f7eb2e5aa712817a4",
+      "body_length": 2019,
+      "classification": {
+        "group_ids": [
+          "equal-love",
+          "not-equal-me"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love",
+      "not-equal-me"
+    ],
+    "profile": "ameblo.jp/omotinoimi",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "auto-3d482569d2819975",
+    "id": "542f963640d90d924cc8",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.411133+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/idol_information/n/nd230ba24ceb3",
+    "title": "【=LOVE】佐々木舞香にガチ恋してしまう理由とは？圧倒的歌唱力と沼るファン心理を徹底分析",
+    "published_at": "2026-10-18T13:17:25+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "c3ff7079b50b5c3350903b1f4f2b9851cced71a8de2e05ca3b19bf74c202951a",
+      "body_hash": "0fa36ff1f7297c1f1c3a19e7e43e2beb1dd308ae5cf900534515630d93678dff",
+      "body_length": 3864,
+      "classification": {
+        "group_ids": [
+          "equal-love"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love"
+    ],
+    "profile": "note.com/idol_information",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "idol_information",
+    "id": "36b337dd1be442786034",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.414019+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/satorui3/entry-12984423285.html",
+    "title": "イコラブ〜紅白歌合戦発表を受けてあらためて総評。",
+    "published_at": "2026-11-13T13:10:16+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "16326c5058a7ea427508b7122c461ada65d75bd522bf9021d925171784250714",
+      "body_hash": "ae7c9b7ccf8557e38fbb87b0091f498729843bfd933cfcfbad6dc237e69ef4c8",
+      "body_length": 3230,
+      "classification": {
+        "group_ids": [
+          "cutie-street",
+          "equal-love",
+          "fruits-zipper",
+          "matsuura-aya"
+        ],
+        "category_ids": [
+          "hello",
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "cutie-street",
+      "equal-love",
+      "fruits-zipper",
+      "matsuura-aya"
+    ],
+    "profile": "ameblo.jp/satorui3",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "auto-414750b5b78cb839",
+    "id": "8df4832b591dc450e1a9",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello",
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.415193+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/cozy_daisy269/n/n47f97d968341",
+    "title": "佐々木舞香が可愛すぎる件について語らせて。何の教訓もないです。",
+    "published_at": "2026-10-02T23:47:12+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "55ab1399224982361f06b855871a6bca186a758e17bd44cb65aff36c05b04d00",
+      "body_hash": "d21829d6bcb06d89e2340a37c4d1b45a934b3e8d8ac11940d081d0791c95ed2d",
+      "body_length": 1358,
+      "classification": {
+        "group_ids": [
+          "equal-love"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love"
+    ],
+    "profile": "note.com/cozy_daisy269",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "cozy_daisy269",
+    "id": "70031fc92762b3897b90",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.416417+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/satorui3/entry-12984380377.html",
+    "title": "イコラブ〜きたぞ！紅白歌合戦！見たかあああ！笑。",
+    "published_at": "2026-11-13T04:06:10+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "f5c3c498a6928998cde3bae2354ca745a551561669b844a6385f3b807c4b8b7e",
+      "body_hash": "e7c275a4bfc3279d1cf07940fc4ff6f3442dc7e60f925035f8298e3548f21105",
+      "body_length": 1437,
+      "classification": {
+        "group_ids": [
+          "equal-love"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love"
+    ],
+    "profile": "ameblo.jp/satorui3",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "auto-414750b5b78cb839",
+    "id": "821a36ae468bbda7deb2",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.418483+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/ideal_hrt/n/n6722a8930b41",
+    "title": "佐々木舞香ってなんであんなにかわいいの？",
+    "published_at": "2026-09-30T12:39:50+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "31ad2ad96dbdae4f73e9833b020fd5b603a811b74a33ecdf9a3aa46110ec66e3",
+      "body_hash": "851001f9fce3cc51085993f4e1d36141ed71901fa2b586f2805cb51311331328",
+      "body_length": 9977,
+      "classification": {
+        "group_ids": [
+          "equal-love"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love"
+    ],
+    "profile": "note.com/ideal_hrt",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "ideal_hrt",
+    "id": "2eb66d1b451a2b743a25",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.420360+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/satorui3/entry-12984253702.html",
+    "title": "イコラブ〜年末歌番組の特攻隊長ベストヒット歌謡祭やっぱり最強最高やった！。",
+    "published_at": "2026-11-11T14:48:46+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "3d561b0111034e3aefc61c2ea5972feadb9bda27a00a434328ce0059834dfef4",
+      "body_hash": "afae9362dd893988cdfacf31ac9f8123b54f8157cfded03fcd3140b17a9a6466",
+      "body_length": 2201,
+      "classification": {
+        "group_ids": [
+          "equal-love",
+          "not-equal-me"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love",
+      "not-equal-me"
+    ],
+    "profile": "ameblo.jp/satorui3",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "auto-414750b5b78cb839",
+    "id": "1a59b027046532f2b6f4",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.423179+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/quiet_emu2080/n/n5534e0f61752",
+    "title": "佐々木舞香が「僕のヒロイン」を歌った日。20年PMが考えた「支える仕事」の価値",
+    "published_at": "2026-09-19T08:58:53+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "591f9924dfb6455ff277c2c857b11c801cc49d02bc5616b597cf197bc307a11c",
+      "body_hash": "57ffff4836d121234b8be023e5702176e4df0111dc9f8f338c0c902e77d004f6",
+      "body_length": 5180,
+      "classification": {
+        "group_ids": [
+          "equal-love"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "equal-love"
+    ],
+    "profile": "note.com/quiet_emu2080",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-8ad4db82af41a92ecd"
+    ],
+    "author_id": "quiet_emu2080",
+    "id": "8176f620a5104f44fd99",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.424499+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/hicarichan/entry-12986010819.html",
+    "title": "付き合うなら・・・⁉️／肉じゃが",
+    "published_at": "2026-11-29T23:32:35+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "df10e8b42231019decd911f46a6f7abdb7f183526bcef097f4c2c80253ceddd1",
+      "body_hash": "b00d17e7d0b95b35c54ba7b57b7b6795744fad3e983573ac69c807af8a08c318",
+      "body_length": 1203,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "ameblo.jp/hicarichan",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "auto-f6bc2954e81d6397",
+    "id": "a4a0cdd2a541b3ebf3ef",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.426262+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/dejavu1998/entry-12985871834.html",
+    "title": "御堂筋ランウェイ 2026 御堂筋スペシャルLIVE",
+    "published_at": "2026-11-28T08:00:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "314a6fb1e9c3048a8102f6ee5f65bcbd97722353562b728b46ee80974eaaea27",
+      "body_hash": "f77f2225453e7aafd7982146efaf0ab5aa93288465fa9f8dd42a0d7cb49f83de",
+      "body_length": 1514,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "ameblo.jp/dejavu1998",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "auto-49d9940e97e502b0",
+    "id": "8203faa33889c73357b8",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.427564+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/blue-blue-blue-keroyon11/entry-12985637972.html",
+    "title": "今日の有名人　エトセトラ",
+    "published_at": "2026-11-25T15:11:11+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "1c61475dcaad001346bec2e716b717a2000ec96dc07e249e6172354b379cf63c",
+      "body_hash": "23f17ef2b2cdf54f1f2c89c5fa4d7902879e3b6ce7c99bc3521d20fe35c2cc34",
+      "body_length": 2026,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "arashi"
+        ],
+        "category_ids": [
+          "48",
+          "starto"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48",
+      "arashi"
+    ],
+    "profile": "ameblo.jp/blue-blue-blue-keroyon11",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "auto-b991d012bb1fc6a0",
+    "id": "c826746e35eefb755d75",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.429185+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sangyou2009/n/n21f1e33325a3",
+    "title": "知っているかなのか？スター性なのか？　前田敦子",
+    "published_at": "2026-11-21T03:23:25+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "6ceb98d993ef9bd979b27ddc4ce9fa4630fbfe10e5d424fb2a19bedf0aafa35c",
+      "body_hash": "ceb9203a68f888663916ec39df5a7fb5313f0c234840bf934dee733f6b8c1c8a",
+      "body_length": 347,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "note.com/sangyou2009",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "sangyou2009",
+    "id": "003f834ea7b733ed0dcb",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.431192+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/achi6023/n/n2194d49f906e",
+    "title": "前田敦子の映画手帖",
+    "published_at": "2026-10-10T23:41:40+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "b08d3645e7e5fe048691d2de25c529275fc58f78d09477ca6925fe99b3004047",
+      "body_hash": "c9b7ab6938b36a1507ce4130cdf720c202960251fbed398ae823c3bfdf512971",
+      "body_length": 437,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "note.com/achi6023",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "achi6023",
+    "id": "0f26cbdc797d5ee1e39a",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.432228+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/sangyoudou/entry-12985186249.html",
+    "title": "三暁堂",
+    "published_at": "2026-11-21T03:17:36+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "0c410020e900b1e3b9546477a305d12940cb5979fe12eeba85da4eb89885e9ba",
+      "body_hash": "58bfd0a39a41b91665a0ce72dce56fa7915a41219bf323e98bed16cc3eed0ca5",
+      "body_length": 342,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "ameblo.jp/sangyoudou",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "auto-e7ddd6feb6ccf3df",
+    "id": "483add9ded573fb0094b",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.433197+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mezamashi.media/articles/-/341116",
+    "title": "藤吉夏鈴&齊藤なぎさ 織田裕二の“ある行動”に「ドキッとした」アイドルならではの共通の悩みと俳優としての確信を語る『踊る大捜査線 N.E.W.』",
+    "published_at": "2026-09-26T09:00:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "3fc5c083a7540fdf6bcd7e28e8fec7adfdd51209827d6d432422ff6be1bf5a93",
+      "body_hash": "9e6763c890689bad21e651e7bb7b5756ae6c7c672da0f17019253af98738bb9a",
+      "body_length": 2679,
+      "classification": {
+        "group_ids": [
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "profile": "mezamashi.media",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "article-link",
+    "discovery_people": [],
+    "author_id": "auto-b30ce2373bf91a50",
+    "id": "0ef16626cc45a8f0636c",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.434958+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/ripe_agapan3203/n/n2013640f4db0",
+    "title": "『トモダチ100人よべるかな？』シーズン2はなぜ面白い？「金か友情か」の仕掛けをテレビマンが解剖。キムタク・前田敦子・京本政樹ら豪華共演が実現する理由レビュー/ネタバレ/評価/感想/会簿",
+    "published_at": "2026-09-09T01:27:14+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "9564d50643bc77c559f0ec58267f2a20170f5b1a946d2f59a2d2652269bb971b",
+      "body_hash": "df87197267d496cc82595c1a9616a1ed533e3857ad458b2a1976b6ca46b33d6c",
+      "body_length": 1522,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "note.com/ripe_agapan3203",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "ripe_agapan3203",
+    "id": "51ff0554c81aca3c1995",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.440286+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/yos310akb48/n/nf305631c7ce7",
+    "title": "今のAKB48は、なんだか景気がいい。",
+    "published_at": "2026-11-29T14:22:36+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "ccb98794aa3501e9ae9b1f3126c895132860b8beacbd5b272ba1af0f3c3727d4",
+      "body_hash": "bc64df25e17018ddcf170736f07cbdb4a5927c6adf4f919d18558d72c06bf77b",
+      "body_length": 3285,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "note.com/yos310akb48",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "yos310akb48",
+    "id": "40c230c530d7c29b6242",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.441425+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/mac16turbo/entry-12984891288.html",
+    "title": "太田裕美さんの死を悼んで",
+    "published_at": "2026-11-18T10:34:24+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "3a8d9f7cab2fb03c112548041d44a9cf3f7db298b40045413a991ee0cfc83b51",
+      "body_hash": "3b99baab75b36e511611cb842b3d42cbf184bcdc58a69f1d1bd785d9f09997d2",
+      "body_length": 303,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [
+          "maeda-atsuko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "ameblo.jp/mac16turbo",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-f35f862c56a6d60cb9"
+    ],
+    "author_id": "auto-f03db2aaa8fafe97",
+    "id": "094b64d2db23b50c41fe",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "maeda-atsuko"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.442501+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/proper_zinnia714/n/n3d4fe6d4e8e2",
+    "title": "髪型の向こうにいる、松村北斗というひと",
+    "published_at": "2026-11-29T16:52:07+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "795aec6f980d4cf8a9765eed445e23a2e40afcd19b795d95342f6a740c392830",
+      "body_hash": "e1215b7acb1de569c853b3f283e455efc25459ba72cc532c14826c14bd309202",
+      "body_length": 563,
+      "classification": {
+        "group_ids": [
+          "sixtones"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "matsumura-hokuto"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sixtones"
+    ],
+    "profile": "note.com/proper_zinnia714",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-eb0aefb80a1a513d05"
+    ],
+    "author_id": "proper_zinnia714",
+    "id": "b6176fed403d190ff8fa",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [
+      "matsumura-hokuto"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.443626+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/amasazubluray/n/n861941654ec7",
+    "title": "【DVD】日本ドラマ『告白－25年目の秘密－（2026年）』DVD BOX 6枚組 全10話＋特典映像収録 松村北斗 主演",
+    "published_at": "2026-11-28T05:58:38+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "fc36d6648a0fecba721761d65baa79d0dd8c08949801efad63124f18a18a8f22",
+      "body_hash": "75616240c87d930c95c29063b06a866770064d6bd581026e422b20c400cac1ae",
+      "body_length": 1683,
+      "classification": {
+        "group_ids": [
+          "sixtones"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "matsumura-hokuto"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sixtones"
+    ],
+    "profile": "note.com/amasazubluray",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-eb0aefb80a1a513d05"
+    ],
+    "author_id": "amasazubluray",
+    "id": "9dce2abfa93eb2ff14bb",
+    "status": "published",
+    "reason": "original_idol_commentary",
+    "member_ids": [
+      "matsumura-hokuto"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-11-30T08:13:52.339020+00:00",
+    "decision": {
+      "result": "published",
+      "method": "automatic",
+      "reason": "original_idol_commentary",
+      "decided_at": "2026-11-30T08:14:07.446782+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/ideal_mink6941/n/nb4f47638782e",
+    "title": "松村北斗担プレゼンツ“絶対に聴いてほしいSixTONESの隠れ名曲６選”",
+    "published_at": "2026-11-23T16:00:30+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "c966e1adaa72db9652ca267e9faa913b4defb27214677fe8ff2b0dfe43977295",
+      "body_hash": "dc0ba8aadc6573314e048a072a6262430f92b152b419f84571f3231bd185047d",
+      "body_length": 2467,
+      "classification": {
+        "group_ids": [
+          "sixtones"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "matsumura-hokuto"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
+    },
+    "group_ids": [
+      "sixtones"
+    ],
+    "profile": "note.com/ideal_mink6941",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-eb0aefb80a1a513d05"
+    ],
+    "author_id": "ideal_mink6941",
+    "id": "51b56e777f9692d6d46e",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "matsumura-hokuto"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:14:07.449229+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
   }
 ]
