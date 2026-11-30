@@ -10239,7 +10239,8 @@
     "additional_articles": [
       "https://note.com/mai_sakura_myai/n/n4ed1c584c573",
       "https://note.com/mai_sakura_myai/n/ne23685396c88",
-      "https://note.com/mai_sakura_myai/n/n57136ef27876"
+      "https://note.com/mai_sakura_myai/n/n57136ef27876",
+      "https://note.com/mai_sakura_myai/n/n7d0bd8cfdb09"
     ],
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
@@ -10798,7 +10799,11 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-26T02:00:18.520764+00:00",
-    "name": "斉本さいもん＠日記エッセイAI分析"
+    "name": "斉本さいもん＠日記エッセイAI分析",
+    "additional_articles": [
+      "https://note.com/lush_yak8653/n/necfb9eb7d38e",
+      "https://note.com/lush_yak8653/n/n3eaa6836d71d"
+    ]
   },
   "note.com/hikakumemo_lab": {
     "id": "hikakumemo_lab",
@@ -12103,7 +12108,9 @@
     "last": "2026-11-25T04:03:28.555680+00:00",
     "name": "ミン",
     "additional_articles": [
-      "https://note.com/clever_eel51/n/nc8f7876f8e4a"
+      "https://note.com/clever_eel51/n/nc8f7876f8e4a",
+      "https://note.com/clever_eel51/n/n5869ef1a09d4",
+      "https://note.com/clever_eel51/n/nd0d86083e6fd"
     ]
   },
   "note.com/oshi_love179": {
@@ -14076,7 +14083,10 @@
     "last": "2026-11-25T04:03:28.555680+00:00",
     "name": "限界人間さん",
     "additional_articles": [
-      "https://note.com/_junkiisthesun/n/n4ad539db7078"
+      "https://note.com/_junkiisthesun/n/n4ad539db7078",
+      "https://note.com/_junkiisthesun/n/naa78242650a0",
+      "https://note.com/_junkiisthesun/n/n1026a71cbf31",
+      "https://note.com/_junkiisthesun/n/nb79594a66695"
     ]
   },
   "note.com/girly_aesthetics": {
@@ -14160,7 +14170,9 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "registered",
     "additional_articles": [
-      "https://note.com/gentle_elk1411/n/n3b498a7c3da8"
+      "https://note.com/gentle_elk1411/n/n3b498a7c3da8",
+      "https://note.com/gentle_elk1411/n/n7ab907a0a6de",
+      "https://note.com/gentle_elk1411/n/nd3a20ce1125e"
     ],
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
@@ -19516,7 +19528,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
-    "name": "eminus @ ダウンワード・パラダイス　Ｄownword  paradise"
+    "name": "eminus @ ダウンワード・パラダイス　Ｄownword  paradise",
+    "additional_articles": [
+      "https://note.com/eminus/n/nd67614f7bf8f"
+    ]
   },
   "note.com/kerori3767": {
     "id": "kerori3767",
@@ -55427,6 +55442,32 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-30T02:04:28.010237+00:00",
+    "status": "unverified"
+  },
+  "sakuramai.hatenablog.com": {
+    "id": "auto-be1b5ebfb36bf3b0",
+    "url": "https://sakuramai.hatenablog.com",
+    "feed": "https://sakuramai.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://sakuramai.hatenablog.com/entry/outfit-20261130-nogizaka-zenyasai-fukuoka",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-30T08:31:39.081746+00:00",
+    "status": "unverified"
+  },
+  "waseda.jp": {
+    "id": "auto-bb495bbbb9f55566",
+    "url": "https://www.waseda.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.waseda.jp/inst/weekly/column/2017/09/20/33678/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-11-30T08:31:39.081746+00:00",
     "status": "unverified"
   }
 }
