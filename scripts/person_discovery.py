@@ -28,6 +28,9 @@ STATE = 'state/person-discovery.json'
 REPORT = 'state/person-discovery-report.json'
 HATENA_GROUP = 'https://hatena.blog/g/11696248318754550833'
 XML_LIMIT = 600
+OPEN_LIMIT = 180
+DAILY_INTAKE = 40
+BOOTSTRAP_LIMIT = 550
 
 
 def normalized(url):
@@ -140,9 +143,15 @@ class Discovery:
         self.network = network
         self.roster = Roster(self.state, taxonomy, now)
         self.queue = self.state.setdefault('articles', {})
+        self.unchecked = sum(row['status'] == 'pending' and not row.get('attempts') for row in self.queue.values())
+        self.intake_limit = 0
+        self.open_limit = OPEN_LIMIT
         self.writers = self.state.setdefault('writers', {})
         self.archives = self.state.setdefault('archives', {})
         self.accepted = self.state.setdefault('accepted', {})
+        self.body_index = {(row['title'], row['page_evidence']['body_hash']): url
+                           for url, row in self.accepted.items()
+                           if row['page_evidence'].get('person_rule') == RULE_VERSION}
         self.history = self.state.setdefault('searches', {})
         self.blocked = {normalized(url) for url in moderation.get('blocked_urls', [])}
         self.blocked.update(normalized(url) for url, row in moderation.get('articles', {}).items()
@@ -182,6 +191,9 @@ class Discovery:
             return
         row = self.queue.get(url)
         if not row:
+            if self.unchecked >= self.open_limit or self.metrics['new_article_candidates'] >= self.intake_limit:
+                return False
+            self.unchecked += 1
             self.metrics['new_article_candidates'] += 1
             row = {'url': url, 'title': title[:300], 'people': [], 'channel': channel,
                    'candidate': {k: candidate[k] for k in ('id', 'url', 'platform', 'feed')},
@@ -215,11 +227,19 @@ class Discovery:
                           key=lambda item: (item[4], item[2], item[0]))
         return [item[0] for item in [*oldest, *priority[:limit-len(oldest)]]]
 
-    def searches(self, bootstrap):
+    def searches(self, bootstrap, *, draining=False):
+        total_limit = self.intake_limit
         for channel in CHANNELS:
+            if not bootstrap:
+                self.intake_limit = min(total_limit, self.metrics['new_article_candidates'] + (3 if draining else 7))
             self.set_budget(23)
             route = collections.Counter()
-            limit = (16 if channel == 'note-person' else 12) if bootstrap else (9 if channel == 'note-person' else 6)
+            if draining:
+                limit = 1 if channel == 'hatena-bookmark-person' else 2
+            elif bootstrap:
+                limit = 16 if channel == 'note-person' else 12
+            else:
+                limit = 9 if channel == 'note-person' else 6
             shortlist = self.selected_people(channel, limit)
             if bootstrap:
                 seeds = {name_key(row['name']): i for i, row in enumerate(
@@ -260,13 +280,21 @@ class Discovery:
                            round=row.get('round', 0)+1, next=(self.now + 3*DAY).isoformat(), terms=[name, modifier])
                 row.pop('error', None)
                 person_terms = terms(person)
+                normalized_results = []
+                for target, title in results:
+                    try:
+                        normalized_results.append((normalized(target), title))
+                    except (TypeError, ValueError):
+                        continue
+                results = normalized_results
                 results.sort(key=lambda pair: (
                     channel == 'hatena-bookmark-person' and urlsplit(pair[0]).hostname in ('www.note.com', 'note.com'),
                     not any(has_name(pair[1], term) for term in person_terms)))
-                for target, title in results[:10 if bootstrap else 7]:
+                for target, title in results[:10 if bootstrap else 3]:
                     self.enqueue(target, title, person=ident, channel=channel)
                 self.save()
             self.route_metrics[channel] = dict(route)
+        self.intake_limit = total_limit
 
     def visit_hatena_group(self):
         key = 'hatena-group'
@@ -298,8 +326,9 @@ class Discovery:
                 if any(owned(normalized(i['url']), source) for i in items):
                     archive['feed'] = feed
                     for item in items[:80]:
-                        self.enqueue(item['url'], item['title'], channel='writer-feed',
-                                     candidate=candidate, published_at=item['published_at'])
+                        if self.enqueue(item['url'], item['title'], channel='writer-feed',
+                                        candidate=candidate, published_at=item['published_at']) is False:
+                            return
             except Deferred:
                 raise
             except (OSError, ValueError) as exc:
@@ -335,7 +364,9 @@ class Discovery:
                         if listing and (target not in current and len(current) < 500):
                             current.append(target)
                         elif not listing:
-                            self.enqueue(target, channel='writer-archive', candidate=candidate)
+                            if self.enqueue(target, channel='writer-archive', candidate=candidate) is False:
+                                archive.update(urls=current, scanned=sorted(scanned))
+                                return
                     except (ValueError, TypeError):
                         continue
             except Deferred:
@@ -359,6 +390,8 @@ class Discovery:
         due = sorted((a for a in self.archives.values() if (timestamp(a.get('next')) or self.now) <= self.now),
                      key=lambda a: a.get('last', ''))
         for archive in due[:limit]:
+            if self.unchecked >= self.open_limit or self.metrics['new_article_candidates'] >= self.intake_limit:
+                break
             candidate = archive['candidate']
             source = self.author(candidate)
             if excluded_source(source, self.moderation):
@@ -389,6 +422,9 @@ class Discovery:
 
     def accept(self, task, candidate, value, page):
         record, author = value
+        signature = (record['title'], record['page_evidence']['body_hash'])
+        if self.body_index.get(signature, task['url']) != task['url']:
+            return 'excluded', 'duplicate_article_text'
         source = self.author(candidate)
         key = profile_key(source['url'])
         if key not in self.sources and key not in self.writers:
@@ -399,6 +435,7 @@ class Discovery:
                                  'discovered_via': task['channel'], 'representative_url': task['url'],
                                  'groups': record['group_ids'], 'primary_family': primary_family(record['group_ids'], self.classifier)}
             self.new_writers.add(key)
+        self.body_index[signature] = task['url']
         self.accepted[task['url']] = {**record, 'profile': key, 'first_seen_at': task['first_seen_at'],
                                       'discovery_channel': task['channel'], 'discovery_people': task['people']}
         if task.get('revalidate'):
@@ -430,7 +467,7 @@ class Discovery:
                     or (timestamp(row.get('next')) or self.now) > self.now or (row.get('attempts') and not revisit)
                     or excluded_source(self.author(row['candidate']), self.moderation)):
                 continue
-            buckets[row['candidate']['platform']].append(row)
+            buckets[(row['candidate']['platform'], bool(row.get('attempts')))].append(row)
         for rows in buckets.values():
             rows.sort(key=lambda r: (not r.get('revalidate'), not r['people'], r.get('attempts', 0), r['first_seen_at']))
         choices = [rows[i] for i in range(max(map(len, buckets.values()), default=0))
@@ -454,6 +491,8 @@ class Discovery:
                 status = 'excluded' if isinstance(value, RobotsDenied) or getattr(value, 'code', None) in {404, 410} else 'pending'
             if status == 'published':
                 status, reason = self.accept(task, task['candidate'], value, page)
+            if not task.get('attempts'):
+                self.unchecked -= 1
             task.update(status=status, reason=reason, attempts=task.get('attempts', 0)+1, last=self.now.isoformat())
             if status == 'pending':
                 task['next'] = (self.now + 7*DAY).isoformat()
@@ -476,6 +515,7 @@ class Discovery:
             del self.accepted[url]
             task = self.queue[url]
             task.update(status='pending', revalidate=True, attempts=0)
+            self.unchecked += 1
             task.pop('next', None)
         for key, archive in self.archives.items():
             archive['qualified'] = [u for u in archive['qualified'] if u not in affected]
@@ -488,23 +528,45 @@ class Discovery:
         upgrade = self.state.get('rule_version') != RULE_VERSION
         if self.state.get('day') == self.now.date().isoformat() and not upgrade:
             return self.state.get('report', {})
-        bootstrap = not self.state.get('day') or upgrade
+        bootstrap = not self.state.get('day')
         if upgrade:
             self.revalidate_prior_discoveries()
+        self.intake_limit = BOOTSTRAP_LIMIT if bootstrap else DAILY_INTAKE
+        self.open_limit = BOOTSTRAP_LIMIT if bootstrap else OPEN_LIMIT
+        for task in self.queue.values():
+            if task['status'] != 'pending':
+                continue
+            first = timestamp(task.get('first_seen_at')) or self.now
+            if task['url'] in self.blocked or excluded_source(self.author(task['candidate']), self.moderation):
+                task.update(status='excluded', reason='withdrawn')
+            elif already_handled(self.records.get(task['url'])):
+                task.update(status='duplicate', reason='catalog_entry')
+            elif task.get('attempts') and self.now - first >= 28*DAY:
+                task.update(status='closed', reason='retry_window_exhausted')
+        self.unchecked = sum(row['status'] == 'pending' and not row.get('attempts') for row in self.queue.values())
         self.roster.seed(self.taxonomy, self.config)
         self.set_budget(67)
         self.roster.refresh(self.config, self.network, self.errors)
         for person in self.roster.people.values():
             self.ambiguity.update(set(key for key, _ in terms(person)))
         self.save()
-        self.searches(bootstrap)
-        self.visit_hatena_group()
+        backlog = self.unchecked >= self.open_limit
+        # A draining initial backlog can admit a small daily person-search batch.
+        # During an outage the prior run's lack of progress stops additional intake.
+        draining = backlog and not upgrade and self.state.get('report', {}).get('checked', 0) >= 20
+        if draining:
+            self.open_limit = self.unchecked + 8
+        if not backlog or draining:
+            self.intake_limit = BOOTSTRAP_LIMIT if bootstrap else 8 if draining else DAILY_INTAKE // 2
+            self.searches(bootstrap, draining=draining)
+            self.visit_hatena_group()
+        self.intake_limit = BOOTSTRAP_LIMIT if bootstrap else 8 if draining else DAILY_INTAKE
         self.set_budget(25)
         self.explore_archives(8 if bootstrap else 5)
         last = timestamp(self.state.get('last_recheck'))
         revisit = last is None or self.now - last >= 7*DAY
         self.set_budget(52)
-        self.review(72 if bootstrap else 32, revisit)
+        self.review(72 if bootstrap or upgrade else 32, revisit)
         self.set_budget(23)
         self.explore_archives(8 if bootstrap else 5)
         self.set_budget(28)
@@ -540,7 +602,7 @@ class Discovery:
                   'new_writers': len(self.new_writers), 'errors': dict(self.errors),
                   'error_count': sum(self.errors.values()), 'search_channels': self.route_metrics,
                   'groups_found': dict(self.group_found), 'media_found': dict(self.media_found)}
-        if any(self.route_metrics[channel].get('requests') for channel in CHANNELS):
+        if any(self.route_metrics.get(channel, {}).get('requests') for channel in CHANNELS):
             self.state['last_success'] = self.now.isoformat()
         report['last_success'] = self.state.get('last_success')
         self.state.update(day=self.now.date().isoformat(), report=report, rule_version=RULE_VERSION)

@@ -10,9 +10,10 @@ from autopublication import Classifier
 from catalog import apply
 from feed import ROOT, read, write
 from network import Deferred, RobotsDenied
-from person_discovery import (CHANNELS, HATENA_GROUP, QUERIES, STATE, Discovery, merge_articles,
+from person_discovery import (CHANNELS, HATENA_GROUP, OPEN_LIMIT, QUERIES, STATE, Discovery, merge_articles,
                               merge_sources, search_kind, search_query)
 from person_roster import Roster, RosterLinks, RosterTable
+from person_articles import RULE_VERSION
 from publication import taxonomy_hash
 
 HOME = 'https://note.com/essaywriter'
@@ -191,6 +192,23 @@ class PersonDiscoveryTests(unittest.TestCase):
         retry.run()
         self.assertEqual(retry.queue[FIRST]['status'], 'excluded')
         self.assertNotIn(FIRST, retry.accepted)
+
+    def test_existing_backlog_is_processed_before_admitting_more(self):
+        d = self.discovery()
+        d.state.update(day='2026-11-29', rule_version=RULE_VERSION)
+        for i in range(OPEN_LIMIT):
+            url = f'https://note.com/olderwriter/n/n{i}'
+            d.queue[url] = {'url':url, 'title':'未確認', 'people':[], 'status':'pending',
+                            'candidate':{'id':'olderwriter', 'url':'https://note.com/olderwriter',
+                                         'platform':'note', 'feed':None}, 'channel':'writer-archive',
+                            'first_seen_at':self.now.isoformat()}
+        d.save()
+        retry = self.discovery()
+        retry.roster.refresh = lambda *_: None
+        report = retry.run()
+        self.assertEqual(report.get('new_article_candidates', 0), 0)
+        self.assertGreater(report['checked'], 0)
+        self.assertNotIn(search_kind(CHANNELS[0], '稲熊ひな', ''), self.network.requested)
 
     def test_public_roster_keeps_named_history_without_birth_data(self):
         data = """<h2>元メンバー</h2><table>

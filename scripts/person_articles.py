@@ -17,12 +17,12 @@ SPECIFIC = re.compile(r'観[たて]|見[たて]|聴[いた]|聞[いた]|から[�
                       r'表情|視線|発声|目線|声[をのが]|台詞|沈黙|歌い|踊り|言(?:い|った)|'
                       r'映(?:っ|る)|場面|姿|発言|番組|映像|舞台|緊張|話し方|写真|振り|'
                       r'この曲|あの曲|譜面|イントロ|演出|比較|なぜ|という問い|問いかけ')
-UNSUITABLE = re.compile(r'掲示板まとめ|2chまとめ|5chまとめ|まとめ速報|非公式まとめ|'
-                        r'プレスリリース配信|PR TIMES|サイト運営事務局|公式スタッフブログ|'
+UNSUITABLE = re.compile(r'掲示板まとめ|2chまとめ|5chまとめ|まとめ速報|非公式まとめ|まとめブログ|まとめサイト|'
+                        r'プレスリリース配信|PR TIMES|サイト運営事務局|公式スタッフブログ|グループ情報ブログ|'
                         r'オフィシャルブログ|【妄想】|【創作】|シリーズ小説')
 RUMOUR = re.compile(r'(?:熱愛|不倫|いじめ|暴露|告発|やらかし|整形).{0,15}(?:疑惑|説|リーク|真相|噂)|'
                     r'(?:リーク|噂によると|関係者によると).{0,22}(?:交際|炎上|脱退|確定)')
-RULE_VERSION = 2
+RULE_VERSION = 3
 NEWS_PUBLISHERS = frozenset({'realsound.jp', 'mezamashi.media', 'oricon.co.jp', 'natalie.mu',
                              'mdpr.jp', 'news.yahoo.co.jp', 'thetv.jp', 'mantan-web.jp',
                              'crank-in.net', 'entamenext.com', 'encount.press', 'prtimes.jp'})

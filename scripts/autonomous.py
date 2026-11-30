@@ -262,7 +262,8 @@ def run(root, settings, *, check_limit=300):
     imported = merge_bootstrap(records,sources,bundle,fingerprint)
     logs, taken = collect_feeds(records,sources,cache,network,classifier,fingerprint,now,moderation,candidates)
     network.end = time.monotonic()+160
-    accepted,discovered = run_discovery(root,discovery_state,candidates,sources,classifier,network,fingerprint,now,moderation)
+    accepted,discovered = run_discovery(root,discovery_state,candidates,sources,classifier,network,
+                                       fingerprint,now,moderation,known_articles=records)
     for source,items,headers in accepted:
         if excluded_source(source,moderation):
             continue

@@ -327,9 +327,11 @@ def note_page_links(page):
 
 
 def run_discovery(root, state, candidates, sources, classifier, network, fingerprint, now, moderation,
-                  *, index_limit=18, candidate_limit=24, index_loader=None, force=False):
+                  *, index_limit=18, candidate_limit=24, index_loader=None, force=False,
+                  known_articles=()):
     if state.get('day') == now.date().isoformat() and not force:
-        return [], {'found':0, 'inspected':0, 'registered':0, 'index_requests':0}
+        return [], {'found':0, 'inspected':0, 'registered':0, 'index_requests':0,
+                    'group_index_article_candidates':0, 'group_index_new_article_candidates':0}
     config = read(root/'config/discovery.json', {})
     old_count = len(candidates)
     for seed in config.get('seeds', []):
@@ -357,6 +359,7 @@ def run_discovery(root, state, candidates, sources, classifier, network, fingerp
         except (ValueError, OSError) as exc:
             return row, [], type(exc).__name__
     visited = 0
+    group_article_hits = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         for row, results, error in pool.map(index, indexes):
             if error == 'deferred':
@@ -365,7 +368,10 @@ def run_discovery(root, state, candidates, sources, classifier, network, fingerp
             start = history.get(row['url'],{}).get('visits',0)
             history[row['url']] = {'day':now.date().isoformat(),'visits':start+1,'links':len(results),'error':error}
             for found in results:
-                if found.get('article') not in blocked_articles:
+                article = found.get('article')
+                if article not in blocked_articles:
+                    if article and norm(row['term']) in classifier.aliases[1]:
+                        group_article_hits.add(article)
                     add_candidate(candidates,found,now)
     keys = {profile_key(s['url']) for s in sources}
     existing_ids = {s['id'] for s in sources}
@@ -410,4 +416,6 @@ def run_discovery(root, state, candidates, sources, classifier, network, fingerp
                 permanent = error in {'no_qualifying_entry','multi-author feed','multi-author group blog','robots_disallowed','http_404','http_410'}
                 candidate.update(status='D',reason=error,next=(now+dt.timedelta(days=30 if permanent else min(21,2**min(5,candidate['attempts'])))).isoformat())
     state['day'] = now.date().isoformat()
-    return accepted, {'found':len(candidates)-old_count,'inspected':inspected,'registered':len(accepted),'index_requests':visited}
+    return accepted, {'found':len(candidates)-old_count,'inspected':inspected,'registered':len(accepted),
+                      'index_requests':visited, 'group_index_article_candidates':len(group_article_hits),
+                      'group_index_new_article_candidates':len(group_article_hits.difference(known_articles))}
