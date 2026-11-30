@@ -1,13 +1,12 @@
 {
-  "new_article_candidates": 657,
-  "checked": 102,
+  "checked": 84,
   "new_continuous_writers": 4,
-  "last_run": "2026-11-30T08:19:11.382713+00:00",
-  "people": 1581,
+  "last_run": "2026-11-30T08:29:33.535964+00:00",
+  "people": 2402,
   "searched_people": 32,
-  "unsearched_people": 1549,
+  "unsearched_people": 2370,
   "groups_in_taxonomy": 159,
-  "groups_with_people": 30,
+  "groups_with_people": 43,
   "roster_coverage": {
     "akb48": 413,
     "sixtones": 6,
@@ -17,7 +16,7 @@
     "matsuura-aya": 1,
     "nogizaka46": 100,
     "hinatazaka46": 47,
-    "sakurazaka46": 54,
+    "sakurazaka46": 57,
     "equal-love": 12,
     "morning": 42,
     "juice": 18,
@@ -38,21 +37,30 @@
     "kinki": 2,
     "ebichu": 18,
     "not-equal-me": 12,
-    "nearly-joy": 13
+    "nearly-joy": 13,
+    "sdn48": 46,
+    "jkt48": 284,
+    "bnk48": 97,
+    "cgm48": 48,
+    "klp48": 26,
+    "akb48-team-sh": 84,
+    "perfume": 4,
+    "bish": 8,
+    "chula": 35,
+    "jo1": 11,
+    "ini": 10,
+    "ryutist": 3,
+    "snh48": 162
   },
   "statuses_cumulative": {
-    "published": 43,
-    "excluded": 40,
-    "pending": 1080
+    "published": 45,
+    "excluded": 87,
+    "pending": 1030,
+    "duplicate": 1
   },
-  "archives_pending": 36,
-  "articles_reconfirmed": 26,
+  "archives_pending": 43,
+  "articles_reconfirmed": 40,
   "verified_person_writers": [
-    {
-      "name": "AKB48グループ＆坂道グループ情報ブログ",
-      "url": "https://ameblo.jp/nogihinasakura-21731",
-      "continuous": true
-    },
     {
       "name": "SON｜エンタメから組織を学ぶ",
       "url": "https://note.com/sonkami",
@@ -144,11 +152,6 @@
       "continuous": false
     },
     {
-      "name": "ひるデンまとめブログ",
-      "url": "https://hiru-den.com",
-      "continuous": false
-    },
-    {
       "name": "やねうら",
       "url": "https://note.com/yaneuranobass",
       "continuous": false
@@ -201,7 +204,7 @@
     {
       "name": "唐辛子せんべい",
       "url": "https://note.com/kodawariofwaza",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "つな",
@@ -212,115 +215,49 @@
       "name": "inai_note",
       "url": "https://note.com/inai_note",
       "continuous": false
+    },
+    {
+      "name": "ゴールドイエロー👔ネクタイ",
+      "url": "https://ameblo.jp/hallopro50s",
+      "continuous": false
+    },
+    {
+      "name": "ロボっち",
+      "url": "https://ameblo.jp/robosite001",
+      "continuous": false
+    },
+    {
+      "name": "モトカー",
+      "url": "https://ameblo.jp/motokar",
+      "continuous": false
+    },
+    {
+      "name": "にゃんなか",
+      "url": "https://ameblo.jp/nyan-naka213",
+      "continuous": false
     }
   ],
-  "person_articles_added": 17,
+  "person_articles_added": 5,
   "archive_articles_added": 0,
   "article_examples": [
     {
-      "url": "https://hiru-den.com/archives/10823914.html",
-      "title": "【朗報】AKB48が紅白歌合戦出場決定！前田敦子＆大島優子の黄金期メドレーとは？　 : ひるデンまとめブログ",
-      "published_at": "2025-12-02T22:00:51+00:00",
+      "url": "https://ameblo.jp/hallopro50s/entry-12985030812.html",
+      "title": "めいさ☆みゆみゆ♪いよいよ今夜登場～＆パシフィコ横浜公演グッズ情報出ましたね♪",
+      "published_at": "2026-11-19T14:57:00+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "52ad8859d9e78750de9111fc8e38a94f5c930ece417f40cbb24e79fe881f787d",
-        "body_hash": "58c08c1709cf3751133e84f79f8e7783d153bc49451745c6793b4c29ec442b4e",
-        "body_length": 5219,
+        "title_hash": "224c6ebaa2c04c832f637a30ffc2ab2d6bdea58d864a2f1a3720fe4becdf27cb",
+        "body_hash": "34187974903104848d9ad6e8aec198e4e268a9947bb63d7c44466e7ada31d6eb",
+        "body_length": 598,
         "classification": {
           "group_ids": [
-            "akb48",
-            "equal-love"
-          ],
-          "category_ids": [
-            "48",
-            "jp-female"
-          ],
-          "member_ids": [
-            "maeda-atsuko"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "akb48",
-        "equal-love"
-      ],
-      "profile": "hiru-den.com",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "hatena-bookmark-person",
-      "discovery_people": [
-        "p-f35f862c56a6d60cb9"
-      ]
-    },
-    {
-      "url": "https://note.com/yaneuranobass/n/nf0ef2458fce0",
-      "title": "アルストロメリアの花言葉。",
-      "published_at": "2026-11-30T07:52:08+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "61103e4cbb99d2bbdb611710840ecc851e4c976a0a671ee7604b9f4063f4aaaa",
-        "body_hash": "aebbdf630b12bad57355ad310b36902db2f3cd202f9444be0d6d1ddd7faffe5f",
-        "body_length": 1564,
-        "classification": {
-          "group_ids": [
-            "sixtones",
-            "smap"
-          ],
-          "category_ids": [
-            "starto"
-          ],
-          "member_ids": [
-            "matsumura-hokuto"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "sixtones",
-        "smap"
-      ],
-      "profile": "note.com/yaneuranobass",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-eb0aefb80a1a513d05"
-      ]
-    },
-    {
-      "url": "https://note.com/codate/n/n86a3ca2277ba",
-      "title": "アイドルになった人生に、答えは必要か？和田彩花『アイドルになってよかったと言いたい』を読んで",
-      "published_at": "2026-10-10T00:16:43+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "0776573c6044c7aee9648371fbf9f7f9f420d0fa2f1862a51f88e46bb2cac29d",
-        "body_hash": "771286e5b8aab6bf7508e34749bf2f041cc3c5b264adc513a4d51fe58f73bfc7",
-        "body_length": 2734,
-        "classification": {
-          "group_ids": [
-            "angerme",
-            "hello-project"
+            "morning"
           ],
           "category_ids": [
             "hello"
           ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
+          "member_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -328,43 +265,36 @@
         "origin": "page",
         "truncated": false,
         "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
+        "person_rule": 3
       },
       "group_ids": [
-        "angerme",
-        "hello-project"
+        "morning"
       ],
-      "profile": "note.com/codate",
+      "profile": "ameblo.jp/hallopro50s",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
+      "discovery_channel": "ameba-person",
       "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
+        "p-00965d1eab273211f9"
       ]
     },
     {
-      "url": "https://note.com/roxso_3jou/n/n88a04868ebdd",
-      "title": "和田彩花　求められて生きるということ",
-      "published_at": "2026-10-08T11:10:56+00:00",
+      "url": "https://ameblo.jp/robosite001/entry-12984616211.html",
+      "title": "モーニング娘26　秋ツアー2026　野中美希　小田さくら　井上春華　安田美結　NHK大阪ホール",
+      "published_at": "2026-11-15T14:20:10+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "3fa799a9b4b4029da388eac2541acde45e966e58f4ae1065a46eccce342d71cc",
-        "body_hash": "120fd0efde7ca83d9b5a10028416bf9625404b2621d9abf3e4c3f2de9be58b6d",
-        "body_length": 3302,
+        "title_hash": "5c85c07acb2b1dfe1818ccdfbdc1fe68c6a11ef1af7978fcbabace5b96d7a95e",
+        "body_hash": "efcc155a7736f2e67a1f278869a79036ed15bc7156b8710ee55e9b900cbeedfd",
+        "body_length": 2533,
         "classification": {
           "group_ids": [
-            "angerme",
-            "berryz",
-            "c-ute",
-            "hello-project"
+            "morning"
           ],
           "category_ids": [
             "hello"
           ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
+          "member_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -372,42 +302,38 @@
         "origin": "page",
         "truncated": false,
         "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
+        "person_rule": 3
       },
       "group_ids": [
-        "angerme",
-        "berryz",
-        "c-ute",
-        "hello-project"
+        "morning"
       ],
-      "profile": "note.com/roxso_3jou",
+      "profile": "ameblo.jp/robosite001",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
+      "discovery_channel": "ameba-person",
       "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
+        "p-00965d1eab273211f9"
       ]
     },
     {
-      "url": "https://note.com/nekomakuranote/n/na9d02af6171d",
-      "title": "美術館に持ち込むもの、持ち帰るものーー梅津庸一＋和田彩花「表現に生きるとはなにか？」 感想（豊田市美術館）",
-      "published_at": "2026-09-22T14:01:26+00:00",
+      "url": "https://ameblo.jp/motokar/entry-12984688628.html",
+      "title": "櫻坂46小島凪紗ちゃんが舌づつみを打っていたあのお料理を！！",
+      "published_at": "2026-11-22T22:49:00+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "e0daccbd46d56dad369c9658a5e50bd3dd32c975d8193d8435951ae88fab15c4",
-        "body_hash": "2b5b71712df8a331418c372323b05b558951bdb19ab4718ad80ea6efd774a8ff",
-        "body_length": 9948,
+        "title_hash": "4343553a42ef29e3078c8a19e1f2ce0127bdef6d346bda3a1e106dab01a9e8e1",
+        "body_hash": "3a352a54ca385b77bef5657db6547b5e5c7f0bf67c5f31c119684764ce905225",
+        "body_length": 934,
         "classification": {
           "group_ids": [
-            "angerme"
+            "hinatazaka46",
+            "nogizaka46",
+            "sakurazaka46"
           ],
           "category_ids": [
-            "hello"
+            "sakamichi"
           ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
+          "member_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -415,226 +341,41 @@
         "origin": "page",
         "truncated": false,
         "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
+        "person_rule": 3
       },
       "group_ids": [
-        "angerme"
+        "hinatazaka46",
+        "nogizaka46",
+        "sakurazaka46"
       ],
-      "profile": "note.com/nekomakuranote",
+      "profile": "ameblo.jp/motokar",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
+      "discovery_channel": "ameba-person",
       "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
+        "p-0391eb0c8225e9a5a9"
       ]
     },
     {
-      "url": "https://note.com/nadegata_hp/n/n7131e1bfc809",
-      "title": "和田彩花さんの言葉に引っかかっていた理由",
-      "published_at": "2026-05-01T18:06:28+00:00",
+      "url": "https://note.com/kodawariofwaza/n/nff12abf4aa73",
+      "title": "高見文寧さんと出会ってからの2年",
+      "published_at": "2025-12-18T15:33:28+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "65780442e60faa7c8f8e964b46a4a18910ec9cee92864b7d7e86a27d0fd40b3b",
-        "body_hash": "db66e0a2204fdccfeb5fdcd45a706dbb6f8f4fbf84b79c18205293c7fd7a88dd",
-        "body_length": 5805,
+        "title_hash": "8faf5dedfa667eb70dbf2c54688cdd1478e4df23d60046083dbb3a3df8773837",
+        "body_hash": "6425c7bb4a3b480ba118c38f34f8e79c9903f3e9e6db79fef66867d3d30c3669",
+        "body_length": 5575,
         "classification": {
           "group_ids": [
-            "angerme",
-            "blackpink",
-            "bts",
-            "hana",
-            "hello-project",
+            "ive",
+            "izone",
             "me-i"
           ],
           "category_ids": [
-            "hello",
             "jp-female",
             "kpop"
           ],
           "member_ids": [
-            "wada-ayaka"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "angerme",
-        "blackpink",
-        "bts",
-        "hana",
-        "hello-project",
-        "me-i"
-      ],
-      "profile": "note.com/nadegata_hp",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
-      ]
-    },
-    {
-      "url": "https://note.com/idolpops/n/n38fbfc46e7d3",
-      "title": "和田彩花さんの結婚について思うこと",
-      "published_at": "2026-04-19T03:43:41+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "049c0c1191bdec119ede7c2bab456e5374ac0b166a634a72bb7e9809e199a098",
-        "body_hash": "a9f10392a8cbda8859502404dbb170d8ac82c521c77a8177501e93c5b5b043b2",
-        "body_length": 4736,
-        "classification": {
-          "group_ids": [
-            "akb48",
-            "angerme",
-            "hello-project",
-            "juice",
-            "matsuura-aya"
-          ],
-          "category_ids": [
-            "48",
-            "hello"
-          ],
-          "member_ids": [
-            "wada-ayaka",
-            "matsuura-aya"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "akb48",
-        "angerme",
-        "hello-project",
-        "juice",
-        "matsuura-aya"
-      ],
-      "profile": "note.com/idolpops",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/dream-rika/entry-12982475693.html",
-      "title": "上國料萌衣ちゃん　VIVA‼薔薇色の27歳",
-      "published_at": "2026-10-23T15:00:00+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "09a8e30c2b47c5126d5afb5d31b4e070248969a062d0b17ef2f517ae98720031",
-        "body_hash": "e696cb9b169f7a421b0f3a20cd7f0005e375f39c972b12773dd7e89200a47839",
-        "body_length": 868,
-        "classification": {
-          "group_ids": [
-            "angerme",
-            "hello-project"
-          ],
-          "category_ids": [
-            "hello"
-          ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "angerme",
-        "hello-project"
-      ],
-      "profile": "ameblo.jp/dream-rika",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "ameba-person",
-      "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
-      ]
-    },
-    {
-      "url": "https://note.com/tomo72/n/n586d40bcd751",
-      "title": "和田彩花さん新著「アイドルになってよかったと言いたい」についてなど",
-      "published_at": "2026-04-09T00:39:39+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "5d0920d6bdb086e1c87cfbad664229ac358596d761983d89bb78833f32c952dc",
-        "body_hash": "75d074811fe557544750b71bb7087407ea30603b1147cc99d4837ee86fc4a764",
-        "body_length": 1838,
-        "classification": {
-          "group_ids": [
-            "angerme",
-            "hello-project",
-            "momoclo"
-          ],
-          "category_ids": [
-            "hello",
-            "jp-female"
-          ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "angerme",
-        "hello-project",
-        "momoclo"
-      ],
-      "profile": "note.com/tomo72",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
-      ]
-    },
-    {
-      "url": "https://note.com/modern_macaw7701/n/n4cbb510f900f",
-      "title": "高見文寧のソロコンに行きたい",
-      "published_at": "2026-08-29T21:29:56+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "035a4a958091afba4100bf45a804472948a84bfbd7e389032498cfc44f34728b",
-        "body_hash": "47a48ed4d469c654c0a51caccca58a3bc37e6f921f96fc5ecc606134cd04e446",
-        "body_length": 2325,
-        "classification": {
-          "group_ids": [
-            "me-i"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [
             "takami-ayane"
           ],
           "song_ids": []
@@ -644,176 +385,11 @@
         "origin": "page",
         "truncated": false,
         "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
+        "person_rule": 3
       },
       "group_ids": [
-        "me-i"
-      ],
-      "profile": "note.com/modern_macaw7701",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-f8ce6cd47578eb1918"
-      ]
-    },
-    {
-      "url": "https://note.com/modern_macaw7701/n/n00e5c1d94c14",
-      "title": "高見文寧さんてなんで私たちのことこんなに好きなんでしょうか",
-      "published_at": "2026-06-13T18:47:42+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "bf8260d165ac1375e2cbfc40b4091bd6343120fc20378968fcf25c9cc62c164e",
-        "body_hash": "db6536ec9a1e80b02f4b15d39c27047f18e03428acf8a6d7949c9d680063c613",
-        "body_length": 2035,
-        "classification": {
-          "group_ids": [
-            "me-i"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [
-            "takami-ayane"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "me-i"
-      ],
-      "profile": "note.com/modern_macaw7701",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-f8ce6cd47578eb1918"
-      ]
-    },
-    {
-      "url": "https://note.com/lucky_coot3957/n/n037de5790549",
-      "title": "高見文寧を知っているか",
-      "published_at": "2026-05-15T14:59:20+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "80b3114ca8e669c06a5732583a6ba3ad1fb30983cc2e5911b1da9806991aa6ef",
-        "body_hash": "241f756f81286e4f758416efef5bca83de8f39135a050cae4c5ba6704269c037",
-        "body_length": 938,
-        "classification": {
-          "group_ids": [
-            "me-i"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [
-            "takami-ayane"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "me-i"
-      ],
-      "profile": "note.com/lucky_coot3957",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-f8ce6cd47578eb1918"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/babahdkmr/entry-12394758148.html",
-      "title": "和田彩花（1994年8月1日生まれ、歌手、アイドル、女優、元アンジュルム）",
-      "published_at": "2026-08-01T15:31:59+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "8ab964571cb898a5a4eeacda2fa834b2685b8322b768c2c184f4ba024f165c0c",
-        "body_hash": "89bdc675ff50c723d18eaab3a71cf3a496e605833409ab0ebf62eb48f0792a79",
-        "body_length": 6573,
-        "classification": {
-          "group_ids": [
-            "angerme",
-            "c-ute",
-            "country-girls",
-            "hello-project",
-            "juice",
-            "kobushi"
-          ],
-          "category_ids": [
-            "hello"
-          ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
-        "angerme",
-        "c-ute",
-        "country-girls",
-        "hello-project",
-        "juice",
-        "kobushi"
-      ],
-      "profile": "ameblo.jp/babahdkmr",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "ameba-person",
-      "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
-      ]
-    },
-    {
-      "url": "https://note.com/kodawariofwaza/n/n16558086dba4",
-      "title": "私の𝓜𝑼𝑺𝑬こと高見文寧さん",
-      "published_at": "2026-05-15T07:35:49+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "488ec49c33d5b9e9a06f58fb13e8689396f99b052cea6d28d58662a8de0e8cda",
-        "body_hash": "5a94f9434491549b43824f7ef09b42c51831ffd7a2653d5410243db08e2695be",
-        "body_length": 3201,
-        "classification": {
-          "group_ids": [
-            "me-i"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [
-            "takami-ayane"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
-      },
-      "group_ids": [
+        "ive",
+        "izone",
         "me-i"
       ],
       "profile": "note.com/kodawariofwaza",
@@ -824,27 +400,23 @@
       ]
     },
     {
-      "url": "https://ameblo.jp/dream-rika/entry-12974478988.html",
-      "title": "和田彩花様32歳　江口紗耶様24歳　お誕生日",
-      "published_at": "2026-08-01T14:48:28+00:00",
+      "url": "https://ameblo.jp/nyan-naka213/entry-12984896519.html",
+      "title": "【AKB48 にゃんか伝言板XYZ】千葉恵里 生誕祭で迫由芽実が贈った手紙｜スクールバッグ企画",
+      "published_at": "2026-11-18T11:26:10+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "bae842a6488823ee7b3b5d4d27e872284276fdc00987f494ff1a9b2d34c7af78",
-        "body_hash": "91f4f9530a6e72f97a6ebedcf70895c5bd6f8d5dda6dab6f822e3c93f465c7ae",
-        "body_length": 2001,
+        "title_hash": "14e2f7e1ff51ad426a3bdf3b48c65839d9c7c7522adb9423e299e1c622c4e9b3",
+        "body_hash": "4309007b06888297ae260f9ab6a43ee2b1beca7e7d59fbf96edaa2cbf188ac45",
+        "body_length": 4008,
         "classification": {
           "group_ids": [
-            "angerme",
-            "beyooooonds",
-            "hello-project"
+            "akb48"
           ],
           "category_ids": [
-            "hello"
+            "48"
           ],
-          "member_ids": [
-            "wada-ayaka"
-          ],
+          "member_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -852,138 +424,80 @@
         "origin": "page",
         "truncated": false,
         "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 2
+        "person_rule": 3
       },
       "group_ids": [
-        "angerme",
-        "beyooooonds",
-        "hello-project"
+        "akb48"
       ],
-      "profile": "ameblo.jp/dream-rika",
+      "profile": "ameblo.jp/nyan-naka213",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
       "discovery_channel": "ameba-person",
       "discovery_people": [
-        "p-4e9db497382a5ecd2d",
-        "p-a01ac520e3627dd581"
+        "p-0779254d03987cf9f6"
       ]
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "hideakim",
-      "url": "https://ameblo.jp/babahdkmr"
+      "name": "ゴールドイエロー👔ネクタイ",
+      "url": "https://ameblo.jp/hallopro50s"
     },
     {
-      "name": "セブン(愛理ちゃん命）",
-      "url": "https://ameblo.jp/dream-rika"
+      "name": "モトカー",
+      "url": "https://ameblo.jp/motokar"
     },
     {
-      "name": "ひるデンまとめブログ",
-      "url": "https://hiru-den.com"
+      "name": "にゃんなか",
+      "url": "https://ameblo.jp/nyan-naka213"
     },
     {
-      "name": "高達俊之（コウダテ）",
-      "url": "https://note.com/codate"
-    },
-    {
-      "name": "いぬいぬ",
-      "url": "https://note.com/idolpops"
-    },
-    {
-      "name": "inai_note",
-      "url": "https://note.com/inai_note"
-    },
-    {
-      "name": "つな",
-      "url": "https://note.com/jolly_deer4824"
-    },
-    {
-      "name": "唐辛子せんべい",
-      "url": "https://note.com/kodawariofwaza"
-    },
-    {
-      "name": "国民の副担任",
-      "url": "https://note.com/lucky_coot3957"
-    },
-    {
-      "name": "キノ",
-      "url": "https://note.com/modern_macaw7701"
-    },
-    {
-      "name": "sahisa",
-      "url": "https://note.com/nekomakuranote"
-    },
-    {
-      "name": "roxsonin",
-      "url": "https://note.com/roxso_3jou"
-    },
-    {
-      "name": "とも太郎",
-      "url": "https://note.com/tomo72"
-    },
-    {
-      "name": "やねうら",
-      "url": "https://note.com/yaneuranobass"
+      "name": "ロボっち",
+      "url": "https://ameblo.jp/robosite001"
     }
   ],
-  "new_writers": 14,
+  "new_writers": 4,
   "errors": {
-    "roster:HTTP 404": 5,
-    "hatena-bookmark-person:Deferred": 1,
-    "hatena-bookmark-person:URLError": 15,
-    "hatena-bookmark-person:HTTP 404": 1,
-    "note-person:ValueError": 3,
-    "hatena-bookmark-person:ValueError": 1,
-    "article-link:RobotsDenied": 6,
-    "writer-feed:ValueError": 1,
-    "article-link:ValueError": 6
+    "roster:HTTP 404": 7,
+    "roster:ValueError": 1,
+    "article-link:ValueError": 3,
+    "article-link:RobotsDenied": 25
   },
-  "error_count": 39,
-  "search_channels": {
-    "note-person": {
-      "requests": 16,
-      "links": 543
-    },
-    "ameba-person": {
-      "requests": 12,
-      "links": 347
-    },
-    "hatena-bookmark-person": {
-      "requests": 2,
-      "links": 69
-    }
-  },
+  "error_count": 36,
+  "search_channels": {},
   "groups_found": {
-    "sakurazaka46": 6,
-    "nogizaka46": 2,
-    "equal-love": 11,
+    "sakurazaka46": 5,
     "akb48": 11,
     "cutie-street": 2,
+    "equal-love": 10,
     "fruits-zipper": 2,
     "ilife": 1,
     "momoclo": 2,
+    "nogizaka46": 3,
     "not-equal-me": 3,
     "matsuura-aya": 2,
     "arashi": 1,
-    "sixtones": 3,
-    "smap": 1,
     "angerme": 9,
     "hello-project": 8,
-    "berryz": 1,
     "c-ute": 2,
+    "country-girls": 1,
+    "juice": 2,
+    "kobushi": 1,
+    "sixtones": 3,
+    "beyooooonds": 1,
+    "smap": 1,
+    "morning": 2,
+    "berryz": 1,
     "blackpink": 1,
     "bts": 1,
     "hana": 1,
-    "me-i": 7,
-    "juice": 2,
-    "country-girls": 1,
-    "kobushi": 1,
-    "beyooooonds": 1
+    "me-i": 8,
+    "hinatazaka46": 1,
+    "ive": 1,
+    "izone": 1
   },
   "media_found": {
-    "note": 27,
-    "ameba": 15,
-    "blog": 1
+    "note": 28,
+    "ameba": 17
   },
   "last_success": "2026-11-30T08:19:11.382713+00:00"
 }

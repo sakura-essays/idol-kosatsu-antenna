@@ -160626,7 +160626,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "sakurazaka46"
@@ -160655,7 +160655,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:19.480007+00:00",
+      "decided_at": "2026-11-30T08:30:30.436099+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -165643,7 +165643,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "sakurazaka46"
@@ -165669,7 +165669,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:19.580982+00:00",
+      "decided_at": "2026-11-30T08:30:30.536756+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571187,9 +571187,7 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
       "person_rule": 2
     },
-    "group_ids": [
-      "sakurazaka46"
-    ],
+    "group_ids": [],
     "profile": "ameblo.jp/nogihinasakura-21731",
     "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
     "discovery_channel": "ameba-person",
@@ -571201,20 +571199,18 @@
     "site_added_at": "2026-11-30T08:13:52.339020+00:00",
     "author_id": "auto-715a44afa17340bf",
     "id": "d621f91475fea3492d90",
-    "status": "published",
-    "reason": "original_idol_commentary",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [
-      "sakamichi"
-    ],
+    "category_ids": [],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "published",
-      "method": "automatic",
-      "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:21:31.583647+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:30:42.540831+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571366,22 +571362,20 @@
     ],
     "author_id": "auto-715a44afa17340bf",
     "id": "5d85b3e6f1601853abe5",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
-    "song_ids": [
-      "sakura-genkyo"
-    ],
+    "song_ids": [],
     "category_ids": [
       "sakamichi"
     ],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.590479+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:30:42.547780+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571421,18 +571415,18 @@
     ],
     "author_id": "auto-715a44afa17340bf",
     "id": "c95552142ad9bf9a442c",
-    "status": "pending",
-    "reason": "person_body_recheck_required",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [],
     "song_ids": [],
     "category_ids": [],
     "topic_ids": [],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "person_body_recheck_required",
-      "decided_at": "2026-11-30T08:21:31.593630+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:30:42.551047+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571464,7 +571458,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "sakurazaka46"
@@ -571493,7 +571487,7 @@
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:21:31.594708+00:00",
+      "decided_at": "2026-11-30T08:30:42.552103+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571539,8 +571533,8 @@
     ],
     "author_id": "auto-b8559f4365f894f5",
     "id": "f90d504260759c667f74",
-    "status": "excluded",
-    "reason": "掲載停止（再取得防止）",
+    "status": "pending",
+    "reason": "person_body_recheck_required",
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
@@ -571549,10 +571543,10 @@
     "topic_ids": [],
     "auto_candidate": "pending",
     "decision": {
-      "result": "excluded",
-      "method": "block",
-      "reason": "掲載停止（再取得防止）",
-      "decided_at": "2026-11-30T08:21:31.595844+00:00",
+      "result": "pending",
+      "method": "automatic",
+      "reason": "person_body_recheck_required",
+      "decided_at": "2026-11-30T08:30:42.553226+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571583,7 +571577,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "nogizaka46",
@@ -571610,7 +571604,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.599296+00:00",
+      "decided_at": "2026-11-30T08:30:42.556871+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571649,7 +571643,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48",
@@ -571684,7 +571678,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.602184+00:00",
+      "decided_at": "2026-11-30T08:30:42.559923+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571714,7 +571708,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love"
@@ -571740,7 +571734,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.605011+00:00",
+      "decided_at": "2026-11-30T08:30:42.562864+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571771,7 +571765,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love",
@@ -571798,7 +571792,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.608168+00:00",
+      "decided_at": "2026-11-30T08:30:42.566090+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571828,7 +571822,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love"
@@ -571854,7 +571848,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.611058+00:00",
+      "decided_at": "2026-11-30T08:30:42.569134+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571888,7 +571882,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "cutie-street",
@@ -571918,7 +571912,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.612242+00:00",
+      "decided_at": "2026-11-30T08:30:42.570284+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -571948,7 +571942,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love"
@@ -571974,7 +571968,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.613483+00:00",
+      "decided_at": "2026-11-30T08:30:42.571481+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572004,7 +571998,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love"
@@ -572030,7 +572024,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.615559+00:00",
+      "decided_at": "2026-11-30T08:30:42.573677+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572060,7 +572054,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love"
@@ -572086,7 +572080,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.617449+00:00",
+      "decided_at": "2026-11-30T08:30:42.575619+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572117,7 +572111,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love",
@@ -572144,7 +572138,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.620256+00:00",
+      "decided_at": "2026-11-30T08:30:42.578549+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572174,7 +572168,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "equal-love"
@@ -572200,7 +572194,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.621574+00:00",
+      "decided_at": "2026-11-30T08:30:42.579823+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572232,7 +572226,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572261,7 +572255,7 @@
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:21:31.623357+00:00",
+      "decided_at": "2026-11-30T08:30:42.581616+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572293,7 +572287,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572322,7 +572316,7 @@
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:21:31.624682+00:00",
+      "decided_at": "2026-11-30T08:30:42.582870+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572356,7 +572350,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48",
@@ -572386,7 +572380,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.626344+00:00",
+      "decided_at": "2026-11-30T08:30:42.584474+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572418,7 +572412,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572446,7 +572440,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.628474+00:00",
+      "decided_at": "2026-11-30T08:30:42.586515+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572478,7 +572472,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572506,7 +572500,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.629608+00:00",
+      "decided_at": "2026-11-30T08:30:42.587518+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572538,7 +572532,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572566,7 +572560,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.630601+00:00",
+      "decided_at": "2026-11-30T08:30:42.588455+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572647,7 +572641,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572675,7 +572669,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.637674+00:00",
+      "decided_at": "2026-11-30T08:30:42.595819+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572765,7 +572759,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48"
@@ -572793,7 +572787,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.639857+00:00",
+      "decided_at": "2026-11-30T08:30:42.597912+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572825,7 +572819,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "sixtones"
@@ -572854,7 +572848,7 @@
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:21:31.640989+00:00",
+      "decided_at": "2026-11-30T08:30:42.599002+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -572940,7 +572934,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "sixtones"
@@ -572968,7 +572962,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.646575+00:00",
+      "decided_at": "2026-11-30T08:30:42.604887+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573005,8 +572999,7 @@
       "person_rule": 2
     },
     "group_ids": [
-      "akb48",
-      "equal-love"
+      "akb48"
     ],
     "profile": "hiru-den.com",
     "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
@@ -573016,23 +573009,22 @@
     ],
     "author_id": "auto-e2c589eae3f4bf88",
     "id": "5fc57f871c8e26913c20",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "excluded",
+    "reason": "掲載停止（再取得防止）",
     "member_ids": [
       "maeda-atsuko"
     ],
     "song_ids": [],
     "category_ids": [
-      "48",
-      "jp-female"
+      "48"
     ],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.649979+00:00",
+      "result": "excluded",
+      "method": "block",
+      "reason": "掲載停止（再取得防止）",
+      "decided_at": "2026-11-30T08:30:42.608460+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573065,7 +573057,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "sixtones",
@@ -573077,6 +573069,7 @@
     "discovery_people": [
       "p-eb0aefb80a1a513d05"
     ],
+    "site_added_at": "2026-11-30T08:21:16.546961+00:00",
     "author_id": "yaneuranobass",
     "id": "d2a774403ad537b8a769",
     "status": "published",
@@ -573090,12 +573083,11 @@
     ],
     "topic_ids": [],
     "auto_candidate": "published",
-    "site_added_at": "2026-11-30T08:21:16.546961+00:00",
     "decision": {
       "result": "published",
       "method": "automatic",
       "reason": "original_idol_commentary",
-      "decided_at": "2026-11-30T08:21:31.651081+00:00",
+      "decided_at": "2026-11-30T08:30:42.609503+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573128,7 +573120,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573158,7 +573150,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.654347+00:00",
+      "decided_at": "2026-11-30T08:30:42.612836+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573193,7 +573185,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573225,7 +573217,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.656207+00:00",
+      "decided_at": "2026-11-30T08:30:42.614719+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573257,7 +573249,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme"
@@ -573286,7 +573278,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.659490+00:00",
+      "decided_at": "2026-11-30T08:30:42.618283+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573325,7 +573317,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573361,7 +573353,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.660628+00:00",
+      "decided_at": "2026-11-30T08:30:42.619418+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573399,7 +573391,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "akb48",
@@ -573434,7 +573426,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.661752+00:00",
+      "decided_at": "2026-11-30T08:30:42.620515+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573467,7 +573459,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573497,7 +573489,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.663530+00:00",
+      "decided_at": "2026-11-30T08:30:42.622311+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573532,7 +573524,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573564,7 +573556,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.664797+00:00",
+      "decided_at": "2026-11-30T08:30:42.623533+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573596,7 +573588,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "me-i"
@@ -573624,7 +573616,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.665889+00:00",
+      "decided_at": "2026-11-30T08:30:42.624580+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573656,7 +573648,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "me-i"
@@ -573684,7 +573676,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.667113+00:00",
+      "decided_at": "2026-11-30T08:30:42.625753+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573716,7 +573708,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "me-i"
@@ -573744,7 +573736,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.668175+00:00",
+      "decided_at": "2026-11-30T08:30:42.626768+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573781,7 +573773,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573815,7 +573807,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.670661+00:00",
+      "decided_at": "2026-11-30T08:30:42.629410+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573847,7 +573839,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "me-i"
@@ -573875,7 +573867,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.672187+00:00",
+      "decided_at": "2026-11-30T08:30:42.630960+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573909,7 +573901,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "angerme",
@@ -573940,7 +573932,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.674116+00:00",
+      "decided_at": "2026-11-30T08:30:42.633027+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -573972,7 +573964,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "me-i"
@@ -574000,7 +573992,7 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.676504+00:00",
+      "decided_at": "2026-11-30T08:30:42.635519+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -574032,7 +574024,7 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-      "person_rule": 2
+      "person_rule": 3
     },
     "group_ids": [
       "me-i"
@@ -574060,7 +574052,301 @@
       "result": "archive",
       "method": "automatic",
       "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:21:31.677552+00:00",
+      "decided_at": "2026-11-30T08:30:42.636526+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/hallopro50s/entry-12985030812.html",
+    "title": "めいさ☆みゆみゆ♪いよいよ今夜登場～＆パシフィコ横浜公演グッズ情報出ましたね♪",
+    "published_at": "2026-11-19T14:57:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "224c6ebaa2c04c832f637a30ffc2ab2d6bdea58d864a2f1a3720fe4becdf27cb",
+      "body_hash": "34187974903104848d9ad6e8aec198e4e268a9947bb63d7c44466e7ada31d6eb",
+      "body_length": 598,
+      "classification": {
+        "group_ids": [
+          "morning"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 3
+    },
+    "group_ids": [
+      "morning"
+    ],
+    "profile": "ameblo.jp/hallopro50s",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-00965d1eab273211f9"
+    ],
+    "author_id": "auto-5c761f1285f3c4dc",
+    "id": "26e412ba513d4aa40413",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:30:42.639517+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/robosite001/entry-12984616211.html",
+    "title": "モーニング娘26　秋ツアー2026　野中美希　小田さくら　井上春華　安田美結　NHK大阪ホール",
+    "published_at": "2026-11-15T14:20:10+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "5c85c07acb2b1dfe1818ccdfbdc1fe68c6a11ef1af7978fcbabace5b96d7a95e",
+      "body_hash": "efcc155a7736f2e67a1f278869a79036ed15bc7156b8710ee55e9b900cbeedfd",
+      "body_length": 2533,
+      "classification": {
+        "group_ids": [
+          "morning"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 3
+    },
+    "group_ids": [
+      "morning"
+    ],
+    "profile": "ameblo.jp/robosite001",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-00965d1eab273211f9"
+    ],
+    "author_id": "auto-05b399e76979ab64",
+    "id": "87ebca71bcee865dc224",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:30:42.642635+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/motokar/entry-12984688628.html",
+    "title": "櫻坂46小島凪紗ちゃんが舌づつみを打っていたあのお料理を！！",
+    "published_at": "2026-11-22T22:49:00+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "4343553a42ef29e3078c8a19e1f2ce0127bdef6d346bda3a1e106dab01a9e8e1",
+      "body_hash": "3a352a54ca385b77bef5657db6547b5e5c7f0bf67c5f31c119684764ce905225",
+      "body_length": 934,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46",
+          "nogizaka46",
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 3
+    },
+    "group_ids": [
+      "hinatazaka46",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "profile": "ameblo.jp/motokar",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-0391eb0c8225e9a5a9"
+    ],
+    "author_id": "auto-b8559f4365f894f5",
+    "id": "707384c442f6190044d6",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:30:42.645045+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kodawariofwaza/n/nff12abf4aa73",
+    "title": "高見文寧さんと出会ってからの2年",
+    "published_at": "2025-12-18T15:33:28+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "8faf5dedfa667eb70dbf2c54688cdd1478e4df23d60046083dbb3a3df8773837",
+      "body_hash": "6425c7bb4a3b480ba118c38f34f8e79c9903f3e9e6db79fef66867d3d30c3669",
+      "body_length": 5575,
+      "classification": {
+        "group_ids": [
+          "ive",
+          "izone",
+          "me-i"
+        ],
+        "category_ids": [
+          "jp-female",
+          "kpop"
+        ],
+        "member_ids": [
+          "takami-ayane"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 3
+    },
+    "group_ids": [
+      "ive",
+      "izone",
+      "me-i"
+    ],
+    "profile": "note.com/kodawariofwaza",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "note-person",
+    "discovery_people": [
+      "p-f8ce6cd47578eb1918"
+    ],
+    "author_id": "kodawariofwaza",
+    "id": "c444e788bf5419311ec6",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [
+      "takami-ayane"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "kpop"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:30:42.646183+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/nyan-naka213/entry-12984896519.html",
+    "title": "【AKB48 にゃんか伝言板XYZ】千葉恵里 生誕祭で迫由芽実が贈った手紙｜スクールバッグ企画",
+    "published_at": "2026-11-18T11:26:10+00:00",
+    "origin": "person",
+    "page_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "14e2f7e1ff51ad426a3bdf3b48c65839d9c7c7522adb9423e299e1c622c4e9b3",
+      "body_hash": "4309007b06888297ae260f9ab6a43ee2b1beca7e7d59fbf96edaa2cbf188ac45",
+      "body_length": 4008,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "page",
+      "truncated": false,
+      "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+      "person_rule": 3
+    },
+    "group_ids": [
+      "akb48"
+    ],
+    "profile": "ameblo.jp/nyan-naka213",
+    "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+    "discovery_channel": "ameba-person",
+    "discovery_people": [
+      "p-0779254d03987cf9f6"
+    ],
+    "author_id": "auto-4aaf696b68c391f9",
+    "id": "3b172a2c5bcb6c93b167",
+    "status": "archive",
+    "reason": "historical_release_budget",
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "archive",
+      "method": "automatic",
+      "reason": "historical_release_budget",
+      "decided_at": "2026-11-30T08:30:42.649455+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
