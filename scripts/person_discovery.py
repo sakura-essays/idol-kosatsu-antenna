@@ -557,7 +557,7 @@ class Discovery:
         if draining:
             self.open_limit = self.unchecked + 8
         if not backlog or draining:
-            self.intake_limit = BOOTSTRAP_LIMIT if bootstrap else 8 if draining else DAILY_INTAKE // 2
+            self.intake_limit = BOOTSTRAP_LIMIT if bootstrap else 4 if draining else DAILY_INTAKE // 2
             self.searches(bootstrap, draining=draining)
             self.visit_hatena_group()
         self.intake_limit = BOOTSTRAP_LIMIT if bootstrap else 8 if draining else DAILY_INTAKE
