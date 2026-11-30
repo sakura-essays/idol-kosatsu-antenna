@@ -9,7 +9,7 @@ from feed import date, plain
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 LINES = set('p div li section h1 h2 h3 h4 br blockquote tr'.split())
 NO_CONTENT = set('style script noscript nav aside footer svg form iframe button template'.split())
-BODY_CLASSES = set('entry-content entryContent entry-body article-body articleBody article__body post-content e-content entryBody blogbody'.split())
+BODY_CLASSES = set('entry-content entryContent entry-body article-body articleBody article__body post-content post-body e-content entryBody blogbody blogBody skin-entryBody post__body article-content articleText'.split())
 
 
 class Page(HTMLParser):

@@ -76,7 +76,7 @@ class Classifier:
                     ids.update(m['group_ids'])
         return ids
 
-    def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False):
+    def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False, person_groups=()):
         title = title.strip()
         text = '\n'.join(line.strip() for line in text.splitlines() if not NOISE.fullmatch(line))
         text = text[:45_000]
@@ -84,8 +84,8 @@ class Classifier:
         tags = ' '.join(tags)
         title_groups = self.subjects(title)
         tag_groups = self.subjects(tags)
-        groups = set(title_groups)
-        topic_title = bool(title_groups or re.search(TOPIC + '|' + FANDOM, title, re.I))
+        groups = set(title_groups) | set(person_groups)
+        topic_title = bool(title_groups or person_groups or re.search(TOPIC + '|' + FANDOM, title, re.I))
         topical, voiced, personal = 0, 0, 0
         topic_intro = False
         first_groups = set()
@@ -149,7 +149,7 @@ class Classifier:
             result, reason = ('pending' if truncated else 'excluded'), 'announcement_or_promotion'
         elif re.search(AD, text) and not (voiced or (topic_title and (title_form or firsthand) and personal>=2)):
             result, reason = ('pending' if truncated else 'excluded'), 'promotion_without_comment'
-        elif has_subject and ((topic_title and personal and (topical or title_form or headline_voice or (origin=='page' and personal>=2))) or
+        elif has_subject and ((topic_title and personal and (topical or title_form or headline_voice or person_groups or (origin=='page' and personal>=2))) or
                               (fan_report and origin=='page') or
                               (strong_body and (voiced or (personal and (title_form or topical >= 3)))) or
                               (described_subject and (origin == 'page' or voiced)) or
@@ -192,7 +192,7 @@ def timestamp(value):
 
 def auto_decision(article, source, fingerprint, now):
     page = current(article, 'page_evidence', fingerprint)
-    rss = current(article, 'auto_evidence', fingerprint)
+    rss = None if article.get('origin') == 'person' else current(article, 'auto_evidence', fingerprint)
     ev = page or rss
     state = article.get('retry', {})
     if state.get('cause') == 'source_not_public' and state.get('closed') and state.get('version') == VERSION:

@@ -1,0 +1,176 @@
+"""Body-based verification for records obtained through a person search."""
+import functools
+import re
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
+
+from article_page import Page
+from autopublication import CONTEXT, VOICE
+from catalog import owned, valid_date
+from discover import NOTE, shared_group_blog
+from feed import canonical, plain
+from person_roster import name_key
+
+STRONG_CONTEXT = re.compile(CONTEXT + r'|表情|視線|目線|まなざし|仕草|発声|声の|声が|台詞|セリフ|沈黙|振る舞い|ステージ|客席', re.I)
+OTHER_CONTEXT = re.compile(r'選手|研究者|教授|市長|議員|弁護士|医師|コーチ|競馬|占い', re.I)
+SPECIFIC = re.compile(r'観[たて]|見[たて]|聴[いた]|聞[いた]|から[はも]|の(?:とき|時)|'
+                      r'表情|視線|発声|目線|声[をのが]|台詞|沈黙|歌い|踊り|言(?:い|った)|'
+                      r'映(?:っ|る)|場面|姿|発言|番組|映像|舞台|緊張|話し方|写真|振り|'
+                      r'この曲|あの曲|譜面|イントロ|演出|比較|なぜ|という問い|問いかけ')
+UNSUITABLE = re.compile(r'掲示板まとめ|2chまとめ|5chまとめ|まとめ速報|非公式まとめ|'
+                        r'プレスリリース配信|PR TIMES|サイト運営事務局|公式スタッフブログ|'
+                        r'オフィシャルブログ|【妄想】|【創作】|シリーズ小説')
+RUMOUR = re.compile(r'(?:熱愛|不倫|いじめ|暴露|告発|やらかし|整形).{0,15}(?:疑惑|説|リーク|真相|噂)|'
+                    r'(?:リーク|噂によると|関係者によると).{0,22}(?:交際|炎上|脱退|確定)')
+END_OF_LIST = re.compile(r'/(?:tag|category|search|about|page|profile|archive|rss|feed|author)(?:/|$)', re.I)
+
+
+def terms(person):
+    safe = []
+    for name in [person['name'], *person['aliases']]:
+        key = name_key(name)
+        # A distinctive kanji full name or a multi-token romanized name can act as a primary match.
+        if len(key) >= 4 and re.search(r'[一-龯々𠀀-𪛖]', key) and not re.fullmatch(r'[ぁ-ゖァ-ヺー]+', key):
+            safe.append((key, True))
+        elif re.fullmatch(r'[\w’-]+(?:\s+[\w’-]+)+', name) and name.isascii():
+            safe.append((key, True))
+        else:
+            safe.append((key, False))
+    return list(dict.fromkeys(safe))
+
+
+@functools.lru_cache(maxsize=4096)
+def ascii_name_pattern(name):
+    letters = r'[\s._-]*'.join(map(re.escape, name))
+    return re.compile(r'(?<![a-z0-9])' + letters + r'(?![a-z0-9])', re.I)
+
+
+def has_name(value, term):
+    key, _ = term
+    if key.isascii():
+        return bool(ascii_name_pattern(key).search(value))
+    return key in name_key(value)
+
+
+def person_groups(person, body, title, tags, classifier, ambiguity):
+    all_groups = set(person['memberships'])
+    explicit = classifier.subjects('\n'.join((title, body, *tags)))
+    matching = [term for term in terms(person) if has_name(body, term) or (
+        has_name(title, term) and any(has_name(tag, term) for tag in tags))]
+    if not matching:
+        return ()
+    confirmed = explicit & all_groups
+    if confirmed:
+        return sorted(confirmed)
+    # Related search pages are only a lead. Ambiguous aliases and homonyms require explicit affiliation.
+    strong = any(qualified and ambiguity.get(key, 1) == 1 for key, qualified in matching)
+    if not strong or explicit or len(all_groups) != 1 or OTHER_CONTEXT.search(title + '\n' + body[:800]):
+        return ()
+    if not any(has_name(title, term) for term in matching) and not any(
+            has_name(tag, term) for term in matching for tag in tags):
+        return ()
+    return sorted(all_groups) if STRONG_CONTEXT.search(body) else ()
+
+
+def first_string(row, *keys):
+    return next((row[key].strip() for key in keys if isinstance(row.get(key), str) and row[key].strip()), '')
+
+
+def json_objects(value):
+    if isinstance(value, dict):
+        yield value
+        yield from json_objects(value.get('@graph'))
+    elif isinstance(value, list):
+        for item in value:
+            yield from json_objects(item)
+
+
+class Heading(HTMLParser):
+    def __init__(self, data):
+        super().__init__()
+        self.title = []
+        self.active = False
+        self.feed(data.decode('utf-8', errors='replace'))
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'title':
+            self.active = True
+
+    def handle_endtag(self, tag):
+        if tag == 'title':
+            self.active = False
+
+    def handle_data(self, data):
+        if self.active:
+            self.title.append(data)
+
+
+def entry_metadata(page, data, fallback=''):
+    body, published, tags = page.article()
+    schema = next((row for group in page.structured for row in json_objects(group)
+                   if any(kind in str(row.get('@type', '')) for kind in ('Article', 'BlogPosting'))), {})
+    author = schema.get('author') or {}
+    if isinstance(author, list) and len(author) != 1:
+        raise ValueError('multiple article authors')
+    if isinstance(author, list):
+        author = author[0]
+    author = first_string(author, 'name') if isinstance(author, dict) else author if isinstance(author, str) else ''
+    title = first_string(schema, 'headline', 'name') or first_string(page.metadata, 'og:title', 'twitter:title')
+    title = title or ''.join(Heading(data).title).strip() or fallback
+    if page.url.startswith('https://note.com/') and not author and '｜' in title:
+        title, author = title.rsplit('｜', 1)
+    site = first_string(page.metadata, 'og:site_name')
+    author = author or first_string(page.metadata, 'author', 'article:author')
+    if page.url.startswith('https://ameblo.jp/') and ' | ' in title:
+        title, blog_name = title.rsplit(' | ', 1)
+        if not author or author.startswith('https://'):
+            author = blog_name.removesuffix(' Powered by Ameba')
+    if not author or author.startswith(('https://', 'http://')):
+        author = site if site not in {'note', 'note（ノート）', 'Ameba', 'Hatena Blog', 'WordPress', 'Blogger'} else ''
+    return plain(title)[:300], plain(author)[:180], body, published, tags, site
+
+
+def inspect_entry(task, source, people, classifier, fingerprint, network, ambiguity):
+    url = task['url']
+    data, _ = network.get(url)
+    page = Page(url, data)
+    actual = page.metadata.get('canonical') or page.metadata.get('og:url')
+    if not actual or canonical(actual) != url or not owned(url, source):
+        raise ValueError('public article identity not verified')
+    title, author, body, published, tags, site = entry_metadata(page, data, task.get('title', ''))
+    published = published or task.get('published_at')
+    if not body or not title or not valid_date(published) or not page.available:
+        raise ValueError('public body, title or date unavailable')
+    if UNSUITABLE.search(' '.join((title, author, site))) or shared_group_blog(author, classifier) or RUMOUR.search(title + '\n' + body[:900]):
+        return 'excluded', 'non_editorial_or_rumour', None, page
+    if re.search(r'商品紹介|アフィリエイト|楽天市場|Amazonで見る|購入はこちら', body, re.I) and not SPECIFIC.search(body):
+        return 'excluded', 'promotion_without_observation', None, page
+    groups = set()
+    for ident in task.get('people', []):
+        if ident in people:
+            groups.update(person_groups(people[ident], body, title, tags, classifier, ambiguity))
+    # Newspaper listings and quoted copy do not satisfy article-specific observation.
+    direct = bool(re.search(VOICE, body, re.I) and SPECIFIC.search(body))
+    evidence = classifier.assess(title, body, tags, origin='page', person_groups=groups if direct else ())
+    if evidence['result'] == 'published' and (not direct or (task.get('people') and not groups)):
+        return 'pending', 'unverified_subject_or_observation', None, page
+    result = evidence['result']
+    if result != 'published':
+        return result, evidence['reason'], None, page
+    evidence['taxonomy_hash'] = fingerprint
+    record = {'url': url, 'title': title, 'published_at': published, 'origin': 'person',
+              'page_evidence': evidence, 'group_ids': evidence['classification']['group_ids']}
+    return 'published', evidence['reason'], (record, author), page
+
+
+def article_url(url, source):
+    parts = urlsplit(url)
+    if not owned(url, source) or parts.scheme != 'https' or END_OF_LIST.search(parts.path):
+        return False
+    if source['platform'] == 'note':
+        return bool(NOTE.fullmatch(parts.path))
+    if source['platform'] == 'ameba':
+        return bool(re.search(r'/entry-\d+\.html$', parts.path))
+    if any(parts.path.lower().endswith(ext) for ext in ('.xml', '.json', '.jpg', '.png', '.pdf', '.zip')):
+        return False
+    return bool(parts.path.rstrip('/') != urlsplit(source['url']).path.rstrip('/') or parts.query)

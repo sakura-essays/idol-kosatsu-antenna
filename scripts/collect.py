@@ -14,6 +14,8 @@ def ingest(records,items,source,*,classifier=None,fingerprint=None,now=None):
         except ValueError:continue
         if not item['title'] or not owned(u,source):continue
         old=records.get(u,{})
+        if old.get('origin') == 'person':
+            continue  # A feed excerpt must not replace a body-verified discovery.
         row={**old, 'url':u, 'title':item['title'], 'author_id':source['id'],
              'published_at':old.get('published_at') or item['published_at'],
              'origin':old.get('origin','rss'), 'first_seen_at':old.get('first_seen_at') or now.isoformat()}

@@ -65,7 +65,8 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
         o=decisions.get(u,{})
         method='automatic'
         source=src.get(a['author_id'],{})
-        if autonomous and a.get('origin')=='rss' and source.get('feed') and owned(u,source):
+        if autonomous and source and owned(u, source) and (
+                a.get('origin') == 'person' or (a.get('origin') == 'rss' and source.get('feed'))):
             status,reason,ev=auto_decision(a,source,fingerprint,now)
             a['auto_candidate']=status
             if not o and ev and ev['result']=='published':
@@ -127,6 +128,22 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
 
 def load_catalog():
     from autonomous import sources_for
-    sources=sources_for(ROOT);tax=read(ROOT/'config/taxonomy.json',{})
-    records={canonical(a['url']):a for a in read(ROOT/'state/articles.json',[])}
-    return list(apply(records,sources,read(ROOT/'config/manual_articles.json',[]),read(ROOT/'config/moderation.json',{}),tax).values()),sources,tax
+    from person_discovery import STATE, merge_articles
+    from publication import taxonomy_hash
+    from retry import release_archives
+
+    person_state = read(ROOT/STATE, {})
+    sources = sources_for(ROOT, person_state)
+    tax = read(ROOT/'config/taxonomy.json', {})
+    records = {canonical(a['url']): a for a in read(ROOT/'state/articles.json', [])}
+    added = merge_articles(records, sources, person_state, taxonomy_hash(tax))
+    manual = read(ROOT/'config/manual_articles.json', [])
+    moderation = read(ROOT/'config/moderation.json', {})
+    settings = read(ROOT/'config/publication.json', {})
+    apply(records, sources, manual, moderation, tax, settings=settings)
+    if added and settings.get('enabled') and settings.get('autonomous'):
+        now = dt.datetime.now(dt.timezone.utc)
+        release_archives(records, now, settings.get('archive_daily_limit', 140),
+                         settings.get('archive_author_daily_limit', 5))
+        apply(records, sources, manual, moderation, tax, settings=settings, now=now)
+    return list(records.values()), sources, tax

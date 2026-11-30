@@ -46,6 +46,11 @@ jobs:
       - name: Collect feeds, discover authors and recheck articles
         if: github.event_name != 'push' || steps.migration.outputs.needed == 'yes'
         run: python scripts/collect.py
+      - name: Discover articles by person name and follow writer archives
+        if: github.event_name != 'push' || hashFiles('state/person-discovery.json') == ''
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python scripts/person_discovery.py
       - name: Build public metadata only
         run: python scripts/build.py
       - name: Persist cumulative metadata

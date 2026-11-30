@@ -20,12 +20,18 @@ from publication import taxonomy_hash
 from retry import due, recheck, release_archives
 
 
-def sources_for(root):
-    manual = read(root/'config/sources.json', [])
-    ids = {s['id'] for s in manual}
-    keys = {profile_key(s['url']) for s in manual}
-    return manual + [s for s in read(root/'state/discovered-sources.json', [])
-                     if s['id'] not in ids and profile_key(s['url']) not in keys]
+def sources_for(root, person_state=None):
+    from person_discovery import STATE, merge_sources
+
+    sources = read(root/'config/sources.json', [])
+    ids = {s['id'] for s in sources}
+    keys = {profile_key(s['url']) for s in sources}
+    sources += [s for s in read(root/'state/discovered-sources.json', [])
+                if s['id'] not in ids and profile_key(s['url']) not in keys]
+    if person_state is None:
+        person_state = read(root/STATE, {})
+    merge_sources(sources, person_state.get('writers', {}))
+    return sources
 
 
 def feed_items(source, old, network, fingerprint):
@@ -98,7 +104,7 @@ def collect_feeds(records, sources, cache, network, classifier, fingerprint, now
             if status == 'ok':
                 taken += ingest(records,items,source,classifier=classifier,fingerprint=fingerprint,now=now)
                 accepted = [records[item['url']] for item in items
-                            if records[item['url']].get('page_evidence',records[item['url']]['auto_evidence'])['result'] == 'published']
+                            if (records[item['url']].get('page_evidence') or records[item['url']].get('auto_evidence', {})).get('result') == 'published']
                 mode = automatic_class(len(accepted),len(items))
                 mode = mode if mode != 'D' else old.get('auto_class') or source.get('auto_class') or 'C'
                 cache[ident] = feed_entry(headers,fingerprint,now,mode)
@@ -111,7 +117,7 @@ def collect_feeds(records, sources, cache, network, classifier, fingerprint, now
                         source['primary_family'] = primary_family(groups,classifier,source.get('discovery_family',''))
                 if candidates is not None:
                     for item in items[:6]:
-                        if records[item['url']]['auto_evidence']['result']=='published':
+                        if records[item['url']].get('auto_evidence', {}).get('result') == 'published':
                             for link in item['links'][:5]:
                                 candidate=get_candidate(urljoin(item['url'],link),channel='article-link')
                                 if candidate and candidate['id']!=source['id']:

@@ -1,0 +1,298 @@
+{
+  "official": {
+    "akb48": [
+      "https://www.akb48.co.jp/about/members/",
+      "/about/members/detail/?\\?mid=\\d+(?:&.*)?"
+    ],
+    "nogizaka46": [
+      "https://www.nogizaka46.com/s/n46/search/artist?ima=0000",
+      "/s/n46/artist/\\d+(?:\\?.*)?"
+    ],
+    "sakurazaka46": [
+      "https://sakurazaka46.com/s/s46/search/artist?ima=0000",
+      "/s/s46/artist/\\d+(?:\\?.*)?"
+    ],
+    "hinatazaka46": [
+      "https://www.hinatazaka46.com/s/official/search/artist",
+      "/s/official/artist/\\d+(?:\\?.*)?"
+    ],
+    "morning": [
+      "https://helloproject.com/morningmusume/profile/",
+      "/morningmusume/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ],
+    "angerme": [
+      "https://helloproject.com/angerme/profile/",
+      "/angerme/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ],
+    "juice": [
+      "https://helloproject.com/juicejuice/profile/",
+      "/juicejuice/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ],
+    "tsubaki": [
+      "https://helloproject.com/tsubakifactory/profile/",
+      "/tsubakifactory/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ],
+    "beyooooonds": [
+      "https://helloproject.com/beyooooonds/profile/",
+      "/beyooooonds/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ],
+    "ocha-norma": [
+      "https://helloproject.com/ochanorma/profile/",
+      "/ochanorma/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ],
+    "rosy-chronicle": [
+      "https://helloproject.com/rosychronicle/profile/",
+      "/rosychronicle/[a-z]+_[a-z]+/?(?:\\?.*)?"
+    ]
+  },
+  "wiki_titles": {
+    "sakurazaka46": {
+      "ja": [
+        "櫻坂46",
+        "欅坂46"
+      ],
+      "en": [
+        "Sakurazaka46",
+        "Keyakizaka46"
+      ]
+    },
+    "hinatazaka46": {
+      "ja": [
+        "日向坂46",
+        "けやき坂46"
+      ],
+      "en": [
+        "Hinatazaka46"
+      ]
+    },
+    "nogizaka46": {
+      "ja": [
+        "乃木坂46"
+      ],
+      "en": [
+        "Nogizaka46"
+      ]
+    },
+    "angerme": {
+      "ja": [
+        "アンジュルム",
+        "スマイレージ"
+      ],
+      "en": [
+        "Angerme",
+        "S/mileage"
+      ]
+    },
+    "morning": {
+      "ja": [
+        "モーニング娘。"
+      ],
+      "en": [
+        "Morning Musume"
+      ]
+    },
+    "equal-love": {
+      "ja": [
+        "=LOVE",
+        "＝LOVE"
+      ],
+      "en": [
+        "=Love"
+      ]
+    },
+    "not-equal-me": {
+      "ja": [
+        "≠ME"
+      ],
+      "en": [
+        "Not Equal Me"
+      ]
+    },
+    "nearly-joy": {
+      "ja": [
+        "≒JOY"
+      ],
+      "en": [
+        "Nearly Equal Joy"
+      ]
+    },
+    "tokisen": {
+      "ja": [
+        "超ときめき♡宣伝部"
+      ],
+      "en": [
+        "Cho Tokimeki Sendenbu"
+      ]
+    },
+    "team-shachi": {
+      "ja": [
+        "TEAM SHACHI",
+        "チームしゃちほこ"
+      ],
+      "en": [
+        "Team Shachi"
+      ]
+    },
+    "ukka": {
+      "ja": [
+        "ukka",
+        "桜エビ〜ず"
+      ],
+      "en": [
+        "Ukka"
+      ]
+    },
+    "asp-idol": {
+      "ja": [
+        "ASP (アイドルグループ)"
+      ]
+    },
+    "bis-idol": {
+      "ja": [
+        "BiS",
+        "BiS (第1期)",
+        "BiS (第2期)",
+        "BiS (第3期)"
+      ],
+      "en": [
+        "BiS (Japanese idol group)"
+      ]
+    },
+    "ive": {
+      "ja": [
+        "IVE (音楽グループ)"
+      ],
+      "en": [
+        "Ive (group)"
+      ]
+    },
+    "twice": {
+      "ja": [
+        "TWICE (韓国の音楽グループ)"
+      ],
+      "en": [
+        "Twice"
+      ]
+    },
+    "seventeen": {
+      "ja": [
+        "SEVENTEEN (音楽グループ)"
+      ],
+      "en": [
+        "Seventeen (South Korean band)"
+      ]
+    },
+    "gidle": {
+      "ja": [
+        "(G)I-DLE",
+        "i-dle"
+      ],
+      "en": [
+        "I-dle"
+      ]
+    },
+    "bts": {
+      "ja": [
+        "BTS (音楽グループ)"
+      ],
+      "en": [
+        "BTS"
+      ]
+    },
+    "v6": {
+      "ja": [
+        "V6 (グループ)"
+      ],
+      "en": [
+        "V6 (band)"
+      ]
+    },
+    "arashi": {
+      "ja": [
+        "嵐 (グループ)"
+      ],
+      "en": [
+        "Arashi"
+      ]
+    },
+    "smap": {
+      "ja": [
+        "SMAP"
+      ],
+      "en": [
+        "SMAP"
+      ]
+    },
+    "akb48-team-sh": {
+      "ja": [
+        "AKB48 Team SH"
+      ],
+      "en": [
+        "AKB48 Team SH"
+      ]
+    },
+    "beyooooonds": {
+      "ja": [
+        "BEYOOOOONDS"
+      ],
+      "en": [
+        "Beyooooonds"
+      ]
+    },
+    "hello-project": {
+      "ja": [
+        "ハロー!プロジェクト"
+      ],
+      "en": [
+        "Hello! Project"
+      ]
+    }
+  },
+  "seeds": [
+    {
+      "name": "藤吉夏鈴",
+      "reading": "ふじよし かりん",
+      "aliases": [
+        "藤吉 夏鈴",
+        "Karin Fujiyoshi"
+      ],
+      "group_ids": [
+        "sakurazaka46"
+      ],
+      "source": "https://sakurazaka46.com/s/s46/artist/47"
+    },
+    {
+      "name": "稲熊ひな",
+      "reading": "いなぐま ひな",
+      "aliases": [
+        "稲熊 ひな",
+        "Hina Inaguma"
+      ],
+      "group_ids": [
+        "sakurazaka46"
+      ],
+      "source": "https://sakurazaka46.com/s/s46/artist/71"
+    },
+    {
+      "name": "和田彩花",
+      "aliases": [
+        "和田 彩花"
+      ],
+      "group_ids": [
+        "angerme"
+      ],
+      "source": "https://www.jp-r.co.jp/ayaka_wada/"
+    },
+    {
+      "name": "佐々木舞香",
+      "aliases": [
+        "佐々木 舞香",
+        "Sasaki Maika"
+      ],
+      "group_ids": [
+        "equal-love"
+      ],
+      "source": "https://equal-love.jp/feature/profile"
+    }
+  ]
+}
