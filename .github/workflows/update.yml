@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.retry_deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,8 +43,18 @@ jobs:
         id: migration
         run: |
           python -c 'import json, pathlib; s=json.load(open("state/status.json")); print("needed="+("yes" if "metrics" not in s or pathlib.Path("state/bootstrap-articles.json").is_file() else "no"))' >> "$GITHUB_OUTPUT"
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          from pathlib import Path
+
+          sources = json.loads(Path('config/sources.json').read_text())
+          state = json.loads(Path('state/feeds.json').read_text())
+          new_feeds = any(source.get('enabled') and source.get('feed') and
+                          not state.get(source['id'], {}).get('checked_at') for source in sources)
+          print(f"new_feeds={'yes' if new_feeds else 'no'}")
+          PY
       - name: Collect feeds, discover authors and recheck articles
-        if: github.event_name != 'push' || steps.migration.outputs.needed == 'yes'
+        if: github.event_name != 'push' || steps.migration.outputs.needed == 'yes' || steps.migration.outputs.new_feeds == 'yes'
         run: python scripts/collect.py
       - name: Check person discovery state
         id: person_discovery
@@ -68,10 +78,25 @@ jobs:
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: dist
           retention-days: 1
       - name: Deploy Pages
         id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+          timeout: 240000
+      - name: Wait before retrying Pages
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 15
+      - name: Retry Pages deployment
+        if: steps.deploy.outcome == 'failure'
+        id: retry_deploy
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
+          timeout: 240000
