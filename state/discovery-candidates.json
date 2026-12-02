@@ -9099,7 +9099,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
-    "name": "ノアゼットプレス編集長 Aiko Yoshino「毎日ニューヨークで困ってます！」"
+    "name": "ノアゼットプレス編集長 Aiko Yoshino「毎日ニューヨークで困ってます！」",
+    "additional_articles": [
+      "https://note.com/noisettepress/n/n31b91445207c"
+    ]
   },
   "note.com/bmsg_pulse": {
     "id": "bmsg_pulse",
@@ -14499,7 +14502,8 @@
     "status": "registered",
     "additional_articles": [
       "https://note.com/idols_snh48g/n/n9834ccb9e565",
-      "https://note.com/idols_snh48g/n/ne216048494dd"
+      "https://note.com/idols_snh48g/n/ne216048494dd",
+      "https://note.com/idols_snh48g/n/n4b525b99f7ca"
     ],
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
@@ -14923,7 +14927,10 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "duplicate",
     "additional_articles": [
-      "https://note.com/sonkami/n/n26cddc0148e7"
+      "https://note.com/sonkami/n/n26cddc0148e7",
+      "https://note.com/sonkami/n/na084bad19b4d",
+      "https://note.com/sonkami/n/ndaa4c73bdc48",
+      "https://note.com/sonkami/n/n4d3cbed12312"
     ]
   },
   "note.com/siragen": {
@@ -17666,7 +17673,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
-    "name": "Taiga"
+    "name": "Taiga",
+    "additional_articles": [
+      "https://note.com/taiga_korea/n/n0900deed5dd1"
+    ]
   },
   "note.com/fan_move_log": {
     "id": "fan_move_log",
@@ -25362,7 +25372,8 @@
     "additional_articles": [
       "https://note.com/witty_clover652/n/n0bbbb4e6fa28",
       "https://note.com/witty_clover652/n/n1eca364235d8",
-      "https://note.com/witty_clover652/n/nf7f44141929c"
+      "https://note.com/witty_clover652/n/nf7f44141929c",
+      "https://note.com/witty_clover652/n/n6ac29b1870e8"
     ]
   },
   "note.com/romusukachan": {
@@ -26592,7 +26603,9 @@
     "last": "2026-11-25T04:03:28.555680+00:00",
     "name": "せき",
     "additional_articles": [
-      "https://note.com/brave_sheep6615/n/nc66977aea2ca"
+      "https://note.com/brave_sheep6615/n/nc66977aea2ca",
+      "https://note.com/brave_sheep6615/n/n4688bfab9036",
+      "https://note.com/brave_sheep6615/n/n050a6758a2c5"
     ]
   },
   "note.com/great_heron1630": {
@@ -51486,7 +51499,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-29T01:55:57.002553+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/take_kuroki/n/n3f82d1deda4e"
+    ]
   },
   "note.com/muteki_keikaku": {
     "id": "muteki_keikaku",
@@ -53080,7 +53096,10 @@
     "channel": "note-new",
     "index": "TEAM SHACHI",
     "first": "2026-11-30T02:04:28.010237+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/tomo_f666/n/n756cabc319ca"
+    ]
   },
   "note.com/u_r_i": {
     "id": "u_r_i",
@@ -55945,7 +55964,8 @@
     "first": "2026-11-30T08:31:39.081746+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://sakuramai.hatenablog.com/entry/outfit-20261201-nogizaka-fukuoka-day1"
+      "https://sakuramai.hatenablog.com/entry/outfit-20261201-nogizaka-fukuoka-day1",
+      "https://sakuramai.hatenablog.com/entry/outfit-20261202-nogizaka-fukuoka-day2"
     ]
   },
   "waseda.jp": {
@@ -62281,6 +62301,84 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-02T03:00:32.710254+00:00",
+    "status": "unverified"
+  },
+  "blog.livedoor.jp/lucky55_55": {
+    "id": "auto-3ec0970415fe6bb6",
+    "url": "https://blog.livedoor.jp/lucky55_55",
+    "feed": null,
+    "platform": "livedoor",
+    "article": "http://blog.livedoor.jp/lucky55_55/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-02T09:13:13.932687+00:00",
+    "status": "unverified"
+  },
+  "note.com/hiromana9713": {
+    "id": "hiromana9713",
+    "url": "https://note.com/hiromana9713",
+    "feed": "https://note.com/hiromana9713/rss",
+    "platform": "note",
+    "article": "https://note.com/hiromana9713/n/ne486f4b6cd31",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-02T09:13:13.932687+00:00",
+    "status": "unverified"
+  },
+  "news.1242.com": {
+    "id": "auto-5edc26a8081e4bb2",
+    "url": "https://news.1242.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://news.1242.com/article/471205",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-02T09:13:13.932687+00:00",
+    "status": "unverified"
+  },
+  "cdn.newscafe.ne.jp": {
+    "id": "auto-5334c76978e9ea05",
+    "url": "https://cdn.newscafe.ne.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://cdn.newscafe.ne.jp/article/2026/10/14/3034437.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-02T09:13:13.932687+00:00",
+    "status": "unverified"
+  },
+  "keyakizaka46matomemory.net": {
+    "id": "auto-d00dc41b0df23974",
+    "url": "https://keyakizaka46matomemory.net",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://keyakizaka46matomemory.net/archives/35917121.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-02T09:13:13.932687+00:00",
+    "status": "unverified"
+  },
+  "note.com/noriko_v": {
+    "id": "noriko_v",
+    "url": "https://note.com/noriko_v",
+    "feed": "https://note.com/noriko_v/rss",
+    "platform": "note",
+    "article": "https://note.com/noriko_v/n/nad0e8ea7ac20",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-02T09:13:13.932687+00:00",
     "status": "unverified"
   }
 }
