@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c00c5eeb874988a81b7a","https://note.com/gakuyu_annex/n/na8979a8c6c53","音楽の可能性（モーニング娘。「リゾナントブルー」レビュー）","gakuyu_annex","2020-08-11T05:13:58+00:00",["morning"],["jun-jun","lin-lin","tsunku"],["morning-resonant-blue"],["hello"],["creators","member","music","performance"],null,null,["プラチナ期"]]];

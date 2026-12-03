@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fe25779d4e264343069d","https://news.livedoor.com/article/detail/6033210/","【エンタがビタミン♪】ブログを持っているのは3人。駐車場やデパートの屋上で営業。モーニング娘。を取り巻く厳し過ぎる現状。","hello-e610828adb5ccf2a","2011-11-16T06:00:43+00:00",["morning"],["michishige-sayumi","niigaki-risa","takahashi-ai","tanaka-reina"],[],["hello"],["history","live","member"]]];

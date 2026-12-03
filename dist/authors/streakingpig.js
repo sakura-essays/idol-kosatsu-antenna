@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3e406e736dd13fecf299","https://note.com/streakingpig/n/nc41522b3059e","所感。クレーム禁止。","streakingpig","2026-11-04T13:09:12+00:00",["rosy-chronicle"],[],[],["hello"],["music","performance"]]];

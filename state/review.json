@@ -1,1 +1,380 @@
-[]
+[
+  {
+    "url": "https://me-me-koyagi.hatenablog.com/entry/2026/11/20/234036",
+    "title": "【ハロラボ】小田さくら　メッセージ＋スタジオライブ（モーニング娘。’26「光の彼方へ」＋OCHA NORMA「Hello! 生まれた意味がきっとある」）【2026.11.16後半】",
+    "author_id": "hello-8fae3d8393ddf7f2",
+    "published_at": "2026-11-20T14:40:36+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "8cd022c98c1ea281a5538410f99b2762401feb212fa933b02f448f8063ccbd8f",
+      "body_hash": "bd7b5ed5cee7466dd37eea66ca7e376c84af730317ebf60ace3e93e58789f172",
+      "body_length": 2252,
+      "classification": {
+        "group_ids": [
+          "hello-project",
+          "hello-trainees",
+          "mline",
+          "morning",
+          "ocha-norma",
+          "rosy-chronicle",
+          "tsubaki"
+        ],
+        "category_ids": [
+          "hello",
+          "jp-female"
+        ],
+        "member_ids": [
+          "oda-sakura",
+          "okamura-homare",
+          "yamazaki-mei",
+          "sakurai-rio",
+          "inoue-haruka",
+          "yumigeta-ako",
+          "asakura-kiki",
+          "saito-madoka",
+          "hiromoto-ruli",
+          "yonemura-kirara",
+          "kubota-nanami",
+          "nakayama-natsume",
+          "nishizaki-miku",
+          "kitahara-momo",
+          "tsutsui-roko"
+        ],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "rss",
+      "truncated": false,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "fa42ea0798fa717f1786",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "morning",
+      "ocha-norma"
+    ],
+    "member_ids": [
+      "oda-sakura"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.668899+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://me-me-koyagi.hatenablog.com/entry/2026/11/01/004545",
+    "title": "2026年11月【AIと考えた】　Hello! Project 研修生発表会 2026 12月 ～光星～ 　セットリスト予想",
+    "author_id": "hello-8fae3d8393ddf7f2",
+    "published_at": "2026-10-31T15:45:45+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "327ee93ebd87db75731a8f2a2440c2fff94aa0aa0189112f25953a10e7073238",
+      "body_hash": "3abc461c4bcb1768f6eae0d41aa7876544d5b80ed8542d0ec2a6b141377293b5",
+      "body_length": 2994,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "berryz",
+          "beyooooonds",
+          "biyons-ame-no-mori",
+          "buono",
+          "hello-project",
+          "hello-trainees",
+          "juice",
+          "rosy-chronicle"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [],
+        "song_ids": [
+          "angerme-taiki"
+        ]
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "rss",
+      "truncated": false,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "b6c717961ae7e10e1ed0",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.677425+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://me-me-koyagi.hatenablog.com/entry/2026/10/26/000631",
+    "title": "2026年10月【AIと考えた】Hello! Project 研修生発表会 2026年9月の結果による　ハロプロ研修生　～新体制の序列予測～",
+    "author_id": "hello-8fae3d8393ddf7f2",
+    "published_at": "2026-10-25T15:06:31+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "c6d78ba146881b4bd4a8aa425f9f08735a3f0c2a3b046601c77edb1cea84558c",
+      "body_hash": "0c03c392c59eeb48c9bcc1bbe2b03e0571c01b7dd71066d0499f03fb69bc14c6",
+      "body_length": 3651,
+      "classification": {
+        "group_ids": [
+          "hello-project",
+          "hello-trainees",
+          "rosy-chronicle"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "rss",
+      "truncated": false,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "7cf7e04135f7c57b0059",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "hello-project",
+      "hello-trainees"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.679862+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kilala/n/n4be611b1bef7",
+    "title": "Juice=Juice Concert 2026 UP TO 11  MORE！ MORE！のLVに行ってきました",
+    "author_id": "kilala",
+    "published_at": "2026-06-14T00:14:57+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "3cd56530adcc159570c22b5bb5a030740101d5fc88046bbd28f442dc48e6c0f0",
+      "body_hash": "227aff1d0a9e85b4b046255d58eaa12dbdb6b0ddefac51490981a38db03e4913",
+      "body_length": 58,
+      "classification": {
+        "group_ids": [
+          "hello-project",
+          "juice"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "insufficient_context",
+      "origin": "rss",
+      "truncated": true,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "d636eae6ac686e340d82",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "juice"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.754204+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/minimaru1214/n/n351782e4f7c8",
+    "title": "ハロコンWinter Fes. Silver Tales　1/11",
+    "author_id": "minimaru1214",
+    "published_at": "2026-01-31T01:45:44+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "f37ed0f1c8063f48872f761c18a58435871ffd23c870952d20765418b3fe30be",
+      "body_hash": "ecdcfa81ae211554217cda9870dfcf63003f9a5dd45b7d9bc950a8c327e5b0d9",
+      "body_length": 221,
+      "classification": {
+        "group_ids": [],
+        "category_ids": [
+          "culture"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "insufficient_context",
+      "origin": "rss",
+      "truncated": true,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "d2d3552658296ca1c6a3",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.787615+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/the_boothday/n/ne5ae483c3191",
+    "title": "重力、逆らう、情熱　〜Juice=Juiceの引力について〜",
+    "author_id": "the_boothday",
+    "published_at": "2023-10-09T17:26:30+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "7af952b19e4b159b26f7763c6a0d15f4816d45e1338d3165102b5451c02ef463",
+      "body_hash": "b697539d99152fe46d1584bc8e8dbfa82e9fd7d8d2c709d015f7501e1e0187bf",
+      "body_length": 3,
+      "classification": {
+        "group_ids": [
+          "juice"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "insufficient_context",
+      "origin": "rss",
+      "truncated": true,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "8c47a5d73067fcab1fa1",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "juice"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.865342+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/tomo_f666/n/n26c7d8454a5f",
+    "title": "ハロ！コン2026東京ライブレポ　Day1",
+    "author_id": "tomo_f666",
+    "published_at": "2026-08-29T12:58:20+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "be0eb20153e7447d4c2125b2a97d5e8d8352f6fc54320dd95bebe06ab032f61e",
+      "body_hash": "dfdf4f9298f6842fdc1abe4d84b55f9caa38df76ed9aa418df978c34cef51fdf",
+      "body_length": 233,
+      "classification": {
+        "group_ids": [],
+        "category_ids": [
+          "culture"
+        ],
+        "member_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "insufficient_context",
+      "origin": "rss",
+      "truncated": true,
+      "taxonomy_hash": "39579df6280200e8949b44ea47f546318e552b8b82d7a1bdd626e14bc8caa55d"
+    },
+    "id": "792ddc97235c4b66ec68",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-03T13:02:18.885672+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  }
+]

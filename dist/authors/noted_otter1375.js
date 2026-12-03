@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bd557452ca440ff2b251","https://note.com/noted_otter1375/n/n3180ca02f214","Perfumeオタクのアラサー独身男性がJuice=Juiceのライブに行く②","noted_otter1375","2026-06-06T05:15:12+00:00",["juice","perfume"],["danbara-ruru","ebata-kisaki","inoue-rei","kudo-yume","matsunaga-riai"],[],["hello","jp-female"],["fandom","live","music","performance"]]];

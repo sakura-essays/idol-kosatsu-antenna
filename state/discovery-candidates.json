@@ -38361,7 +38361,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-26T08:07:06.634077+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://ameblo.jp/morningmusume15ki/entry-12985237388.html"
+    ]
   },
   "ameblo.jp/beyooooonds-rfro": {
     "id": "auto-d8a52971ccf2b48e",
@@ -69427,6 +69430,76 @@
     "status": "unverified",
     "additional_articles": [
       "https://shum-9.hatenablog.com/entry/2026/02/07/141657"
+    ]
+  },
+  "blue-iline.hatenablog.com": {
+    "id": "auto-57cc53f3acd9b57b",
+    "url": "https://blue-iline.hatenablog.com",
+    "feed": "https://blue-iline.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://blue-iline.hatenablog.com/entry/2026/05/24/171329",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-03T12:54:59.690654+00:00",
+    "status": "unverified"
+  },
+  "harozoo.hatenablog.com": {
+    "id": "auto-ab61c80713d8f0da",
+    "url": "https://harozoo.hatenablog.com",
+    "feed": "https://harozoo.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://harozoo.hatenablog.com/entry/2026/12/02/125332",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-03T12:54:59.690654+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://harozoo.hatenablog.com/entry/2026/11/28/170524",
+      "https://harozoo.hatenablog.com/entry/2026/11/10/124533",
+      "https://harozoo.hatenablog.com/entry/2026/11/08/180859",
+      "https://harozoo.hatenablog.com/entry/2026/11/05/235028"
+    ]
+  },
+  "htktnushi.hatenablog.com": {
+    "id": "auto-2cbcc4f6031c0dd0",
+    "url": "https://htktnushi.hatenablog.com",
+    "feed": "https://htktnushi.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://htktnushi.hatenablog.com/entry/2015/11/18/142403",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-03T12:54:59.690654+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://htktnushi.hatenablog.com/entry/2014/12/06/032213",
+      "https://htktnushi.hatenablog.com/entry/2015/12/05/001500",
+      "https://htktnushi.hatenablog.com/entry/2016/12/04/152331",
+      "https://htktnushi.hatenablog.com/entry/2025/10/06/132541"
+    ]
+  },
+  "me-me-koyagi.hatenablog.com": {
+    "id": "auto-232b1735a3dd3ba3",
+    "url": "https://me-me-koyagi.hatenablog.com",
+    "feed": "https://me-me-koyagi.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://me-me-koyagi.hatenablog.com/entry/2026/09/01/003816",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-03T12:54:59.690654+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://me-me-koyagi.hatenablog.com/entry/2026/10/05/123259",
+      "https://me-me-koyagi.hatenablog.com/entry/2026/10/26/000631",
+      "https://me-me-koyagi.hatenablog.com/entry/2026/11/01/004545",
+      "https://me-me-koyagi.hatenablog.com/entry/2026/11/27/231232"
     ]
   }
 }

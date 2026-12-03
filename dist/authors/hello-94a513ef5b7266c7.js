@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4273790ea4ebd4f11ff6","https://mira.hatenadiary.org/entry/20091206/1260111842","ハロプロ楽曲大賞2009","hello-94a513ef5b7266c7","2009-12-05T15:04:02+00:00",["buono","guardians-4","hello-project","kirarin","mano-erina","matsuura-aya"],[],[],["hello","jp-female"],["music"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];

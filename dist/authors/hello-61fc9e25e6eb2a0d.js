@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d4120e2ddcaaeb631b2c","https://ones.hatenadiary.org/entry/20100328/p1","Cool Graduation〜新人公演３月〜","hello-61fc9e25e6eb2a0d","2010-03-27T15:00:00+00:00",["angerme","hello-project","hello-trainees"],[],[],["hello"],["live","member"],null,"旧はてなダイアリーから移行"]];

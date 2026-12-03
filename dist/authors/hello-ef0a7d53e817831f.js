@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a3e42245b71e9e187f90","https://nizukakotaro.hatenadiary.org/entry/20050831/1127666297","Ｗ（ダブルユー）","hello-ef0a7d53e817831f","2005-08-30T16:38:17+00:00",["double-you"],["tsuji-nozomi"],[],["hello"],["media"],null,"旧はてなダイアリーから移行"]];

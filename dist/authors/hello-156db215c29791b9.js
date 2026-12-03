@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b78352a35505fc2b9239","https://inuman.hatenadiary.org/entry/20050107/p2","マンパワーPV視聴","hello-156db215c29791b9","2005-01-06T15:00:01+00:00",["morning"],[],[],["hello"],["music"],null,"旧はてなダイアリーから移行"]];

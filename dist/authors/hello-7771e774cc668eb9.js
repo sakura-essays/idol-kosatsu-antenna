@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["94baede3a4aac8d523dd","https://behappy510.hatenadiary.com/entry/20061210/1165760083","ハロプロ楽曲大賞2006 最終確定版","hello-7771e774cc668eb9","2006-12-10T14:14:43+00:00",["berryz","c-ute","goto-maki","hello-project","morning"],["goto-maki"],[],["hello","jp-female"],["music"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];

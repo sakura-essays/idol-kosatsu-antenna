@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["17f33b132733bbd406a0","https://note.com/dennotai/n/naddf72f5cba2","OCHA NORMAのクセ強楽曲攻勢と”プラチナ期”化について","dennotai","2026-10-02T23:00:00+00:00",["ocha-norma"],[],[],["hello"],["fandom","live","member","music","performance"],null,null,["プラチナ期"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["60ad48af520c8fdc2390","https://chinakotokunaga.hatenadiary.org/entry/20070303/1172872182","ベリのバスツアー","hello-adf2fc4b7814c41c","2007-03-02T21:49:42+00:00",["berryz"],["sugaya-risako"],[],["hello"],["live"],null,"旧はてなダイアリーから移行"]];

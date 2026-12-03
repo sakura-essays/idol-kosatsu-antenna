@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4604845caa4c99613aad","https://ao-blog.hatenadiary.org/entry/20080924/p1","新人公演9月","hello-3dc2a2928c94f829","2008-09-23T15:00:01+00:00",["hello-project","hello-trainees"],[],[],["hello"],["live","performance"],null,"旧はてなダイアリーから移行"]];

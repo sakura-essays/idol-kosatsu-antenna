@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["972a472f0858d217b386","https://33man.jp/article/column28/007128.html","まだガチ恋の心が残っているようで、推しの姿を見ていると胸がキュンとしたり切なくなったりした【推しメンが結婚しちゃった日記】","hello-d9e9a6aa55313fd8","2019-06-17T03:00:00+00:00",["morning"],["ishikawa-rika"],[],["hello"],["member"]]];

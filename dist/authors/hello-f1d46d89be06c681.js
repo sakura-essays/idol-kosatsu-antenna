@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1e503c0c1761a30373fe","https://cuteberryz.hatenadiary.org/entry/20090531/1243698824","「Buono!ライブ2009〜ハイブリッド☆パンチ〜」2枚組 PCBP-51927 \\5,250 マルチアングルを含めて余すところなく収録。特典映像として最終日のドキュメント映像も収録。","hello-f1d46d89be06c681","2009-05-30T15:53:44+00:00",["buono"],[],[],["hello"],["live","performance"],null,"旧はてなダイアリーから移行"]];
