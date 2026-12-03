@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["1363f42b74c3f3209271","https://ameblo.jp/muu-chii/entry-12984160529.html","”バーイベ受付開始したよ〜 ♪︎為永幸音♪︎”","auto-220a1784f4f280b3","2026-11-10T13:50:22+00:00",["angerme"],[],[],["hello"],[]]];
+window.ANTENNA.authorArticles=[["1363f42b74c3f3209271","https://ameblo.jp/muu-chii/entry-12984160529.html","”バーイベ受付開始したよ〜 ♪︎為永幸音♪︎”","auto-220a1784f4f280b3","2026-11-10T13:50:22+00:00",["angerme","hello-trainees"],["tamenaga-shion"],[],["hello"],[]]];
