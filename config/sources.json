@@ -15420,6 +15420,25 @@
     "auto_publish_after": "2026-12-03T12:00:00+00:00"
   },
   {
+    "id": "hello-d82fe892c86eead8",
+    "name": "prof-t",
+    "blog_name": "prof.t＠Berryz Saintのハロヲタ生活（笑）",
+    "url": "https://ameblo.jp/prof-t",
+    "platform": "Amebaブログ",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "buono",
+      "hello-project",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-d2f6dfe3cff6e743",
     "name": "ピーさん",
     "blog_name": "毎日ヤッホータイ！ 佐藤優樹さん（モーニング娘。OG）応援ブログ",
@@ -15487,12 +15506,14 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "abe-natsumi",
       "angerme",
       "berryz",
       "buono",
       "c-ute",
       "hello-project",
       "juice",
+      "morning",
       "tsubaki"
     ],
     "verified_at": "2026-12-03",
@@ -15548,16 +15569,24 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "aa-hello",
       "angerme",
+      "berryz",
       "biyons-ame-no-mori",
       "buono",
       "c-ute",
       "hello-project",
+      "hello-trainees",
       "juice",
+      "mano-erina",
+      "matsuura-aya",
       "melon-kinenbi",
       "miyamoto-karin",
       "morning",
-      "suzuki-airi"
+      "ongaku-gatas",
+      "suzuki-airi",
+      "taiyo-to-ciscomoon",
+      "z-y-x"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -15577,12 +15606,15 @@
     "groups": [
       "angerme",
       "berryz",
+      "c-ute",
+      "country-girls",
       "hello-project",
       "hello-trainees",
       "juice",
       "kobushi",
       "miyamoto-karin",
       "morning",
+      "sayashi-riho",
       "tsubaki"
     ],
     "verified_at": "2026-12-03",
@@ -15604,10 +15636,17 @@
       "abe-natsumi",
       "angerme",
       "berryz",
+      "biyuden",
+      "buono",
       "c-ute",
+      "double-you",
       "fujimoto-miki",
       "gam",
+      "goto-maki",
       "hello-project",
+      "high-king",
+      "hp-shuffle",
+      "kirarin",
       "mano-erina",
       "matsuura-aya",
       "morning",
@@ -15620,6 +15659,25 @@
     "source_status": "archive-only",
     "last_feed_article": "2013-01-13T15:00:00+00:00",
     "archived_feed": "https://bluephobos.hatenadiary.org/feed"
+  },
+  {
+    "id": "hello-b46497b21d81bbb6",
+    "name": "causeway",
+    "blog_name": "僕のこばなし",
+    "url": "https://causeway.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "hello-project",
+      "mano-erina",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-adf2fc4b7814c41c",
@@ -15707,13 +15765,32 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
-      "buono"
+      "berryz",
+      "buono",
+      "c-ute",
+      "hello-project"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
     "source_status": "archive-only",
     "last_feed_article": "2011-09-22T15:00:00+00:00",
     "archived_feed": "https://cuteberryz.hatenadiary.org/feed"
+  },
+  {
+    "id": "hello-da45cb07d386b14c",
+    "name": "DD-92",
+    "blog_name": "松浦亜弥は芸術というか国宝。",
+    "url": "https://dd-92.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "matsuura-aya"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-b35e87cf0e930f93",
@@ -15726,11 +15803,14 @@
     "publication_mode": "standard",
     "groups": [
       "angerme",
+      "berryz",
       "beyooooonds",
       "c-ute",
       "hello-project",
+      "hello-trainees",
       "juice",
       "kobushi",
+      "mano-erina",
       "morning"
     ],
     "verified_at": "2026-12-03",
@@ -15749,7 +15829,8 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
-      "angerme"
+      "angerme",
+      "c-ute"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -15774,12 +15855,29 @@
     "archived_feed": "https://doncry.hatenablog.com/feed"
   },
   {
+    "id": "hello-337dfb6db2ae946e",
+    "name": "Douglas",
+    "blog_name": "FAST風土",
+    "url": "https://douglas.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "hello-project",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-a9848e4f7ad9f3ca",
     "name": "なんくい",
     "blog_name": "ドレミファソランド",
     "url": "https://eatnaan.seesaa.net",
     "platform": "Seesaaブログ",
-    "feed": "https://eatnaan.seesaa.net/index.rdf",
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
@@ -15788,9 +15886,70 @@
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
-    "source_status": "active-feed",
-    "last_feed_article": "2027-12-30T15:00:00+00:00",
-    "auto_publish_after": "2026-12-03T12:00:00+00:00"
+    "archived_feed": "https://eatnaan.seesaa.net/index.rdf",
+    "feed": null,
+    "source_status": "archive-only",
+    "last_feed_article": "2027-12-30T15:00:00+00:00"
+  },
+  {
+    "id": "hello-4866aec4e6d193fe",
+    "name": "eureka",
+    "blog_name": "dooploop",
+    "url": "https://eureka.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "buono",
+      "c-ute",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-111920a785811671",
+    "name": "eyedrop",
+    "blog_name": "大吉サイト",
+    "url": "https://eyedrop.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "c-ute",
+      "double-you",
+      "goto-maki",
+      "hello-project",
+      "matsuura-aya",
+      "morning",
+      "ongaku-gatas",
+      "tanpopo"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-5a78d5164342c8a6",
+    "name": "flagburner",
+    "blog_name": "flagburner’s blog（仮・別館）",
+    "url": "https://flagburner.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "hello-project",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-de0a04e070911bd4",
@@ -15805,9 +15964,14 @@
       "abe-natsumi",
       "berryz",
       "beyooooonds",
+      "biyuden",
+      "buono",
       "c-ute",
       "hello-project",
       "hello-trainees",
+      "kirarin",
+      "mano-erina",
+      "melon-kinenbi",
       "morning"
     ],
     "verified_at": "2026-12-03",
@@ -15820,19 +15984,62 @@
     "blog_name": "愛の始発列車～まっさらブルートレイン～",
     "url": "https://glock-hellopro.seesaa.net",
     "platform": "Seesaaブログ",
-    "feed": "https://glock-hellopro.seesaa.net/index.rdf",
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "angerme",
+      "c-ute",
       "goto-maki",
       "hello-project",
-      "hello-trainees"
+      "hello-trainees",
+      "kirarin",
+      "miyamoto-karin",
+      "ongaku-gatas",
+      "shugo-chara-egg"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
-    "source_status": "active-feed",
-    "last_feed_article": "2026-11-30T13:43:06+00:00",
-    "auto_publish_after": "2026-12-03T12:00:00+00:00"
+    "archived_feed": "https://glock-hellopro.seesaa.net/index.rdf",
+    "feed": null,
+    "source_status": "archive-only",
+    "last_feed_article": "2026-11-30T13:43:06+00:00"
+  },
+  {
+    "id": "hello-240167a6dfad96ab",
+    "name": "hako_hello",
+    "blog_name": "Hako Note",
+    "url": "https://hako.hatenablog.jp",
+    "platform": "はてなブログ",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "hello-project",
+      "juice",
+      "kobushi",
+      "melon-kinenbi",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-c3305b19bdd4c284",
+    "name": "hama_kyamei145",
+    "blog_name": "hamaの彩桃日記",
+    "url": "https://hama-kyamei145.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "buono"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-0dce052104fdab29",
@@ -15903,7 +16110,10 @@
     "publication_mode": "standard",
     "groups": [
       "abe-natsumi",
+      "berryz",
       "c-ute",
+      "hello-project",
+      "mano-erina",
       "morning"
     ],
     "verified_at": "2026-12-03",
@@ -15954,14 +16164,34 @@
     "groups": [
       "angerme",
       "beyooooonds",
+      "country-girls",
       "hello-project",
-      "juice"
+      "juice",
+      "kobushi",
+      "morning",
+      "tsubaki"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
     "source_status": "archive-only",
     "last_feed_article": "2019-12-17T02:59:44+00:00",
     "archived_feed": "https://helloprojectdiary.seesaa.net/index.rdf"
+  },
+  {
+    "id": "hello-8ca7b33f9a47ce65",
+    "name": "hellorainbow",
+    "blog_name": "虹色群像",
+    "url": "https://hellorainbow.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-275fd5fa77a6bb07",
@@ -15973,14 +16203,20 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "aa-hello",
       "angerme",
       "berryz",
       "beyooooonds",
+      "c-ute",
+      "hello-kids",
       "hello-project",
       "juice",
+      "matsuura-aya",
+      "melon-kinenbi",
       "mline",
       "morning",
-      "tsubaki"
+      "tsubaki",
+      "z-y-x"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16027,6 +16263,28 @@
     "auto_publish_after": "2026-12-03T12:00:00+00:00"
   },
   {
+    "id": "hello-e8fef6354ea54faf",
+    "name": "inabaatsuko",
+    "blog_name": "ただ、いっさいは過ぎて行きます",
+    "url": "https://inabaatsuko.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "c-ute",
+      "hello-project",
+      "mano-erina",
+      "matsuura-aya",
+      "morning",
+      "taiyo-to-ciscomoon"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-156db215c29791b9",
     "name": "INUman",
     "blog_name": "うんこだだ漏れ",
@@ -16043,6 +16301,45 @@
     "source_status": "archive-only"
   },
   {
+    "id": "hello-30bc1c3bece4320d",
+    "name": "jello119",
+    "blog_name": "ず〜っと、ハッピー！☆",
+    "url": "https://jello119.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "biyuden"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-e006f8c73cbce29d",
+    "name": "jyon-jyon",
+    "blog_name": "忘れた頃のハロヲタ記",
+    "url": "https://jyon-jyon.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "angerme",
+      "berryz",
+      "buono",
+      "c-ute",
+      "hello-project",
+      "kirarin",
+      "mano-erina",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-c731c0158ddbf4a2",
     "name": "k1179",
     "blog_name": "いっちゃが～、メロン記念日＆Berryz工房！",
@@ -16052,8 +16349,29 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "goto-maki",
       "hello-project",
-      "juice"
+      "juice",
+      "melon-kinenbi",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-15a596b7d11ee4d2",
+    "name": "kappa_kyodan",
+    "blog_name": "ある王国民薬剤師のツイート",
+    "url": "https://kappa-kyodan.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "c-ute",
+      "goto-maki",
+      "hello-project"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16075,6 +16393,7 @@
       "buono",
       "c-ute",
       "country-girls",
+      "guardians-4",
       "hello-project",
       "juice",
       "kirarin",
@@ -16088,6 +16407,39 @@
     "source_status": "archive-only",
     "last_feed_article": "2017-12-11T15:00:00+00:00",
     "archived_feed": "https://kkt2004-2017.hatenablog.jp/feed"
+  },
+  {
+    "id": "hello-c9217705d56bcf55",
+    "name": "koiwai_butter",
+    "blog_name": "愛しのキッズ",
+    "url": "https://koiwai-butter.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-157fad258de09594",
+    "name": "koumei0303",
+    "blog_name": "いくっち・まっちゃんと共に生きていくっち",
+    "url": "https://koumei0303.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-47e37f8d104a5818",
@@ -16116,9 +16468,30 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "arashi",
       "berryz",
       "c-ute",
+      "mano-erina",
       "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-1f9068581b2304ac",
+    "name": "luckywave",
+    "blog_name": "ぴーちぽいずん",
+    "url": "https://luckywave.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "buono",
+      "c-ute",
+      "hello-project"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16147,6 +16520,24 @@
     "archived_feed": "https://maandpa.hatenadiary.com/feed"
   },
   {
+    "id": "hello-21d229c7427ec640",
+    "name": "macsh",
+    "blog_name": "Records of the Live Reports",
+    "url": "https://macsh.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz",
+      "hello-project",
+      "hello-trainees"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-f3ec5c1336654984",
     "name": "maemuki",
     "blog_name": "さわやかトラウマ日記",
@@ -16156,9 +16547,14 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "ambitious-jr",
       "angerme",
+      "c-ute",
+      "fujimoto-miki",
       "hello-project",
-      "morning"
+      "juice",
+      "morning",
+      "tanpopo"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16179,7 +16575,26 @@
       "buono",
       "c-ute",
       "hello-project",
+      "melon-kinenbi",
       "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-2f51f05ec1162999",
+    "name": "marimaid",
+    "blog_name": "So life goes on   ",
+    "url": "https://marimaid.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "matsuura-aya",
+      "morning",
+      "morning-sakura"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16204,6 +16619,23 @@
     "source_status": "archive-only"
   },
   {
+    "id": "hello-08241177a70786c6",
+    "name": "marutsu",
+    "blog_name": "かぽご",
+    "url": "https://marutsu.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "c-ute",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-8fae3d8393ddf7f2",
     "name": "me-me-koyagi",
     "blog_name": "メーメー子ヤギ雑感",
@@ -16215,8 +16647,10 @@
     "groups": [
       "angerme",
       "beyooooonds",
+      "c-ute",
       "hello-project",
       "hello-trainees",
+      "inaba-manaka",
       "juice",
       "morning",
       "ocha-norma",
@@ -16243,13 +16677,64 @@
       "buono",
       "hello-project",
       "morning",
-      "ongaku-gatas"
+      "ongaku-gatas",
+      "tanpopo"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
     "source_status": "archive-only",
     "last_feed_article": "2017-01-10T14:44:43+00:00",
     "archived_feed": "https://men-s6.hatenadiary.org/feed"
+  },
+  {
+    "id": "hello-22d64bc71b6bc35e",
+    "name": "Michael_Ordon",
+    "blog_name": "Michael_Ordonの続続！！わが闘争",
+    "url": "https://michael-ordon.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "berryz"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-c5a56d2701302494",
+    "name": "mikage_H",
+    "blog_name": "しゃんぶろう通信",
+    "url": "https://mikage-h.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "c-ute",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-0a9f1920145d20d4",
+    "name": "minnnatti",
+    "blog_name": "すみれあげッ!?　−スマイレージ 福田花音c 応援ブログ−",
+    "url": "https://minnnatti.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "hello-project",
+      "matsuura-aya"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-94a513ef5b7266c7",
@@ -16262,6 +16747,7 @@
     "publication_mode": "standard",
     "groups": [
       "buono",
+      "c-ute",
       "guardians-4",
       "hello-project",
       "kirarin",
@@ -16315,6 +16801,25 @@
     "source_status": "archive-only"
   },
   {
+    "id": "hello-228a46a568b768c5",
+    "name": "momo-chissa2",
+    "blog_name": "岡井千聖専門学校中等部 Season-III 「One’s LIFE」",
+    "url": "https://momo-chissa2.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "abe-natsumi",
+      "berryz",
+      "c-ute",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-af58dc3cdd959e0b",
     "name": "mako-kon",
     "blog_name": "mako-kon's diary",
@@ -16324,8 +16829,10 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "berryz",
       "c-ute",
       "hello-project",
+      "mano-erina",
       "morning"
     ],
     "verified_at": "2026-12-03",
@@ -16346,9 +16853,12 @@
     "groups": [
       "abe-natsumi",
       "berryz",
+      "biyuden",
       "buono",
       "c-ute",
+      "goto-maki",
       "hello-project",
+      "hp-shuffle",
       "kirarin",
       "mano-erina",
       "matsuura-aya",
@@ -16362,6 +16872,28 @@
     "source_status": "archive-only",
     "last_feed_article": "2011-12-09T14:09:48+00:00",
     "archived_feed": "https://motomatic.hatenadiary.org/feed"
+  },
+  {
+    "id": "hello-8288ccf1be3eba4c",
+    "name": "myyten",
+    "blog_name": "myyten",
+    "url": "https://myyten.hatenablog.com",
+    "platform": "はてなブログ",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "c-ute",
+      "country-girls",
+      "hello-project",
+      "juice",
+      "miyamoto-karin",
+      "morning",
+      "tsubaki"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-58bf56e18943be99",
@@ -16419,10 +16951,17 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "berryz",
       "biyuden",
+      "buono",
+      "c-ute",
+      "fujimoto-miki",
+      "gam",
       "hello-project",
+      "mano-erina",
       "matsuura-aya",
-      "morning"
+      "morning",
+      "sayashi-riho"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16438,7 +16977,9 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
-      "berryz"
+      "berryz",
+      "matsuura-aya",
+      "tokyo-girls-style"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16463,6 +17004,22 @@
     "source_status": "active-feed",
     "last_feed_article": "2026-12-03T12:38:00+00:00",
     "auto_publish_after": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "id": "hello-d3c3e368ed2382d3",
+    "name": "痛井ッ亭。",
+    "blog_name": "アイドルの脱紺築",
+    "url": "https://nextftp.com/KonnoAsami",
+    "platform": "個人サイト",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-ef0a7d53e817831f",
@@ -16492,7 +17049,11 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
-      "goto-maki"
+      "berryz",
+      "biyuden",
+      "c-ute",
+      "goto-maki",
+      "morning"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -16518,6 +17079,26 @@
     "source_status": "active-feed",
     "last_feed_article": "2026-11-29T11:02:54+00:00",
     "auto_publish_after": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "id": "cream_pan530",
+    "name": "☁️",
+    "blog_name": "☁️",
+    "url": "https://note.com/cream_pan530",
+    "platform": "note",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "angerme",
+      "beyooooonds",
+      "hello-project",
+      "rosy-chronicle",
+      "tsubaki"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "dennotai",
@@ -16548,6 +17129,9 @@
     "publication_mode": "standard",
     "groups": [
       "angerme",
+      "c-ute",
+      "hello-project",
+      "morning",
       "ocha-norma"
     ],
     "verified_at": "2026-12-03",
@@ -16886,6 +17470,23 @@
     "auto_publish_after": "2026-12-03T12:00:00+00:00"
   },
   {
+    "id": "tobe_note",
+    "name": "tobe_note",
+    "blog_name": "tobe_note",
+    "url": "https://note.com/tobe_note",
+    "platform": "note",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "hello-project",
+      "juice"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "tomo_f666",
     "name": "tomo_f666",
     "blog_name": "tomo_f666",
@@ -16915,7 +17516,8 @@
     "publication_mode": "standard",
     "groups": [
       "hello-project",
-      "hello-trainees"
+      "hello-trainees",
+      "juice"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -17058,8 +17660,25 @@
     "source_status": "archive-only"
   },
   {
+    "id": "hello-27c640a186ad9019",
+    "name": "omoide22",
+    "blog_name": "けな。ブログ ～Best Friendの君に届け＋～",
+    "url": "https://omoide22.hatenablog.com",
+    "platform": "はてなブログ",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "angerme",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-61fc9e25e6eb2a0d",
-    "name": "ones",
+    "name": "oneS",
     "blog_name": "1SsDD",
     "url": "https://ones.hatenadiary.org",
     "platform": "旧はてなダイアリー移行",
@@ -17087,10 +17706,12 @@
     "groups": [
       "angerme",
       "berryz",
+      "biyuden",
       "buono",
       "c-ute",
       "country-girls",
       "hello-project",
+      "mano-erina",
       "matsuura-aya",
       "morning",
       "tsubaki"
@@ -17140,8 +17761,10 @@
     "publication_mode": "standard",
     "groups": [
       "angerme",
+      "berryz",
       "beyooooonds",
       "hello-project",
+      "hp-shuffle",
       "juice",
       "morning",
       "sato-masaki",
@@ -17164,14 +17787,18 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "abe-natsumi",
       "angerme",
       "berryz",
       "buono",
       "c-ute",
+      "goto-maki",
       "guardians-4",
       "hello-kids",
       "hello-project",
+      "kirarin",
       "mano-erina",
+      "melon-kinenbi",
       "morning",
       "sayashi-riho"
     ],
@@ -17191,12 +17818,17 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "berryz",
       "double-you",
+      "goto-maki",
+      "hello-kids",
+      "hello-project",
       "matsuura-aya",
       "melon-kinenbi",
       "morning",
       "morning-otome",
-      "morning-sakura"
+      "morning-sakura",
+      "nochiura-natsumi"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -17214,9 +17846,11 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "berryz",
       "c-ute",
       "hello-project",
-      "morning"
+      "morning",
+      "ongaku-gatas"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -17234,6 +17868,7 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "c-ute",
       "hello-project",
       "morning"
     ],
@@ -17305,12 +17940,49 @@
     "archived_feed": "https://singarden2019.blog.jp/index.rdf"
   },
   {
+    "id": "hello-b58e511cc5f3c788",
+    "name": "sorayama",
+    "blog_name": "sora色デイズ。",
+    "url": "https://sorayama.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "buono",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-349d7704b257447f",
     "name": "spanishblue",
-    "blog_name": "0 + 1 = new world ",
+    "blog_name": "0 + 1 = new world",
     "url": "https://spanishblue.hatenablog.com",
     "platform": "はてなブログ",
     "feed": "https://spanishblue.hatenablog.com/feed",
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "fujimoto-miki",
+      "gam",
+      "matsuura-aya"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "active-feed",
+    "last_feed_article": "2026-11-29T11:02:43+00:00",
+    "auto_publish_after": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "id": "hello-5c09224f5182ac09",
+    "name": "media",
+    "blog_name": "「SPECIAL　REVOLUTION　DIARY21」",
+    "url": "https://specialrevolutiondiary21.hatenablog.com",
+    "platform": "はてなブログ",
+    "feed": null,
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
@@ -17318,9 +17990,7 @@
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
-    "source_status": "active-feed",
-    "last_feed_article": "2026-11-29T11:02:43+00:00",
-    "auto_publish_after": "2026-12-03T12:00:00+00:00"
+    "source_status": "archive-only"
   },
   {
     "id": "hello-af766e60d5d0242a",
@@ -17350,8 +18020,13 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "berryz",
+      "c-ute",
+      "gam",
       "hello-project",
       "hp-shuffle",
+      "kirarin",
+      "melon-kinenbi",
       "morning"
     ],
     "verified_at": "2026-12-03",
@@ -17378,6 +18053,43 @@
     "source_status": "archive-only"
   },
   {
+    "id": "hello-87631b3729712558",
+    "name": "syana22",
+    "blog_name": "syanalife（停滞）",
+    "url": "https://syana22.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "angerme",
+      "berryz",
+      "buono",
+      "hello-project",
+      "mano-erina",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
+    "id": "hello-49781763820eba62",
+    "name": "SYO",
+    "blog_name": "タワゴトニッキ。−３℃",
+    "url": "https://syo.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-e7f5f489eab3c56a",
     "name": "t-fc8",
     "blog_name": "t-fc8のブログ（梨in華rnationの移転先）",
@@ -17387,7 +18099,9 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
+      "biyuden",
       "hello-project",
+      "matsuura-aya",
       "morning"
     ],
     "verified_at": "2026-12-03",
@@ -17414,6 +18128,22 @@
     "source_status": "archive-only"
   },
   {
+    "id": "hello-42389387ee0d7d94",
+    "name": "tenten-chama",
+    "blog_name": "てんてん。",
+    "url": "https://tenten-chama.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "sayashi-riho"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
+  },
+  {
     "id": "hello-924a29f60d56f33b",
     "name": "torochu",
     "blog_name": "クマりました",
@@ -17423,7 +18153,10 @@
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
-      "berryz"
+      "berryz",
+      "buono",
+      "c-ute",
+      "hello-project"
     ],
     "verified_at": "2026-12-03",
     "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
@@ -17459,6 +18192,7 @@
     "groups": [
       "abe-natsumi",
       "angerme",
+      "berryz",
       "buono",
       "c-ute",
       "hello-project",
@@ -17473,6 +18207,26 @@
     "source_status": "archive-only",
     "last_feed_article": "2018-05-18T15:00:00+00:00",
     "archived_feed": "https://w-is-for-wota.hateblo.jp/feed"
+  },
+  {
+    "id": "hello-a11b73e8f64617e9",
+    "name": "有即斎",
+    "blog_name": "有即斎のつれづれ日記",
+    "url": "https://white-love.hatenablog.com",
+    "platform": "はてなブログ",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "fujimoto-miki",
+      "gam",
+      "hello-project",
+      "matsuura-aya",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   },
   {
     "id": "hello-31e2cf5779009a69",
@@ -17493,6 +18247,8 @@
       "kobushi",
       "miyamoto-karin",
       "morning",
+      "sato-masaki",
+      "tsubaki",
       "up-up-girls"
     ],
     "verified_at": "2026-12-03",
@@ -17596,5 +18352,22 @@
     "source_status": "archive-only",
     "last_feed_article": "2020-05-02T12:50:20+00:00",
     "archived_feed": "https://yasipon.hatenablog.com/feed"
+  },
+  {
+    "id": "hello-287d20a0d38e3537",
+    "name": "yonnhero",
+    "blog_name": "平熱は35.9℃",
+    "url": "https://yonnhero.hatenadiary.org",
+    "platform": "旧はてなダイアリー移行",
+    "feed": null,
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "goto-maki",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "原文・公開日時と公開元を確認。既存の収録元を照合。",
+    "source_status": "archive-only"
   }
 ]

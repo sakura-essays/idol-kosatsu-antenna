@@ -10,20 +10,18 @@
     "related_active_feeds": 132,
     "related_static_sources": 29,
     "related_platform": {
-      "ameba": 37,
       "note": 91,
-      "hatena": 10,
-      "はてなブログ": 16,
+      "Amebaブログ": 37,
+      "はてなブログ": 26,
+      "個人サイト": 1,
       "Ameba": 4,
-      "ココログ": 1,
       "WordPress": 1,
-      "個人サイト": 1
+      "ココログ": 1
     },
     "article_platform": {
       "note": 273,
-      "ameba": 136,
-      "hatena": 38,
-      "はてなブログ": 45,
+      "Amebaブログ": 136,
+      "はてなブログ": 83,
       "Ameba": 6,
       "WordPress": 12,
       "ココログ": 1,
@@ -982,105 +980,101 @@
     "archive_gzip": 427678
   },
   "local": {
-    "total_registered": 1486,
-    "total_public_writers": 1406,
-    "total_public_articles": 5764,
-    "total_feeds": 1125,
-    "related_registered": 273,
-    "related_public_writers": 257,
-    "related_public_articles": 1143,
-    "related_active_feeds": 170,
-    "related_static_sources": 103,
+    "total_registered": 1522,
+    "total_public_writers": 1442,
+    "total_public_articles": 6388,
+    "total_feeds": 1123,
+    "related_registered": 309,
+    "related_public_writers": 293,
+    "related_public_articles": 1760,
+    "related_active_feeds": 168,
+    "related_static_sources": 141,
     "related_platform": {
-      "ameba": 37,
-      "note": 118,
-      "hatena": 10,
-      "はてなブログ": 56,
+      "旧はてなダイアリー移行": 58,
+      "note": 120,
+      "Amebaブログ": 41,
       "Seesaaブログ": 5,
-      "旧はてなダイアリー移行": 31,
-      "livedoor Blog": 1,
+      "はてなブログ": 71,
+      "個人サイト": 6,
+      "WordPress": 1,
       "Ameba": 4,
-      "Blogger": 1,
       "ココログ": 1,
-      "個人サイト": 5,
-      "Amebaブログ": 3,
-      "WordPress": 1
+      "livedoor Blog": 1,
+      "Blogger": 1
     },
     "article_platform": {
-      "note": 305,
-      "ameba": 136,
-      "hatena": 43,
-      "はてなブログ": 462,
-      "旧はてなダイアリー移行": 150,
+      "はてなブログ": 869,
+      "note": 332,
+      "Amebaブログ": 146,
+      "旧はてなダイアリー移行": 315,
       "Ameba": 6,
-      "Seesaaブログ": 8,
-      "Amebaブログ": 3,
+      "Seesaaブログ": 31,
       "livedoor Blog": 1,
-      "個人サイト": 6,
-      "WordPress": 21,
+      "個人サイト": 16,
+      "WordPress": 42,
       "Blogger": 1,
       "ココログ": 1
     },
     "group": {
       "aa-hello": {
-        "writers": 0,
-        "articles": 0
+        "writers": 3,
+        "articles": 3
       },
       "abe-natsumi": {
-        "writers": 10,
-        "articles": 12
+        "writers": 17,
+        "articles": 29
       },
       "angerme": {
-        "writers": 95,
-        "articles": 209
+        "writers": 102,
+        "articles": 261
       },
       "berryz": {
-        "writers": 48,
-        "articles": 113
+        "writers": 77,
+        "articles": 237
       },
       "beyooooonds": {
-        "writers": 54,
-        "articles": 111
+        "writers": 58,
+        "articles": 121
       },
       "bitter-sweet": {
         "writers": 0,
         "articles": 0
       },
       "biyons-ame-no-mori": {
-        "writers": 1,
-        "articles": 1
+        "writers": 6,
+        "articles": 7
       },
       "biyons-chicatetsu": {
-        "writers": 0,
-        "articles": 0
-      },
-      "biyons-seasoning": {
-        "writers": 0,
-        "articles": 0
-      },
-      "biyuden": {
-        "writers": 7,
-        "articles": 8
-      },
-      "buono": {
-        "writers": 19,
-        "articles": 43
-      },
-      "c-ute": {
-        "writers": 50,
-        "articles": 127
-      },
-      "coconuts-musume": {
-        "writers": 0,
-        "articles": 0
-      },
-      "country-girls": {
-        "writers": 15,
-        "articles": 31
-      },
-      "country-musume": {
         "writers": 3,
         "articles": 4
+      },
+      "biyons-seasoning": {
+        "writers": 2,
+        "articles": 2
+      },
+      "biyuden": {
+        "writers": 16,
+        "articles": 23
+      },
+      "buono": {
+        "writers": 37,
+        "articles": 88
+      },
+      "c-ute": {
+        "writers": 76,
+        "articles": 255
+      },
+      "coconuts-musume": {
+        "writers": 1,
+        "articles": 2
+      },
+      "country-girls": {
+        "writers": 19,
+        "articles": 37
+      },
+      "country-musume": {
+        "writers": 5,
+        "articles": 8
       },
       "defdiva": {
         "writers": 0,
@@ -1091,894 +1085,900 @@
         "articles": 0
       },
       "double-you": {
-        "writers": 5,
-        "articles": 6
+        "writers": 7,
+        "articles": 10
       },
       "dream-morning": {
         "writers": 0,
         "articles": 0
       },
       "fujimoto-miki": {
-        "writers": 2,
-        "articles": 2
+        "writers": 11,
+        "articles": 16
       },
       "gam": {
-        "writers": 1,
-        "articles": 1
+        "writers": 6,
+        "articles": 6
       },
       "gomattou": {
         "writers": 0,
         "articles": 0
       },
       "goto-maki": {
-        "writers": 10,
-        "articles": 26
+        "writers": 22,
+        "articles": 47
       },
       "green-fields": {
         "writers": 0,
         "articles": 0
       },
       "guardians-4": {
-        "writers": 3,
-        "articles": 4
+        "writers": 4,
+        "articles": 5
       },
       "heike-michiyo": {
-        "writers": 1,
-        "articles": 1
+        "writers": 2,
+        "articles": 2
       },
       "hello-kids": {
-        "writers": 1,
-        "articles": 1
+        "writers": 5,
+        "articles": 7
       },
       "hello-project": {
-        "writers": 168,
-        "articles": 586
+        "writers": 200,
+        "articles": 831
       },
       "hello-trainees": {
-        "writers": 18,
-        "articles": 48
+        "writers": 43,
+        "articles": 104
       },
       "hello-trainees-hokkaido": {
-        "writers": 1,
-        "articles": 3
+        "writers": 3,
+        "articles": 5
       },
       "high-king": {
-        "writers": 1,
-        "articles": 1
+        "writers": 2,
+        "articles": 2
       },
       "hp-shuffle": {
-        "writers": 3,
-        "articles": 3
+        "writers": 7,
+        "articles": 8
       },
       "inaba-manaka": {
-        "writers": 3,
-        "articles": 3
+        "writers": 6,
+        "articles": 10
       },
       "juice": {
-        "writers": 101,
-        "articles": 248
+        "writers": 107,
+        "articles": 288
       },
       "jurin": {
         "writers": 0,
         "articles": 0
       },
       "kirarin": {
-        "writers": 5,
-        "articles": 8
-      },
-      "kobushi": {
-        "writers": 17,
-        "articles": 40
-      },
-      "mano-erina": {
-        "writers": 10,
+        "writers": 11,
         "articles": 18
       },
+      "kobushi": {
+        "writers": 20,
+        "articles": 59
+      },
+      "mano-erina": {
+        "writers": 26,
+        "articles": 48
+      },
       "matsuura-aya": {
-        "writers": 33,
-        "articles": 68
+        "writers": 44,
+        "articles": 112
       },
       "melon-kinenbi": {
-        "writers": 12,
-        "articles": 17
+        "writers": 21,
+        "articles": 37
       },
       "minimoni": {
-        "writers": 2,
-        "articles": 2
-      },
-      "miyamoto-karin": {
-        "writers": 9,
-        "articles": 14
-      },
-      "mline": {
         "writers": 3,
         "articles": 3
       },
+      "miyamoto-karin": {
+        "writers": 19,
+        "articles": 34
+      },
+      "mline": {
+        "writers": 10,
+        "articles": 13
+      },
       "morning": {
-        "writers": 98,
-        "articles": 304
+        "writers": 120,
+        "articles": 465
       },
       "morning-otome": {
         "writers": 1,
         "articles": 2
       },
       "morning-sakura": {
+        "writers": 2,
+        "articles": 2
+      },
+      "nochiura-natsumi": {
         "writers": 1,
         "articles": 1
       },
-      "nochiura-natsumi": {
-        "writers": 0,
-        "articles": 0
-      },
       "ocha-norma": {
         "writers": 37,
-        "articles": 56
+        "articles": 64
       },
       "ogata-risa": {
-        "writers": 3,
-        "articles": 6
+        "writers": 4,
+        "articles": 11
       },
       "ongaku-gatas": {
-        "writers": 3,
-        "articles": 3
+        "writers": 9,
+        "articles": 13
       },
       "peaberry": {
         "writers": 0,
         "articles": 0
       },
       "petit-moni": {
-        "writers": 1,
-        "articles": 1
+        "writers": 2,
+        "articles": 3
       },
       "rosy-chronicle": {
-        "writers": 30,
-        "articles": 54
+        "writers": 32,
+        "articles": 57
       },
       "sato-masaki": {
-        "writers": 6,
-        "articles": 10
+        "writers": 10,
+        "articles": 19
       },
       "sato-no-akari": {
         "writers": 0,
         "articles": 0
       },
       "sayashi-riho": {
-        "writers": 7,
-        "articles": 10
-      },
-      "shugo-chara-egg": {
-        "writers": 1,
-        "articles": 1
-      },
-      "suzuki-airi": {
-        "writers": 9,
+        "writers": 12,
         "articles": 19
       },
+      "shugo-chara-egg": {
+        "writers": 3,
+        "articles": 3
+      },
+      "suzuki-airi": {
+        "writers": 11,
+        "articles": 23
+      },
       "taiyo-to-ciscomoon": {
-        "writers": 1,
-        "articles": 1
+        "writers": 5,
+        "articles": 7
       },
       "tanpopo": {
-        "writers": 1,
-        "articles": 1
+        "writers": 5,
+        "articles": 5
       },
       "tsubaki": {
-        "writers": 52,
-        "articles": 117
+        "writers": 57,
+        "articles": 133
       },
       "up-up-girls": {
         "writers": 1,
         "articles": 1
       },
       "z-y-x": {
-        "writers": 1,
-        "articles": 1
+        "writers": 4,
+        "articles": 4
       }
     },
     "person": {
       "abe-natsumi": {
-        "writers": 14,
-        "articles": 17
-      },
-      "akiyama-mao": {
-        "writers": 4,
-        "articles": 6
-      },
-      "arihara-kanna": {
-        "writers": 2,
-        "articles": 2
-      },
-      "arisawa-ichika": {
-        "writers": 0,
-        "articles": 0
-      },
-      "asakura-kiki": {
-        "writers": 2,
-        "articles": 3
-      },
-      "asami": {
-        "writers": 0,
-        "articles": 0
-      },
-      "ayaka": {
-        "writers": 0,
-        "articles": 0
-      },
-      "danbara-ruru": {
-        "writers": 4,
-        "articles": 5
-      },
-      "ebata-kisaki": {
-        "writers": 2,
-        "articles": 2
-      },
-      "eguchi-saya": {
-        "writers": 0,
-        "articles": 0
-      },
-      "endo-akari": {
-        "writers": 0,
-        "articles": 0
-      },
-      "fujimoto-miki": {
-        "writers": 12,
-        "articles": 14
-      },
-      "fukuda-asuka": {
-        "writers": 2,
-        "articles": 3
-      },
-      "fukuda-kanon": {
-        "writers": 5,
-        "articles": 7
-      },
-      "fukuda-marin": {
-        "writers": 4,
-        "articles": 4
-      },
-      "fukumura-mizuki": {
-        "writers": 13,
-        "articles": 21
-      },
-      "goto-hana": {
-        "writers": 2,
-        "articles": 3
-      },
-      "goto-maki": {
-        "writers": 19,
+        "writers": 23,
         "articles": 38
       },
-      "haga-akane": {
-        "writers": 5,
+      "akiyama-mao": {
+        "writers": 9,
+        "articles": 17
+      },
+      "arihara-kanna": {
+        "writers": 3,
+        "articles": 6
+      },
+      "arisawa-ichika": {
+        "writers": 7,
+        "articles": 16
+      },
+      "asakura-kiki": {
+        "writers": 6,
+        "articles": 12
+      },
+      "asami": {
+        "writers": 1,
+        "articles": 3
+      },
+      "ayaka": {
+        "writers": 1,
+        "articles": 1
+      },
+      "danbara-ruru": {
+        "writers": 14,
+        "articles": 24
+      },
+      "ebata-kisaki": {
+        "writers": 10,
+        "articles": 18
+      },
+      "eguchi-saya": {
+        "writers": 2,
+        "articles": 6
+      },
+      "endo-akari": {
+        "writers": 6,
+        "articles": 13
+      },
+      "fujimoto-miki": {
+        "writers": 21,
+        "articles": 33
+      },
+      "fukuda-asuka": {
+        "writers": 3,
         "articles": 5
+      },
+      "fukuda-kanon": {
+        "writers": 8,
+        "articles": 15
+      },
+      "fukuda-marin": {
+        "writers": 9,
+        "articles": 13
+      },
+      "fukumura-mizuki": {
+        "writers": 22,
+        "articles": 44
+      },
+      "goto-hana": {
+        "writers": 6,
+        "articles": 12
+      },
+      "goto-maki": {
+        "writers": 32,
+        "articles": 63
+      },
+      "haga-akane": {
+        "writers": 7,
+        "articles": 12
       },
       "hagiwara-mai": {
-        "writers": 2,
-        "articles": 2
+        "writers": 11,
+        "articles": 11
       },
       "hashida-honoka": {
-        "writers": 2,
-        "articles": 5
+        "writers": 5,
+        "articles": 12
       },
       "hashisako-rin": {
-        "writers": 1,
-        "articles": 1
+        "writers": 7,
+        "articles": 11
       },
       "hirai-miyo": {
-        "writers": 0,
-        "articles": 0
-      },
-      "hirayama-yuki": {
-        "writers": 2,
-        "articles": 2
-      },
-      "hiromoto-ruli": {
-        "writers": 1,
-        "articles": 1
-      },
-      "hoshibe-sho": {
         "writers": 5,
-        "articles": 5
-      },
-      "ichii-sayaka": {
-        "writers": 0,
-        "articles": 0
-      },
-      "ichioka-reina": {
-        "writers": 0,
-        "articles": 0
-      },
-      "iida-kaori": {
-        "writers": 4,
-        "articles": 4
-      },
-      "iikubo-haruna": {
-        "writers": 3,
-        "articles": 4
-      },
-      "ikuta-erina": {
-        "writers": 5,
-        "articles": 5
-      },
-      "inaba-atsuko": {
-        "writers": 1,
-        "articles": 1
-      },
-      "inaba-manaka": {
-        "writers": 3,
-        "articles": 4
-      },
-      "inoue-haruka": {
-        "writers": 2,
-        "articles": 2
-      },
-      "inoue-rei": {
-        "writers": 7,
         "articles": 7
       },
-      "irie-risa": {
-        "writers": 0,
-        "articles": 0
-      },
-      "ise-reira": {
-        "writers": 3,
-        "articles": 4
-      },
-      "ishida-ayumi": {
+      "hirayama-yuki": {
         "writers": 5,
         "articles": 9
       },
-      "ishiguri-kanami": {
+      "hiromoto-ruli": {
+        "writers": 7,
+        "articles": 12
+      },
+      "hoshibe-sho": {
+        "writers": 7,
+        "articles": 7
+      },
+      "ichii-sayaka": {
         "writers": 2,
-        "articles": 2
+        "articles": 3
       },
-      "ishiguro-aya": {
+      "ichioka-reina": {
         "writers": 1,
-        "articles": 1
+        "articles": 5
       },
-      "ishikawa-rika": {
-        "writers": 8,
+      "iida-kaori": {
+        "writers": 10,
+        "articles": 11
+      },
+      "iikubo-haruna": {
+        "writers": 6,
         "articles": 10
       },
-      "ishimura-maiha": {
-        "writers": 0,
-        "articles": 0
+      "ikuta-erina": {
+        "writers": 8,
+        "articles": 9
       },
-      "ishiyama-sakura": {
-        "writers": 3,
-        "articles": 3
-      },
-      "jun-jun": {
-        "writers": 6,
-        "articles": 8
-      },
-      "kaga-kaede": {
+      "inaba-atsuko": {
         "writers": 2,
         "articles": 3
       },
-      "kago-ai": {
-        "writers": 4,
-        "articles": 4
+      "inaba-manaka": {
+        "writers": 7,
+        "articles": 12
       },
-      "kamei-eri": {
+      "inoue-haruka": {
+        "writers": 4,
+        "articles": 5
+      },
+      "inoue-rei": {
+        "writers": 17,
+        "articles": 26
+      },
+      "irie-risa": {
+        "writers": 8,
+        "articles": 16
+      },
+      "ise-reira": {
+        "writers": 8,
+        "articles": 15
+      },
+      "ishida-ayumi": {
+        "writers": 8,
+        "articles": 17
+      },
+      "ishiguri-kanami": {
+        "writers": 3,
+        "articles": 6
+      },
+      "ishiguro-aya": {
+        "writers": 4,
+        "articles": 5
+      },
+      "ishikawa-rika": {
+        "writers": 13,
+        "articles": 21
+      },
+      "ishimura-maiha": {
         "writers": 3,
         "articles": 5
       },
-      "kamikokuryo-moe": {
-        "writers": 3,
-        "articles": 4
+      "ishiyama-sakura": {
+        "writers": 9,
+        "articles": 18
       },
-      "kamimura-rena": {
-        "writers": 4,
-        "articles": 6
+      "jun-jun": {
+        "writers": 9,
+        "articles": 17
       },
-      "kanazawa-tomoko": {
-        "writers": 3,
+      "kaga-kaede": {
+        "writers": 9,
+        "articles": 15
+      },
+      "kago-ai": {
+        "writers": 6,
+        "articles": 8
+      },
+      "kamei-eri": {
+        "writers": 9,
         "articles": 12
       },
-      "kasahara-momona": {
+      "kamikokuryo-moe": {
         "writers": 5,
-        "articles": 6
+        "articles": 9
+      },
+      "kamimura-rena": {
+        "writers": 5,
+        "articles": 10
+      },
+      "kanazawa-tomoko": {
+        "writers": 8,
+        "articles": 22
+      },
+      "kasahara-momona": {
+        "writers": 6,
+        "articles": 12
       },
       "kasai-yuumi": {
-        "writers": 3,
-        "articles": 3
+        "writers": 9,
+        "articles": 13
       },
       "katsuta-rina": {
-        "writers": 1,
-        "articles": 1
+        "writers": 4,
+        "articles": 9
       },
       "kawamura-ayano": {
-        "writers": 1,
-        "articles": 1
+        "writers": 3,
+        "articles": 7
       },
       "kawana-rin": {
-        "writers": 1,
-        "articles": 1
+        "writers": 4,
+        "articles": 7
       },
       "kawashima-mifu": {
-        "writers": 3,
-        "articles": 3
+        "writers": 9,
+        "articles": 17
       },
       "kishimoto-yumeno": {
-        "writers": 2,
-        "articles": 3
+        "writers": 4,
+        "articles": 9
       },
       "kitagawa-rio": {
-        "writers": 1,
-        "articles": 1
+        "writers": 2,
+        "articles": 3
       },
       "kitagawa-ryo": {
         "writers": 1,
         "articles": 1
       },
       "kitahara-momo": {
-        "writers": 1,
-        "articles": 1
-      },
-      "kiyono-momohime": {
-        "writers": 0,
-        "articles": 0
-      },
-      "kobayashi-honoka": {
-        "writers": 2,
-        "articles": 3
-      },
-      "kominato-miwa": {
-        "writers": 0,
-        "articles": 0
-      },
-      "konno-asami": {
-        "writers": 0,
-        "articles": 0
-      },
-      "kubota-nanami": {
-        "writers": 1,
-        "articles": 2
-      },
-      "kudo-haruka": {
         "writers": 4,
         "articles": 9
       },
-      "kudo-yume": {
-        "writers": 2,
+      "kiyono-momohime": {
+        "writers": 4,
+        "articles": 8
+      },
+      "kobayashi-honoka": {
+        "writers": 5,
+        "articles": 8
+      },
+      "kominato-miwa": {
+        "writers": 1,
         "articles": 2
+      },
+      "konno-asami": {
+        "writers": 3,
+        "articles": 8
+      },
+      "kubota-nanami": {
+        "writers": 4,
+        "articles": 10
+      },
+      "kudo-haruka": {
+        "writers": 7,
+        "articles": 16
+      },
+      "kudo-yume": {
+        "writers": 12,
+        "articles": 20
       },
       "kumai-yurina": {
-        "writers": 2,
-        "articles": 2
+        "writers": 4,
+        "articles": 4
       },
       "kusumi-koharu": {
-        "writers": 7,
-        "articles": 10
+        "writers": 12,
+        "articles": 17
       },
       "lin-lin": {
-        "writers": 8,
-        "articles": 10
+        "writers": 11,
+        "articles": 16
       },
       "maeda-kokoro": {
-        "writers": 1,
-        "articles": 2
+        "writers": 5,
+        "articles": 10
       },
       "maeda-yuuka": {
-        "writers": 2,
-        "articles": 4
+        "writers": 5,
+        "articles": 11
       },
       "makino-maria": {
-        "writers": 7,
-        "articles": 9
+        "writers": 11,
+        "articles": 16
       },
       "matsubara-yulia": {
-        "writers": 3,
-        "articles": 4
+        "writers": 4,
+        "articles": 9
       },
       "matsumoto-wakana": {
-        "writers": 2,
-        "articles": 2
-      },
-      "matsunaga-riai": {
-        "writers": 1,
-        "articles": 1
-      },
-      "matsuura-aya": {
-        "writers": 27,
-        "articles": 50
-      },
-      "michishige-sayumi": {
-        "writers": 13,
-        "articles": 22
-      },
-      "mika": {
-        "writers": 0,
-        "articles": 0
-      },
-      "mitsui-aika": {
-        "writers": 2,
-        "articles": 2
-      },
-      "miyamoto-karin": {
-        "writers": 8,
+        "writers": 10,
         "articles": 14
       },
-      "miyazaki-yuka": {
-        "writers": 1,
-        "articles": 4
+      "matsunaga-riai": {
+        "writers": 9,
+        "articles": 17
       },
-      "miyoshi-erika": {
-        "writers": 0,
-        "articles": 0
+      "matsuura-aya": {
+        "writers": 36,
+        "articles": 87
       },
-      "morito-chisaki": {
-        "writers": 3,
-        "articles": 4
+      "michishige-sayumi": {
+        "writers": 23,
+        "articles": 45
       },
-      "murakami-megumi": {
-        "writers": 0,
-        "articles": 0
-      },
-      "murakoshi-ayana": {
-        "writers": 2,
-        "articles": 6
-      },
-      "murata-megumi": {
-        "writers": 0,
-        "articles": 0
-      },
-      "nakajima-saki": {
-        "writers": 3,
-        "articles": 4
-      },
-      "nakanishi-kana": {
-        "writers": 0,
-        "articles": 0
-      },
-      "nakayama-natsume": {
+      "mika": {
         "writers": 1,
         "articles": 1
       },
-      "nakazawa-yuko": {
-        "writers": 2,
-        "articles": 3
-      },
-      "natsuyaki-miyabi": {
-        "writers": 3,
-        "articles": 4
-      },
-      "niigaki-risa": {
-        "writers": 5,
-        "articles": 6
-      },
-      "niinuma-kisora": {
-        "writers": 1,
-        "articles": 3
-      },
-      "nishida-shiori": {
-        "writers": 1,
-        "articles": 1
-      },
-      "nishizaki-miku": {
-        "writers": 2,
-        "articles": 2
-      },
-      "nonaka-miki": {
+      "mitsui-aika": {
         "writers": 6,
         "articles": 7
       },
+      "miyamoto-karin": {
+        "writers": 20,
+        "articles": 36
+      },
+      "miyazaki-yuka": {
+        "writers": 4,
+        "articles": 10
+      },
+      "miyoshi-erika": {
+        "writers": 2,
+        "articles": 4
+      },
+      "morito-chisaki": {
+        "writers": 6,
+        "articles": 10
+      },
+      "murakami-megumi": {
+        "writers": 1,
+        "articles": 3
+      },
+      "murakoshi-ayana": {
+        "writers": 4,
+        "articles": 12
+      },
+      "murata-megumi": {
+        "writers": 2,
+        "articles": 3
+      },
+      "nakajima-saki": {
+        "writers": 12,
+        "articles": 15
+      },
+      "nakanishi-kana": {
+        "writers": 2,
+        "articles": 4
+      },
+      "nakayama-natsume": {
+        "writers": 4,
+        "articles": 9
+      },
+      "nakazawa-yuko": {
+        "writers": 10,
+        "articles": 15
+      },
+      "natsuyaki-miyabi": {
+        "writers": 9,
+        "articles": 11
+      },
+      "niigaki-risa": {
+        "writers": 7,
+        "articles": 10
+      },
+      "niinuma-kisora": {
+        "writers": 2,
+        "articles": 8
+      },
+      "nishida-shiori": {
+        "writers": 6,
+        "articles": 10
+      },
+      "nishizaki-miku": {
+        "writers": 6,
+        "articles": 11
+      },
+      "nonaka-miki": {
+        "writers": 10,
+        "articles": 21
+      },
       "noto-arisa": {
         "writers": 4,
-        "articles": 7
+        "articles": 11
       },
       "oda-sakura": {
-        "writers": 12,
-        "articles": 23
+        "writers": 25,
+        "articles": 43
       },
       "ogata-haruna": {
-        "writers": 5,
-        "articles": 6
+        "writers": 7,
+        "articles": 11
       },
       "ogata-risa": {
-        "writers": 1,
-        "articles": 4
+        "writers": 2,
+        "articles": 9
       },
       "ogawa-makoto": {
-        "writers": 0,
-        "articles": 0
-      },
-      "ogawa-saki": {
         "writers": 2,
         "articles": 3
       },
+      "ogawa-saki": {
+        "writers": 5,
+        "articles": 9
+      },
       "okada-yui": {
-        "writers": 0,
-        "articles": 0
+        "writers": 1,
+        "articles": 2
       },
       "okai-chisato": {
-        "writers": 5,
-        "articles": 6
+        "writers": 13,
+        "articles": 14
       },
       "okamura-homare": {
+        "writers": 5,
+        "articles": 7
+      },
+      "okamura-minami": {
+        "writers": 4,
+        "articles": 8
+      },
+      "ono-mizuho": {
+        "writers": 8,
+        "articles": 12
+      },
+      "onoda-karin": {
+        "writers": 5,
+        "articles": 13
+      },
+      "onoda-saori": {
+        "writers": 9,
+        "articles": 14
+      },
+      "otani-masae": {
         "writers": 3,
         "articles": 4
       },
-      "okamura-minami": {
-        "writers": 1,
-        "articles": 1
-      },
-      "ono-mizuho": {
-        "writers": 2,
-        "articles": 2
-      },
-      "onoda-karin": {
-        "writers": 3,
-        "articles": 7
-      },
-      "onoda-saori": {
-        "writers": 3,
-        "articles": 3
-      },
-      "otani-masae": {
-        "writers": 1,
-        "articles": 1
-      },
       "rinne": {
-        "writers": 0,
-        "articles": 0
+        "writers": 1,
+        "articles": 1
       },
       "ru-ru": {
-        "writers": 0,
-        "articles": 0
+        "writers": 1,
+        "articles": 2
       },
       "saho-akari": {
         "writers": 1,
         "articles": 1
       },
       "saito-hitomi": {
-        "writers": 0,
-        "articles": 0
-      },
-      "saito-madoka": {
-        "writers": 2,
-        "articles": 3
-      },
-      "sakurai-rio": {
-        "writers": 2,
-        "articles": 2
-      },
-      "sasaki-rikako": {
-        "writers": 2,
-        "articles": 2
-      },
-      "sato-masaki": {
-        "writers": 8,
-        "articles": 16
-      },
-      "satoda-mai": {
-        "writers": 1,
-        "articles": 1
-      },
-      "satoyoshi-utano": {
-        "writers": 0,
-        "articles": 0
-      },
-      "sayashi-riho": {
-        "writers": 9,
-        "articles": 21
-      },
-      "shibata-ayumi": {
         "writers": 3,
         "articles": 4
       },
-      "shimakawa-hana": {
-        "writers": 2,
-        "articles": 3
+      "saito-madoka": {
+        "writers": 5,
+        "articles": 10
       },
-      "shimakura-rika": {
-        "writers": 3,
-        "articles": 3
-      },
-      "shimizu-saki": {
+      "sakurai-rio": {
         "writers": 5,
         "articles": 6
       },
-      "shimoitani-yukiho": {
-        "writers": 1,
-        "articles": 1
-      },
-      "shinoda-miho": {
-        "writers": 0,
-        "articles": 0
-      },
-      "soma-yume": {
-        "writers": 2,
-        "articles": 3
-      },
-      "sudo-maasa": {
-        "writers": 1,
-        "articles": 2
-      },
-      "sugaya-risako": {
-        "writers": 4,
-        "articles": 4
-      },
-      "suzuki-airi": {
+      "sasaki-rikako": {
         "writers": 5,
-        "articles": 9
+        "articles": 10
       },
-      "suzuki-kanon": {
-        "writers": 5,
-        "articles": 9
+      "sato-masaki": {
+        "writers": 14,
+        "articles": 34
       },
-      "takagi-sayuki": {
-        "writers": 2,
-        "articles": 7
-      },
-      "takahashi-ai": {
-        "writers": 7,
-        "articles": 9
-      },
-      "takase-kurumi": {
-        "writers": 1,
-        "articles": 1
-      },
-      "takeuchi-akari": {
+      "satoda-mai": {
         "writers": 3,
         "articles": 5
       },
-      "tamenaga-shion": {
-        "writers": 0,
-        "articles": 0
+      "satoyoshi-utano": {
+        "writers": 2,
+        "articles": 4
       },
-      "tamura-meimi": {
-        "writers": 0,
-        "articles": 0
+      "sayashi-riho": {
+        "writers": 11,
+        "articles": 31
       },
-      "tanaka-reina": {
-        "writers": 8,
-        "articles": 12
-      },
-      "tokunaga-chinami": {
-        "writers": 1,
-        "articles": 1
-      },
-      "tsugunaga-momoko": {
+      "shibata-ayumi": {
         "writers": 5,
         "articles": 8
       },
-      "tsuji-nozomi": {
+      "shimakawa-hana": {
         "writers": 3,
+        "articles": 7
+      },
+      "shimakura-rika": {
+        "writers": 7,
+        "articles": 11
+      },
+      "shimizu-saki": {
+        "writers": 8,
+        "articles": 13
+      },
+      "shimoitani-yukiho": {
+        "writers": 3,
+        "articles": 7
+      },
+      "shinoda-miho": {
+        "writers": 1,
+        "articles": 2
+      },
+      "soma-yume": {
+        "writers": 4,
+        "articles": 8
+      },
+      "sudo-maasa": {
+        "writers": 4,
+        "articles": 5
+      },
+      "sugaya-risako": {
+        "writers": 9,
+        "articles": 13
+      },
+      "suzuki-airi": {
+        "writers": 15,
+        "articles": 31
+      },
+      "suzuki-kanon": {
+        "writers": 6,
+        "articles": 13
+      },
+      "takagi-sayuki": {
+        "writers": 5,
+        "articles": 14
+      },
+      "takahashi-ai": {
+        "writers": 13,
+        "articles": 17
+      },
+      "takase-kurumi": {
+        "writers": 8,
+        "articles": 13
+      },
+      "takeuchi-akari": {
+        "writers": 8,
+        "articles": 14
+      },
+      "tamenaga-shion": {
+        "writers": 4,
+        "articles": 8
+      },
+      "tamura-meimi": {
+        "writers": 1,
         "articles": 3
       },
-      "tsunku": {
-        "writers": 22,
-        "articles": 29
-      },
-      "tsutsui-roko": {
-        "writers": 3,
-        "articles": 5
-      },
-      "uemura-akari": {
-        "writers": 3,
-        "articles": 5
-      },
-      "uemura-hasumi": {
-        "writers": 3,
-        "articles": 4
-      },
-      "umeda-erika": {
-        "writers": 1,
-        "articles": 1
-      },
-      "wada-ayaka": {
-        "writers": 10,
+      "tanaka-reina": {
+        "writers": 13,
         "articles": 20
       },
-      "yagi-shiori": {
+      "tokunaga-chinami": {
         "writers": 3,
         "articles": 3
       },
-      "yaguchi-mari": {
+      "tsugunaga-momoko": {
+        "writers": 15,
+        "articles": 27
+      },
+      "tsuji-nozomi": {
+        "writers": 5,
+        "articles": 8
+      },
+      "tsunku": {
+        "writers": 33,
+        "articles": 52
+      },
+      "tsutsui-roko": {
+        "writers": 6,
+        "articles": 12
+      },
+      "uemura-akari": {
+        "writers": 10,
+        "articles": 16
+      },
+      "uemura-hasumi": {
+        "writers": 5,
+        "articles": 10
+      },
+      "umeda-erika": {
         "writers": 3,
-        "articles": 4
+        "articles": 5
+      },
+      "wada-ayaka": {
+        "writers": 13,
+        "articles": 24
+      },
+      "yagi-shiori": {
+        "writers": 6,
+        "articles": 9
+      },
+      "yaguchi-mari": {
+        "writers": 9,
+        "articles": 11
       },
       "yajima-maimi": {
+        "writers": 9,
+        "articles": 19
+      },
+      "yamagishi-riko": {
+        "writers": 2,
+        "articles": 6
+      },
+      "yamazaki-mei": {
+        "writers": 7,
+        "articles": 9
+      },
+      "yamazaki-yuhane": {
+        "writers": 4,
+        "articles": 8
+      },
+      "yanagawa-nanami": {
+        "writers": 3,
+        "articles": 8
+      },
+      "yasuda-kei": {
+        "writers": 4,
+        "articles": 5
+      },
+      "yofu-runo": {
+        "writers": 6,
+        "articles": 12
+      },
+      "yokoyama-reina": {
+        "writers": 8,
+        "articles": 10
+      },
+      "yonemura-kirara": {
+        "writers": 5,
+        "articles": 10
+      },
+      "yoshida-hinoha": {
         "writers": 4,
         "articles": 9
       },
-      "yamagishi-riko": {
-        "writers": 0,
-        "articles": 0
-      },
-      "yamazaki-mei": {
-        "writers": 4,
-        "articles": 4
-      },
-      "yamazaki-yuhane": {
-        "writers": 2,
-        "articles": 2
-      },
-      "yanagawa-nanami": {
-        "writers": 1,
-        "articles": 2
-      },
-      "yasuda-kei": {
-        "writers": 2,
-        "articles": 2
-      },
-      "yofu-runo": {
+      "yoshizawa-hitomi": {
         "writers": 2,
         "articles": 3
       },
-      "yokoyama-reina": {
-        "writers": 4,
-        "articles": 4
-      },
-      "yonemura-kirara": {
-        "writers": 3,
-        "articles": 4
-      },
-      "yoshida-hinoha": {
-        "writers": 2,
-        "articles": 4
-      },
-      "yoshizawa-hitomi": {
-        "writers": 1,
-        "articles": 1
-      },
       "yumigeta-ako": {
-        "writers": 1,
-        "articles": 1
+        "writers": 4,
+        "articles": 5
       }
     },
     "themes": {
-      "music": 367,
-      "performance": 334,
-      "live": 413,
-      "fandom": 82,
-      "history": 109,
-      "member": 221,
-      "creators": 45,
-      "industry": 44,
-      "media": 39
+      "music": 656,
+      "performance": 535,
+      "live": 762,
+      "fandom": 151,
+      "history": 189,
+      "member": 371,
+      "creators": 69,
+      "industry": 58,
+      "media": 63
     },
     "published_period": {
       "1997–1999": 0,
-      "2000–2004": 41,
-      "2005–2009": 199,
-      "2010–2014": 109,
-      "2015–2019": 137,
-      "2020年以降": 657
+      "2000–2004": 73,
+      "2005–2009": 462,
+      "2010–2014": 247,
+      "2015–2019": 246,
+      "2020年以降": 732
     },
     "oldest": [
-      "8792166d4b1532a63d93",
-      "https://estpolis.com/2001/12/24502.html",
-      "2001年のモーニング娘。をメンバーが振り返る、テレビ東京「日曜ビッグスペシャル」の感想(2001年12月23日放送)",
+      "d9f6c342397bcebfcca4",
+      "https://estpolis.com/2001/11/24573.html",
+      "プッチモニ「ぴったりしたいX’mas!」と後藤真希のイメージ",
       "estpolis",
-      "2001-12-27T00:01:20+00:00",
+      "2001-11-05T18:04:30+00:00",
       [
-        "morning"
-      ],
-      [],
-      [],
-      [
-        "hello"
+        "goto-maki",
+        "petit-moni"
       ],
       [
-        "media",
-        "history"
+        "goto-maki"
+      ],
+      [],
+      [
+        "hello",
+        "jp-female"
+      ],
+      [
+        "live",
+        "music",
+        "performance"
       ],
       null,
       "著者による再編集版"
     ],
-    "initial_gzip": 106155,
-    "archive_file_count": 3,
-    "archive_gzip": 485108
+    "initial_gzip": 110588,
+    "archive_file_count": 4,
+    "archive_gzip": 537581
   },
   "validation": {
     "missing_old_urls": 0,
+    "missing_first_release_urls": 0,
     "missing_batch_urls": 0,
     "duplicate_article_urls": 0,
-    "classification_changes_existing": 0,
-    "originally_published_articles_now_related": 0,
-    "archive_articles_visible": 631
+    "classification_changes_existing": 94,
+    "originally_published_articles_now_related": 1,
+    "archive_articles_visible": 1241
   }
 }
