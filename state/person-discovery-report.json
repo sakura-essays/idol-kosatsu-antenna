@@ -1,13 +1,12 @@
 {
   "new_article_candidates": 8,
   "checked": 44,
-  "new_continuous_writers": 3,
-  "last_run": "2026-12-02T03:07:12.812192+00:00",
-  "people": 2470,
-  "searched_people": 36,
-  "unsearched_people": 2434,
+  "last_run": "2026-12-03T03:25:58.839038+00:00",
+  "people": 2700,
+  "searched_people": 38,
+  "unsearched_people": 2662,
   "groups_in_taxonomy": 159,
-  "groups_with_people": 52,
+  "groups_with_people": 72,
   "roster_coverage": {
     "akb48": 413,
     "sixtones": 6,
@@ -60,15 +59,35 @@
     "batten": 4,
     "ukka": 3,
     "team-shachi": 6,
-    "exwhyz": 6
+    "exwhyz": 6,
+    "philosophy-dance": 7,
+    "takaneko": 10,
+    "mnl48": 70,
+    "yoshimotozaka": 5,
+    "travis-japan": 11,
+    "hey-say-jump": 3,
+    "ae-group": 6,
+    "west": 7,
+    "king-prince": 4,
+    "v6": 2,
+    "kis-my-ft2": 8,
+    "kat-tun": 6,
+    "super-eight": 8,
+    "ilife": 2,
+    "yosugala": 4,
+    "appare": 9,
+    "linq": 43,
+    "fishbowl": 10,
+    "ringwanderung": 7,
+    "title-mitei": 8
   },
   "statuses_cumulative": {
-    "published": 68,
-    "excluded": 119,
-    "pending": 984,
-    "duplicate": 8
+    "published": 77,
+    "excluded": 126,
+    "pending": 955,
+    "duplicate": 29
   },
-  "archives_pending": 60,
+  "archives_pending": 69,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -325,27 +344,72 @@
       "name": "あちゃみ",
       "url": "https://ameblo.jp/achami-workingholiday",
       "continuous": false
+    },
+    {
+      "name": "しがない大学生の推し活戦記【巨人・AKB48等】（プロ野球新聞KAZU 2nd)",
+      "url": "https://note.com/large_mimosa1026",
+      "continuous": false
+    },
+    {
+      "name": "poccyari2019",
+      "url": "https://ameblo.jp/poccyari2019",
+      "continuous": false
+    },
+    {
+      "name": "ピースのおっさん",
+      "url": "https://ameblo.jp/pakamaro2019",
+      "continuous": false
+    },
+    {
+      "name": "ゆうき",
+      "url": "https://ameblo.jp/youyouikouyo",
+      "continuous": false
+    },
+    {
+      "name": "ぱぱのす｜人事パパの育児日記",
+      "url": "https://note.com/papanosu_note",
+      "continuous": false
+    },
+    {
+      "name": "リュウ＊",
+      "url": "https://ameblo.jp/jokerextreme",
+      "continuous": false
+    },
+    {
+      "name": "bobby-k",
+      "url": "https://ameblo.jp/bobby-kay",
+      "continuous": false
+    },
+    {
+      "name": "ラジオネーム : だいぶ強い良い大仏 (だいぶ強い大仏)",
+      "url": "https://note.com/daibudaibutsu",
+      "continuous": false
+    },
+    {
+      "name": "遅刻チェキ男",
+      "url": "https://ameblo.jp/kana-ko-1117",
+      "continuous": false
     }
   ],
-  "person_articles_added": 11,
-  "archive_articles_added": 1,
+  "person_articles_added": 9,
+  "archive_articles_added": 0,
   "article_examples": [
     {
-      "url": "https://note.com/tkdkroomatochi/n/nffe7b184b39b",
-      "title": "なかなかだなぁ",
-      "published_at": "2026-11-26T19:45:26+00:00",
+      "url": "https://note.com/large_mimosa1026/n/n7839fb4a2717",
+      "title": "【AKB48】気づけばプレイリストが埋まっていた。最近AKB48にハマった僕が推したい名曲10選",
+      "published_at": "2026-11-28T05:16:24+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "767d17513fb789bd923e3b29e93083584f46f55ac199642b197626081fa1b6c3",
-        "body_hash": "2ec7298931c242d65e51c6fc83f7b46eecd99d4e6f8527d1103fd7b443921ec3",
-        "body_length": 447,
+        "title_hash": "8875d32da377ebc80404aafed3abf1206bc16bec07a994a14af3552b0b967268",
+        "body_hash": "75b47870b7008aee800e832d268a962a9af9dfdc8f4019e5256f7e773af6e941",
+        "body_length": 2389,
         "classification": {
           "group_ids": [
-            "morning"
+            "akb48"
           ],
           "category_ids": [
-            "hello"
+            "48"
           ],
           "member_ids": [],
           "song_ids": []
@@ -358,31 +422,148 @@
         "person_rule": 3
       },
       "group_ids": [
-        "morning"
+        "akb48"
       ],
-      "profile": "note.com/tkdkroomatochi",
+      "profile": "note.com/large_mimosa1026",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "p-00965d1eab273211f9"
+        "p-0779254d03987cf9f6"
       ]
     },
     {
-      "url": "https://note.com/chan_jyun_chan/n/n5a3d1fa9808b",
-      "title": "推しのチェキ会に参加した話",
-      "published_at": "2026-11-26T13:17:35+00:00",
+      "url": "https://ameblo.jp/poccyari2019/entry-12832766861.html",
+      "title": "日プファイナル",
+      "published_at": "2023-12-16T05:47:50+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "0c6d9cde3427a4a312848c109520c496dea4add5c2e96c51f7378ded8a7eb8b2",
-        "body_hash": "1134d0c2b5b1ac021c2d9038b2f456c2f463d27481ab7dcc9e3264985d3941ed",
-        "body_length": 1494,
+        "title_hash": "f6775158bf0cf16f81b9a8f5ee6d0dabc43f2cfe0a51f0c72a3c95c0e16b6d50",
+        "body_hash": "d6b2948af28128df1a5ab00ce0351828bf00e36617136dbcb3ffc92d0eabaf7e",
+        "body_length": 142,
         "classification": {
           "group_ids": [
-            "morning"
+            "me-i"
           ],
           "category_ids": [
-            "hello"
+            "jp-female"
+          ],
+          "member_ids": [
+            "takami-ayane"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "me-i"
+      ],
+      "profile": "ameblo.jp/poccyari2019",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "ameba-person",
+      "discovery_people": [
+        "p-f8ce6cd47578eb1918"
+      ]
+    },
+    {
+      "url": "https://ameblo.jp/pakamaro2019/entry-12983527183.html",
+      "title": "【握2731】HKT48 江口心々華 ちゃん",
+      "published_at": "2026-10-04T07:58:59+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "2a9508b4c771efb83a529f314faa3ad03e64ee010309639c408e948518f62f35",
+        "body_hash": "43176abce48e5300fc1071fb6245b38128c799e96c40286a2d73520f3e41b29c",
+        "body_length": 605,
+        "classification": {
+          "group_ids": [
+            "hkt48"
+          ],
+          "category_ids": [
+            "48"
+          ],
+          "member_ids": [
+            "eguchi-kokohana"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "hkt48"
+      ],
+      "profile": "ameblo.jp/pakamaro2019",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "ameba-person",
+      "discovery_people": [
+        "p-95771ab2c744241669"
+      ]
+    },
+    {
+      "url": "https://ameblo.jp/youyouikouyo/entry-12973092174.html",
+      "title": "今日からツアーがはじまるよ！",
+      "published_at": "2026-07-18T10:59:09+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "26f5f0c4d29a144fb6f056c0dabd945f1c8602fc2a277a25e1ce03380e42fefa",
+        "body_hash": "810cca00ced14af60c6cf7983a3a1c3f962c0eecd0878346541a1b7fb0005a3d",
+        "body_length": 373,
+        "classification": {
+          "group_ids": [
+            "hkt48"
+          ],
+          "category_ids": [
+            "48"
+          ],
+          "member_ids": [
+            "eguchi-kokohana"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "hkt48"
+      ],
+      "profile": "ameblo.jp/youyouikouyo",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "ameba-person",
+      "discovery_people": [
+        "p-95771ab2c744241669"
+      ]
+    },
+    {
+      "url": "https://note.com/papanosu_note/n/ndc628f9a49ee",
+      "title": "【育休104日目前編】3歳長女とワンオペでAKB48握手会へ！推しに「おうちのトマトが赤くなった話」をした日",
+      "published_at": "2026-11-21T11:51:54+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "70fa84ee244a0d8037e7fd79fe963d9078bb0efb45210c3c94c88a04980dba39",
+        "body_hash": "33aa89c70b2f51526d17efbbc2ea55d3e4cc91ff3690738dc1fd9fbadcc30998",
+        "body_length": 996,
+        "classification": {
+          "group_ids": [
+            "akb48"
+          ],
+          "category_ids": [
+            "48"
           ],
           "member_ids": [],
           "song_ids": []
@@ -395,25 +576,109 @@
         "person_rule": 3
       },
       "group_ids": [
-        "morning"
+        "akb48"
       ],
-      "profile": "note.com/chan_jyun_chan",
+      "profile": "note.com/papanosu_note",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "p-00965d1eab273211f9"
+        "p-0779254d03987cf9f6"
       ]
     },
     {
-      "url": "https://ameblo.jp/ayuthanks/entry-12985756356.html",
-      "title": "No.1235 共通点",
-      "published_at": "2026-11-27T02:36:10+00:00",
+      "url": "https://ameblo.jp/jokerextreme/entry-12967377395.html",
+      "title": "AKB48の布袋百椛がエバースMCの冠番組で…",
+      "published_at": "2026-05-26T21:00:05+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "b048e7936a674d3706c6ad1553a27d76dd960cfca2903f009a961e9f6d213cee",
-        "body_hash": "7782f4e6f745df4f410e5b72a53036a5b2e91f43d83ea08fb5e44a8d4f6639ed",
-        "body_length": 2059,
+        "title_hash": "8cd851a57e937dc4efb0f7c9cd79180c1353b6ec16366831e3f9fd35efea2080",
+        "body_hash": "c439133a6f0c3530727881b146d3e80d83babfac1db6094050778f79d314a52a",
+        "body_length": 2778,
+        "classification": {
+          "group_ids": [
+            "akb48",
+            "hkt48",
+            "ske48",
+            "stu48"
+          ],
+          "category_ids": [
+            "48"
+          ],
+          "member_ids": [
+            "eguchi-kokohana"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "akb48",
+        "hkt48",
+        "ske48",
+        "stu48"
+      ],
+      "profile": "ameblo.jp/jokerextreme",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "ameba-person",
+      "discovery_people": [
+        "p-95771ab2c744241669"
+      ]
+    },
+    {
+      "url": "https://ameblo.jp/bobby-kay/entry-12963967085.html",
+      "title": "4月24日・日本ダービー記念日…(No.8588)",
+      "published_at": "2026-04-24T06:30:20+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "c7a7a1867a3aa57658aada9bd00ef3ce704dab889f5533b90deb6d4e98d6f535",
+        "body_hash": "a06aa9c47ca549e633473987e674aacf1a48fbf45fb9da1e4f05ddd394a674b7",
+        "body_length": 3679,
+        "classification": {
+          "group_ids": [
+            "hkt48"
+          ],
+          "category_ids": [
+            "48"
+          ],
+          "member_ids": [
+            "eguchi-kokohana"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "hkt48"
+      ],
+      "profile": "ameblo.jp/bobby-kay",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "ameba-person",
+      "discovery_people": [
+        "p-95771ab2c744241669"
+      ]
+    },
+    {
+      "url": "https://note.com/daibudaibutsu/n/na8c15d51db39",
+      "title": "【日向坂46】今日の日記。明日はひなくり。",
+      "published_at": "2026-11-20T14:56:57+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "c7d5cc029dbd158afb507701d575d9d30e5a9727f8386e268e747fb23335ee7a",
+        "body_hash": "11c60fa554e63bb3f6de0cd84c805abd97298f19eb22cc015e535853d9fc483f",
+        "body_length": 653,
         "classification": {
           "group_ids": [
             "hinatazaka46"
@@ -434,181 +699,34 @@
       "group_ids": [
         "hinatazaka46"
       ],
-      "profile": "ameblo.jp/ayuthanks",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "ameba-person",
-      "discovery_people": [
-        "p-0d5bf184170967469e"
-      ]
-    },
-    {
-      "url": "https://note.com/unique_sheep9947/n/ndcb069b1f28e",
-      "title": "今度は私たちの番だ【小島凪紗とマモリビト】",
-      "published_at": "2026-09-21T11:52:41+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "c5a55eade6e9a33434f2b520224706c81a9a015c09b17d6a656bee219a6db45b",
-        "body_hash": "615c90dd3b756bca5744bb4f6e03a8745c7963771588b61aaa4e6f16f17c046d",
-        "body_length": 3115,
-        "classification": {
-          "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/unique_sheep9947",
+      "profile": "note.com/daibudaibutsu",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "p-0391eb0c8225e9a5a9"
+        "p-077da1eb164771a25b"
       ]
     },
     {
-      "url": "https://note.com/sonkami/n/n50eb8fdfa96f",
-      "title": "#213 【新規Buddies向け】小島凪紗ってどんな人？――「咲かない人は、いない」を自分のやり方で体現した“櫻のエース”",
-      "published_at": "2026-09-14T06:51:23+00:00",
+      "url": "https://ameblo.jp/kana-ko-1117/entry-12985258275.html",
+      "title": "乃木坂モバメ  11/11(水)10:36～21:12",
+      "published_at": "2026-11-21T20:54:40+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "2e9885a9950a00bd5bfc608e97ecbcf5501fdc23cf488dab8ce6c6d7312f56f2",
-        "body_hash": "3b8f09f33de43c54578f6c7ae6f30a0523a7f600395cc79c46be848c8681f77f",
-        "body_length": 26396,
+        "title_hash": "feabb55a889be95f9fe94e20e605d0deea3ca0e66c415c62506abc53046af116",
+        "body_hash": "9d86a12e2b605d2cfea76d86d73a754147cd92562bf0c881c7ff237ab4607bc5",
+        "body_length": 950,
         "classification": {
           "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/sonkami",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-0391eb0c8225e9a5a9"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/ayuthanks/entry-12983230546.html",
-      "title": "No.1232 補完多め",
-      "published_at": "2026-11-01T10:01:14+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "188aa0e29b2ad8cb3a94fa2ebc13b1c8e94688a3951e2df65ac7dce44143d078",
-        "body_hash": "63e2dfd6f847ea4a87e7bd119f254ca99877d8d4ad439a96abace406eb43ef35",
-        "body_length": 3173,
-        "classification": {
-          "group_ids": [
-            "hinatazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "hinatazaka46"
-      ],
-      "profile": "ameblo.jp/ayuthanks",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "ameba-person",
-      "discovery_people": [
-        "p-0d5bf184170967469e"
-      ]
-    },
-    {
-      "url": "https://note.com/lively_fennel526/n/n7fdfcec6a791",
-      "title": "小島凪紗は、スターなのか",
-      "published_at": "2026-09-10T22:49:22+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "142a23d3efb9f7ceb72f2167f107cbb07b0a171dc27b0c470fe5aa84e7466ea3",
-        "body_hash": "cefe452d268f5fd7371aeea292c109cea359fc2e4eafa5c65164a36ad8156ca9",
-        "body_length": 1553,
-        "classification": {
-          "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/lively_fennel526",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-0391eb0c8225e9a5a9"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/motokar/entry-12985398229.html",
-      "title": "日向坂46『イチャイチャ虫』配信ミニライブの感想",
-      "published_at": "2026-11-27T23:00:00+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "6eef6affee89cb73788bea65ad59c124ef2ee5807f735e2a0f7a0a9ae08d435c",
-        "body_hash": "a597ad4a9a82554493892de21f9fed5a9e28063b30a5ca3e0e0b4e593b392188",
-        "body_length": 1369,
-        "classification": {
-          "group_ids": [
-            "hinatazaka46",
+            "matsuura-aya",
             "nogizaka46"
           ],
           "category_ids": [
+            "hello",
             "sakamichi"
           ],
           "member_ids": [
-            "kanemura-miku"
+            "matsuura-aya"
           ],
           "song_ids": []
         },
@@ -620,195 +738,73 @@
         "person_rule": 3
       },
       "group_ids": [
-        "hinatazaka46",
+        "matsuura-aya",
         "nogizaka46"
       ],
-      "profile": "ameblo.jp/motokar",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": [
-        "p-a1c364506de3947e28"
-      ]
-    },
-    {
-      "url": "https://note.com/sakura_hinata46/n/n987d8347d3eb",
-      "title": "それぞれの「マモリビト」の感情に寄り添うー松田里奈卒業セレモニーに聳え立った櫻の木に想いを馳せて",
-      "published_at": "2026-11-20T16:21:29+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "a4baf62bddf1762c3879f6bc335369e85211bf1ded5be3e26b63af95cc5e1782",
-        "body_hash": "53da122219bdd6d9036442018e9085ff9aedc501be851c87d7ad90c3aa7243cf",
-        "body_length": 3036,
-        "classification": {
-          "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/sakura_hinata46",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-0391eb0c8225e9a5a9"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/taka4sato5/entry-12833528313.html",
-      "title": "【お久しぶりです！】節約に飽きてハマっていたこと…",
-      "published_at": "2023-12-23T00:39:01+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "63fee0e5c60fda297c4d8ccd7fd634ab1bd9367f7c06ec5170fe8b1300b2aa7b",
-        "body_hash": "b94399fecf0b7a84aede889cdf9d6175215d389a106d74767d4f70812e88c139",
-        "body_length": 1259,
-        "classification": {
-          "group_ids": [
-            "blackpink",
-            "izone",
-            "jo1",
-            "me-i"
-          ],
-          "category_ids": [
-            "jp-female",
-            "jp-male",
-            "kpop"
-          ],
-          "member_ids": [
-            "takami-ayane"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "blackpink",
-        "izone",
-        "jo1",
-        "me-i"
-      ],
-      "profile": "ameblo.jp/taka4sato5",
+      "profile": "ameblo.jp/kana-ko-1117",
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
       "discovery_channel": "ameba-person",
       "discovery_people": [
-        "p-f8ce6cd47578eb1918"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/achami-workingholiday/entry-12832841939.html",
-      "title": "ME:I(ミーアイ)デビューおめでとう！",
-      "published_at": "2023-12-16T20:12:35+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "f8261dada9e2ead70fe0c177d41667f32c3f5e32aedcdcd9d4286b26425dc369",
-        "body_hash": "5951d60f10a139961a87319d9d9fdd227f7d7dc20a99142e5af9f1d69df33c69",
-        "body_length": 3403,
-        "classification": {
-          "group_ids": [
-            "hello-project",
-            "jo1",
-            "me-i"
-          ],
-          "category_ids": [
-            "hello",
-            "jp-female",
-            "jp-male"
-          ],
-          "member_ids": [
-            "takami-ayane"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_idol_commentary",
-        "origin": "page",
-        "truncated": false,
-        "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "hello-project",
-        "jo1",
-        "me-i"
-      ],
-      "profile": "ameblo.jp/achami-workingholiday",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "ameba-person",
-      "discovery_people": [
-        "p-f8ce6cd47578eb1918"
+        "p-4c151e8a87780bffaf"
       ]
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "あちゃみ",
-      "url": "https://ameblo.jp/achami-workingholiday"
+      "name": "bobby-k",
+      "url": "https://ameblo.jp/bobby-kay"
     },
     {
-      "name": "満開",
-      "url": "https://ameblo.jp/ayuthanks"
+      "name": "リュウ＊",
+      "url": "https://ameblo.jp/jokerextreme"
     },
     {
-      "name": "節約ママMay@3人男の子ママ",
-      "url": "https://ameblo.jp/taka4sato5"
+      "name": "遅刻チェキ男",
+      "url": "https://ameblo.jp/kana-ko-1117"
     },
     {
-      "name": "ガサガサマンジュウガニ",
-      "url": "https://note.com/chan_jyun_chan"
+      "name": "ピースのおっさん",
+      "url": "https://ameblo.jp/pakamaro2019"
     },
     {
-      "name": "まさたか（川島　雅隆）",
-      "url": "https://note.com/sakura_hinata46"
+      "name": "poccyari2019",
+      "url": "https://ameblo.jp/poccyari2019"
     },
     {
-      "name": "時任千冬",
-      "url": "https://note.com/tkdkroomatochi"
+      "name": "ゆうき",
+      "url": "https://ameblo.jp/youyouikouyo"
     },
     {
-      "name": "余白",
-      "url": "https://note.com/unique_sheep9947"
+      "name": "ラジオネーム : だいぶ強い良い大仏 (だいぶ強い大仏)",
+      "url": "https://note.com/daibudaibutsu"
+    },
+    {
+      "name": "しがない大学生の推し活戦記【巨人・AKB48等】（プロ野球新聞KAZU 2nd)",
+      "url": "https://note.com/large_mimosa1026"
+    },
+    {
+      "name": "ぱぱのす｜人事パパの育児日記",
+      "url": "https://note.com/papanosu_note"
     }
   ],
-  "new_writers": 7,
+  "new_writers": 9,
   "errors": {
     "roster:ValueError": 1,
-    "roster:HTTP 404": 1,
-    "roster:TimeoutError": 6,
-    "roster:Deferred": 1,
-    "article-link:RobotsDenied": 10,
-    "article-link:ValueError": 4,
-    "note-person:ValueError": 2
+    "roster:HTTP 404": 7,
+    "article-link:ValueError": 8,
+    "note-person:ValueError": 1,
+    "article-link:RobotsDenied": 3,
+    "article-link:HTTP 403": 2
   },
-  "error_count": 25,
+  "error_count": 22,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 49
+      "links": 4
     },
     "ameba-person": {
       "requests": 2,
-      "links": 24
+      "links": 29
     },
     "hatena-bookmark-person": {
       "requests": 1,
@@ -819,19 +815,18 @@
     }
   },
   "groups_found": {
-    "morning": 2,
-    "hinatazaka46": 3,
-    "sakurazaka46": 4,
-    "nogizaka46": 1,
-    "blackpink": 1,
-    "izone": 1,
-    "jo1": 2,
-    "me-i": 2,
-    "hello-project": 1
+    "akb48": 3,
+    "me-i": 1,
+    "hkt48": 4,
+    "ske48": 1,
+    "stu48": 1,
+    "hinatazaka46": 1,
+    "matsuura-aya": 1,
+    "nogizaka46": 1
   },
   "media_found": {
-    "note": 6,
-    "ameba": 5
+    "note": 3,
+    "ameba": 6
   },
-  "last_success": "2026-12-02T03:07:12.812192+00:00"
+  "last_success": "2026-12-03T03:25:58.839038+00:00"
 }
