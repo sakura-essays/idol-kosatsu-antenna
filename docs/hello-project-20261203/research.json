@@ -1,0 +1,626 @@
+{
+  "pages_with_article_review": 1894,
+  "article_review_status": {
+    "取得・確認不可": 224,
+    "除外または保留": 1026,
+    "候補採択": 644
+  },
+  "excluded_on_final_review": {
+    "題材・記事形式または初出日の再確認で除外": 11,
+    "既存収録・既存の掲載判断": 2
+  },
+  "candidate_profiles": 536,
+  "profiles_with_article_or_listing": 192,
+  "archive_pages": 1545,
+  "new_writers": 108,
+  "writers_with_added_articles": 125,
+  "writers_with_multiple": 65,
+  "archive_articles": 631,
+  "source_routes": {
+    "はてなアンテナ": 14,
+    "年別・カテゴリ別一覧": 70,
+    "書き手の年別・カテゴリ別一覧": 61,
+    "楽曲大賞": 34,
+    "追加のグループ別・年代別検索": 52,
+    "書き手の過去記事一覧": 23,
+    "はてなキーワード": 4,
+    "検索": 50,
+    "書き手の旧サイト・関連記事": 1,
+    "旧はてなダイアリーの短評を個別確認": 1
+  },
+  "award_writers": 28,
+  "feed_checks": 77,
+  "new_writer_media": {
+    "個人サイト": 4,
+    "Amebaブログ": 3,
+    "旧はてなダイアリー移行": 31,
+    "はてなブログ": 36,
+    "Seesaaブログ": 5,
+    "note": 27,
+    "livedoor Blog": 1,
+    "Blogger": 1
+  },
+  "added_articles_by_media": {
+    "個人サイト": 5,
+    "Amebaブログ": 3,
+    "旧はてなダイアリー移行": 150,
+    "はてなブログ": 417,
+    "Seesaaブログ": 8,
+    "WordPress": 9,
+    "hatena": 5,
+    "note": 32,
+    "livedoor Blog": 1,
+    "Blogger": 1
+  },
+  "new_writer_feed_status": {
+    "静的（継続取得未確認）": 31,
+    "RSS・Atom": 38,
+    "静的（最終配信1年以上前）": 39
+  },
+  "article_count_from_inactive_feeds": 234,
+  "article_originally_before_note": 301,
+  "edition_counts": {
+    "未区分": 481,
+    "移行・再掲": 148,
+    "回顧": 2
+  },
+  "placed_oldest": {
+    "url": "https://estpolis.com/2002/01/24540.html",
+    "title": "1stアルバムにして最高の完成度。松浦亜弥のアルバム「First Kiss」レビュー",
+    "published_at": "2002-01-09",
+    "edition": "著者による再編集版",
+    "verification_url": "https://estpolis.com/2002/01/24540.html",
+    "classification": {
+      "group_ids": [
+        "matsuura-aya",
+        "morning"
+      ],
+      "member_ids": [
+        "matsuura-aya",
+        "tsunku"
+      ],
+      "song_ids": [],
+      "category_ids": [
+        "hello"
+      ],
+      "topic_ids": [
+        "creators",
+        "music"
+      ]
+    },
+    "keywords": [
+      "First Kiss",
+      "ファーストKISS",
+      "黄金期"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開本文、見出し、公開日時を確認。表現や作品に対する観察・解釈の記述を審査。",
+    "author_id": "estpolis"
+  },
+  "selected_examples": [
+    {
+      "id": "hello-08ff181a5981ad9b",
+      "name": "helloblog",
+      "blog_name": "はろぶろ。",
+      "url": "https://helloblog.hatenadiary.org",
+      "platform": "旧はてなダイアリー移行",
+      "registered": "新規",
+      "count": 35,
+      "feed": "静的（最終配信1年以上前）",
+      "first": "2004-12-05",
+      "last": "2015-12-05",
+      "groups": [
+        "angerme",
+        "berryz",
+        "biyuden",
+        "buono",
+        "c-ute",
+        "double-you",
+        "hello-project",
+        "hello-trainees",
+        "juice",
+        "kirarin",
+        "melon-kinenbi",
+        "morning",
+        "shugo-chara-egg"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "書き手の過去記事一覧",
+        "検索",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": false
+    },
+    {
+      "id": "drifter-2181",
+      "name": "小娘（乗田綾子）",
+      "blog_name": "小娘のつれづれ",
+      "url": "https://drifter-2181.hateblo.jp",
+      "platform": "はてなブログ",
+      "registered": "既存",
+      "count": 32,
+      "feed": "RSS・Atom",
+      "first": "2012-11-19",
+      "last": "2026-10-27",
+      "groups": [
+        "angerme",
+        "country-girls",
+        "hello-project",
+        "hello-trainees",
+        "hello-trainees-hokkaido",
+        "kobushi",
+        "morning",
+        "tsubaki"
+      ],
+      "routes": [
+        "はてなキーワード",
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "書き手の過去記事一覧"
+      ],
+      "award": false
+    },
+    {
+      "id": "tokyu8795",
+      "name": "まいきゅう",
+      "blog_name": "まいきゅうの日記",
+      "url": "https://tokyu8795.hatenablog.jp",
+      "platform": "はてなブログ",
+      "registered": "既存",
+      "count": 28,
+      "feed": "RSS・Atom",
+      "first": "2006-06-27",
+      "last": "2026-11-28",
+      "groups": [
+        "angerme",
+        "berryz",
+        "beyooooonds",
+        "c-ute",
+        "country-musume",
+        "hello-project",
+        "hello-trainees",
+        "juice",
+        "matsuura-aya",
+        "melon-kinenbi",
+        "morning",
+        "ocha-norma",
+        "rosy-chronicle",
+        "tsubaki"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "検索",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": false
+    },
+    {
+      "id": "ayayakan",
+      "name": "ayayakan",
+      "blog_name": "あやや缶",
+      "url": "https://ayayakan.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "既存",
+      "count": 23,
+      "feed": "RSS・Atom",
+      "first": "2023-03-16",
+      "last": "2026-11-30",
+      "groups": [
+        "angerme",
+        "beyooooonds",
+        "hello-project",
+        "juice",
+        "matsuura-aya",
+        "melon-kinenbi",
+        "morning",
+        "rosy-chronicle",
+        "tsubaki"
+      ],
+      "routes": [
+        "はてなキーワード",
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "書き手の過去記事一覧",
+        "検索",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": false
+    },
+    {
+      "id": "hello-8be6c130b3987424",
+      "name": "pnzgomdr",
+      "blog_name": "ぱやぱや",
+      "url": "https://pnzgomdr.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 22,
+      "feed": "静的（最終配信1年以上前）",
+      "first": "2015-12-13",
+      "last": "2023-11-01",
+      "groups": [
+        "angerme",
+        "beyooooonds",
+        "hello-project",
+        "juice",
+        "morning",
+        "sato-masaki",
+        "sayashi-riho",
+        "tsubaki"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "書き手の過去記事一覧",
+        "楽曲大賞"
+      ],
+      "award": true
+    },
+    {
+      "id": "hello-de0a04e070911bd4",
+      "name": "freesiakb723",
+      "blog_name": "フリージア工房 国道723号店　はてな新店",
+      "url": "https://freesiakb723.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 21,
+      "feed": "静的（継続取得未確認）",
+      "first": "2008-04-22",
+      "last": "2025-02-02",
+      "groups": [
+        "abe-natsumi",
+        "berryz",
+        "beyooooonds",
+        "c-ute",
+        "hello-project",
+        "hello-trainees",
+        "morning"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "検索"
+      ],
+      "award": false
+    },
+    {
+      "id": "edo17",
+      "name": "yaguchi_m",
+      "blog_name": "能天気日常（ほぼモーニング娘。とハロプロ）",
+      "url": "https://edo17.hatenablog.jp",
+      "platform": "はてなブログ",
+      "registered": "既存",
+      "count": 20,
+      "feed": "RSS・Atom",
+      "first": "2005-04-27",
+      "last": "2026-02-23",
+      "groups": [
+        "angerme",
+        "beyooooonds",
+        "country-girls",
+        "hello-project",
+        "juice",
+        "kobushi",
+        "miyamoto-karin",
+        "morning",
+        "tsubaki"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "書き手の過去記事一覧",
+        "楽曲大賞"
+      ],
+      "award": true
+    },
+    {
+      "id": "hello-0dce052104fdab29",
+      "name": "hanzo510",
+      "blog_name": "はんぞーのブログ",
+      "url": "https://hanzo510.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 20,
+      "feed": "RSS・Atom",
+      "first": "2005-11-23",
+      "last": "2014-01-05",
+      "groups": [
+        "abe-natsumi",
+        "angerme",
+        "berryz",
+        "biyuden",
+        "buono",
+        "c-ute",
+        "fujimoto-miki",
+        "goto-maki",
+        "guardians-4",
+        "hello-project",
+        "high-king",
+        "juice",
+        "kirarin",
+        "mano-erina",
+        "matsuura-aya",
+        "melon-kinenbi",
+        "morning",
+        "sayashi-riho"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "書き手の過去記事一覧",
+        "検索",
+        "楽曲大賞",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": true
+    },
+    {
+      "id": "hello-8fae3d8393ddf7f2",
+      "name": "me-me-koyagi",
+      "blog_name": "メーメー子ヤギ雑感",
+      "url": "https://me-me-koyagi.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 20,
+      "feed": "RSS・Atom",
+      "first": "2021-01-04",
+      "last": "2026-12-01",
+      "groups": [
+        "angerme",
+        "beyooooonds",
+        "hello-project",
+        "hello-trainees",
+        "juice",
+        "morning",
+        "ocha-norma",
+        "rosy-chronicle",
+        "tsubaki"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "検索",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": false
+    },
+    {
+      "id": "hello-a7912c9352da476b",
+      "name": "nandeyanen36",
+      "blog_name": "なんでやねん日記",
+      "url": "https://nandeyanen36.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 20,
+      "feed": "静的（最終配信1年以上前）",
+      "first": "2011-07-05",
+      "last": "2023-04-30",
+      "groups": [
+        "angerme",
+        "beyooooonds",
+        "country-girls",
+        "hello-project",
+        "hello-trainees",
+        "juice",
+        "miyamoto-karin",
+        "momoclo",
+        "morning",
+        "sato-masaki",
+        "sayashi-riho",
+        "tsubaki"
+      ],
+      "routes": [
+        "はてなキーワード",
+        "年別・カテゴリ別一覧",
+        "書き手の過去記事一覧"
+      ],
+      "award": false
+    },
+    {
+      "id": "hello-ce3a1b4657c91181",
+      "name": "palop",
+      "blog_name": "パロップのブログ",
+      "url": "https://palop13a.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 18,
+      "feed": "静的（継続取得未確認）",
+      "first": "2005-11-27",
+      "last": "2026-11-16",
+      "groups": [
+        "abe-natsumi",
+        "angerme",
+        "berryz",
+        "c-ute",
+        "country-musume",
+        "double-you",
+        "goto-maki",
+        "hello-project",
+        "juice",
+        "minimoni",
+        "morning",
+        "sayashi-riho",
+        "tsubaki"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "楽曲大賞"
+      ],
+      "award": true
+    },
+    {
+      "id": "tvhumazu",
+      "name": "tvhumazu",
+      "blog_name": "テレビの土踏まず",
+      "url": "https://tvhumazu.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "既存",
+      "count": 17,
+      "feed": "静的（継続取得未確認）",
+      "first": "2009-12-31",
+      "last": "2025-12-02",
+      "groups": [
+        "angerme",
+        "berryz",
+        "beyooooonds",
+        "buono",
+        "c-ute",
+        "hello-project",
+        "hello-trainees",
+        "hp-shuffle",
+        "inaba-manaka",
+        "juice",
+        "kobushi",
+        "mano-erina",
+        "miyamoto-karin",
+        "mline",
+        "morning",
+        "ogata-risa",
+        "tsubaki"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "楽曲大賞",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": true
+    },
+    {
+      "id": "hello-a6af21eb99cc4d1a",
+      "name": "baka551",
+      "blog_name": "紺野さんは十割そばがお好き",
+      "url": "https://bk551.hateblo.jp",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 16,
+      "feed": "静的（最終配信1年以上前）",
+      "first": "2007-09-15",
+      "last": "2021-10-20",
+      "groups": [
+        "angerme",
+        "biyons-ame-no-mori",
+        "buono",
+        "c-ute",
+        "hello-project",
+        "juice",
+        "melon-kinenbi",
+        "miyamoto-karin",
+        "morning",
+        "suzuki-airi"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "楽曲大賞"
+      ],
+      "award": true
+    },
+    {
+      "id": "hello-bc096dde88705a0e",
+      "name": "BluePhobos",
+      "blog_name": "ぶるふぉぼ。ディスプレイ",
+      "url": "https://bluephobos.hatenadiary.org",
+      "platform": "旧はてなダイアリー移行",
+      "registered": "新規",
+      "count": 15,
+      "feed": "静的（最終配信1年以上前）",
+      "first": "2004-07-25",
+      "last": "2013-01-14",
+      "groups": [
+        "abe-natsumi",
+        "angerme",
+        "berryz",
+        "c-ute",
+        "fujimoto-miki",
+        "gam",
+        "hello-project",
+        "mano-erina",
+        "matsuura-aya",
+        "morning",
+        "sayashi-riho",
+        "suzuki-airi",
+        "z-y-x"
+      ],
+      "routes": [
+        "はてなアンテナ",
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "検索",
+        "追加のグループ別・年代別検索"
+      ],
+      "award": false
+    },
+    {
+      "id": "hello-edfcb59c35fd2999",
+      "name": "maiming_glory",
+      "blog_name": "maiming_gloryのブログ",
+      "url": "https://maiming-glory.hatenablog.com",
+      "platform": "はてなブログ",
+      "registered": "新規",
+      "count": 14,
+      "feed": "静的（継続取得未確認）",
+      "first": "2008-04-26",
+      "last": "2012-12-10",
+      "groups": [
+        "angerme",
+        "berryz",
+        "buono",
+        "c-ute",
+        "hello-project",
+        "morning"
+      ],
+      "routes": [
+        "年別・カテゴリ別一覧",
+        "書き手の年別・カテゴリ別一覧",
+        "検索",
+        "楽曲大賞"
+      ],
+      "award": true
+    },
+    {
+      "id": "hello-d7681203cc49fa5d",
+      "name": "OGI",
+      "blog_name": "ハロプロ応援団・ヲタヲタ日記",
+      "url": "https://ogi.hatenadiary.org",
+      "platform": "旧はてなダイアリー移行",
+      "registered": "新規",
+      "count": 14,
+      "feed": "静的（継続取得未確認）",
+      "first": "2004-04-17",
+      "last": "2004-08-08",
+      "groups": [
+        "abe-natsumi",
+        "berryz",
+        "goto-maki",
+        "matsuura-aya",
+        "melon-kinenbi"
+      ],
+      "routes": [
+        "はてなアンテナ",
+        "年別・カテゴリ別一覧",
+        "書き手の過去記事一覧"
+      ],
+      "award": false
+    }
+  ],
+  "failed_url_counts": {
+    "robots.txt: path disallowed": 5,
+    "<urlopen error timed out>": 341,
+    "expected a public HTTPS publisher": 17,
+    "元の公開日を確認できない": 8,
+    "正規URLが記事へのリンクでない": 2,
+    "HTTP Error 503: Service Unavailable": 58,
+    "publisher cooldown": 21,
+    "元記事の個別見出しなし": 3,
+    "表示される日付をウェブでの公開初出と確認できない": 24,
+    "本文の公開範囲が制限されている": 1,
+    "HTTP Error 404: Not Found": 71,
+    "Unicode strings with encoding declaration are not supported. Please use bytes input or XML fragments without declaration.": 9,
+    "HTTP Error 403: Forbidden": 34,
+    "cross-publisher redirect": 9
+  }
+}

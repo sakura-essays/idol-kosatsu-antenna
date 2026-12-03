@@ -46,3 +46,9 @@ const groupPeriod = {...a, group_ids:['smap'], member_ids:[person.id], search:C.
 const soloPeriod = {...a, group_ids:[solo.id], search:C.norm('木村拓哉 キムタク ソロ')};
 const incidental = {...a, search:C.norm('木村拓哉への言及')};
 assert.deepEqual(C.filter([groupPeriod,soloPeriod,incidental], {q:'木村拓哉'}, [solo], [person]), [groupPeriod,soloPeriod]);
+
+const taxonomy = require('../config/taxonomy.json');
+const hpConcert = {...a, category_ids:['hello'], group_ids:['morning'], search:C.norm('モーニング娘。 プラチナ期 公演')};
+assert.deepEqual(C.filter([a,hpConcert], {q:'Hello! Project'}, taxonomy.groups, taxonomy.members, taxonomy.categories), [hpConcert]);
+assert.deepEqual(C.filter([a,hpConcert], {q:'ハロプロ'}, taxonomy.groups, taxonomy.members, taxonomy.categories), [hpConcert]);
+assert.deepEqual(C.filter([a,hpConcert], {q:'ハロプロ', group:'c-ute'}, taxonomy.groups, taxonomy.members, taxonomy.categories), []);

@@ -10,7 +10,15 @@
     },
     {
       "id": "hello",
-      "name": "ハロー！プロジェクト"
+      "name": "ハロー！プロジェクト",
+      "aliases": [
+        "ハロプロ",
+        "Hello! Project",
+        "Hello Project",
+        "Hello!Project",
+        "ハロー・プロジェクト",
+        "ハロープロジェクト"
+      ]
     },
     {
       "id": "starto",
@@ -111,7 +119,29 @@
       "name": "モーニング娘。",
       "category_id": "hello",
       "aliases": [
-        "モー娘。"
+        "モー娘。",
+        "モーニング娘",
+        "モー娘",
+        "Morning Musume",
+        "娘。",
+        "モーニング娘。'14",
+        "モーニング娘。'15",
+        "モーニング娘。'16",
+        "モーニング娘。'17",
+        "モーニング娘。'18",
+        "モーニング娘。'19",
+        "モーニング娘。'20",
+        "モーニング娘。'21",
+        "モーニング娘。'22",
+        "モーニング娘。'23",
+        "モーニング娘。'24",
+        "モーニング娘。'25",
+        "モーニング娘。'26"
+      ],
+      "search_only_aliases": [
+        "モーニング娘",
+        "モー娘",
+        "娘。"
       ]
     },
     {
@@ -119,7 +149,10 @@
       "name": "アンジュルム",
       "category_id": "hello",
       "aliases": [
-        "スマイレージ"
+        "スマイレージ",
+        "ANGERME",
+        "S/mileage",
+        "S/mile age"
       ]
     },
     {
@@ -127,45 +160,93 @@
       "name": "Juice=Juice",
       "category_id": "hello",
       "aliases": [
-        "ジュースジュース"
+        "ジュースジュース",
+        "JuiceJuice",
+        "Juice＝Juice",
+        "Juice = Juice"
       ]
     },
     {
       "id": "beyooooonds",
       "name": "BEYOOOOONDS",
       "category_id": "hello",
-      "aliases": []
+      "aliases": [
+        "ビヨーンズ",
+        "ビヨ"
+      ],
+      "search_only_aliases": [
+        "ビヨ"
+      ]
     },
     {
       "id": "tsubaki",
       "name": "つばきファクトリー",
       "category_id": "hello",
-      "aliases": []
+      "aliases": [
+        "つばき",
+        "Tsubaki Factory"
+      ],
+      "search_only_aliases": [
+        "つばき"
+      ]
     },
     {
       "id": "kobushi",
       "name": "こぶしファクトリー",
       "category_id": "hello",
-      "aliases": []
+      "aliases": [
+        "こぶし",
+        "Kobushi Factory"
+      ],
+      "search_only_aliases": [
+        "こぶし"
+      ]
     },
     {
       "id": "c-ute",
       "name": "℃-ute",
       "category_id": "hello",
-      "aliases": []
+      "aliases": [
+        "キュート",
+        "°C-ute",
+        "℃–ute",
+        "C-ute",
+        "°C‐ute"
+      ],
+      "search_only_aliases": [
+        "キュート"
+      ]
     },
     {
       "id": "berryz",
       "name": "Berryz工房",
       "category_id": "hello",
-      "aliases": []
+      "aliases": [
+        "ベリーズ工房",
+        "ベリ",
+        "Berryz",
+        "ベリ工"
+      ],
+      "search_only_aliases": [
+        "ベリ",
+        "Berryz"
+      ]
     },
     {
       "id": "hello-project",
       "name": "ハロー！プロジェクト",
       "category_id": "hello",
       "aliases": [
-        "ハロプロ"
+        "ハロプロ",
+        "Hello! Project",
+        "Hello Project",
+        "Hello!Project",
+        "ハロー・プロジェクト",
+        "ハロープロジェクト",
+        "ハロコン"
+      ],
+      "search_only_aliases": [
+        "ハロコン"
       ]
     },
     {
@@ -549,8 +630,14 @@
       "id": "rosy-chronicle",
       "name": "ロージークロニクル",
       "category_id": "hello",
-      "aliases": [],
-      "kind": "group"
+      "aliases": [
+        "ロジクロ",
+        "Rosy Chronicle"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "ロジクロ"
+      ]
     },
     {
       "id": "timelesz",
@@ -638,7 +725,11 @@
       "id": "ocha-norma",
       "name": "OCHA NORMA",
       "category_id": "hello",
-      "aliases": [],
+      "aliases": [
+        "オチャノーマ",
+        "OCHANORMA",
+        "OCHA NORMA（オチャノーマ）"
+      ],
       "kind": "group"
     },
     {
@@ -1225,7 +1316,8 @@
       "name": "カントリー・ガールズ",
       "category_id": "hello",
       "aliases": [
-        "カントリーガールズ"
+        "カントリーガールズ",
+        "Country Girls"
       ]
     },
     {
@@ -1824,6 +1916,538 @@
       "category_id": "jp-male",
       "aliases": [
         "金指一世"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "morning-otome",
+      "name": "モーニング娘。おとめ組",
+      "category_id": "hello",
+      "aliases": [
+        "おとめ組"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "morning-sakura",
+      "name": "モーニング娘。さくら組",
+      "category_id": "hello",
+      "aliases": [
+        "さくら組"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "さくら組"
+      ]
+    },
+    {
+      "id": "taiyo-to-ciscomoon",
+      "name": "太陽とシスコムーン",
+      "category_id": "hello",
+      "aliases": [
+        "T&Cボンバー",
+        "太シス"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "tanpopo",
+      "name": "タンポポ",
+      "category_id": "hello",
+      "aliases": [
+        "Tanpopo",
+        "タンポポ#"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "Tanpopo",
+        "タンポポ"
+      ]
+    },
+    {
+      "id": "petit-moni",
+      "name": "プッチモニ",
+      "category_id": "hello",
+      "aliases": [
+        "Petitmoni",
+        "プッチモニV"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "minimoni",
+      "name": "ミニモニ。",
+      "category_id": "hello",
+      "aliases": [
+        "ミニモニ",
+        "新ミニモニ。"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "country-musume",
+      "name": "カントリー娘。",
+      "category_id": "hello",
+      "aliases": [
+        "カントリー娘",
+        "カントリー娘。に石川梨華",
+        "カントリー娘。に紺野と藤本"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "coconuts-musume",
+      "name": "ココナッツ娘。",
+      "category_id": "hello",
+      "aliases": [
+        "ココナッツ娘"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "melon-kinenbi",
+      "name": "メロン記念日",
+      "category_id": "hello",
+      "aliases": [
+        "メロン記念日’25"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "biyuden",
+      "name": "美勇伝",
+      "category_id": "hello",
+      "aliases": [
+        "続・美勇伝"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "gam",
+      "name": "GAM",
+      "category_id": "hello",
+      "aliases": [],
+      "kind": "group",
+      "search_only_aliases": [
+        "GAM"
+      ]
+    },
+    {
+      "id": "double-you",
+      "name": "W（ダブルユー）",
+      "category_id": "hello",
+      "aliases": [
+        "W",
+        "ダブルユー",
+        "W (ダブルユー)"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "W"
+      ]
+    },
+    {
+      "id": "hp-shuffle",
+      "name": "ハロプロシャッフルユニット",
+      "category_id": "hello",
+      "aliases": [
+        "シャッフルユニット",
+        "黄色5",
+        "青色7",
+        "あか組4",
+        "三人祭",
+        "7人祭",
+        "10人祭",
+        "セクシー8",
+        "ハッピー7",
+        "おどる♡11",
+        "SALT5",
+        "7AIR",
+        "11WATER",
+        "H.P.オールスターズ"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "シャッフルユニット"
+      ]
+    },
+    {
+      "id": "buono",
+      "name": "Buono!",
+      "category_id": "hello",
+      "aliases": [
+        "Buono",
+        "ボーノ"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "hello-kids",
+      "name": "ハロー！プロジェクト・キッズ",
+      "category_id": "hello",
+      "aliases": [
+        "ハロプロキッズ",
+        "ハロプロ・キッズ",
+        "ハロー！プロジェクトキッズ"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "hello-trainees",
+      "name": "ハロプロ研修生",
+      "category_id": "hello",
+      "aliases": [
+        "ハロプロエッグ",
+        "Hello! Project研修生",
+        "ハロー！プロジェクト エッグ",
+        "ハロプロ エッグ",
+        "ハロプロ研修生実力診断テスト"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "hello-trainees-hokkaido",
+      "name": "ハロプロ研修生北海道",
+      "category_id": "hello",
+      "aliases": [
+        "北研",
+        "研修生北海道",
+        "ハロプロ研修生 北海道"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "北研"
+      ],
+      "association_note": "北海道の研修生を指す名称。公開日や現所属を推定しない。"
+    },
+    {
+      "id": "shugo-chara-egg",
+      "name": "しゅごキャラエッグ！",
+      "category_id": "hello",
+      "aliases": [
+        "しゅごキャラエッグ"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "high-king",
+      "name": "High-King",
+      "category_id": "hello",
+      "aliases": [
+        "High King"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "ongaku-gatas",
+      "name": "音楽ガッタス",
+      "category_id": "hello",
+      "aliases": [
+        "Gatas Brilhantes H.P."
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "Gatas Brilhantes H.P."
+      ]
+    },
+    {
+      "id": "kirarin",
+      "name": "月島きらり starring 久住小春",
+      "category_id": "hello",
+      "aliases": [
+        "月島きらり",
+        "きらりん☆レボリューション",
+        "きら☆ぴか",
+        "MilkyWay"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "MilkyWay"
+      ]
+    },
+    {
+      "id": "mline",
+      "name": "M-line club",
+      "category_id": "jp-female",
+      "aliases": [
+        "M-line",
+        "M-line Special",
+        "M-line Music",
+        "エムライン",
+        "MSMW"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "エムライン"
+      ]
+    },
+    {
+      "id": "goto-maki",
+      "name": "後藤真希",
+      "category_id": "jp-female",
+      "aliases": [
+        "ごっちん",
+        "ゴマキ"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "ゴマキ"
+      ]
+    },
+    {
+      "id": "fujimoto-miki",
+      "name": "藤本美貴",
+      "category_id": "jp-female",
+      "aliases": [
+        "ミキティ"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "ミキティ"
+      ]
+    },
+    {
+      "id": "abe-natsumi",
+      "name": "安倍なつみ",
+      "category_id": "jp-female",
+      "aliases": [
+        "なっち"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "なっち"
+      ]
+    },
+    {
+      "id": "mano-erina",
+      "name": "真野恵里菜",
+      "category_id": "jp-female",
+      "aliases": [
+        "真野ちゃん"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "真野ちゃん"
+      ]
+    },
+    {
+      "id": "sayashi-riho",
+      "name": "鞘師里保",
+      "category_id": "jp-female",
+      "aliases": [
+        "鞘師",
+        "りほりほ"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "鞘師",
+        "りほりほ"
+      ]
+    },
+    {
+      "id": "miyamoto-karin",
+      "name": "宮本佳林",
+      "category_id": "jp-female",
+      "aliases": [
+        "佳林ちゃん"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "佳林ちゃん"
+      ]
+    },
+    {
+      "id": "sato-masaki",
+      "name": "佐藤優樹",
+      "category_id": "jp-female",
+      "aliases": [
+        "まーちゃん"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "まーちゃん"
+      ]
+    },
+    {
+      "id": "inaba-manaka",
+      "name": "稲場愛香",
+      "category_id": "jp-female",
+      "aliases": [
+        "まなかん"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "まなかん"
+      ]
+    },
+    {
+      "id": "ogata-risa",
+      "name": "小片リサ",
+      "category_id": "jp-female",
+      "aliases": [
+        "りさまる"
+      ],
+      "kind": "solo",
+      "search_only_aliases": [
+        "りさまる"
+      ]
+    },
+    {
+      "id": "biyons-chicatetsu",
+      "name": "CHICA#TETSU",
+      "category_id": "hello",
+      "aliases": [
+        "チカテツ"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "biyons-ame-no-mori",
+      "name": "雨ノ森 川海",
+      "category_id": "hello",
+      "aliases": [
+        "雨ノ森川海",
+        "RFRO"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "RFRO"
+      ]
+    },
+    {
+      "id": "biyons-seasoning",
+      "name": "SeasoningS",
+      "category_id": "hello",
+      "aliases": [
+        "シーズニングス"
+      ],
+      "kind": "group"
+    },
+    {
+      "id": "heike-michiyo",
+      "name": "平家みちよ",
+      "category_id": "hello",
+      "aliases": [
+        "みちよ"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "dream-morning",
+      "name": "ドリーム モーニング娘。",
+      "category_id": "jp-female",
+      "aliases": [
+        "ドリームモーニング娘。",
+        "ドリムス"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "defdiva",
+      "name": "DEF.DIVA",
+      "category_id": "hello",
+      "aliases": [
+        "DEF DIVA"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "gomattou",
+      "name": "ごまっとう",
+      "category_id": "hello",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "nochiura-natsumi",
+      "name": "後浦なつみ",
+      "category_id": "hello",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "z-y-x",
+      "name": "ZYX",
+      "category_id": "hello",
+      "aliases": [
+        "ZYX-α"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "aa-hello",
+      "name": "あぁ！",
+      "category_id": "hello",
+      "aliases": [
+        "あぁ!"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "guardians-4",
+      "name": "ガーディアンズ4",
+      "category_id": "hello",
+      "aliases": [
+        "ガーディアンズ４",
+        "Guardians 4"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "peaberry",
+      "name": "ピーベリー",
+      "category_id": "hello",
+      "aliases": [
+        "Peaberry"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "sato-no-akari",
+      "name": "さとのあかり",
+      "category_id": "hello",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "green-fields",
+      "name": "GREEN FIELDS",
+      "category_id": "hello",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "dia-lady",
+      "name": "ダイヤレディー",
+      "category_id": "hello",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "jurin",
+      "name": "ジュリン",
+      "category_id": "hello",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "bitter-sweet",
+      "name": "Bitter & Sweet",
+      "category_id": "jp-female",
+      "aliases": [
+        "Bitter&Sweet",
+        "ビタスイ"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "up-up-girls",
+      "name": "アップアップガールズ（仮）",
+      "category_id": "jp-female",
+      "aliases": [
+        "アップアップガールズ(仮)",
+        "アプガ（仮）",
+        "アプガ(仮)"
       ],
       "search_only": true
     }
@@ -3409,6 +4033,1661 @@
         "issei"
       ],
       "infer_group": false
+    },
+    {
+      "id": "nakazawa-yuko",
+      "name": "中澤裕子",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ishiguro-aya",
+      "name": "石黒彩",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "tanpopo"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "iida-kaori",
+      "name": "飯田圭織",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "tanpopo"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "abe-natsumi",
+      "name": "安倍なつみ",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "abe-natsumi"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "fukuda-asuka",
+      "name": "福田明日香",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yasuda-kei",
+      "name": "保田圭",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "petit-moni"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yaguchi-mari",
+      "name": "矢口真里",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "tanpopo",
+        "minimoni"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ichii-sayaka",
+      "name": "市井紗耶香",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "petit-moni"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "goto-maki",
+      "name": "後藤真希",
+      "aliases": [
+        "ゴマキ",
+        "ごっちん"
+      ],
+      "group_ids": [
+        "morning",
+        "petit-moni",
+        "goto-maki"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ishikawa-rika",
+      "name": "石川梨華",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "biyuden",
+        "country-musume",
+        "tanpopo"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yoshizawa-hitomi",
+      "name": "吉澤ひとみ",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "petit-moni",
+        "ongaku-gatas"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tsuji-nozomi",
+      "name": "辻希美",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "minimoni",
+        "double-you"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kago-ai",
+      "name": "加護亜依",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "minimoni",
+        "double-you"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "takahashi-ai",
+      "name": "高橋愛",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "minimoni"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "niigaki-risa",
+      "name": "新垣里沙",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "konno-asami",
+      "name": "紺野あさ美",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "ongaku-gatas",
+        "country-musume",
+        "tanpopo"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ogawa-makoto",
+      "name": "小川麻琴",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "petit-moni"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "fujimoto-miki",
+      "name": "藤本美貴",
+      "aliases": [
+        "ミキティ"
+      ],
+      "group_ids": [
+        "morning",
+        "gam",
+        "fujimoto-miki",
+        "country-musume"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "michishige-sayumi",
+      "name": "道重さゆみ",
+      "aliases": [
+        "さゆみん"
+      ],
+      "group_ids": [
+        "morning",
+        "morning-otome"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tanaka-reina",
+      "name": "田中れいな",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "morning-otome",
+        "high-king"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kamei-eri",
+      "name": "亀井絵里",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "morning-sakura"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kusumi-koharu",
+      "name": "久住小春",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "kirarin"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "mitsui-aika",
+      "name": "光井愛佳",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "jun-jun",
+      "name": "ジュンジュン",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "lin-lin",
+      "name": "リンリン",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "fukumura-mizuki",
+      "name": "譜久村聖",
+      "aliases": [
+        "ふくちゃん"
+      ],
+      "group_ids": [
+        "morning",
+        "mline",
+        "hello-trainees",
+        "shugo-chara-egg"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ikuta-erina",
+      "name": "生田衣梨奈",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "sayashi-riho",
+      "name": "鞘師里保",
+      "aliases": [
+        "りほりほ"
+      ],
+      "group_ids": [
+        "morning",
+        "sayashi-riho"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "suzuki-kanon",
+      "name": "鈴木香音",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "iikubo-haruna",
+      "name": "飯窪春菜",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ishida-ayumi",
+      "name": "石田亜佑美",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "sato-masaki",
+      "name": "佐藤優樹",
+      "aliases": [
+        "まーちゃん"
+      ],
+      "group_ids": [
+        "morning",
+        "sato-masaki",
+        "mline"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kudo-haruka",
+      "name": "工藤遥",
+      "aliases": [
+        "工藤遙"
+      ],
+      "group_ids": [
+        "morning",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "oda-sakura",
+      "name": "小田さくら",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ogata-haruna",
+      "name": "尾形春水",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "nonaka-miki",
+      "name": "野中美希",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "makino-maria",
+      "name": "牧野真莉愛",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "haga-akane",
+      "name": "羽賀朱音",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kaga-kaede",
+      "name": "加賀楓",
+      "aliases": [
+        "かえでぃー"
+      ],
+      "group_ids": [
+        "morning",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yokoyama-reina",
+      "name": "横山玲奈",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "morito-chisaki",
+      "name": "森戸知沙希",
+      "aliases": [],
+      "group_ids": [
+        "morning",
+        "country-girls",
+        "mline"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kitagawa-rio",
+      "name": "北川莉央",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "okamura-homare",
+      "name": "岡村ほまれ",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yamazaki-mei",
+      "name": "山﨑愛生",
+      "aliases": [
+        "山崎愛生"
+      ],
+      "group_ids": [
+        "morning",
+        "hello-trainees-hokkaido"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "sakurai-rio",
+      "name": "櫻井梨央",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "inoue-haruka",
+      "name": "井上春華",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yumigeta-ako",
+      "name": "弓桁朱琴",
+      "aliases": [],
+      "group_ids": [
+        "morning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tsugunaga-momoko",
+      "name": "嗣永桃子",
+      "aliases": [
+        "ももち"
+      ],
+      "group_ids": [
+        "berryz",
+        "buono",
+        "country-girls",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "shimizu-saki",
+      "name": "清水佐紀",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "hello-kids",
+        "high-king"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tokunaga-chinami",
+      "name": "徳永千奈美",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "sudo-maasa",
+      "name": "須藤茉麻",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "natsuyaki-miyabi",
+      "name": "夏焼雅",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "buono",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kumai-yurina",
+      "name": "熊井友理奈",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "sugaya-risako",
+      "name": "菅谷梨沙子",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ishimura-maiha",
+      "name": "石村舞波",
+      "aliases": [],
+      "group_ids": [
+        "berryz",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "suzuki-airi",
+      "name": "鈴木愛理",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "buono",
+        "suzuki-airi",
+        "mline",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yajima-maimi",
+      "name": "矢島舞美",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-kids",
+        "high-king"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "nakajima-saki",
+      "name": "中島早貴",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "okai-chisato",
+      "name": "岡井千聖",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hagiwara-mai",
+      "name": "萩原舞",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "umeda-erika",
+      "name": "梅田えりか",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "murakami-megumi",
+      "name": "村上愛",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-kids"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "arihara-kanna",
+      "name": "有原栞菜",
+      "aliases": [],
+      "group_ids": [
+        "c-ute",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "maeda-yuuka",
+      "name": "前田憂佳",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees",
+        "shugo-chara-egg",
+        "high-king"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "fukuda-kanon",
+      "name": "福田花音",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees",
+        "shugo-chara-egg"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ogawa-saki",
+      "name": "小川紗季",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "takeuchi-akari",
+      "name": "竹内朱莉",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees",
+        "shugo-chara-egg",
+        "mline"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tamura-meimi",
+      "name": "田村芽実",
+      "aliases": [],
+      "group_ids": [
+        "angerme"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "katsuta-rina",
+      "name": "勝田里奈",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "nakanishi-kana",
+      "name": "中西香菜",
+      "aliases": [],
+      "group_ids": [
+        "angerme"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "sasaki-rikako",
+      "name": "佐々木莉佳子",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kamikokuryo-moe",
+      "name": "上國料萌衣",
+      "aliases": [
+        "上国料萌衣"
+      ],
+      "group_ids": [
+        "angerme"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kasahara-momona",
+      "name": "笠原桃奈",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kawamura-ayano",
+      "name": "川村文乃",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ise-reira",
+      "name": "伊勢鈴蘭",
+      "aliases": [],
+      "group_ids": [
+        "angerme"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hashisako-rin",
+      "name": "橋迫鈴",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kawana-rin",
+      "name": "川名凜",
+      "aliases": [
+        "川名凛"
+      ],
+      "group_ids": [
+        "angerme"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tamenaga-shion",
+      "name": "為永幸音",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "matsumoto-wakana",
+      "name": "松本わかな",
+      "aliases": [],
+      "group_ids": [
+        "angerme"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hirayama-yuki",
+      "name": "平山遊季",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "shimoitani-yukiho",
+      "name": "下井谷幸穂",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "goto-hana",
+      "name": "後藤花",
+      "aliases": [],
+      "group_ids": [
+        "angerme",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "miyamoto-karin",
+      "name": "宮本佳林",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees",
+        "miyamoto-karin",
+        "mline"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "miyazaki-yuka",
+      "name": "宮崎由加",
+      "aliases": [],
+      "group_ids": [
+        "juice"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kanazawa-tomoko",
+      "name": "金澤朋子",
+      "aliases": [
+        "金沢朋子"
+      ],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "takagi-sayuki",
+      "name": "高木紗友希",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "uemura-akari",
+      "name": "植村あかり",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees",
+        "mline"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yanagawa-nanami",
+      "name": "梁川奈々美",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "country-girls",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "danbara-ruru",
+      "name": "段原瑠々",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "inaba-manaka",
+      "name": "稲場愛香",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "country-girls",
+        "inaba-manaka",
+        "mline",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "inoue-rei",
+      "name": "井上玲音",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "kobushi",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kudo-yume",
+      "name": "工藤由愛",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees-hokkaido"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "matsunaga-riai",
+      "name": "松永里愛",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "arisawa-ichika",
+      "name": "有澤一華",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "irie-risa",
+      "name": "入江里咲",
+      "aliases": [],
+      "group_ids": [
+        "juice"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ebata-kisaki",
+      "name": "江端妃咲",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ishiyama-sakura",
+      "name": "石山咲良",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "endo-akari",
+      "name": "遠藤彩加里",
+      "aliases": [],
+      "group_ids": [
+        "juice"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kawashima-mifu",
+      "name": "川嶋美楓",
+      "aliases": [],
+      "group_ids": [
+        "juice",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yamagishi-riko",
+      "name": "山岸理子",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ogata-risa",
+      "name": "小片リサ",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "mline",
+        "ogata-risa"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "niinuma-kisora",
+      "name": "新沼希空",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kishimoto-yumeno",
+      "name": "岸本ゆめの",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "asakura-kiki",
+      "name": "浅倉樹々",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees",
+        "mline"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "onoda-saori",
+      "name": "小野田紗栞",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ono-mizuho",
+      "name": "小野瑞歩",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "akiyama-mao",
+      "name": "秋山眞緒",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kasai-yuumi",
+      "name": "河西結心",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yagi-shiori",
+      "name": "八木栞",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "fukuda-marin",
+      "name": "福田真琳",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yofu-runo",
+      "name": "豫風瑠乃",
+      "aliases": [],
+      "group_ids": [
+        "tsubaki",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "shimakura-rika",
+      "name": "島倉りか",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-chicatetsu",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "nishida-shiori",
+      "name": "西田汐里",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-chicatetsu",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "eguchi-saya",
+      "name": "江口紗耶",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-chicatetsu",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ichioka-reina",
+      "name": "一岡伶奈",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-chicatetsu",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "takase-kurumi",
+      "name": "高瀬くるみ",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-ame-no-mori",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "maeda-kokoro",
+      "name": "前田こころ",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-ame-no-mori",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yamazaki-yuhane",
+      "name": "山﨑夢羽",
+      "aliases": [
+        "山崎夢羽"
+      ],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-ame-no-mori",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "okamura-minami",
+      "name": "岡村美波",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-ame-no-mori",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kiyono-momohime",
+      "name": "清野桃々姫",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-ame-no-mori",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hirai-miyo",
+      "name": "平井美葉",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-seasoning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kobayashi-honoka",
+      "name": "小林萌花",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-seasoning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "satoyoshi-utano",
+      "name": "里吉うたの",
+      "aliases": [],
+      "group_ids": [
+        "beyooooonds",
+        "biyons-seasoning"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "saito-madoka",
+      "name": "斉藤円香",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hiromoto-ruli",
+      "name": "広本瑠璃",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ishiguri-kanami",
+      "name": "石栗奏美",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees-hokkaido"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yonemura-kirara",
+      "name": "米村姫良々",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kubota-nanami",
+      "name": "窪田七海",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "nakayama-natsume",
+      "name": "中山夏月姫",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "nishizaki-miku",
+      "name": "西﨑美空",
+      "aliases": [
+        "西崎美空"
+      ],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kitahara-momo",
+      "name": "北原もも",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tsutsui-roko",
+      "name": "筒井澪心",
+      "aliases": [],
+      "group_ids": [
+        "ocha-norma"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "uemura-hasumi",
+      "name": "植村葉純",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "yoshida-hinoha",
+      "name": "吉田姫杷",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "shimakawa-hana",
+      "name": "島川波菜",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hashida-honoka",
+      "name": "橋田歩果",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "onoda-karin",
+      "name": "小野田華凜",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "murakoshi-ayana",
+      "name": "村越彩菜",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "matsubara-yulia",
+      "name": "松原ユリヤ",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kamimura-rena",
+      "name": "上村麗菜",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kitagawa-ryo",
+      "name": "北川亮",
+      "aliases": [],
+      "group_ids": [
+        "hello-trainees-hokkaido"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "satoda-mai",
+      "name": "里田まい",
+      "aliases": [],
+      "group_ids": [
+        "country-musume"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "rinne",
+      "name": "りんね",
+      "aliases": [],
+      "group_ids": [
+        "country-musume"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "asami",
+      "name": "あさみ",
+      "aliases": [],
+      "group_ids": [
+        "country-musume"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ayaka",
+      "name": "アヤカ",
+      "aliases": [
+        "長手絢香"
+      ],
+      "group_ids": [
+        "coconuts-musume"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "mika",
+      "name": "ミカ",
+      "aliases": [],
+      "group_ids": [
+        "coconuts-musume",
+        "minimoni"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "murata-megumi",
+      "name": "村田めぐみ",
+      "aliases": [],
+      "group_ids": [
+        "melon-kinenbi"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "saito-hitomi",
+      "name": "斉藤瞳",
+      "aliases": [],
+      "group_ids": [
+        "melon-kinenbi"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "shibata-ayumi",
+      "name": "柴田あゆみ",
+      "aliases": [],
+      "group_ids": [
+        "melon-kinenbi",
+        "tanpopo"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "otani-masae",
+      "name": "大谷雅恵",
+      "aliases": [],
+      "group_ids": [
+        "melon-kinenbi"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kominato-miwa",
+      "name": "小湊美和",
+      "aliases": [],
+      "group_ids": [
+        "taiyo-to-ciscomoon"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "shinoda-miho",
+      "name": "信田美帆",
+      "aliases": [],
+      "group_ids": [
+        "taiyo-to-ciscomoon"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "inaba-atsuko",
+      "name": "稲葉貴子",
+      "aliases": [],
+      "group_ids": [
+        "taiyo-to-ciscomoon"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "ru-ru",
+      "name": "RuRu",
+      "aliases": [],
+      "group_ids": [
+        "taiyo-to-ciscomoon"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "miyoshi-erika",
+      "name": "三好絵梨香",
+      "aliases": [],
+      "group_ids": [
+        "biyuden"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "okada-yui",
+      "name": "岡田唯",
+      "aliases": [],
+      "group_ids": [
+        "biyuden"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "noto-arisa",
+      "name": "能登有沙",
+      "aliases": [],
+      "group_ids": [
+        "hello-trainees",
+        "ongaku-gatas"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "saho-akari",
+      "name": "佐保明梨",
+      "aliases": [],
+      "group_ids": [
+        "hello-trainees",
+        "shugo-chara-egg"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "tsunku",
+      "name": "つんく♂",
+      "aliases": [
+        "つんく"
+      ],
+      "group_ids": [
+        "hello-project",
+        "morning",
+        "shugo-chara-egg"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "hoshibe-sho",
+      "name": "星部ショウ",
+      "aliases": [],
+      "group_ids": [
+        "hello-project",
+        "beyooooonds",
+        "angerme",
+        "juice",
+        "tsubaki",
+        "ocha-norma",
+        "rosy-chronicle"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "soma-yume",
+      "name": "相馬優芽",
+      "aliases": [],
+      "group_ids": [
+        "rosy-chronicle",
+        "hello-trainees"
+      ],
+      "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
     }
   ],
   "songs": [
@@ -3458,6 +5737,163 @@
       "id": "sakura-genkyo",
       "name": "元凶",
       "group_id": "sakurazaka46",
+      "aliases": []
+    },
+    {
+      "id": "morning-ai-no-tane",
+      "name": "愛の種",
+      "group_id": "morning",
+      "aliases": []
+    },
+    {
+      "id": "morning-love-machine",
+      "name": "LOVEマシーン",
+      "group_id": "morning",
+      "aliases": []
+    },
+    {
+      "id": "morning-the-peace",
+      "name": "ザ☆ピ～ス！",
+      "group_id": "morning",
+      "aliases": [
+        "ザ☆ピ〜ス！",
+        "ザ・ピース"
+      ]
+    },
+    {
+      "id": "morning-resonant-blue",
+      "name": "リゾナント ブルー",
+      "group_id": "morning",
+      "aliases": [
+        "リゾナントブルー"
+      ]
+    },
+    {
+      "id": "morning-shabondama",
+      "name": "シャボン玉",
+      "group_id": "morning",
+      "aliases": []
+    },
+    {
+      "id": "morning-nanchatte",
+      "name": "なんちゃって恋愛",
+      "group_id": "morning",
+      "aliases": []
+    },
+    {
+      "id": "morning-one-two-three",
+      "name": "One・Two・Three",
+      "group_id": "morning",
+      "aliases": [
+        "One Two Three"
+      ]
+    },
+    {
+      "id": "morning-14-wagamama",
+      "name": "わがまま 気のまま 愛のジョーク",
+      "group_id": "morning",
+      "aliases": [
+        "わがまま気のまま愛のジョーク"
+      ]
+    },
+    {
+      "id": "matsuura-momoiro",
+      "name": "桃色片想い",
+      "group_id": "matsuura-aya",
+      "aliases": [
+        "♡桃色片想い♡"
+      ]
+    },
+    {
+      "id": "matsuura-holiday",
+      "name": "Yeah! めっちゃホリディ",
+      "group_id": "matsuura-aya",
+      "aliases": [
+        "めっちゃホリディ"
+      ]
+    },
+    {
+      "id": "berryz-special-generation",
+      "name": "スッペシャル ジェネレ～ション",
+      "group_id": "berryz",
+      "aliases": [
+        "スッペシャルジェネレーション"
+      ]
+    },
+    {
+      "id": "berryz-jiriri",
+      "name": "ジリリ キテル",
+      "group_id": "berryz",
+      "aliases": [
+        "ジリリキテル"
+      ]
+    },
+    {
+      "id": "c-ute-massara",
+      "name": "まっさらブルージーンズ",
+      "group_id": "c-ute",
+      "aliases": []
+    },
+    {
+      "id": "c-ute-kiss",
+      "name": "Kiss me 愛してる",
+      "group_id": "c-ute",
+      "aliases": []
+    },
+    {
+      "id": "buono-honto",
+      "name": "ホントのじぶん",
+      "group_id": "buono",
+      "aliases": []
+    },
+    {
+      "id": "angerme-taiki",
+      "name": "大器晩成",
+      "group_id": "angerme",
+      "aliases": []
+    },
+    {
+      "id": "angerme-46",
+      "name": "46億年LOVE",
+      "group_id": "angerme",
+      "aliases": []
+    },
+    {
+      "id": "juice-romance",
+      "name": "ロマンスの途中",
+      "group_id": "juice",
+      "aliases": []
+    },
+    {
+      "id": "juice-fiesta",
+      "name": "Fiesta! Fiesta!",
+      "group_id": "juice",
+      "aliases": []
+    },
+    {
+      "id": "juice-hitori",
+      "name": "「ひとりで生きられそう」って それってねえ、褒めているの？",
+      "group_id": "juice",
+      "aliases": [
+        "ひとそれ"
+      ]
+    },
+    {
+      "id": "beyooooonds-hai",
+      "name": "灰toダイヤモンド",
+      "group_id": "beyooooonds",
+      "aliases": []
+    },
+    {
+      "id": "ocha-koi",
+      "name": "恋のクラウチングスタート",
+      "group_id": "ocha-norma",
+      "aliases": []
+    },
+    {
+      "id": "rosy-heirasshai",
+      "name": "へいらっしゃい！～ニッポンで会いましょう～",
+      "group_id": "rosy-chronicle",
       "aliases": []
     }
   ],

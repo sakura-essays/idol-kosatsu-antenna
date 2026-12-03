@@ -21,18 +21,20 @@ function articleScopes(article, groups, design){
   if (article.group_ids.length > 1 || scopes.size > 1 || article.category_ids.includes('culture')) scopes.add('cross');
   return scopes;
 }
-function filter(rows, filters, groups = [], members = []) {
+function filter(rows, filters, groups = [], members = [], categories = []) {
   const { q, category, group, topic, era, author, scope } = filters;
   const query = norm(q);
   const terms = query.split(' ').filter(Boolean);
-  const exact = groups.filter(g => [g.name, ...(g.aliases || [])].some(alias => norm(alias) === query)).map(g => g.id);
+  const matches = item => [item.name, ...(item.aliases || [])].some(alias => norm(alias) === query);
+  const family = query && categories.find(matches);
+  const exact = family ? [] : groups.filter(matches).map(group => group.id);
   const person = exact.length && members
     .filter(m => [m.name, ...(m.aliases || [])].some(alias => norm(alias) === query))
     .map(m => m.id);
   return rows.filter(a =>
     (!exact.length || a.group_ids.some(id => exact.includes(id)) ||
       (person.length && a.member_ids?.some(id => person.includes(id)))) &&
-    terms.every(term => a.search.includes(term)) &&
+    (family ? a.category_ids.includes(family.id) : terms.every(term => a.search.includes(term))) &&
     (!category || a.category_ids.includes(category)) &&
     (!group || a.group_ids.includes(group)) &&
     (!topic || a.topic_ids.includes(topic)) &&

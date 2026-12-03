@@ -1,12 +1,20 @@
 """Independent catalog, identifiers and conservative title suggestions."""
 import re, unicodedata, datetime as dt, hashlib
+from functools import lru_cache
 from urllib.parse import urlsplit
 from feed import ROOT,read,canonical,date
 
 def norm(s): return re.sub(r'\s+',' ',unicodedata.normalize('NFKC',s).casefold()).strip()
-def match(alias,text):
-    a=norm(alias);t=norm(text)
-    return bool(re.search(r'(?<![a-z0-9])'+re.escape(a)+r'(?![a-z0-9])',t)) if a.isascii() else a in t
+@lru_cache(maxsize=4096)
+def alias_search(alias):
+    alias = norm(alias)
+    if alias.isascii():
+        return re.compile(r'(?<![a-z0-9])' + re.escape(alias) + r'(?![a-z0-9])').search
+    return lambda text: alias in text
+
+
+def match(alias, text):
+    return bool(alias_search(alias)(norm(text)))
 
 def automatic_group_aliases(group):
     if group.get('search_only'):
@@ -15,12 +23,20 @@ def automatic_group_aliases(group):
     return tuple(alias for alias in (group['name'], *group.get('aliases', []))
                  if alias not in search_only)
 
-def suggest(title,tax):
-    groups=[g['id'] for g in tax['groups'] if any(match(a,title) for a in automatic_group_aliases(g))]
+def suggest(title, tax):
+    text = norm(title)
+    matched = [group for group in tax['groups']
+               if any(alias_search(alias)(text) for alias in automatic_group_aliases(group))]
+    groups = {group['id'] for group in matched}
     # A person can only be suggested inside an already identified group context.
-    members=[m['id'] for m in tax.get('members',[]) if set(groups)&set(m['group_ids']) and any(match(a,title) for a in [m['name']]+m.get('aliases',[]))]
-    songs=[s['id'] for s in tax.get('songs',[]) if s['group_id'] in groups and any(match(a,title) for a in [s['name']]+s.get('aliases',[]))]
-    return dict(group_ids=groups,member_ids=members,song_ids=songs,category_ids=sorted({g['category_id'] for g in tax['groups'] if g['id'] in groups}))
+    members = [person['id'] for person in tax.get('members', [])
+               if groups.intersection(person['group_ids'])
+               and any(alias_search(alias)(text) for alias in [person['name'], *person.get('aliases', [])])]
+    songs = [song['id'] for song in tax.get('songs', [])
+             if song['group_id'] in groups
+             and any(alias_search(alias)(text) for alias in [song['name'], *song.get('aliases', [])])]
+    return dict(group_ids=[group['id'] for group in matched], member_ids=members, song_ids=songs,
+                category_ids=sorted({group['category_id'] for group in matched}))
 
 def owned(url,source):
     p,h=urlsplit(url),urlsplit(source['url'])
