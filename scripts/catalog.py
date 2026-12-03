@@ -129,6 +129,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
     return records
 
 def load_catalog():
+    from archive_records import archive_batches
     from autonomous import sources_for
     from person_discovery import STATE, merge_articles
     from publication import taxonomy_hash
@@ -142,6 +143,7 @@ def load_catalog():
     manual = read(ROOT/'config/manual_articles.json', [])
     moderation = read(ROOT/'config/moderation.json', {})
     settings = read(ROOT/'config/publication.json', {})
+    manual, moderation = archive_batches(ROOT, records, sources, manual, moderation)
     apply(records, sources, manual, moderation, tax, settings=settings)
     if added and settings.get('enabled') and settings.get('autonomous'):
         now = dt.datetime.now(dt.timezone.utc)

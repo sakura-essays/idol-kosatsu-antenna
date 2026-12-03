@@ -1,0 +1,57 @@
+"""Load reviewed backfill batches into the ordinary catalog and moderation path."""
+import gzip
+import json
+
+from catalog import owned, valid_date
+from feed import canonical, read
+
+
+def batch_paths(directory):
+    return sorted([*directory.glob('*.json'), *directory.glob('*.json.gz')])
+
+
+def batch_rows(path):
+    if path.suffix == '.gz':
+        with gzip.open(path, 'rt', encoding='utf-8') as stream:
+            return json.load(stream)
+    return read(path, [])
+
+
+def archive_batches(root, records, sources, manual, moderation):
+    additions = {}
+    overrides = {}
+    by_id = {s['id']: s for s in sources}
+    reserved = {canonical(url) for url in moderation.get('articles', {})}
+    reserved.update(canonical(url) for url in moderation.get('blocked_urls', []))
+    reserved.update(canonical(row['url']) for row in manual)
+    for path in batch_paths(root / 'config/archive'):
+        for row in batch_rows(path):
+            url = canonical(row['url'])
+            previous = records.get(url, {})
+            previous_status = previous.get('status')
+            previous_method = previous.get('decision', {}).get('method')
+            if (url in reserved or previous_status == 'excluded'
+                    or (previous_status == 'published' and previous_method != 'human')):
+                continue
+            author = by_id.get(row['author_id'])
+            if (not author or not owned(url, author) or not valid_date(row['published_at'])
+                    or not row.get('verified_at') or not row.get('verification')):
+                raise ValueError(f'Invalid archive article in {path}: {url}')
+            if previous and previous['author_id'] != author['id']:
+                continue
+            if url in additions and additions[url] != row:
+                raise ValueError(f'Conflicting archive decisions for {url}')
+            additions[url] = row
+            if previous and not valid_date(previous.get('published_at')):
+                previous['published_at'] = row['published_at']
+            overrides[url] = {
+                'status': 'published',
+                'verified_nonfiction': True,
+                'reviewed_title': row['title'],
+                'reviewed_at': row['verified_at'],
+                **row['classification'],
+            }
+    metadata = [{k: v for k, v in row.items() if k != 'classification'} for row in additions.values()]
+    return manual + metadata, {
+        **moderation, 'articles': {**moderation.get('articles', {}), **overrides}
+    }

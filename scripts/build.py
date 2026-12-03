@@ -42,9 +42,13 @@ def build():
         if p['url'] in available and p.get('reviewed_at') and p.get('criteria') and 1<=len(p.get('note',''))<=160 and p['url'] not in {x['url'] for x in picks}:picks.append({'url':p['url'],'note':p['note']})
     out=ROOT/'dist';out.mkdir(exist_ok=True)
     for p in (ROOT/'web').iterdir():shutil.copy2(p,out/p.name)
-    data=dict(articles=articles,authors=authors,taxonomy=tax,settings=settings,pickups=picks[:6],visual=visual_settings(tax))
+    # Store shared field names once. Decode to the public objects used by the UI and analytics.
+    data=dict(articles=[[a[field] for field in FIELDS] for a in articles],authors=authors,taxonomy=tax,
+              settings=settings,pickups=picks[:6],visual=visual_settings(tax))
     payload=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
-    (out/'data.js').write_text('window.ANTENNA='+payload+';\n')
+    fields=json.dumps(FIELDS,separators=(',',':'))
+    unpack="window.ANTENNA.articles=window.ANTENNA.articles.map(row=>{const article={};fields.forEach((field,i)=>article[field]=row[i]);return article;});"
+    (out/'data.js').write_text('window.ANTENNA='+payload+';\n{const fields='+fields+';'+unpack+'}\n')
     template=(ROOT/'web/index.html').read_text()
     for asset in ('data.js','core.js','app.js','analytics.js','style.css'):
         version=hashlib.sha256((out/asset).read_bytes()).hexdigest()[:12];template=template.replace('"'+asset+'"','"'+asset+'?v='+version+'"')

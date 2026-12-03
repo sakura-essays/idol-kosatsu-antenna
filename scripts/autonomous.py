@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urljoin
 
+from archive_records import archive_batches
 from autopublication import Classifier, VERSION, current, timestamp
 from catalog import apply, owned, valid_date
 from collect import ingest
@@ -271,6 +272,7 @@ def run(root, settings, *, check_limit=300):
         cache[source['id']] = feed_entry(headers,fingerprint,now,source['auto_class'])
         auto_sources.append(source)
         sources.append(source)
+    manual, moderation = archive_batches(root, records, sources, manual, moderation)
     apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now)
     network.end = time.monotonic()+360
     # Previously confirmed groups can disambiguate sparse titles. A feed still needs
