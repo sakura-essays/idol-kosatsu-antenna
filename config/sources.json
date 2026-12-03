@@ -13853,7 +13853,7 @@
     "blog_name": "Lilalicht_8",
     "url": "https://purple-dawn.seesaa.net",
     "platform": "Seesaa",
-    "feed": "https://purple-dawn.seesaa.net/index.rdf",
+    "feed": null,
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
@@ -13861,9 +13861,9 @@
     ],
     "verified_at": "2026-12-03",
     "verification": "公開記事の本文・公開日と公開元を確認。書き手単位で既存URLと照合。",
-    "last_feed_article": "2030-12-30T15:00:00+00:00",
-    "source_status": "active",
-    "auto_class": "C"
+    "source_status": "archive-only",
+    "archived_feed": "https://purple-dawn.seesaa.net/index.rdf",
+    "feed_verification": "GitHub Actionsの初回RSS取得結果はHTTP 403。原記事を確認した静的収録で運用。"
   },
   {
     "id": "starto-05dcef4fadf24b48",
@@ -14796,7 +14796,6 @@
     "groups": [
       "arashi",
       "hey-say-jump",
-      "special-jr",
       "west"
     ],
     "verified_at": "2026-12-03",
@@ -15086,7 +15085,7 @@
     "blog_name": "winterdream",
     "url": "https://winterdream.seesaa.net",
     "platform": "Seesaa",
-    "feed": "https://winterdream.seesaa.net/index.rdf",
+    "feed": null,
     "enabled": true,
     "publication_mode": "standard",
     "groups": [
@@ -15095,8 +15094,9 @@
     "verified_at": "2026-12-03",
     "verification": "公開記事の本文・公開日と公開元を確認。書き手単位で既存URLと照合。",
     "last_feed_article": "2026-11-14T17:24:08+00:00",
-    "source_status": "active",
-    "auto_class": "C"
+    "source_status": "archive-only",
+    "archived_feed": "https://winterdream.seesaa.net/index.rdf",
+    "feed_verification": "GitHub Actionsの初回RSS取得結果はHTTP 403。原記事を確認した静的収録で運用。"
   },
   {
     "id": "starto-83cc2693519b0cc4",

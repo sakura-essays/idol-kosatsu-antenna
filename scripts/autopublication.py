@@ -55,6 +55,8 @@ def _alias_pattern(aliases):
 def _match(value, lookup, contextual=False):
     pattern, mapping = lookup
     normalized = norm(value)
+    # Names of news outlets do not identify the group NEWS.
+    normalized = re.sub(r'(?<![a-z0-9])(?:ann|jnn|nnn|fnn|nhk|oricon|yahoo!?)\s+news(?![a-z0-9])', ' ', normalized)
     return {ident for m in pattern.finditer(normalized)
             if not contextual or m[0] not in AMBIGUOUS_NAMES or re.search(CONTEXT, value, re.I)
             for ident in mapping[m[0]]}

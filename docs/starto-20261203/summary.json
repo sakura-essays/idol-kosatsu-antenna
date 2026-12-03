@@ -416,16 +416,16 @@
   },
   "after_batch": {
     "total_sources": 1378,
-    "total_public_articles": 5115,
+    "total_public_articles": 5114,
     "total_public_writers": 1298,
     "registered": 538,
     "writers": 514,
-    "articles": 1488,
-    "feeds": 327,
-    "total_feeds": 1089,
+    "articles": 1487,
+    "feeds": 325,
+    "total_feeds": 1087,
     "by_decade": {
       "2000": 42,
-      "2010": 649,
+      "2010": 648,
       "2020": 797
     },
     "by_platform": {
@@ -461,7 +461,7 @@
       "Seesaa": 6,
       "個人サイト": 1,
       "hatena": 4,
-      "はてなブログ": 919,
+      "はてなブログ": 918,
       "エキサイトブログ": 4
     },
     "groups": {
@@ -598,8 +598,8 @@
         "writers": 0
       },
       "special-jr": {
-        "articles": 2,
-        "writers": 2
+        "articles": 1,
+        "writers": 1
       },
       "tomohisa-yamashita": {
         "articles": 2,
@@ -846,10 +846,10 @@
   "added_writers": 381,
   "writers_with_added_articles": 387,
   "new_writers_with_more_than_one_article": 186,
-  "added_articles": 1099,
+  "added_articles": 1098,
   "new_article_decades": {
     "2020": 425,
-    "2010": 636,
+    "2010": 635,
     "2000": 38
   },
   "new_source_platforms": {
@@ -864,7 +864,7 @@
   },
   "article_platforms": {
     "Seesaa": 6,
-    "はてなブログ": 882,
+    "はてなブログ": 881,
     "Ameba": 47,
     "個人ブログ": 16,
     "livedoor Blog": 4,
@@ -872,8 +872,8 @@
     "note": 139,
     "個人サイト": 1
   },
-  "new_feeds": 180,
-  "new_archived_verified_feeds": 164,
+  "new_feeds": 178,
+  "new_archived_verified_feeds": 166,
   "candidate_profiles": 2225,
   "unregistered_candidate_profiles": 2180,
   "attempted_profile_urls": 974,
@@ -893,7 +893,8 @@
     "既出URL・除外判断を保持": 10,
     "メモ・告知（保留）": 1,
     "同一URL": 1,
-    "同一記事本文": 1
+    "同一記事本文": 1,
+    "分類点検後に保留した対象外の公演評": 1
   },
   "failed_url_reasons": {
     "curl: (28) Connection timed out after 23002 milliseconds": 248,
@@ -920,5 +921,15 @@
     "curl: (28) Connection timed out after 23000 milliseconds": 1,
     "curl: (28) Connection timed out after 23007 milliseconds": 1,
     "curl: (28) Connection timed out after 23005 milliseconds": 1
+  },
+  "initial_production": {
+    "run_id": 47100455407,
+    "public_articles": 5134,
+    "public_writers": 1298,
+    "initial_collection_seconds": 690,
+    "previous_initial_collection_seconds": 643,
+    "new_feeds_success": 178,
+    "new_feeds_http_403": 2,
+    "new_source_feeds_after_correction": 178
   }
 }

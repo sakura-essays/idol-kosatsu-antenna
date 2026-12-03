@@ -49,6 +49,13 @@ class AutonomousTests(unittest.TestCase):
         self.assertEqual(self.classify('今日のバスケット観戦','野球のメンバーとバスケの選手。試合頑張ってほしい。'*10), 'excluded')
         self.assertNotEqual(self.classify('ある記録','野球の球技大会を見た。'*8+'AKB48は好き。'), 'published')
 
+    def test_starto_display_aliases_do_not_turn_common_terms_into_groups(self):
+        body = 'SKE48の公演でバンザイVenusを聴いた。SPECIAL OTHERSのライブも好き。'
+        self.assertEqual(self.classifier.subjects(body), {'ske48'})
+        self.assertEqual(self.classifier.subjects('ANN NEWSでNumber_iのライブ情報を見た。'), {'number-i'})
+        self.assertIn('news', self.classifier.subjects('NEWS LIVE TOURのコンサート'))
+        self.assertIn('bzai', self.classifier.subjects('B&ZAIのダンス'))
+
     def test_robots_wildcard_query_and_precedence(self):
         robots = Robots('User-agent: *\nDisallow: /api/\nDisallow: /*/comments$\nAllow: /api/public\n')
         self.assertFalse(robots.allows('https://note.com/api/anything'))
