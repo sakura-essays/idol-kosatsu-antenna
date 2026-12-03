@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fa5f91fc3998ac58b662","https://note.com/prismil/n/n537f1f760265","グループの幹を作る「音楽」の話【EBiDAN】","sd-c430a50e64189759","2026-11-23T13:11:19+00:00",["ebidan"],[],[],["ebidan","jp-male","stardust"],["music"]]];

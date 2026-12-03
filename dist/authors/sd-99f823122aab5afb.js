@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["eebd3d4c4e3339bf1e8f","https://note.com/yamchanman/n/nb55fc51b0264","夏の特大イベント！エビライの感想を書いていくよ！【吉田さんのフラッグ人気すぎて無理だった！】","sd-99f823122aab5afb","2026-09-14T10:45:46+00:00",["bullet-train","dish","ebidan","genjibu","icex","lienel","milk","one-n-only"],["shunta-kondo"],[],["ebidan","jp-male","stardust"],["industry","media","music","performance"]]];

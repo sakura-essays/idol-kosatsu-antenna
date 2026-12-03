@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5a78c78a5cd0c70bb7af","https://note.com/drharu0232/n/n54638ead2a27","[アイドル名盤紹介]バトル アンド ロマンス/ももいろクローバーZ(2011)","sd-334a881bd0bfa748","2024-06-17T08:55:37+00:00",["momoclo"],[],[],["jp-female","stapla","stardust"],["fandom"]]];

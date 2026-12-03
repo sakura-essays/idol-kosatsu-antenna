@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ef2b7f1c6626cb774517","https://t-k-t-official.hatenablog.com/entry/2025/01/04/090000","【非日記】365日間の「幕開け」と「リベンジ」から始まる「伝説」","sd-949024721a53ba42","2025-01-04T00:00:00+00:00",["tohoku"],["hinano-sakura"],[],["jp-female","stapla","stardust"],["live","music","performance"]]];

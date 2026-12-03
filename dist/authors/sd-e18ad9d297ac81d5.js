@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fb240fd86f35580a8248","https://note.com/rumie_241103/n/nbcca47bc9955","原因は自分にある。の楽曲を初めて聞く方へ","sd-e18ad9d297ac81d5","2026-11-19T15:39:24+00:00",["genjibu"],[],[],["ebidan","jp-male","stardust"],["live","music"]]];

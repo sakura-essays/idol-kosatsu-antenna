@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["946b8f09a15f7b0ec6bd","https://note.com/dragonmura/n/nb4d904ff38f0","「開花宣言！」～超ときめき♡宣伝部の今と生き様～","sd-856483579de88d4e","2026-01-31T14:25:11+00:00",["tokisen"],["julia-an"],[],["jp-female","stapla","stardust"],["fandom"]]];

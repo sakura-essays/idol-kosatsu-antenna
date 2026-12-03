@@ -69,12 +69,22 @@ function groupLabels(article) {
   }
   const title = C.norm(article.title);
   return article.group_ids.flatMap(id => {
-    const name = maps.groups.get(id)?.name || id;
+    const group = maps.groups.get(id);
+    const name = group?.name || id;
     const historical = design.historical[id];
-    const currentLabel = label('group', id, name, tone('groups', id));
-    if (!historical || !title.includes(C.norm(historical.name.replace(/46$/, '')))) return [currentLabel];
-    const formerLabel = label('group', id, historical.name, design.tones[historical.tone], name);
-    return title.includes(C.norm(name.replace(/46$/, ''))) ? [formerLabel, currentLabel] : [formerLabel];
+    const ended = group?.activity_ended ? '（活動終了）' : '';
+    const currentLabel = label('group', id, name + ended, tone('groups', id));
+    if (!historical) return [currentLabel];
+    const former = C.norm(historical.name.replace(/46$/, ''));
+    const current = C.norm(name.replace(/46$/, ''));
+    const overlappingNames = [name, ...group.aliases]
+      .map(alias => C.norm(alias))
+      .filter(alias => alias !== former && alias.includes(former))
+      .sort((a, b) => b.length - a.length);
+    const formerText = overlappingNames.reduce((text, alias) => text.replaceAll(alias, ''), title);
+    if (!formerText.includes(former)) return [currentLabel];
+    const formerLabel = label('group', id, historical.name + ended, design.tones[historical.tone], name);
+    return title.includes(current) ? [formerLabel, currentLabel] : [formerLabel];
   });
 }
 function platform(writer) {

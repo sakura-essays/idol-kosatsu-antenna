@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["7b6251f087c6ba0fbeed","https://note.com/kiriyama_lion/n/na114e89ef119","推しが謎イベに出る！と思って茨城まで行ったらオタクを舐めた酷いイベントだった話","kiriyama_lion","2026-10-06T11:15:33+00:00",["ebichu"],[],[],["jp-female"],[]]];
+window.ANTENNA.authorArticles=[["7b6251f087c6ba0fbeed","https://note.com/kiriyama_lion/n/na114e89ef119","推しが謎イベに出る！と思って茨城まで行ったらオタクを舐めた酷いイベントだった話","kiriyama_lion","2026-10-06T11:15:33+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],[]]];

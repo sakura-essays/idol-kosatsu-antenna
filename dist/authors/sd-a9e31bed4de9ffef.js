@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ef7fded26c0926e52e7d","https://note.com/musicinmylife/n/n64d3208efceb","私立恵比寿中学 \"スーパーヒーロー\" (2018)","sd-a9e31bed4de9ffef","2025-03-10T08:55:38+00:00",["ebichu","momoclo"],[],[],["jp-female","stapla","stardust"],["creators","live","music","performance"]]];

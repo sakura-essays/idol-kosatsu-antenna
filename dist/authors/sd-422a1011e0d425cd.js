@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["664e2b9611bc2cda1e59","https://gari-pippi.hatenablog.com/entry/2018/01/16/173922","超特急を下車した話","sd-422a1011e0d425cd","2018-01-16",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live"]]];

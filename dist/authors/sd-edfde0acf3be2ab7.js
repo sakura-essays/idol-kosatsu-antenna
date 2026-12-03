@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2ef5af78e75fa2931de1","https://ameblo.jp/toimayu/entry-11976540435.html","＊武道館の感動1","sd-edfde0acf3be2ab7","2015-01-02T10:41:32+00:00",["dish"],[],[],["ebidan","jp-male","stardust"],["history"]]];

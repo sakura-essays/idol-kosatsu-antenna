@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2948083e8ef829605e2e","https://note.com/yuritaro2026/n/ncb67502f9826","やわしゅんユニット曲「真・運命」リリースとか","sd-2b6d11a3866a77f1","2026-06-29T09:06:00+09:00",["milk"],["shunta-sono","juntaro-yamanaka"],[],["ebidan","jp-male","stardust"],["fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3f722089e28700ce2886","https://sansodo-natu.hatenablog.com/entry/ebichu/1stsingle","【レビュー・感想】私立恵比寿中学「仮契約のシンデレラ」-アイドルの本音？","sd-b3a3922e02b28281","2021-09-15T11:49:20+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["industry","live","music"]]];

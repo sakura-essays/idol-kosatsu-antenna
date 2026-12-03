@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d6bab68a76e6842ef7b3","https://ameblo.jp/fujisanshizuoka/entry-12416705879.html","2018.11.03 3B junior ラストライブ 恵比寿ガーデンホール","sd-26b3b4a7c8561773","2018-11-04T11:07:04+00:00",["3b-junior","hachimitsu-rocket","rockajaponica"],[],[],["jp-female","stapla","stardust"],["live"]]];

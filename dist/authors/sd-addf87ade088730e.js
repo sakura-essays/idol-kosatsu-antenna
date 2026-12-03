@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d5915b35be6d72ac37e3","https://note.com/yohaku_69_music/n/n24a349b700ba","『BUDDiiS』​本編終わりの照明と、目指す先が交差して伸びて見えた日｜ LiMiT 大阪公演✧︎*","sd-addf87ade088730e","2026-11-07T13:49:15+00:00",["buddiis"],[],[],["ebidan","jp-male","stardust"],["history","live","media","music","performance"]]];

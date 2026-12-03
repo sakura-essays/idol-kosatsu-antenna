@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f962d3fe12884f7e221d","https://spdr-questionnaire.hatenablog.com/entry/2019/12/19/213014","SUPER★DRAGON あなたが選ぶ2019年ベストソングは？","sd-6ec385612db27fd2","2019-12-19T12:30:14+00:00",["super-dragon"],[],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

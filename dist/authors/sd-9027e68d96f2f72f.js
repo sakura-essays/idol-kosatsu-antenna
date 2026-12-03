@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["82892fcf93d05da21659","https://note.com/karamiso_mcz/n/n5926c57d96d5","【考察】「5TH DIMENSION」と「GOUNN」から見る「ももクロの世界観」","sd-9027e68d96f2f72f","2024-12-09T12:54:07+00:00",["momoclo"],["shiori-tamai"],[],["jp-female","stapla","stardust"],["fandom"]]];

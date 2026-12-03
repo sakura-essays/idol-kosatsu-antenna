@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bbf3c9e5540fd571fb05","https://note.com/baru_t/n/na4e631dae876","ももクロ畑で育ったオタクが初乗車するまで","sd-7cd3463990fd8137","2023-12-14T07:57:59+00:00",["bullet-train","ebidan","milk","momoclo"],["haru-kashiwagi"],[],["ebidan","jp-female","jp-male","stapla","stardust"],["fandom","industry","live","media","performance"]]];

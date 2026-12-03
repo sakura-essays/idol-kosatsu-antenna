@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["80ccf29d374e5859832f","https://yl-bird.hatenablog.com/entry/2018/12/31/164306","超（スーパー）SSA備忘録","sd-1c4f86f50520218c","2018-12-31T07:43:06+00:00",["bullet-train"],["ryoga-funatsu","yuki-murata"],[],["ebidan","jp-male","stardust"],["live"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1e3bd298d8914706e4b6","https://one-time.hatenablog.com/entry/2022/12/14/100421","おとぎ話をモチーフにした魅力。迷い込んだ森で出会いたい君に － BUDDiiS「OZ」","sd-cf1ecabdb426cd5c","2022-12-14T01:04:21+00:00",["buddiis"],["shuto-mori"],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7774ae304c67e60233e7","https://note.com/fine_ruff88/n/n1c8cc255c2f1","はじめましての私立恵比寿中学","sd-84d1af89b7e944f4","2025-10-25T03:03:24+00:00",["ebichu"],["rika-mayama","ayaka-yasumoto","cocona-sakuragi"],[],["jp-female","stapla","stardust"],["performance"]]];

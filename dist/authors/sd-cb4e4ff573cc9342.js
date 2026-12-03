@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2a8fc25adb014061778f","https://note.com/hami_koro5361/n/n38fe1b951494","【感想】M!LKシャカリキレボリューション9/26福岡公演｜演出がすごくよかった！！","sd-cb4e4ff573cc9342","2026-09-27T01:13:00+09:00",["milk"],["daichi-shiozaki","hayato-sano","jinto-yoshida","juntaro-yamanaka","shunta-sono"],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

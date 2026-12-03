@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0fe5ceaf7d2d16e08c7b","https://note.com/m_inthenote/n/n4af2fb8aaac8","【感想】超特急のライブに行ってみた話","sd-a755c39628d138fa","2025-08-11T14:41:16+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["history","live","media","performance"]]];

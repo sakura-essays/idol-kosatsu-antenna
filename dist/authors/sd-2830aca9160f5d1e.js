@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["58e00d78270b742e40d7","https://note.com/u_koi/n/nc9cd0cda2b3a","【ライブメモ】ばってん少女隊×いぎなり東北産「地方創生ライブ～いぎなり少女隊～ in 仙台」1部（2022/09/24）","sd-2830aca9160f5d1e","2022-09-27T16:20:20+00:00",["batten","stapla","tohoku"],[],[],["jp-female","stapla","stardust"],["live"]]];

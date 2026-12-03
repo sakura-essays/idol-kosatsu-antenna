@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["af2c357bbad35b412a06","https://note.com/apt_human546/n/nc9f4e0a1ddcd","CDTVライブライブ秋の大感謝祭2026","sd-8262b3aaf09a4ca7","2026-09-15T11:09:21+00:00",["buddiis"],[],[],["ebidan","jp-male","stardust"],["live","media"]]];

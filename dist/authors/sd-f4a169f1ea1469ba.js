@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5d4c6866ae2741cf9610","https://neko-ssoo.hatenablog.com/entry/2018/05/12/084848","MAGiC BOYZはいいぞ","sd-f4a169f1ea1469ba","2018-05-11T23:48:48+00:00",["magic-boyz"],[],[],["ebidan","jp-male","stardust"],["history","live","music","performance"]]];

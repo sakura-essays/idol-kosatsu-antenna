@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["051cfa2df4b8020cacfe","https://note.com/eeyan_ke/n/n05e8d68e2f39","【雑感】原因は自分にある。LIVE TOUR 2023 -G=ø- 福岡","sd-48b8ae6b163996fa","2023-08-05T09:34:45+00:00",["ebidan","genjibu"],["jun-muto"],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

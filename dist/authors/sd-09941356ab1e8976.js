@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8d8285d9d2cc3eb5116f","https://note.com/makingdestiny_/n/n7b236bb36f91","超特急 夢の東京ドーム決定 おめでとう。","sd-09941356ab1e8976","2026-02-23T15:17:03+00:00",["bullet-train"],["haru-kashiwagi","yusuke-fukuda"],[],["ebidan","jp-male","stardust"],["industry","performance"]]];

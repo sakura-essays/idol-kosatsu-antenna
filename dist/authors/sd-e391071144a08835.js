@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6a0fb81a4b228df769d0","https://mas2038.hatenablog.com/entry/2017/10/04/185331","びしょ濡れの中、DISH//のライブに行ったはなし","sd-e391071144a08835","2017-10-04T09:53:31+00:00",["dish","ebidan"],["takumi-kitamura"],[],["ebidan","jp-male","stardust"],["industry","live","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c1f26a2ba08662874bfc","https://note.com/ggoy_0211/n/nddf74ca3df41","超特急のライブに初乗車した日のこと","sd-0ade97507ae97b43","2025-11-06T13:08:31+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live","performance"]]];

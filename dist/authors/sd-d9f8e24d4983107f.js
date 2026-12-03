@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["31e868b556fa98063031","https://note.com/pan_dd3/n/nc56805a63a7f","星をめざして -行くぜ！超ときめき♡宣伝部 in 幕張メッセ- ライブ感想","sd-d9f8e24d4983107f","2022-10-25T14:18:01+00:00",["tokisen"],[],[],["jp-female","stapla","stardust"],["live","performance"]]];

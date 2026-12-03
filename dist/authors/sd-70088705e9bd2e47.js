@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fd5ac1ae16b586ccb2c3","https://note.com/butakata100g198/n/nd4ddbfde8227","超ときめき宣伝部は強豪校だった","sd-70088705e9bd2e47","2026-01-04T12:02:04+00:00",["tokisen"],["kanami-tsujino"],[],["jp-female","stapla","stardust"],["live","music"]]];

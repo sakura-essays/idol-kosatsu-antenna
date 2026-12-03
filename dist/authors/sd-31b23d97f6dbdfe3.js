@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5fe80e8bfebab57cbe69","https://note.com/mochi_eceg/n/n51c8f9b85470","【現場記録】20251101 Livejack 2025 SMASH BEAT SP @大阪城ホール","sd-31b23d97f6dbdfe3","2025-11-08T02:16:38+00:00",["lienel"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

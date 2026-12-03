@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["111d47cdabaf38621e87","https://note.com/_rb0922/n/nd3ece53841c4","EBiDAN THE LIVE はギフトです","sd-64ac3dbc7c1833d5","2025-08-23T05:37:23+00:00",["bullet-train","ebidan"],[],[],["ebidan","jp-male","stardust"],["media"]]];

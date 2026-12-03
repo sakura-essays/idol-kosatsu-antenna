@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8931be316862a5d81224","https://note.com/babilog/n/n9f35ed734a36","好きな音楽〜私立恵比寿中学（エビ中）その１〜","sd-09fde22834bcc1e5","2020-11-15T09:08:12+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["live","media"]]];

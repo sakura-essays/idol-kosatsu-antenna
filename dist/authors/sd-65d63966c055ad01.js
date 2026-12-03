@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0ea95dc47c498d387630","https://ameblo.jp/et090806/entry-12391635096.html","6/3 DISH// 劇春ロックンロールダンスダンス革命 新潟","sd-65d63966c055ad01","2018-07-30T11:51:10+00:00",["dish"],[],[],["ebidan","jp-male","stardust"],["music","performance"]]];

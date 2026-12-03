@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["63da8138e695ca7b9e9d","https://note.com/odeco163/n/n3c287edefea3","原因は自分にある。が私の原因たる所以","sd-aa53afab96619734","2023-08-10T12:20:52+00:00",["bullet-train","ebidan","genjibu"],["kaname-yoshizawa"],[],["ebidan","jp-male","stardust"],["live"]]];

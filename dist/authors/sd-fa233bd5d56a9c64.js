@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bf0add38e01fc8533dce","https://note.com/takuchan4/n/n72e1d578983d","超特急に出会って約8年越しに乗車券を手にした話。","sd-fa233bd5d56a9c64","2025-08-14T07:49:23+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live"]]];

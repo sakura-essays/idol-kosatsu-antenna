@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6d6513470bd436f6319e","https://note.com/k_h_vatanabe/n/n32c0907b642e","【回顧録】クラポ解散から1年を経て","sd-35f8560a7f6161ad","2025-08-14T04:50:16+00:00",["crown-pop"],[],[],["jp-female","stapla","stardust"],["history","live","performance"]]];

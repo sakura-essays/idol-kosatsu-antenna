@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5449cdd0369cdc892676","https://ringo1943.hatenablog.com/entry/2026/08/17/145716","EBiDAN THE LIVE 2026","sd-9c0b1f1abb315482","2026-08-17T05:57:16+00:00",["bullet-train","dish","ebidan","genjibu","icex"],["haru-kashiwagi","kazuto-mokudai"],[],["ebidan","jp-male","stardust"],["history","industry","performance"]]];

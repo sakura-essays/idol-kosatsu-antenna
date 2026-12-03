@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["905c7e2b4be523e92406","https://note.com/quick_kudu7956/n/nef50a9f9dd72","『仮の現』を観測してきました","sd-97fb57a0fa6b4b02","2026-07-13T03:00:54+00:00",["genjibu"],[],[],["ebidan","jp-male","stardust"],["music"]]];

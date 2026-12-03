@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1c97d3507f16995e7679","https://note.com/address0517/n/n383a356de925","2022.3.13 IDORISE!! FESTIVAL 2022 DAY2 備忘録","sd-b78ef0a16cd872a1","2022-03-16T13:45:44+00:00",["amefurasshi","batten","crown-pop","tohoku","ukka"],["hana-kojima"],[],["jp-female","stapla","stardust"],["live","performance"]]];

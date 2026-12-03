@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bf8a64d1e5a9ec9025c2","https://note.com/sd_only/n/nbf8f61a816a0","恋焦がれた思い出","sd-a3a47bc4cf1800fe","2025-11-12T13:54:46+00:00",["super-dragon"],[],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

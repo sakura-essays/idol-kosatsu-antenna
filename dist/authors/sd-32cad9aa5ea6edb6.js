@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4da3c292fa573e12af57","https://idolhao.hatenablog.com/entry/2024/10/24/230229","僕は君で君は僕だから","sd-32cad9aa5ea6edb6","2024-10-24T14:02:29+00:00",["ebidan","sakurashimeji"],["gaku-tanaka","hyoga-takada"],[],["ebidan","jp-male","stardust"],["live","media","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c0cf2234ae0cd8ae609d","https://note.com/ystone_i/n/nf7946dc7bdf3","Sakurashimejiのギターが凄い！ from FREE LIVE TOUR 2026@福岡","sd-345c327d2479bf80","2026-09-22T15:27:13+00:00",["ebidan","sakurashimeji"],["gaku-tanaka","hyoga-takada"],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dea6e7f90503e5f62de2","https://note.com/mimi_pkpk5187/n/n4bcd21bf9215","原因は自分にある。に出会った頃","sd-18b9e4bd4cbb6167","2026-11-13T03:11:15+00:00",["ebidan","genjibu","milk"],[],[],["ebidan","jp-male","stardust"],["industry","music"]]];

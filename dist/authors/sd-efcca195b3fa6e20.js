@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fb9ef1c03e340b50c759","https://papenpucho.hatenablog.com/entry/2015/12/26/045134","ジャニオタが1曲もわからないのに超特急のライブに行ったら","sd-efcca195b3fa6e20","2015-12-25T19:51:34+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live","performance"]]];

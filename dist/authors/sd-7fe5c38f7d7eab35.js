@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["34b4eb280bd1ecbec557","https://ameblo.jp/shiro-ken1028/entry-12440273355.html","【iKON】PERFECT VALENTINE 2019","sd-7fe5c38f7d7eab35","2019-02-19T00:07:05+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

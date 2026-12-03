@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9bae40e435c98d2b4883","https://ameblo.jp/kabumegu/entry-12854723269.html","超特急RiBツアーへ乗車してきました（2日目）","sd-c6bce4f4847af8d6","2024-06-02T14:19:11+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live","performance"]]];

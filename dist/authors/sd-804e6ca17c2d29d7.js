@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cdd9fb3f0e544dd8e6b8","https://note.com/ikkei_usagiya/n/n46a4e31ba92d","「ばってん少女隊11周年記念ライブ」の感想などを","sd-804e6ca17c2d29d7","2026-07-09T11:17:27+00:00",["batten"],[],[],["jp-female","stapla","stardust"],["live","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7725a2f7f0412f1db4ad","https://kentono.hatenablog.com/entry/2012/11/13/103000","ももクロちゃんの男祭り2012の興奮","sd-dceb38c62b3b8280","2012-11-13",["momoclo"],[],[],["jp-female","stapla","stardust"],["history"]]];

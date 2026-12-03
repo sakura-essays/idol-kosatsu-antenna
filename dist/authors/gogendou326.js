@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["f2199adb5d2890732bff","https://note.com/gogendou326/n/n5957adb71fd6","推し活を振り返ってみた","gogendou326","2026-11-25T13:31:48+00:00",["akb48","momoclo","tokyo-girls-style"],["maeda-atsuko"],[],["48","jp-female"],[]]];
+window.ANTENNA.authorArticles=[["f2199adb5d2890732bff","https://note.com/gogendou326/n/n5957adb71fd6","推し活を振り返ってみた","gogendou326","2026-11-25T13:31:48+00:00",["akb48","momoclo","tokyo-girls-style"],["maeda-atsuko"],[],["48","jp-female","stapla","stardust"],[]]];

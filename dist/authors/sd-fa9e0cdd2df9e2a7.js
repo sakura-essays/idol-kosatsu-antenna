@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7556ca8af4be9f16a4e6","https://mmmzk-18.hatenablog.com/entry/2015/11/24/193611","女子ドル楽曲における一人称について－スターダストプロモーション編","sd-fa9e0cdd2df9e2a7","2015-11-24",["stardust-promotion","takoyaki-rainbow"],[],[],["culture","jp-female","stapla","stardust"],["music"]]];

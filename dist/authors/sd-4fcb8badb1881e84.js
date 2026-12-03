@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["161dc9e12558b9544511","https://ameblo.jp/dr-d-d/entry-12105750682.html","2015.12.12私立恵比寿中学年忘れ大学芸会「エビ中のオールアトラクスター」初日","sd-4fcb8badb1881e84","2015-12-13T03:58:20+00:00",["ebichu"],["rika-mayama","rina-matsuno","kaho-kobayashi","riko-nakayama"],[],["jp-female","stapla","stardust"],["live","media","music","performance"]]];

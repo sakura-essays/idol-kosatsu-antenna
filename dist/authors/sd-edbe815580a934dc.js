@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["be42f02c7fdfb357fb2c","https://ddotk.hatenablog.com/entry/2015/12/31/141303","キャパ1万人規模の会場で非アイドルを観てきた感想","sd-edbe815580a934dc","2015-12-31T05:13:03+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

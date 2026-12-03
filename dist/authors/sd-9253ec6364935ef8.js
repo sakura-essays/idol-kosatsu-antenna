@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["875e811f7696f4b6e1ea","https://note.com/shingenmochi524/n/n75593492b7c3","超特急と私。","sd-9253ec6364935ef8","2026-11-28T17:31:21+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

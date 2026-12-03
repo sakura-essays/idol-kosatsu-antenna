@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2f0f10915c02f582de2e","https://yukimisora.blog.fc2.com/blog-entry-10218.html","ももいろクローバーZ「バトル アンド ロマンス」の聴いちゃったよ感想だゼーット♪","sd-cf612c02da9a8bc3","2011-10-01",["momoclo"],[],[],["jp-female","stapla","stardust"],["history"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5835c89a2916de587df8","https://ym-koki.hatenablog.com/entry/2022/12/13/203016","SUPER★DRAGON BLUE 世論調査(非公式)集計結果【後編】","sd-06e78478fcf08ed4","2022-12-13T11:30:16+00:00",["super-dragon"],[],[],["ebidan","jp-male","stardust"],["history","industry","live","media","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3b389eac2c4a558aca74","https://note.com/light_koala308/n/n155515afebd7","EBiDANが紅白に出るので、やっと成仏できそうなPrizmaXのオタクの話","sd-d0c28bc2181fd4dd","2026-11-15T12:09:03+00:00",["ebidan","prizmax"],[],[],["ebidan","jp-male","stardust"],["fandom","history","industry","live","media","performance"]]];

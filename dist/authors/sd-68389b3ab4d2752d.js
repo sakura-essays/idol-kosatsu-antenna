@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d75c3f9a4a77e13a3eee","https://note.com/hi_suki_machi/n/na53a0cf076fb","#2 私立恵比寿中学(えびちゅう)の魅力、ツーマンライブ「ライブナタリー “私立恵比寿中学 × Juice=Juice”」について","sd-68389b3ab4d2752d","2025-12-18T13:29:25+00:00",["ebichu","juice"],[],[],["hello","jp-female","stapla","stardust"],["live","music","performance"]]];

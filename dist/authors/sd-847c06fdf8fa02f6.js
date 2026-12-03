@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5e5697f60f5e8bb16e65","https://note.com/a__to__0809/n/n5c3995686615","星を見つけた","sd-847c06fdf8fa02f6","2025-02-06T21:20:00+09:00",["battle-boys","ebidan","ebidan-next"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

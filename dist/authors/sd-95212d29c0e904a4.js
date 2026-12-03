@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3e381c8e1688abf4abc1","https://note.com/em_303_amen/n/n73b183539fb6","超特急のライブに初乗車して、彼らはエンタメ天才集団だと確信した","sd-95212d29c0e904a4","2020-01-17T03:41:11+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["industry","live","media","music","performance"]]];

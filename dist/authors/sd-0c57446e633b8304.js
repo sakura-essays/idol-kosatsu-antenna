@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1c54e3410e013432ff55","https://m-ta.hatenablog.com/entry/2017/04/23/143357","2017年ブレイク間違いなしのMAGiC BOYZ 〜ここがスゴイ編〜","sd-0c57446e633b8304","2017-04-23T05:33:57+00:00",["ebidan","magic-boyz"],[],[],["ebidan","jp-male","stardust"],["history","music"]]];

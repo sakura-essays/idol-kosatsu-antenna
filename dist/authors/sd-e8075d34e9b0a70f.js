@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7f67b593166d072c6817","https://hammygroove.hatenablog.com/entry/2021/06/21/190109","超特急の沼に落ちる備忘録【初乗車まで】","sd-e8075d34e9b0a70f","2021-06-21T10:01:09+00:00",["bullet-train","momoclo"],[],[],["ebidan","jp-female","jp-male","stapla","stardust"],["live","music","performance"]]];

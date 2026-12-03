@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d6e721f249d1acc453d3","https://note.com/shinbeehemuhemu/n/n1b7d89a232c5","【おすすめの曲】今聴いてほしいSUPER★DRAGONの楽曲！！","sd-da724924ee1ad43e","2026-03-19T14:13:09+00:00",["super-dragon"],[],[],["ebidan","jp-male","stardust"],["music","performance"]]];

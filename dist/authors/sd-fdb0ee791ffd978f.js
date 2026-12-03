@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b772c78e77874d2c8c2e","https://note.com/meemeeeeee/n/n296bae3b2820","げんじぶは、7人の声で完成する。――杢代和人は、ユニゾンの「だし」なのかもしれない。","sd-fdb0ee791ffd978f","2026-11-13T09:16:59+00:00",["genjibu"],["takato-okura","kosaku-koizumi","masaya-sakuragi","ryota-nagano","jun-muto","kazuto-mokudai","kaname-yoshizawa"],[],["ebidan","jp-male","stardust"],["performance"]]];

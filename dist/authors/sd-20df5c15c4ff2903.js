@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6f2aa89307aa8ba4b4f7","https://note.com/topoly/n/n228a1bc75acc","2024年振り返り EBiDAN編","sd-20df5c15c4ff2903","2024-12-25T05:59:52+00:00",["bullet-train","ebidan"],[],[],["ebidan","jp-male","stardust"],["live"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8455d9976325b8268490","https://note.com/yona_s2/n/n1d764ecea6af","売れていくEBiDANを見て、思うこと。","sd-c4b473f402084ed1","2026-10-25T20:18:11+00:00",["ebidan"],[],[],["ebidan","jp-male","stardust"],["industry"]]];

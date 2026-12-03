@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6c39e56af7e6b921ed84","https://note.com/yoshizo496/n/n86c0fa9a87e1","LumiUnion Final Journey@ところざわサクラタウン 2026.03.15","sd-19c038f22e2b72f4","2026-03-22T10:08:58+00:00",["lumiunion"],[],[],["jp-female","stapla","stardust"],["history","live","music","performance"]]];

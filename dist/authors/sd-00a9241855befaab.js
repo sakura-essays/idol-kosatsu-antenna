@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["714c991def4971efd517","https://note.com/_dbt_i/n/n7d7c259e7584","2年ぶりのDISH//のライブで「人生」を感じた","sd-00a9241855befaab","2026-06-13T06:59:48+00:00",["dish"],[],[],["ebidan","jp-male","stardust"],["live"]]];

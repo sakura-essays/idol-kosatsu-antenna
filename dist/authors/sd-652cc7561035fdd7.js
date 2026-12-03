@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5fa50a0a71d25847ef63","https://mrt4.hatenablog.com/entry/2018/03/14/073519","2018年3月13日、約5年追ってた推しがグループを脱退しました","sd-652cc7561035fdd7","2018-03-13T22:35:19+00:00",["bullet-train","dish"],[],[],["ebidan","jp-male","stardust"],["industry","performance"]]];

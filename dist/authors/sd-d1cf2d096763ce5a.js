@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0b707f8dcc9ad957d968","https://note.com/sck_kt/n/n12f50ad8b0ad","EBiDAN(エビダン)のライブを見た話","sd-d1cf2d096763ce5a","2026-08-22T07:33:38+00:00",["bullet-train","ebidan","milk"],[],[],["ebidan","jp-male","stardust"],["industry","live"]]];

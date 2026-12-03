@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1995c1a6a87dd9785b50","https://note.com/mana15ebc/n/n0f95968e5d06","私立恵比寿中学との歩み","sd-9e3ffea6c5db172d","2026-08-19T20:22:29+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["performance"]]];

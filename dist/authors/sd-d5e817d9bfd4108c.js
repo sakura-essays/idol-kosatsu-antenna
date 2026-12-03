@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b5afb07f72f5c24ae1c1","https://note.com/r_fourleafclover/n/ndf2d01cc5465","EBiDANの歌詞から学ぶセルフマインドケア","sd-d5e817d9bfd4108c","2026-08-28T13:47:24+00:00",["ebidan"],[],[],["ebidan","jp-male","stardust"],["music"]]];

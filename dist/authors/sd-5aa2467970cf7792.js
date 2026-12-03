@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a3c44fcb55f0f905ffa7","https://mns.hatenablog.com/entry/2026/03/21/181009","『AMEFURASSHI IS HERE』","sd-5aa2467970cf7792","2026-03-21T09:10:09+00:00",["amefurasshi"],["hana-kojima","moeka-suzuki"],[],["jp-female","stapla","stardust"],["history","industry","live","media","music","performance"]]];

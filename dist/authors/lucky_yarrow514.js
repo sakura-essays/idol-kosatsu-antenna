@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["5a6c90628c4b1d3e782e","https://note.com/lucky_yarrow514/n/n1ea633150f89","伊東グルメ旅（聖地巡礼）1日目","lucky_yarrow514","2026-09-25T07:52:56+00:00",["bullet-train"],[],[],["jp-male"],[]]];
+window.ANTENNA.authorArticles=[["5a6c90628c4b1d3e782e","https://note.com/lucky_yarrow514/n/n1ea633150f89","伊東グルメ旅（聖地巡礼）1日目","lucky_yarrow514","2026-09-25T07:52:56+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],[]]];

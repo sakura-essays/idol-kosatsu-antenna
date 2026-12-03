@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["124101b9f9391ce4cec9","https://note.com/shinpi_thai_/n/na76618fd6278","【ONEN'ONLY】 初の武道館で感じた彼らの決意","sd-691947f334444608","2025-06-22T03:53:28+00:00",["ebu","one-n-only","satori-boys-club"],["hayato-takao"],[],["ebidan","jp-male","stardust"],["fandom"]]];

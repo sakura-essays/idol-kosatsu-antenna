@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3641a1f36c851ef9e0b5","https://ameblo.jp/johnnys2007heysayjump/entry-12068972625.html","超特急が“男泣き” 涙で夏ツアー完走＜ライブレポ・セットリスト＞","sd-91759293b06f759a","2015-08-28T23:10:20+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live"]]];

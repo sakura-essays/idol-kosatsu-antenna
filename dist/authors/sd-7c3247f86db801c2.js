@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dbb5b618f55398060e37","https://note.com/momijidaze/n/n8cf31346961d","突如自分が\"イイじゃん・滅！・爆裂\"をほぼ聴いてない事に気がついたオタクのnote","sd-7c3247f86db801c2","2026-03-18T08:50:32+00:00",["genjibu","milk"],[],[],["ebidan","jp-male","stardust"],["fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4ac3392454ad3b8f5e69","https://note.com/calm_garlic5473/n/nd37193d5c6e7","ギターデュオSakurashimejiの新曲『あなたの声になれたら』が急上昇！10年以上の絆と心に寄り添う歌声を部室で徹底解剖！","sd-0a0c68a74be38afb","2026-11-07T12:37:20+00:00",["sakurashimeji"],["gaku-tanaka","hyoga-takada"],[],["ebidan","jp-male","stardust"],["music","performance"]]];

@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["28de4a2a72d811fb9943","https://note.com/takahirock16/n/n01cab1763e91","咲良菜緒という「意思」 〜13年8ヶ月のアイドル活動で得たキャリアとしての“強み”〜","takahirock16","2026-09-12T12:56:24.000+09:00",["team-shachi"],[],[],["jp-female"],["member","history","industry"]]];
+window.ANTENNA.authorArticles=[["28de4a2a72d811fb9943","https://note.com/takahirock16/n/n01cab1763e91","咲良菜緒という「意思」 〜13年8ヶ月のアイドル活動で得たキャリアとしての“強み”〜","takahirock16","2026-09-12T12:56:24.000+09:00",["team-shachi"],[],[],["jp-female","stapla","stardust"],["member","history","industry"]]];

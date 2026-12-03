@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0f011eff6ce4ec901ccc","https://becobeco.hatenablog.com/entry/2020/11/05/171131","なぜ今超特急にハマったのか―オタク歴半年の今解析してみるブログ―","sd-6feee03dbbebe8a6","2020-11-05T08:11:31+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["fandom","performance"]]];

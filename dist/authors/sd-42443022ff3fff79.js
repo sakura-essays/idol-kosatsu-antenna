@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9e98089bf424cf169640","https://ameblo.jp/ehcc33/entry-12956526890.html","2026.2.12 3B junior第31回定例公演 はばたけ3B junior","sd-42443022ff3fff79","2026-03-09T11:34:08+00:00",["3b-junior"],[],[],["jp-female","stapla","stardust"],["history","live"]]];

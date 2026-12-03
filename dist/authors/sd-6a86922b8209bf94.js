@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b7cff2f6c106aa8ddf00","https://note.com/y_machine770022k/n/n2c22a48397cd","音楽3；お別れソング、になってしまうのか？","sd-6a86922b8209bf94","2026-01-24T13:25:00+09:00",["lumiunion"],[],[],["jp-female","stapla","stardust"],["history","live","music"]]];

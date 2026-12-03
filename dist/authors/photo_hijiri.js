@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["98c51684441d8097ef6f","https://note.com/photo_hijiri/n/nd7ee40036d1b","30歳を超えて初めてアイドルにはまってペンライトを振る。 私立恵比寿中学 BAND OF EBICHU 神戸公演の感想","photo_hijiri","2026-11-13T02:26:30.000+09:00",["ebichu"],[],[],["jp-female"],["live","performance","fandom"]]];
+window.ANTENNA.authorArticles=[["98c51684441d8097ef6f","https://note.com/photo_hijiri/n/nd7ee40036d1b","30歳を超えて初めてアイドルにはまってペンライトを振る。 私立恵比寿中学 BAND OF EBICHU 神戸公演の感想","photo_hijiri","2026-11-13T02:26:30.000+09:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["live","performance","fandom"]]];

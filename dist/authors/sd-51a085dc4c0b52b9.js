@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["640a1ae974bf90405712","https://note.com/harachan_115/n/ne32e1904fbcc","【ライブレポート】超ときめき♡宣伝部のきみのハートにロックオンTOUR 2024","sd-51a085dc4c0b52b9","2024-09-29T19:23:35+00:00",["tokisen"],["julia-an","hitoka-sakai","haruka-koizumi","hiyori-yoshikawa"],[],["jp-female","stapla","stardust"],["live","music","performance"]]];

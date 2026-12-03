@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fefa30fe3d1023a50249","https://note.com/mogitti_3/n/na562829f291b","#とき宣超最強ツアー 大阪城ホール公演を見て","sd-90f0abb6b1b65866","2025-10-04T02:29:46+00:00",["tokisen"],[],[],["jp-female","stapla","stardust"],["live","music","performance"]]];

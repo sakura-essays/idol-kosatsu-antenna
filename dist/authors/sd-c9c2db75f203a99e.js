@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3455ca64486b3f8049bc","https://note.com/i_pnd17/n/n25760ec70d5c","記念の日に立ち会えた話","sd-c9c2db75f203a99e","2023-08-19T15:19:00+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["music","performance"]]];

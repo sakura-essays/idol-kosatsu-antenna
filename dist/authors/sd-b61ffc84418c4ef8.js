@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a1bb1c934640906be996","https://note.com/jimmytnym/n/n82885ddf2f0e","私立恵比寿中学(えびちゅう)メンバー紹介🦐(ふるっぱー視点)","sd-b61ffc84418c4ef8","2026-01-04T12:35:57+00:00",["ebichu","fruits-zipper"],["riko-nakayama"],[],["jp-female","stapla","stardust"],["history","member"]]];

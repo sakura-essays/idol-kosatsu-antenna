@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3c5cbac497009cca0457","https://note.com/kyonek/n/nb02fbefec38a","おばーちゃんの “ONE N’ ONLY” 考察〜","sd-9081813b0e7165e0","2021-10-12T21:41:51+00:00",["ebu","one-n-only","satori-boys-club"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

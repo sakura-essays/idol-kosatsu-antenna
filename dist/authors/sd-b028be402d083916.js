@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["32e77e555a63b3a2d63a","https://note.com/lifeismee/n/ne1f207915c15","EBiDANはなぜ横に広がる？『箱推し』の仕組み","sd-b028be402d083916","2026-09-21T08:15:03+00:00",["bullet-train","ebidan","milk","one-n-only"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

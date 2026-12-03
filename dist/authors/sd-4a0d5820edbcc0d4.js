@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bdc82bdfb2733fce82e2","https://www.ongakunojouhou.com/entry/2019/12/18/185452","私立恵比寿中学の『playlist』は｢アイドルのアルバム｣として名盤（感想・レビュー）","sd-4a0d5820edbcc0d4","2019-12-18T09:54:52+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["history","music","performance"]]];

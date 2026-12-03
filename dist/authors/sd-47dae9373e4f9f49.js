@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["10eb10df7e3c8cc9c145","https://note.com/lucria_tea13/n/nbd7cef86f0de","個人的推し曲メモ〜2026 10月 EBiDAN ばっかり編〜","sd-47dae9373e4f9f49","2026-10-29T14:20:38+00:00",["ebidan","genjibu","lienel"],[],[],["ebidan","jp-male","stardust"],["music","performance"]]];

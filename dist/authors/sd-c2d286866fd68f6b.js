@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6bfa223fdf171e8a1055","https://note.com/dadgad/n/n16e5b0d12b0f","星の数え方(私立恵比寿中学)からたどるR&Bソウルコーラスの歴史","sd-c2d286866fd68f6b","2022-06-24T12:10:33+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["history","performance"]]];

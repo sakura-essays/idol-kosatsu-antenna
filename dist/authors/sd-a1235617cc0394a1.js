@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6d33119ff02d78c31fa8","https://meg32489.hatenadiary.jp/entry/2017/08/07/234217","ついに、EBiDAN THE LIVE 2017に行って来た","sd-a1235617cc0394a1","2017-08-07T14:42:17+00:00",["bullet-train","ebidan"],[],[],["ebidan","jp-male","stardust"],["performance"]]];

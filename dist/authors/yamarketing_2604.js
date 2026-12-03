@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["b7aa4d35c447e6010941","https://note.com/yamarketing_2604/n/nf170509a2309","箱推しに学ぶ、「好き」を増やすマーケティング","yamarketing_2604","2026-11-06T15:05:08+00:00",["arashi","kis-my-ft2","milk","sixtones","smap"],["matsumura-hokuto"],[],["jp-male","starto"],[]]];
+window.ANTENNA.authorArticles=[["b7aa4d35c447e6010941","https://note.com/yamarketing_2604/n/nf170509a2309","箱推しに学ぶ、「好き」を増やすマーケティング","yamarketing_2604","2026-11-06T15:05:08+00:00",["arashi","kis-my-ft2","milk","sixtones","smap"],["matsumura-hokuto"],[],["ebidan","jp-male","stardust","starto"],[]]];

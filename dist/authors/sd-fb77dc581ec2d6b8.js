@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f59fe8ec3b34948b2521","https://ameblo.jp/y01h18r73-kizuna/entry-12214780554.html","『EBiDAN THE UNiON〜HALLOWEEN PARTY 2016〜』に行って来た～♪","sd-fb77dc581ec2d6b8","2016-11-05T02:50:45+00:00",["ebidan"],[],[],["ebidan","jp-male","stardust"],["live","media","performance"]]];

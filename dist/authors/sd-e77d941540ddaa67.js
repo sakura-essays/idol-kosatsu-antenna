@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e5fcc53ec7bf7d084065","https://note.com/100dstotrainno8/n/n67d1e9f0990a","【通過待ち8回目】主に原因は自分にある。さんの「ニヒリズムプリズム」の話題を中心に。","sd-e77d941540ddaa67","2026-03-17T13:18:58+00:00",["bullet-train","genjibu","milk"],[],[],["ebidan","jp-male","stardust"],["media","music","performance"]]];

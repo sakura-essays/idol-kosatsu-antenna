@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["43bc819ad3fee4cd3f89","https://atmark-jt.blogspot.com/2010/10/momoiro-clover-ishimaru-soft.html","ももいろクローバー セカンドデビューツアー秋の陣～天下を獲りにいくぜっっ!!～ @ ishimaru soft 本館","sd-f9402568cea03918","2010-10-02T10:30:00+00:00",["momoclo"],["reni-takagi"],[],["jp-female","stapla","stardust"],["industry","live","performance"]]];

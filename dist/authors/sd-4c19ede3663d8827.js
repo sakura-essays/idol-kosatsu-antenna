@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a1537b841622cf6b935f","https://note.com/bakechi/n/n30e20808e8a3","正しい未来はわからないけれど、自分で選んだ道ならば間違いなく正しい。","sd-4c19ede3663d8827","2025-10-02T15:59:00+00:00",["super-dragon"],[],[],["ebidan","jp-male","stardust"],["live","music"]]];

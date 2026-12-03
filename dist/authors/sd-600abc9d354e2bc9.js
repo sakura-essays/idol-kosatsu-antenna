@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["37a00fc820f18031f68b","https://akih-ito.blogspot.com/2013/01/2013ver.html","アイドル戦国時代 (2013年ver.)","sd-600abc9d354e2bc9","2013-01-08T16:17:00.003000+00:00",["momoclo"],[],[],["jp-female","stapla","stardust"],["media","performance"]]];

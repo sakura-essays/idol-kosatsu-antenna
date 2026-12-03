@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8fbb0e73d67a0fd3b1ae","https://kaichan2train.hatenablog.com/entry/2022/12/27/171943","もう付き添いなんかじゃない 乗車歴4年の8号車のつぶやき","sd-37d138164e5ea6f5","2022-12-27",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e39e9618461287123588","https://note.com/keroyonka/n/n2e8577aac4f9","AMEFURASSHIの降らせた雨とは何だったのか","sd-0f034988627b288b","2026-03-18T10:22:28+00:00",["amefurasshi"],[],[],["jp-female","stapla","stardust"],["live","music"]]];

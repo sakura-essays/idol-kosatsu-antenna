@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cb3479c4e07bff29cdb5","https://appleringo.hatenablog.com/entry/2026/06/15/001320","巡りゆく四季と積み重なる可能性に──原因は自分にある。「LIVE TOUR 2026 輪廻の箱庭」げんじぶ 感想など","sd-a95e5fa02df95434","2026-06-14T15:13:20+00:00",["genjibu"],[],[],["ebidan","jp-male","stardust"],["history","industry","live","music","performance"]]];

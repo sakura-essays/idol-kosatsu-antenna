@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8b71a1092ba5f8d5ace6","https://milch2nite.hatenablog.com/entry/2015/12/26/224801","バンギャでド新規のジャニヲタが超特急を観に行った話","sd-5565000aceabbcbf","2015-12-26T13:48:01+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

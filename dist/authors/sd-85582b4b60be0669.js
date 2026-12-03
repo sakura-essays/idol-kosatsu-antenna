@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d7ff50fd47329b3a5c9d","https://note.com/tokimekekirameke/n/n004635f60078","信じ抜けよ 愛し抜くぜ │ 氣志團万博2026 Day2","sd-85582b4b60be0669","2026-11-22T14:36:43+00:00",["lienel","momoclo","tokisen"],[],[],["ebidan","jp-female","jp-male","stapla","stardust"],["music","performance"]]];

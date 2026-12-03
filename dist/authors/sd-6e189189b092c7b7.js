@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["deec0320ce90c833cd2a","https://aro-ctq666.hatenablog.com/entry/2015/12/30/184628","“楽しむ”ということ。 2015超特急クリスマスライブを経て。","sd-6e189189b092c7b7","2015-12-30",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["live"]]];

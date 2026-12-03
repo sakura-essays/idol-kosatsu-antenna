@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["59083dbf362258de1399","https://note.com/uni135790/n/n61422bdf0ec0","げんじぶ歌声考察","sd-1fc0249250234986","2026-11-10T06:15:10+00:00",["genjibu"],["jun-muto"],[],["ebidan","jp-male","stardust"],["music","performance"]]];

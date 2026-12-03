@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e70d9b4aafc406f7817f","https://note.com/hyksntiwwwww/n/n86b0b94218e3","この曲私の事を歌ってる","sd-263577b9da582494","2026-05-05T10:25:07+00:00",["sakurashimeji"],["gaku-tanaka"],[],["ebidan","jp-male","stardust"],["music"]]];
