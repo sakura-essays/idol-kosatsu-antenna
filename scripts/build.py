@@ -3,6 +3,30 @@ import collections,html,json,shutil,re,hashlib
 from feed import ROOT,read,write
 from catalog import load_catalog
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
+
+def visual_settings(taxonomy):
+    design = read(ROOT/'config/group-colors.json', {})
+    tones = design['tones']
+    if any(not re.fullmatch(r'#[0-9a-fA-F]{6}', value) for value in tones.values()):
+        raise ValueError('Group colours must be six-digit hex values')
+    groups = {group['id']: group for group in taxonomy['groups']}
+    categories = {category['id'] for category in taxonomy['categories']}
+    for key, valid in [('groups', groups), ('historical', groups), ('group_scopes', groups),
+                       ('categories', categories), ('category_scopes', categories)]:
+        unknown = design[key].keys() - valid
+        if unknown:
+            raise ValueError(f'{key}: unknown catalogue IDs {sorted(unknown)}')
+    for group_id, label in design['historical'].items():
+        if label['name'] not in groups[group_id]['aliases']:
+            raise ValueError(f'{group_id}: historical name must be a catalogue alias')
+    references = [design['default'], *design['groups'].values(), *design['categories'].values(),
+                  *(label['tone'] for label in design['historical'].values())]
+    if any(tone not in tones for tone in references):
+        raise ValueError('Unknown group colour tone')
+    if not set([*design['group_scopes'].values(), *design['category_scopes'].values()]) <= {'women', 'men', 'mixed'}:
+        raise ValueError('Unknown group scope')
+    return design
+
 def build():
     records,sources,tax=load_catalog();settings=read(ROOT/'config/settings.json',{})
     if len({s['id'] for s in sources})!=len(sources):raise ValueError('Duplicate author ID')
@@ -18,7 +42,7 @@ def build():
         if p['url'] in available and p.get('reviewed_at') and p.get('criteria') and 1<=len(p.get('note',''))<=160 and p['url'] not in {x['url'] for x in picks}:picks.append({'url':p['url'],'note':p['note']})
     out=ROOT/'dist';out.mkdir(exist_ok=True)
     for p in (ROOT/'web').iterdir():shutil.copy2(p,out/p.name)
-    data=dict(articles=articles,authors=authors,taxonomy=tax,settings=settings,pickups=picks[:6])
+    data=dict(articles=articles,authors=authors,taxonomy=tax,settings=settings,pickups=picks[:6],visual=visual_settings(tax))
     payload=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
     (out/'data.js').write_text('window.ANTENNA='+payload+';\n')
     template=(ROOT/'web/index.html').read_text()

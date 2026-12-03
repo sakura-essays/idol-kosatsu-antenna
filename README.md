@@ -29,6 +29,7 @@ python scripts/build.py
 |`config/manual_articles.json`|元記事で確認した過去記事。確認日と根拠必須|
 |`config/moderation.json`|記事単位の承認、訂正、URL・書き手の掲載停止|
 |`config/taxonomy.json`|大分類・グループ・人物・楽曲の固有IDと表記揺れ|
+|`config/group-colors.json`|表示用のグループ色、旧名の色、女性・男性・横断の絞り込み用設定|
 |`config/pickups.json`|本文を読み選考したURLと紹介文。初期は空|
 |`config/candidates.json`|初期候補。公開フィードと記事を再判定|
 |`state/articles.json`|蓄積メタデータ。本文は含めない|
@@ -36,6 +37,12 @@ python scripts/build.py
 |`state/status.json`|直近の取得成否|
 |`web/`|画面編集元|
 |`dist/`|生成済み公開ファイル。直接編集しない|
+
+## グループの表示色を追加する
+
+分類辞書のグループIDを `config/group-colors.json` の `groups` に登録し、`tones` の色名を指定します。通常の表記揺れには同じIDの色を使用します。新しい色を作る場合は、通常・ホバー時の淡い背景に対してラベル文字が4.5:1以上になる濃さを選びます。色未設定のIDには既定色が適用されます。
+
+女性・男性の区分は `category_scopes` を基本とし、K-POP・海外・男女混合など、個別指定が必要な場合は `group_scopes` に設定します。色や閲覧用フィルターの設定は、掲載・収集の判定には使いません。
 
 ## 編集・取り下げ
 

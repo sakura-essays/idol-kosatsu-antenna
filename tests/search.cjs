@@ -11,3 +11,26 @@ console.log(`Search/discovery assertions passed; 30,000 metadata rows filter + f
 const skew=[...Array.from({length:29001},()=>a),...Array.from({length:999},(_,i)=>({...a,author_id:'other'+i}))];const skewStart=performance.now();const interleaved=C.balanced(skew);assert.equal(interleaved.length,30000);assert.equal(new Set(interleaved.slice(0,1000).map(x=>x.author_id)).size,1000);console.log('30,000 skewed-author rows: '+(performance.now()-skewStart).toFixed(1)+' ms.');
 
 const ive={...a,group_ids:['ive'],search:C.norm('IVE concert')};const live={...a,group_ids:['ryutist'],search:C.norm('RYUTist LAST HOME LIVE')};assert.equal(C.filter([ive,live],{q:'IVE'},[{id:'ive',name:'IVE',aliases:[]}]).length,1);console.log('Exact IVE group query excludes incidental LIVE substring.');
+
+const design = require('../config/group-colors.json');
+const groups = new Map(require('../config/taxonomy.json').groups.map(group => [group.id, group]));
+function scoped(group_ids, category_ids) {
+  const article = {...a, group_ids, category_ids};
+  return {...article, scopes: C.articleScopes(article, groups, design)};
+}
+const scopedRows = [
+  scoped(['bts'], ['kpop']),
+  scoped(['ive'], ['kpop']),
+  scoped(['akb48', 'milk'], ['48', 'jp-male']),
+  scoped(['nogizaka46', 'sakurazaka46'], ['sakamichi']),
+  scoped(['yoshimotozaka'], ['sakamichi']),
+  scoped([], ['culture']),
+  scoped([], ['jp-female']),
+  scoped(['future-id'], ['overseas']),
+];
+assert.equal(C.filter(scopedRows, {}).length, 8);
+assert.equal(C.filter(scopedRows, {scope:'women'}).length, 5);
+assert.equal(C.filter(scopedRows, {scope:'men'}).length, 3);
+assert.equal(C.filter(scopedRows, {scope:'cross'}).length, 4);
+assert.deepEqual(C.filter(scopedRows, {scope:'cross', group:'akb48'}), [scopedRows[2]]);
+assert.deepEqual(C.filter(scopedRows, {scope:'men', category:'kpop'}), [scopedRows[0]]);
