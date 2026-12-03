@@ -67,6 +67,10 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
         if u not in records:records[u]={**item,'url':u,'origin':'manual','status':'pending'}
     decisions={canonical(k):v for k,v in moderation.get('articles',{}).items()}
     ids={k:{v['id'] for v in tax[k]} for k in ('groups','members','songs','categories','topics')}
+    collections_by_group = {group['id']: group['collection_category_ids']
+                            for group in tax['groups'] if group.get('collection_category_ids')}
+    if any(not set(categories) <= ids['categories'] for categories in collections_by_group.values()):
+        raise ValueError('Unknown collection category')
     fields={'group_ids':'groups','member_ids':'members','song_ids':'songs','category_ids':'categories','topic_ids':'topics'}
     from publication import automatic,VERSION,EVIDENCE_VERSION,digest,taxonomy_hash
     migration=read(ROOT/'config/publication.json',{}) if settings is None else settings
@@ -147,6 +151,10 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
             if o.get('status')=='published' and o.get('verified_nonfiction') and o.get('reviewed_at') and valid_date(a.get('published_at')) and a['category_ids']:
                 a['status']='published';a['reason']='元記事を確認・掲載承認済み'
         if o.get('status') in ('pending','excluded'):a['status']=o['status'];a['reason']='管理者による保留・除外'
+        if collections_by_group:
+            a['category_ids'] = sorted(set(a['category_ids']) |
+                                       {category for group in a['group_ids']
+                                        for category in collections_by_group.get(group, ())})
         if u in blocked or a['author_id'] in blocked_authors or not source or a['author_id'] in stopped:
             a['status']='excluded';a['reason']='掲載停止（再取得防止）';method='block'
         if autonomous and a['status']=='published':

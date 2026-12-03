@@ -50,6 +50,36 @@
     {
       "id": "culture",
       "name": "アイドル文化・業界論"
+    },
+    {
+      "id": "stapla",
+      "name": "スタプラ・スターダスト系女性",
+      "aliases": [
+        "スタプラ",
+        "STAR PLANET",
+        "STARDUST PLANET",
+        "スタープラネット",
+        "スターダストプラネット"
+      ]
+    },
+    {
+      "id": "ebidan",
+      "name": "EBiDAN・スターダスト系男性",
+      "aliases": [
+        "EBiDAN",
+        "恵比寿学園男子部",
+        "エビダン"
+      ]
+    },
+    {
+      "id": "stardust",
+      "name": "スターダスト系",
+      "aliases": [
+        "スターダスト",
+        "スタダ",
+        "スターダスト系アイドル",
+        "スターダストプロモーション"
+      ]
     }
   ],
   "groups": [
@@ -302,7 +332,17 @@
       "name": "ももいろクローバーZ",
       "category_id": "jp-female",
       "aliases": [
-        "ももクロ"
+        "ももクロ",
+        "ももいろクローバー",
+        "ももクロZ",
+        "モノノフ"
+      ],
+      "search_only_aliases": [
+        "モノノフ"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
       ]
     },
     {
@@ -310,7 +350,16 @@
       "name": "私立恵比寿中学",
       "category_id": "jp-female",
       "aliases": [
-        "エビ中"
+        "エビ中",
+        "えびちゅう",
+        "エビ中ファミリー"
+      ],
+      "search_only_aliases": [
+        "エビ中ファミリー"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
       ]
     },
     {
@@ -389,13 +438,39 @@
       "id": "milk",
       "name": "M!LK",
       "category_id": "jp-male",
-      "aliases": []
+      "aliases": [
+        "MILK",
+        "ミルク",
+        "み！るきーず",
+        "みるきーず",
+        "ミルキーズ"
+      ],
+      "search_only_aliases": [
+        "MILK",
+        "ミルク"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
     },
     {
       "id": "bullet-train",
       "name": "超特急",
       "category_id": "jp-male",
-      "aliases": []
+      "aliases": [
+        "BULLET TRAIN",
+        "8号車",
+        "八号車"
+      ],
+      "search_only_aliases": [
+        "8号車",
+        "八号車"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
     },
     {
       "id": "jo1",
@@ -565,9 +640,16 @@
       "name": "SUPER★DRAGON",
       "category_id": "jp-male",
       "aliases": [
-        "SUPER DRAGON"
+        "SUPER DRAGON",
+        "SUPER☆DRAGON",
+        "SUPERDRAGON",
+        "スパドラ"
       ],
-      "kind": "group"
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
     },
     {
       "id": "shimmer-shrimpmer",
@@ -657,9 +739,19 @@
       "category_id": "jp-male",
       "aliases": [
         "げんじぶ",
-        "原因は自分にある"
+        "原因は自分にある",
+        "Genjibu",
+        "GNJB",
+        "BATTLE STREET"
       ],
-      "kind": "group"
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ],
+      "search_only_aliases": [
+        "原因は自分にある"
+      ]
     },
     {
       "id": "kokoiya",
@@ -746,9 +838,16 @@
       "aliases": [
         "超ときめき宣伝部",
         "超とき宣",
-        "とき宣"
+        "とき宣",
+        "ときめき♡宣伝部",
+        "ときめき宣伝部",
+        "とき宣伝部"
       ],
-      "kind": "group"
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ]
     },
     {
       "id": "batten",
@@ -757,7 +856,11 @@
       "aliases": [
         "ばっしょー"
       ],
-      "kind": "group"
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ]
     },
     {
       "id": "tohoku",
@@ -766,25 +869,52 @@
       "aliases": [
         "東北産"
       ],
-      "kind": "group"
+      "kind": "group",
+      "search_only_aliases": [
+        "東北産"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ]
     },
     {
       "id": "ukka",
       "name": "ukka",
       "category_id": "jp-female",
       "aliases": [
-        "桜エビ〜ず"
+        "桜エビ〜ず",
+        "桜エビ～ず",
+        "桜エビ~ず",
+        "桜エビ－ず",
+        "桜エビず"
       ],
-      "kind": "group"
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
     },
     {
       "id": "team-shachi",
       "name": "TEAM SHACHI",
       "category_id": "jp-female",
       "aliases": [
-        "チームしゃちほこ"
+        "チームしゃちほこ",
+        "しゃちほこ",
+        "チームシャチ",
+        "シャチサマ"
       ],
-      "kind": "group"
+      "kind": "group",
+      "search_only_aliases": [
+        "しゃちほこ"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
     },
     {
       "id": "exwhyz",
@@ -2450,6 +2580,561 @@
         "アプガ(仮)"
       ],
       "search_only": true
+    },
+    {
+      "id": "takoyaki-rainbow",
+      "name": "たこやきレインボー",
+      "category_id": "jp-female",
+      "aliases": [
+        "たこ焼きレインボー",
+        "たこ虹"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "たこ焼きレインボー"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "amefurasshi",
+      "name": "AMEFURASSHI",
+      "category_id": "jp-female",
+      "aliases": [
+        "アメフラっシ",
+        "アメフラッシ",
+        "アメフラ"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "アメフラ"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "crown-pop",
+      "name": "CROWN POP",
+      "category_id": "jp-female",
+      "aliases": [
+        "クラウンポップ",
+        "クラポ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "3b-junior",
+      "name": "3B junior",
+      "category_id": "jp-female",
+      "aliases": [
+        "3Bjunior",
+        "3Bjr",
+        "スリービージュニア"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "rockajaponica",
+      "name": "ロッカジャポニカ",
+      "category_id": "jp-female",
+      "aliases": [
+        "ロジャポ",
+        "ROCK A JAPONICA"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "hachimitsu-rocket",
+      "name": "はちみつロケット",
+      "category_id": "jp-female",
+      "aliases": [
+        "はちロケ",
+        "ハチロケ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "awww",
+      "name": "Awww!",
+      "category_id": "jp-female",
+      "aliases": [
+        "Awww！",
+        "アウー"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "lumiunion",
+      "name": "LumiUnion",
+      "category_id": "jp-female",
+      "aliases": [
+        "ルミユニオン",
+        "浪江女子発組合",
+        "JA浪江"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "stapla-trainees",
+      "name": "スタプラ研究生",
+      "category_id": "jp-female",
+      "aliases": [
+        "スターダストプラネット研究生",
+        "スタープラネット研究生"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "leaf-citron",
+      "name": "リーフシトロン",
+      "category_id": "jp-female",
+      "aliases": [
+        "Leaf Citron"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ]
+    },
+    {
+      "id": "kaijin",
+      "name": "KAGAJO☆7",
+      "category_id": "jp-female",
+      "aliases": [
+        "KAGAJO 7",
+        "かがじょ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ]
+    },
+    {
+      "id": "stapla",
+      "name": "STAR PLANET",
+      "category_id": "jp-female",
+      "aliases": [
+        "STARDUST PLANET",
+        "スターダストプラネット",
+        "スタープラネット",
+        "スタダDD",
+        "スタプラフェス",
+        "スタパ"
+      ],
+      "kind": "organization",
+      "search_only_aliases": [
+        "スタパ"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "stapla"
+      ]
+    },
+    {
+      "id": "dish",
+      "name": "DISH//",
+      "category_id": "jp-male",
+      "aliases": [
+        "DISH／／",
+        "DISH∥",
+        "ディッシュ",
+        "スラッシャー"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "スラッシャー"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "one-n-only",
+      "name": "ONE N’ ONLY",
+      "category_id": "jp-male",
+      "aliases": [
+        "ONE N' ONLY",
+        "ONE N′ ONLY",
+        "ONE N‘ ONLY",
+        "ONE N ONLY",
+        "ワンエン",
+        "ワンエンオンリー",
+        "One And Only"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "buddiis",
+      "name": "BUDDiiS",
+      "category_id": "jp-male",
+      "aliases": [
+        "バディーズ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "icex",
+      "name": "ICEx",
+      "category_id": "jp-male",
+      "aliases": [
+        "アイス",
+        "COOLer",
+        "クーラー"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "アイス",
+        "COOLer",
+        "クーラー"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "lienel",
+      "name": "Lienel",
+      "category_id": "jp-male",
+      "aliases": [
+        "リエネル",
+        "Lien's Lair"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "sakurashimeji",
+      "name": "Sakurashimeji",
+      "category_id": "jp-male",
+      "aliases": [
+        "さくらしめじ",
+        "きのこりあん"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "prizmax",
+      "name": "PRIZMAX",
+      "category_id": "jp-male",
+      "aliases": [
+        "PrizmaX",
+        "プリズマックス"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "PrizmaX"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "magic-boyz",
+      "name": "MAGiC BOYZ",
+      "category_id": "jp-male",
+      "aliases": [
+        "マジックボーイズ",
+        "マジボ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "ebidan-next",
+      "name": "EBiDAN NEXT",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダンネクスト",
+        "エビネク"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "battle-boys",
+      "name": "BATTLE BOYS",
+      "category_id": "jp-male",
+      "aliases": [
+        "バトルボーイズ",
+        "バトボ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi39",
+      "name": "EBiDAN 39&KiDS",
+      "category_id": "jp-male",
+      "aliases": [
+        "EBiDAN 39",
+        "EBiDAN KiDS",
+        "エビダンキッズ"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi-tokyo",
+      "name": "EBiDAN TOKYO",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダン東京"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi-osaka",
+      "name": "EBiDAN OSAKA",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダン大阪"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi-nagoya",
+      "name": "EBiDAN NAGOYA",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダン名古屋"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi-sendai",
+      "name": "EBiDAN SENDAI",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダン仙台"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi-fukuoka",
+      "name": "EBiDAN FUKUOKA",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダン福岡"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebi-okinawa",
+      "name": "EBiDAN OKINAWA",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビダン沖縄"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebidan",
+      "name": "EBiDAN",
+      "category_id": "jp-male",
+      "aliases": [
+        "恵比寿学園男子部",
+        "エビダン",
+        "エビライ",
+        "EBiDAN THE LIVE",
+        "男版スタダ"
+      ],
+      "kind": "organization",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "iiondo",
+      "name": "iiONDO",
+      "category_id": "jp-male",
+      "aliases": [],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "ebu",
+      "name": "EBiSSH",
+      "category_id": "jp-male",
+      "aliases": [
+        "エビッシュ",
+        "Monochrome Rainbow"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "satori-boys-club",
+      "name": "さとり少年団",
+      "category_id": "jp-male",
+      "aliases": [
+        "SBC"
+      ],
+      "kind": "group",
+      "search_only_aliases": [
+        "SBC"
+      ],
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ]
+    },
+    {
+      "id": "hiroshi-drops",
+      "name": "HONG￥O.JP",
+      "category_id": "jp-male",
+      "aliases": [
+        "HONGYO.JP",
+        "ホンギョージェーピー",
+        "HONG¥O.JP"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ],
+      "activity_ended": true
+    },
+    {
+      "id": "cz",
+      "name": "CZ",
+      "category_id": "jp-male",
+      "aliases": [
+        "CZ’24",
+        "CZ'24",
+        "CZ'25",
+        "CZ’25",
+        "CZ'26",
+        "CZ’26"
+      ],
+      "kind": "group",
+      "collection_category_ids": [
+        "stardust",
+        "ebidan"
+      ],
+      "search_only_aliases": [
+        "CZ'24",
+        "CZ'25",
+        "CZ'26"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "stardust-promotion",
+      "name": "スターダストプロモーション",
+      "category_id": "culture",
+      "aliases": [
+        "スターダスト系アイドル"
+      ],
+      "kind": "organization",
+      "collection_category_ids": [
+        "stardust"
+      ]
     }
   ],
   "members": [
@@ -5688,6 +6373,1312 @@
         "hello-trainees"
       ],
       "association_note": "記事の対象となる活動との関係。現在の所属を示す項目ではありません。"
+    },
+    {
+      "id": "kanako-momota",
+      "name": "百田夏菜子",
+      "aliases": [
+        "かなこ"
+      ],
+      "group_ids": [
+        "momoclo"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shiori-tamai",
+      "name": "玉井詩織",
+      "aliases": [
+        "しおりん"
+      ],
+      "group_ids": [
+        "momoclo"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ayaka-sasaki",
+      "name": "佐々木彩夏",
+      "aliases": [
+        "あーりん"
+      ],
+      "group_ids": [
+        "momoclo"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "reni-takagi",
+      "name": "高城れに",
+      "aliases": [
+        "れにちゃん"
+      ],
+      "group_ids": [
+        "momoclo"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "momoka-ariyasu",
+      "name": "有安杏果",
+      "aliases": [
+        "杏果"
+      ],
+      "group_ids": [
+        "momoclo"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "akari-hayami",
+      "name": "早見あかり",
+      "aliases": [
+        "あかりん"
+      ],
+      "group_ids": [
+        "momoclo"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "rika-mayama",
+      "name": "真山りか",
+      "aliases": [
+        "まやま"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ayaka-yasumoto",
+      "name": "安本彩花",
+      "aliases": [
+        "やっさん"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mirei-hoshina",
+      "name": "星名美怜",
+      "aliases": [
+        "みれい"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "rina-matsuno",
+      "name": "松野莉奈",
+      "aliases": [
+        "りななん"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hinata-kashiwagi",
+      "name": "柏木ひなた",
+      "aliases": [
+        "ひなた"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "aika-hirota",
+      "name": "廣田あいか",
+      "aliases": [
+        "ぁぃぁぃ"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kaho-kobayashi",
+      "name": "小林歌穂",
+      "aliases": [
+        "ぽーちゃん"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "riko-nakayama",
+      "name": "中山莉子",
+      "aliases": [
+        "りったん"
+      ],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mizuki-ebc",
+      "name": "瑞季",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "natsu-anno",
+      "name": "杏野なつ",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hirono-suzuki",
+      "name": "鈴木裕乃",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "cocona-sakuragi",
+      "name": "桜木心菜",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuno-kokubo",
+      "name": "小久保柚乃",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nodoka-kazami",
+      "name": "風見和香",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ema-sakurai",
+      "name": "桜井えま",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuna-nakamura",
+      "name": "仲村悠菜",
+      "aliases": [],
+      "group_ids": [
+        "ebichu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kanami-tsujino",
+      "name": "辻野かなみ",
+      "aliases": [
+        "かなみん"
+      ],
+      "group_ids": [
+        "tokisen"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "julia-an",
+      "name": "杏ジュリア",
+      "aliases": [
+        "ジュリア"
+      ],
+      "group_ids": [
+        "tokisen"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hitoka-sakai",
+      "name": "坂井仁香",
+      "aliases": [
+        "ひとちゃん"
+      ],
+      "group_ids": [
+        "tokisen"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "haruka-koizumi",
+      "name": "小泉遥香",
+      "aliases": [
+        "おはる"
+      ],
+      "group_ids": [
+        "tokisen"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "aki-suda",
+      "name": "菅田愛貴",
+      "aliases": [
+        "あきちゃん"
+      ],
+      "group_ids": [
+        "tokisen"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hiyori-yoshikawa",
+      "name": "吉川ひより",
+      "aliases": [
+        "ひよりん"
+      ],
+      "group_ids": [
+        "tokisen"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "honoka-akimoto",
+      "name": "秋本帆華",
+      "aliases": [
+        "ほのか"
+      ],
+      "group_ids": [
+        "team-shachi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nao-sakura",
+      "name": "咲良菜緒",
+      "aliases": [],
+      "group_ids": [
+        "team-shachi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuzuki-oguro",
+      "name": "大黒柚姫",
+      "aliases": [],
+      "group_ids": [
+        "team-shachi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "haruna-sakamoto",
+      "name": "坂本遥奈",
+      "aliases": [],
+      "group_ids": [
+        "team-shachi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "chiyuri-ito",
+      "name": "伊藤千由李",
+      "aliases": [],
+      "group_ids": [
+        "team-shachi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuzu-ando",
+      "name": "安藤ゆず",
+      "aliases": [],
+      "group_ids": [
+        "team-shachi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kurumi-hori",
+      "name": "堀くるみ",
+      "aliases": [],
+      "group_ids": [
+        "takoyaki-rainbow"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "karen-negishi",
+      "name": "根岸可蓮",
+      "aliases": [],
+      "group_ids": [
+        "takoyaki-rainbow"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "saki-kiyoi",
+      "name": "清井咲希",
+      "aliases": [],
+      "group_ids": [
+        "takoyaki-rainbow"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sakura-ayaki",
+      "name": "彩木咲良",
+      "aliases": [],
+      "group_ids": [
+        "takoyaki-rainbow"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mai-haruna",
+      "name": "春名真依",
+      "aliases": [
+        "まいまい"
+      ],
+      "group_ids": [
+        "takoyaki-rainbow"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "karen-tachibana",
+      "name": "橘花怜",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hikaru-ritsuki",
+      "name": "律月ひかる",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "rine-kitami",
+      "name": "北美梨寧",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "waka-yasumori",
+      "name": "安杜羽加",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shinju-kichise",
+      "name": "吉瀬真珠",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hinano-sakura",
+      "name": "桜ひなの",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miu-fujitani",
+      "name": "藤谷美海",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kaaya-date",
+      "name": "伊達花彩",
+      "aliases": [],
+      "group_ids": [
+        "tohoku"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "riko-ueda",
+      "name": "上田理子",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ai-kiyama",
+      "name": "希山愛",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kiina-haruno",
+      "name": "春乃きいな",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sakura-seta",
+      "name": "瀬田さくら",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miyu-yanagi",
+      "name": "柳美舞",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "rirua-aoi",
+      "name": "蒼井りるあ",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sora-hoshino",
+      "name": "星野蒼良",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "arisa-nishigaki",
+      "name": "西垣有彩",
+      "aliases": [],
+      "group_ids": [
+        "batten"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "moa-serizawa",
+      "name": "芹澤もあ",
+      "aliases": [],
+      "group_ids": [
+        "ukka"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "riju-murahoshi",
+      "name": "村星りじゅ",
+      "aliases": [],
+      "group_ids": [
+        "ukka"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sora-akane",
+      "name": "茜空",
+      "aliases": [],
+      "group_ids": [
+        "ukka"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ayame-kawase",
+      "name": "川瀬あやめ",
+      "aliases": [],
+      "group_ids": [
+        "ukka"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mizuharu",
+      "name": "水春",
+      "aliases": [],
+      "group_ids": [
+        "ukka"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "aira",
+      "name": "愛来",
+      "aliases": [],
+      "group_ids": [
+        "amefurasshi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuzuki-ichikawa",
+      "name": "市川優月",
+      "aliases": [],
+      "group_ids": [
+        "amefurasshi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hana-kojima",
+      "name": "小島はな",
+      "aliases": [],
+      "group_ids": [
+        "amefurasshi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "moeka-suzuki",
+      "name": "鈴木萌花",
+      "aliases": [],
+      "group_ids": [
+        "amefurasshi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ibuki-mita",
+      "name": "三田美吹",
+      "aliases": [],
+      "group_ids": [
+        "crown-pop"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "airi-fujita",
+      "name": "藤田愛理",
+      "aliases": [],
+      "group_ids": [
+        "crown-pop"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "saho-tanaka",
+      "name": "田中咲帆",
+      "aliases": [],
+      "group_ids": [
+        "crown-pop"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "rina-cp",
+      "name": "里菜",
+      "aliases": [],
+      "group_ids": [
+        "crown-pop"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mia-yuzuki",
+      "name": "雪月心愛",
+      "aliases": [],
+      "group_ids": [
+        "crown-pop"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hayato-sano",
+      "name": "佐野勇斗",
+      "aliases": [],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "daichi-shiozaki",
+      "name": "塩﨑太智",
+      "aliases": [
+        "塩崎太智"
+      ],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shunta-sono",
+      "name": "曽野舜太",
+      "aliases": [],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "juntaro-yamanaka",
+      "name": "山中柔太朗",
+      "aliases": [],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "jinto-yoshida",
+      "name": "吉田仁人",
+      "aliases": [],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mizuki-itagaki",
+      "name": "板垣瑞生",
+      "aliases": [],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ryubi-miyase",
+      "name": "宮世琉弥",
+      "aliases": [],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "haruki-yamazaki",
+      "name": "山﨑悠稀",
+      "aliases": [
+        "山崎悠稀"
+      ],
+      "group_ids": [
+        "milk"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kai-ogasawara",
+      "name": "小笠原海",
+      "aliases": [
+        "カイ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ryoga-funatsu",
+      "name": "船津稜雅",
+      "aliases": [
+        "リョウガ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takuya-kusakawa",
+      "name": "草川拓弥",
+      "aliases": [
+        "タクヤ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuki-murata",
+      "name": "村田祐基",
+      "aliases": [
+        "ユーキ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takashi-matsuo",
+      "name": "松尾太陽",
+      "aliases": [
+        "タカシ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shuya-shimura",
+      "name": "志村秀哉",
+      "aliases": [
+        "シューヤ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "aloha-takamatsu",
+      "name": "髙松アロハ",
+      "aliases": [
+        "高松アロハ",
+        "アロハ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "masahiro-moritsugu",
+      "name": "森次政裕",
+      "aliases": [
+        "マサヒロ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "haru-kashiwagi",
+      "name": "柏木悠",
+      "aliases": [
+        "ハル"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "koichi-yoshino",
+      "name": "吉野晃一",
+      "aliases": [
+        "コーイチ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yusuke-fukuda",
+      "name": "福田佑亮",
+      "aliases": [
+        "ユースケ"
+      ],
+      "group_ids": [
+        "bullet-train"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takumi-kitamura",
+      "name": "北村匠海",
+      "aliases": [],
+      "group_ids": [
+        "dish"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "toi-tachibana",
+      "name": "橘柊生",
+      "aliases": [],
+      "group_ids": [
+        "dish"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "masaki-yabe",
+      "name": "矢部昌暉",
+      "aliases": [],
+      "group_ids": [
+        "dish"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "daichi-izumi",
+      "name": "泉大智",
+      "aliases": [],
+      "group_ids": [
+        "dish"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ryuji-kobayashi",
+      "name": "小林龍二",
+      "aliases": [],
+      "group_ids": [
+        "dish"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takato-okura",
+      "name": "大倉空人",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kosaku-koizumi",
+      "name": "小泉光咲",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "masaya-sakuragi",
+      "name": "桜木雅哉",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ryota-nagano",
+      "name": "長野凌大",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "jun-muto",
+      "name": "武藤潤",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kazuto-mokudai",
+      "name": "杢代和人",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kaname-yoshizawa",
+      "name": "吉澤要人",
+      "aliases": [],
+      "group_ids": [
+        "genjibu"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "gaku-tanaka",
+      "name": "田中雅功",
+      "aliases": [],
+      "group_ids": [
+        "sakurashimeji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hyoga-takada",
+      "name": "髙田彪我",
+      "aliases": [
+        "高田彪我"
+      ],
+      "group_ids": [
+        "sakurashimeji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "reo-shimura",
+      "name": "志村玲於",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tsuyoshi-furukawa",
+      "name": "古川毅",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "jean-kaito",
+      "name": "ジャン海渡",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hayate-iijima",
+      "name": "飯島颯",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sogo-ito",
+      "name": "伊藤壮吾",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "koki-tanaka",
+      "name": "田中洸希",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hyoma-ikeda",
+      "name": "池田彪馬",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kazuya-matsumura",
+      "name": "松村和哉",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "raku-shibazaki",
+      "name": "柴崎楽",
+      "aliases": [],
+      "group_ids": [
+        "super-dragon"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "rei-sawamura",
+      "name": "沢村玲",
+      "aliases": [
+        "REI"
+      ],
+      "group_ids": [
+        "one-n-only"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tetta-seki",
+      "name": "関哲汰",
+      "aliases": [
+        "TETTA"
+      ],
+      "group_ids": [
+        "one-n-only"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "eiku-yamashita",
+      "name": "山下永玖",
+      "aliases": [
+        "EIKU"
+      ],
+      "group_ids": [
+        "one-n-only"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hayato-takao",
+      "name": "高尾颯斗",
+      "aliases": [
+        "HAYATO"
+      ],
+      "group_ids": [
+        "one-n-only"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "naoya-kusakawa",
+      "name": "草川直弥",
+      "aliases": [
+        "NAO"
+      ],
+      "group_ids": [
+        "one-n-only"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kenshin-kamimura",
+      "name": "上村謙信",
+      "aliases": [
+        "KENSHIN"
+      ],
+      "group_ids": [
+        "one-n-only"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fuminori-ogawa",
+      "name": "小川史記",
+      "aliases": [
+        "FUMINORI"
+      ],
+      "group_ids": [
+        "buddiis"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shuto-mori",
+      "name": "森愁斗",
+      "aliases": [
+        "SHOOT"
+      ],
+      "group_ids": [
+        "buddiis"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hidetoshi-mori",
+      "name": "森英寿",
+      "aliases": [
+        "MORRIE"
+      ],
+      "group_ids": [
+        "buddiis"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "riku-shiga",
+      "name": "志賀李玖",
+      "aliases": [],
+      "group_ids": [
+        "icex"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "otaro-nakamura",
+      "name": "中村旺太郎",
+      "aliases": [],
+      "group_ids": [
+        "icex"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shunta-kondo",
+      "name": "近藤駿太",
+      "aliases": [],
+      "group_ids": [
+        "lienel"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miro-takaoka",
+      "name": "高岡ミロ",
+      "aliases": [],
+      "group_ids": [
+        "lienel"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "saneyuki-takakuwa",
+      "name": "高桑真之",
+      "aliases": [],
+      "group_ids": [
+        "lienel"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shuto-haga",
+      "name": "芳賀柊斗",
+      "aliases": [],
+      "group_ids": [
+        "lienel"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "daiki-shimizu",
+      "name": "清水大樹",
+      "aliases": [],
+      "group_ids": [
+        "prizmax"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "win-morisaki",
+      "name": "森崎ウィン",
+      "aliases": [],
+      "group_ids": [
+        "prizmax"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuki-fukumoto",
+      "name": "福本有希",
+      "aliases": [],
+      "group_ids": [
+        "prizmax"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tsubasa-shimada",
+      "name": "島田翼",
+      "aliases": [],
+      "group_ids": [
+        "prizmax"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tim-kurokawa",
+      "name": "黒川ティム",
+      "aliases": [],
+      "group_ids": [
+        "prizmax"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "toma-inoue",
+      "name": "井上東万",
+      "aliases": [],
+      "group_ids": [
+        "magic-boyz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yuto-nakamura",
+      "name": "中村祐翔",
+      "aliases": [],
+      "group_ids": [
+        "magic-boyz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mahiro-fujita",
+      "name": "藤田真広",
+      "aliases": [],
+      "group_ids": [
+        "magic-boyz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ryusei-okuda",
+      "name": "奥田琉世",
+      "aliases": [],
+      "group_ids": [
+        "magic-boyz"
+      ],
+      "infer_group": false
     }
   ],
   "songs": [

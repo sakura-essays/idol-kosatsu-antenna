@@ -52,3 +52,15 @@ const hpConcert = {...a, category_ids:['hello'], group_ids:['morning'], search:C
 assert.deepEqual(C.filter([a,hpConcert], {q:'Hello! Project'}, taxonomy.groups, taxonomy.members, taxonomy.categories), [hpConcert]);
 assert.deepEqual(C.filter([a,hpConcert], {q:'ハロプロ'}, taxonomy.groups, taxonomy.members, taxonomy.categories), [hpConcert]);
 assert.deepEqual(C.filter([a,hpConcert], {q:'ハロプロ', group:'c-ute'}, taxonomy.groups, taxonomy.members, taxonomy.categories), []);
+
+const ebidanOld = {...b, category_ids:['jp-male','ebidan','stardust'], group_ids:['sakurashimeji'],
+  published_at:'2015-01-01', search:C.norm('さくらしめじ Sakurashimeji EBiDAN スターダスト')};
+const momocloOld = {...a, category_ids:['jp-female','stapla','stardust'], group_ids:['momoclo'],
+  published_at:'2010-01-01', search:C.norm('ももいろクローバー ももいろクローバーZ スタプラ')};
+const starRows = [a, ebidanOld, momocloOld];
+const starFilter = filters => C.filter(starRows, filters, taxonomy.groups, taxonomy.members, taxonomy.categories);
+assert.deepEqual(starFilter({q:'スタダ', era:'2010'}), [ebidanOld, momocloOld]);
+assert.deepEqual(starFilter({q:'EBiDAN'}), [ebidanOld]);
+assert.deepEqual(starFilter({q:'ももいろクローバー'}), [momocloOld]);
+assert.deepEqual(starFilter({q:'Sakurashimeji'}), [ebidanOld]);
+assert.deepEqual(starFilter({q:'さくらしめじ'}), [ebidanOld]);

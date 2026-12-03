@@ -45,7 +45,10 @@
     "jp-male": "teal",
     "kpop": "jade",
     "overseas": "ocean",
-    "culture": "walnut"
+    "culture": "walnut",
+    "stapla": "plum",
+    "ebidan": "teal",
+    "stardust": "slate"
   },
   "groups": {
     "akb48": "magenta",
@@ -206,7 +209,43 @@
     "xg": "ocean",
     "izone": "lilac",
     "country-girls": "green",
-    "fromis9": "rose"
+    "fromis9": "rose",
+    "takoyaki-rainbow": "coral",
+    "amefurasshi": "aqua",
+    "crown-pop": "plum",
+    "3b-junior": "walnut",
+    "rockajaponica": "orange",
+    "hachimitsu-rocket": "gold",
+    "awww": "leaf",
+    "lumiunion": "lilac",
+    "stapla-trainees": "sand",
+    "leaf-citron": "leaf",
+    "kaijin": "aqua",
+    "stapla": "plum",
+    "dish": "wine",
+    "one-n-only": "charcoal",
+    "buddiis": "amber",
+    "icex": "ice",
+    "lienel": "orange",
+    "sakurashimeji": "leaf",
+    "prizmax": "ocean",
+    "magic-boyz": "violet",
+    "ebidan-next": "ocean",
+    "battle-boys": "sky",
+    "ebi39": "sand",
+    "ebi-tokyo": "slate",
+    "ebi-osaka": "slate",
+    "ebi-nagoya": "slate",
+    "ebi-sendai": "slate",
+    "ebi-fukuoka": "slate",
+    "ebi-okinawa": "slate",
+    "ebidan": "teal",
+    "iiondo": "plum",
+    "ebu": "ocean",
+    "satori-boys-club": "ocean",
+    "hiroshi-drops": "olive",
+    "cz": "plum",
+    "stardust-promotion": "slate"
   },
   "historical": {
     "sakurazaka46": {
@@ -232,6 +271,34 @@
     "west": {
       "name": "ジャニーズWEST",
       "tone": "wine"
+    },
+    "momoclo": {
+      "name": "ももいろクローバー",
+      "tone": "rose"
+    },
+    "tokisen": {
+      "name": "ときめき♡宣伝部",
+      "tone": "magenta"
+    },
+    "team-shachi": {
+      "name": "チームしゃちほこ",
+      "tone": "navy"
+    },
+    "ukka": {
+      "name": "桜エビ〜ず",
+      "tone": "amber"
+    },
+    "amefurasshi": {
+      "name": "アメフラっシ",
+      "tone": "aqua"
+    },
+    "lumiunion": {
+      "name": "浪江女子発組合",
+      "tone": "lilac"
+    },
+    "sakurashimeji": {
+      "name": "さくらしめじ",
+      "tone": "leaf"
     }
   },
   "category_scopes": {
@@ -240,7 +307,10 @@
     "hello": "women",
     "starto": "men",
     "jp-female": "women",
-    "jp-male": "men"
+    "jp-male": "men",
+    "stapla": "women",
+    "ebidan": "men",
+    "stardust": "mixed"
   },
   "group_scopes": {
     "yoshimotozaka": "mixed",
@@ -275,6 +345,7 @@
     "fromis9": "women",
     "snh48": "women",
     "shimmer-shrimpmer": "women",
-    "kokoiya": "women"
+    "kokoiya": "women",
+    "stardust-promotion": "mixed"
   }
 }
