@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a4f482879ed4d03636fe","https://mukashi-kinoshita-matsu.hatenablog.com/entry/20081214/1229241996","ジャニーズ楽曲大賞","starto-6d69a935e11a7de7","2008-12-14T08:06:36+00:00",["kat-tun"],["nakamaru-yuichi","ueda-tatsuya"],[],["culture","starto"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bd6c447dc49a67470c1a","https://note.com/modern_laelia925/n/n7d34658dfc75","トニコン2026「唄う人 踊る人」初日参戦したら伏線回収しかされなくて面白かった","modern_laelia925","2026-06-08T15:12:52+00:00",["20th-century","shonentai","v6"],["nagano-hiroshi"],[],["starto"],["music","live","performance"]]];

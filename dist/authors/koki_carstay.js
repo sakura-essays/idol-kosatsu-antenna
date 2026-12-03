@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e214b66b41215dc92f35","https://note.com/koki_carstay/n/nfc462cdeadbe","「仁亀」18年ぶり復活｜亀梨和也×赤西仁ライブ2027の凄さを男性ファンが語る","koki_carstay","2026-11-10T23:31:31+00:00",["jin-akanishi","kat-tun"],["akanishi-jin","kamenashi-kazuya","nakamaru-yuichi","nishikido-ryo","taguchi-junnosuke","tanaka-koki","ueda-tatsuya"],[],["jp-male","starto"],["live","fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1b70eeedd6e16c53d1d4","https://mtnigenkai1.hatenablog.com/entry/2024/03/15/025425","北山くん目当てにTOBEドームライブ -to HEROes- 初日行ってきました","starto-af2a971dc0d5b703","2024-03-14T17:54:25+00:00",["imp","kis-my-ft2"],["kitayama-hiromitsu","sato-arata"],[],["jp-male","starto"],["live"]]];

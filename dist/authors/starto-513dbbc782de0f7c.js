@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5258177d2d4ca1acd00d","https://bakoji.hatenablog.com/entry/SUNSON20200712J233","山下達郎サンデーソングブック 2020年07月12日「続・初代ジャニーズの洋楽アプローチとアメリカ進出計画＋フォー・リーブス」書き起こし 3/3","starto-513dbbc782de0f7c","2021-01-13T13:44:19+00:00",["four-leaves"],["kita-koji"],[],["starto"],["performance"]]];

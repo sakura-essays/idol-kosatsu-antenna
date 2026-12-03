@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["647c44f9a9df6cbb6047","https://www.neyan.net/blog/201211-article-6/","11/5のArashi Discoveryで振り付けの話+11/4のBayStormの振り付け話","starto-ee81290f1afbf025","2012-11-05T16:03:19+00:00",["arashi"],["ohno-satoshi"],[],["starto"],["performance"]]];

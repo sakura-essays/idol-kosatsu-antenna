@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3fe1693563f77ec2cdb4","https://note.com/ms_toruta_168/n/n07a235a6a313","20年以上前、本気でSMAPになろうとしていた(笑)","ms_toruta_168","2026-11-10T12:03:39+00:00",["smap"],["inagaki-goro"],[],["starto"],[]]];

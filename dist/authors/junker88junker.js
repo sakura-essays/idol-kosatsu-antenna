@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f796798c569df525fff7","https://note.com/junker88junker/n/ndd54063607a5","【発掘！テレビ自由研究】LOVE LOVE あいしてる（2000年2月12日・ゲスト鈴木あみ）　30分で、ゲストを\"まるごと\"好きになる","junker88junker","2026-10-30T12:00:00+00:00",["kinki"],["domoto-koichi","domoto-tsuyoshi","nomura-yoshio"],[],["starto"],["media"]]];

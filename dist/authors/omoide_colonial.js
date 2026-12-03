@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0731fd56a497eb77d920","https://note.com/omoide_colonial/n/n54ff55146251","『硝子の少年』、あるいはJ-POPの敗北","omoide_colonial","2026-10-10T10:06:46+00:00",["kinki"],["domoto-tsuyoshi","kondo-masahiko"],[],["starto"],["music"]]];

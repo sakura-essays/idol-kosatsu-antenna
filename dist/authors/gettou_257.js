@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4a7d1fdaf20162ae3c76","https://note.com/gettou_257/n/n960cb295c360","なぜ令和に光GENJIなのか？いとしさと切なさと打たれ強さと〈令和に光GENJI・前編〉","gettou_257","2026-06-14T08:13:31+00:00",["hikaru-genji","smap"],["akasaka-akira","kimura-takuya","morohoshi-kazumi","sato-atsuhiro","uchiumi-koji","yamamoto-junichi"],[],["starto"],["music","performance"]]];

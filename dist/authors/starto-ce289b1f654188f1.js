@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["668f3a2a959d4a91b4c7","https://cabayu.hatenadiary.org/entry/20120812/1344782124","GIFT of SMAP","starto-ce289b1f654188f1","2012-08-12T14:35:24+00:00",["smap"],[],[],["starto"],["music","performance"]]];

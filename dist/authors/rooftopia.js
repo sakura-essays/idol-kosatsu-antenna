@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f2fe1730c350de001c73","https://note.com/rooftopia/n/nb6143bb671ba","2022年のマイベスト20曲","rooftopia","2023-12-31T10:00:14+00:00",["snowman"],["miyadate-ryota","miyake-ken"],[],["starto"],["performance"]]];

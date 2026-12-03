@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bb32dbee18d644d6453f","https://note.com/ejcopydance/n/n4869a30637be","SixTONES STock 6666字超え 初日ガチレポ","ejcopydance","2026-06-17T15:17:24+00:00",["sixtones"],["akanishi-jin","jesse"],[],["starto"],["performance"]]];

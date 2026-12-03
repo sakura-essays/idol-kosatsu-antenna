@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7059dfa2f85856e8fbaa","https://note.com/nanashi_4649/n/n955d2b1bec1f","超学生「ケッケッケ」とメンカラオレンジとの妄想","nanashi_4649","2026-11-19T04:56:26+00:00",["snowman"],["akanishi-jin","maruyama-ryuhei","miyake-ken","mukai-koji","okura-tadayoshi","taguchi-junnosuke"],[],["starto"],["music","performance"]]];

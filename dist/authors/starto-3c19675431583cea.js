@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a0ce49361128306ba3a4","https://gentanniversary.hatenablog.com/entry/2017/05/28/004550","Jr.担のジャニオタが地下アイドルの現場に連行された話","starto-3c19675431583cea","2017-05-27T15:45:50+00:00",["junior"],["matsuda-genta"],[],["culture","starto"],["performance"]]];

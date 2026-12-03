@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2251acc71cf643a3a860","https://note.com/oshimasetsuko/n/n582ef09ec8fb","私が「シミュレーション」と言えない理由","oshimasetsuko","2026-10-24T09:05:06+00:00",["junior"],[],[],["starto"],["music","performance"]]];

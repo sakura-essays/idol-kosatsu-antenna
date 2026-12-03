@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c08cdb5968005065ee3e","https://note.com/shohei46_1147/n/nd2e1b21422dd","SixTONESの「THE D-MOTION」カバー｜パート割りを確認してみた","shohei46_1147","2026-11-23T05:02:10+00:00",["sixtones"],["jesse","kochi-yugo","kyomoto-taiga","morimoto-shintaro","tanaka-juri"],[],["starto"],["music"]]];

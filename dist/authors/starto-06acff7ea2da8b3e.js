@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f3177aba3deb9155e8bf","https://sehensucht.hatenablog.com/entry/76a40a01fafa3399fab41f6d333bc782","ありがとう！【男闘呼組】LAST FOREVER＠日本武道館　30年の空白期間を経て、解散へ！","starto-06acff7ea2da8b3e","2023-08-25T15:39:45+00:00",["otokogumi"],[],[],["starto"],["history"]]];

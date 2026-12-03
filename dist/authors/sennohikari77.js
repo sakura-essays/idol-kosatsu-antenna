@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3278b4192d0ab2adfaca","https://note.com/sennohikari77/n/n3d9448ec9a27","第21章　忘れたくない歌声","sennohikari77","2026-11-20T11:00:33+00:00",["kinki"],["domoto-koichi","domoto-tsuyoshi"],[],["starto"],["performance"]]];

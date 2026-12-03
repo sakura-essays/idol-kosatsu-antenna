@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a053162cfa0cc045284b","https://pupepe.hatenadiary.org/entry/20050904/p1","SMAPとイク？ -SMAP SAMPLE TOUR FOR 62 DAYS.-＠国立競技場","starto-dadc3fd8aad598ed","2005-09-04",["smap"],["kimura-takuya"],[],["starto"],["live","performance","fandom"]]];

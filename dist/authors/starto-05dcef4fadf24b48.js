@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2b20aba876cd854a77e8","https://purplemoon.hatenadiary.org/entry/20120921/p1","デビュー18周年おめでとう！！","starto-05dcef4fadf24b48","2012-09-20T15:00:00+00:00",["tokio"],[],[],["starto"],["music","live"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fbca764d4d1347d240ff","https://note.com/zarinamo/n/n488773b7ee9f","じゃあKinki Kidsしかないじゃん","zarinamo","2026-08-18T11:13:15+00:00",["kinki"],[],[],["starto"],["music"]]];

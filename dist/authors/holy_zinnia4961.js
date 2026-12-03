@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f2859b5ea9136cb16897","https://note.com/holy_zinnia4961/n/ncee089ea3f5a","「ZOIDS」選ばなかったマッドサンダー、選んだデスザウラー。何十年経っても「好きな物の本質」は変わらない","holy_zinnia4961","2026-11-24T16:19:40+00:00",["hikaru-genji"],[],[],["starto"],[]]];

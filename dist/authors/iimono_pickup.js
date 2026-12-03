@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e63334243daf9edbac78","https://note.com/iimono_pickup/n/n6c08fe4bad9f","DOMOTO「Stay with me」Blu-ray・DVDの違いは？初回盤・通常盤の特典と予約価格を比較","iimono_pickup","2026-11-30T04:38:47+00:00",["kinki"],["domoto-koichi","domoto-tsuyoshi"],[],["starto"],["performance"]]];

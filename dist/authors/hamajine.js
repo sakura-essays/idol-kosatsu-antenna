@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["187a740aa38134b5ee11","https://note.com/hamajine/n/nb7cbd474b937","わたしとヒットチャート【2007年】—年収1000万円突破。音楽よりも仕事が絶好調だった一年","hamajine","2026-11-09T08:03:05+00:00",["arashi","kat-tun"],[],[],["starto"],["industry"]]];

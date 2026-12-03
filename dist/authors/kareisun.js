@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f71138ba4dd59ee8ff4d","https://note.com/kareisun/n/n19c5dff5363b","私が選ぶV6楽曲個人的ベスト30＋6編","kareisun","2025-10-31T15:00:02+00:00",["20th-century","coming-century","v6"],["inohara-yoshihiko","miyake-ken","morita-go","nagano-hiroshi","okada-junichi","sakamoto-masayuki"],[],["starto"],["music"]]];

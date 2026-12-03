@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6848f737fbb462a6f8a0","https://note.com/k2lifeistravel/n/n7eb1ec1f929b","お前が消えて喜ぶ者に お前のオールを任せるな。","k2lifeistravel","2026-11-26T01:27:00+00:00",["tokio"],["matsuoka-masahiro"],[],["starto"],["music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ed9e8683b8435480936c","https://note.com/konnyaku3330/n/n668b58b1dbfa","光GENJIはもういない","konnyaku3330","2026-10-12T08:03:31+00:00",["hikaru-genji"],["sato-atsuhiro"],[],["starto"],["music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c7164c626396a56ce0f0","https://note.com/yuian/n/nbd2c8ff4fc87","KAT-TUN解散して事務所独立後、初亀梨君ソロコンサートに行ってきた話","yuian","2026-10-24T14:04:29+00:00",["kat-tun"],["kamenashi-kazuya"],[],["starto"],["live","history","industry"]]];

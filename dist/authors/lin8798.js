@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2993dc0cc8255f5edfc6","https://note.com/lin8798/n/n4bd2f5d381d3","KEY TO LIT Arena Tour 2025 WAKE UP THE FOOLを見に行った話","lin8798","2025-10-18T04:32:58+00:00",["arashi","bzai","key-to-lit"],["ohno-satoshi"],[],["starto"],["music","live"]]];

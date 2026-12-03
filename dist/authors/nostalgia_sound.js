@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["297e345080c9f43f8680","https://note.com/nostalgia_sound/n/nea9241c9e0e9","なぜ人は、終わった季節ばかり眩しく思い出すのか","nostalgia_sound","2026-07-18T04:41:30+00:00",["tanokin"],["kondo-masahiko","nomura-yoshio","tahara-toshihiko"],[],["starto"],[]]];

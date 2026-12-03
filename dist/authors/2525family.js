@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["29973bc57fd5665b8dbf","https://note.com/2525family/n/n92e51ed95957","Sunoの声は「指定」ではなく「誘導」である——v6時代の声像の限界","2525family","2026-10-25T05:51:25+00:00",["v6"],[],[],["starto"],["music","performance"]]];

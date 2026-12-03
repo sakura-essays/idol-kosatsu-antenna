@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4701668bca95ed8492a7","https://djm.blog.jp/archives/1075537618.html","光GENJI｜光GENJI ALL SONGS REQUEST ［Disc 1 ］（2002）","starto-8bda9739375161d1","2019-08-31T04:51:15+00:00",["hikaru-genji"],["akasaka-akira","morohoshi-kazumi","osawa-mikio","sato-atsuhiro","sato-hiroki","uchiumi-koji","yamamoto-junichi"],[],["starto"],["music","performance"]]];

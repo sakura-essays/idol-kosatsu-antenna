@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2387dba625ec463c4a0c","https://note.com/aka_kab/n/n38989f97d5aa","私の80年代歌謡曲はここから始まった","aka_kab","2026-10-04T06:22:36+00:00",["tokio"],[],[],["starto"],["performance"]]];

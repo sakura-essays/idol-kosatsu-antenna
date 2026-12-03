@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6e3730293da4df28c2ae","https://kirintozou.hatenablog.jp/entry/2020/01/16/200000","“関ジュ 夢の関西アイランド2020 in 京セラドーム大阪～遊びにおいでや！満足 100%～”1月11日公演をセトリ順に振り返ってみる【その１】","starto-23d50cc5c85363a9","2020-01-16T11:00:00+00:00",["kansai-junior","lil-kansai","naniwa"],["matsumoto-jun"],[],["starto"],["live"]]];

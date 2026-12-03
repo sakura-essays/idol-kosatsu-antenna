@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ff55765eac3139157c41","https://note.com/kismtft2_otto/n/nbef51dad3e97","30歳男が、まさかキスマイのFCに入るとは。","kismtft2_otto","2026-09-23T03:21:51+00:00",["kis-my-ft2"],[],[],["starto"],["live"]]];

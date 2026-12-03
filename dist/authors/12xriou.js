@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8bac97be74da4ee30b63","https://note.com/12xriou/n/n0174ab11931d","私がKis-My-Ft2にハマるまでの話","12xriou","2026-10-16T16:25:29+00:00",["kis-my-ft2"],[],[],["starto"],["music","performance"]]];

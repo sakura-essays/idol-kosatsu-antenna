@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["633bb4541b4956cea5cd","https://note.com/ykt_9096/n/n746a93db5073","【Kis-My-Ft2】12thアルバム『Kis SCENE』","ykt_9096","2026-11-20T14:56:22+00:00",["kis-my-ft2"],[],[],["starto"],["music"]]];

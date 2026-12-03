@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["00f91446f3e8345ffb35","https://note.com/todakamasahiro/n/ne07b11600093","二十世紀 FOR THE PEOPLEは何故 繰り返し聞きたくなるのか?レビュー＋番外編フロリダロケ秘話","todakamasahiro","2023-06-20T17:48:32+00:00",["20th-century","v6"],["inohara-yoshihiko","sakamoto-masayuki"],[],["starto"],["music","performance"]]];

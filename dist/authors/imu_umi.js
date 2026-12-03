@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d1f284f736244da35d0d","https://note.com/imu_umi/n/nb466530cde82","【7ORDER篇】氣志團万博2025 ～関東爆音パビリオン～","imu_umi","2025-12-31T00:50:02+00:00",["20th-century","7order"],["sanada-yuma","ueda-tatsuya"],[],["jp-male","starto"],["music","live","performance"]]];

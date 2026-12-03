@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d74f7d72d4c84eee78d5","https://note.com/sato021011150119/n/n4b1e5f23a84b","この曲普通に名曲なんですけど？俺的「歴史にドキリ」名曲3選③","sato021011150119","2026-11-29T00:21:24+00:00",["tokio"],[],[],["starto"],["history"]]];

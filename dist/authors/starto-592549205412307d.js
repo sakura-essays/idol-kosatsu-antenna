@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["05065e3d46fe76aeddfa","https://66hihi.seesaa.net/article/393789139.html","KinKi Kids KinKiyouコンサート 東京ドームファイナル","starto-592549205412307d","2008-12-01T14:34:57+00:00",["kinki"],[],[],["starto"],["live"]]];

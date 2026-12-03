@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a8c35c8c1ccc78cb1801","https://note.com/ticoleteveryday/n/n7482d6d600f1","11月1日はV6の日。私の青春は今もV6と共にある。","ticoleteveryday","2026-11-01T03:37:35+00:00",["v6"],["okada-junichi"],[],["starto"],[]]];

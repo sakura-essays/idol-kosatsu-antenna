@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e16de9ce4928cff3cce7","https://note.com/rose81/n/na8f19d66c5fd","【美学解剖】なぜSUPER EIGHTの「泥臭さ」はチープにならないのか──KAT-TUNの「鎧」と対比する「生身の開示」","rose81","2026-11-29T12:50:05+00:00",["kat-tun","super-eight"],["nishikido-ryo","shibutani-subaru","yasuda-shota","yokoyama-yu"],[],["starto"],["performance"]]];

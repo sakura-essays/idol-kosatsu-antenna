@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b53d2815d84a71159a8e","https://maryu.hatenadiary.org/entry/20071020/1192874398","今更V6コン仙台ツッコミ感想録。","starto-3b4fa0c054845232","2007-10-20T09:59:58+00:00",["v6"],["inohara-yoshihiko","miyake-ken","morita-go","nagano-hiroshi","okada-junichi","sakamoto-masayuki"],[],["starto"],["music"]]];

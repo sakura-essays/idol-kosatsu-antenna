@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f7e506d6ce82b69f987b","https://note.com/satz_geist/n/n4c6a539355ca","「愛されるよりも愛したい」 マジで？__ある中年男性の切実な疑問。","satz_geist","2026-08-16T15:28:47+00:00",["kinki"],[],[],["starto"],["music"]]];

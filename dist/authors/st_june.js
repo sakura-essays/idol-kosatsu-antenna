@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0ba70e9ceb61a5430508","https://note.com/st_june/n/ndf266c4b0242","彼らは何に近づいているのか？(SixTONES 「closer」MV考察)","st_june","2026-12-01T12:19:11+00:00",["sixtones"],["jesse","kyomoto-taiga","tanaka-juri"],[],["starto"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fcc5f161125739e7e79b","https://note.com/kokochimikan/n/n748b19b7c229","昔夢中になったことに思いを馳せて、あの頃の自分を愛おしむ","kokochimikan","2026-10-18T13:44:19+00:00",["hikaru-genji"],[],[],["starto"],[]]];

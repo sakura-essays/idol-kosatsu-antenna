@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8688ac992925b260532b","https://note.com/musicofmylife/n/n7522c8f73d54","\"Kis-My-Ft2「ツバサ」\" 〜何度転んでも、未来へ向かって飛び立つために〜","musicofmylife","2026-11-22T01:28:03+00:00",["kis-my-ft2"],[],[],["starto"],["music"]]];

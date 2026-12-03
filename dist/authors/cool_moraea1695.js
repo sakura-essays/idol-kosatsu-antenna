@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d5680c0deda95e4a1458","https://note.com/cool_moraea1695/n/ndd1d3dba01ff","7ヶ月遅れの【B&ZAI LIVE 2025 First Beat】オーラス参戦感想","cool_moraea1695","2026-02-05T13:25:08+00:00",["bzai"],["akanishi-jin","fujigaya-taisuke","fukazawa-tatsuya","nakajima-kento","ohno-satoshi"],[],["starto"],["music","live","performance"]]];

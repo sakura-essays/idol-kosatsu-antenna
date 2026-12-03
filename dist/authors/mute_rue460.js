@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d04fb0f052c4d2c59be6","https://note.com/mute_rue460/n/nc63fa8e03f3f","🎹 音楽とイノベーション 最終話YMO「TECHNOPOLIS（テクノポリス）」──音楽が描いた未来都市","mute_rue460","2026-11-04T10:26:52+00:00",["tokio"],[],[],["starto"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["111ec8babd3482c43965","https://note.com/sobakasu_note/n/nc31f4ba2e0df","人生初のライブ、覚えていますか","sobakasu_note","2026-10-16T12:47:11+00:00",["kat-tun"],[],[],["starto"],["live"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["254dbaba31fd2406e426","https://ameblo.jp/ikebero/entry-12493073824.html","昭和歌謡あれこれ　Vol.64　フォーリーブス『踊り子』","starto-45910cf7311cf3b2","2019-07-12T05:02:14+00:00",["four-leaves"],["aoyama-takashi","kita-koji"],[],["starto"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a47a9aa00a68bf73dea4","https://note.com/vmstap/n/nec8097558b45","【全編ネタバレ】Masayuki Sakamoto Billboard Live 2024【横浜初日】","vmstap","2024-12-03T17:20:41+00:00",["v6"],["ohno-satoshi","sakamoto-masayuki"],[],["starto"],["performance"]]];

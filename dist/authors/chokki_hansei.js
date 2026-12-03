@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["28a4f2235151cf9c413c","https://note.com/chokki_hansei/n/nfbcaca42e954","TOKIOの『宙船』には起業で成功するための答えがある","chokki_hansei","2026-10-03T11:51:31+00:00",["tokio"],[],[],["starto"],[]]];

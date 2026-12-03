@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b5187f3d86e93cb6a586","https://note.com/machaki_04/n/n4b55b0fe2284","【ベテラン編②】STARTO社（旧ジャニーズ事務所）1グループに1曲はトンチキソング存在する説","machaki_04","2026-10-18T09:36:14+00:00",["20th-century","coming-century","v6"],["nagano-hiroshi"],[],["culture","starto"],["industry"]]];

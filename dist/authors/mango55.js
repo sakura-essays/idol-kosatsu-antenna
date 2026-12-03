@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3eda8b2f1e8a1e2dcb76","https://note.com/mango55/n/n9f13dcfddba8","光GENJI(かーくん)へ...","mango55","2026-11-09T08:04:28+00:00",["hikaru-genji"],["akasaka-akira","morohoshi-kazumi"],[],["starto"],["music","performance"]]];

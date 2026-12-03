@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["508edb30d85f37c8df7c","https://note.com/sa_nadistv6/n/nb866c6df590d","唄う人。踊る人。君は何をする人？〜20th Century Live Tour 2026 参戦記録〜","sa_nadistv6","2026-07-14T08:59:42+00:00",["20th-century"],[],[],["starto"],["performance"]]];

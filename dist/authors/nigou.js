@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["27c2c0466486a49bc72e","https://note.com/nigou/n/nf753a2d73121","【イモ欽トリオ】","nigou","2026-09-01T12:06:27+00:00",["tanokin"],["kondo-masahiko","nomura-yoshio","tahara-toshihiko"],[],["starto"],["music"]]];

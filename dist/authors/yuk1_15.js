@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["50da73c386255da6855a","https://note.com/yuk1_15/n/nfc78cc2dc4d3","僕の音楽の聴き方を変えた、KinKi Kids","yuk1_15","2026-09-08T00:54:47+00:00",["kinki"],[],[],["starto"],["music"]]];

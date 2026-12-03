@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b90ca0c1b5f1ba98ab1a","https://isari.hatenadiary.org/entry/20060501/p1","「NEWS」のコンサート♪あと山Pについて","starto-35c3fd544f97140e","2006-04-30T15:00:00+00:00",["news"],["yamashita-tomohisa"],[],["starto"],["live"]]];

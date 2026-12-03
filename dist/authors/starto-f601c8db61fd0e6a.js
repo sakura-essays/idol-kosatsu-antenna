@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["69340e54591c09476415","https://ameblo.jp/idleki6/entry-12969756319.html","ジャニーズ・ブスノ洗脳の滅び→芸能の女神が選んだ、リアルイケメンM!LKを爆裂歓迎します","starto-f601c8db61fd0e6a","2026-06-15T06:12:56+00:00",["arashi","king-prince","smap"],["hirano-sho","kimura-takuya","yamada-ryosuke"],[],["starto"],["music","performance"]]];

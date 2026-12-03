@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ff0d6a90cbc140ac6611","https://note.com/quiet_racoon834/n/n8230c0d1fd4c","V6『MADE IN JAPAN』から超特急『エトランス・フィーバー』へ。涙の粒を散らかしながら激しく踊る楽曲を聴いた朝。","quiet_racoon834","2026-10-20T20:25:15+00:00",["v6"],["kimura-takuya"],[],["starto"],["music"]]];

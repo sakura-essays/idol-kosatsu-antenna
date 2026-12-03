@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a70bcab4347cb8a82bfb","https://note.com/craft_ginger110/n/n1751e6e7fc52","ジュニア STAR to FESTIVAL2026感想","craft_ginger110","2026-02-08T03:16:24+00:00",["acees","arashi","junior","kansai-junior","key-to-lit"],[],[],["starto"],["live","performance"]]];

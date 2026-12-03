@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ab9cf86aef3fc724f1bd","https://note.com/nao46222/n/n99ab6a8931e0","2006年、熱狂と情緒のあいだ――KAT-TUNと粉雪が映した「閉じていく」時代","nao46222","2026-09-10T18:40:04+00:00",["kat-tun"],["kamenashi-kazuya","yamashita-tomohisa"],[],["starto"],["performance"]]];

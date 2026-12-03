@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9d4241277d42bfeddba0","https://note.com/bluebird_k109/n/n9dd06eee1ce7","始まりの始まり","bluebird_k109","2026-11-09T09:19:39+00:00",["kat-tun"],[],[],["starto"],["performance"]]];

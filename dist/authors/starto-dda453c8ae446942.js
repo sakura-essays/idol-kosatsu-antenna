@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["715e98c59fb0e656dc04","https://ameblo.jp/mm717mm/entry-12972227443.html","キムタクの不倫や浮気疑惑の文春スキャンダルがない理由！平成を抱いた男の哲学","starto-dda453c8ae446942","2026-07-09T11:04:45+00:00",["takuya-kimura"],["kimura-takuya"],[],["jp-male","starto"],[]]];

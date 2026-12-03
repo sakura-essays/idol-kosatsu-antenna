@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["618c1f2dfec2c902db7b","https://note.com/mcherry_257/n/n60fb556aafb7","光GENJIがサブスク解禁されたので感想を書いてくよ","mcherry_257","2026-11-27T08:28:08+00:00",["hikaru-genji"],[],[],["starto"],[]]];

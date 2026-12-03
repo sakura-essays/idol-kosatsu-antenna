@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2f59d40f95b1bfd2d4e0","https://note.com/konpeito612/n/nc72bfbf94dc7","ジャニヲタがMAZZELにハマるまで","konpeito612","2026-11-29T23:50:18+00:00",[],[],[],["culture","starto"],["performance"]]];

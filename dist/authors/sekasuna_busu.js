@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6a0475da64778d3f09f9","https://note.com/sekasuna_busu/n/n3fe09d9a1c77","一つの色に収まらない、という可能性。（KEY TO LIT「NEO CLASSICS」完走おめ！）","sekasuna_busu","2026-10-12T07:13:52+00:00",["key-to-lit"],[],[],["starto"],["performance"]]];

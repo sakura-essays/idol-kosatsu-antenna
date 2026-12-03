@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8b6385ca5c0f0602aef4","https://0120tomo.seesaa.net/article/166909154.html","KinKi Kids Concert Tour2006-2007　レポ?","starto-38fc8dd3de5cc13d","2007-01-07T17:25:04+00:00",["kinki"],[],[],["starto"],["music","performance"]]];

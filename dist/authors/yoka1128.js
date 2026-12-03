@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ddb9dff05c66e6820683","https://note.com/yoka1128/n/n3f1ad5c8898d","KEY TO LIT「WAKE UP THE FOOL」ライブレポート（ららアリ2025.10.2）","yoka1128","2025-10-07T14:41:55+00:00",["kat-tun","key-to-lit","smap"],["akanishi-jin","kimura-takuya"],[],["starto"],["live"]]];

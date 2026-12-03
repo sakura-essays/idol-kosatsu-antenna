@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1201712e22fd6b44a846","https://note.com/8506_pacchi/n/n200ecd652173","現場の記録　2021/12/30　｢Johnny's Festival ~Thak you 2021, Hello 2022｣","8506_pacchi","2026-03-06T13:04:57+00:00",["hey-say-jump","kis-my-ft2","snowman"],["jesse","meguro-ren","yamada-ryosuke"],[],["starto"],["performance"]]];

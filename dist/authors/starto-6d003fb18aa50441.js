@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["66cd42b94c95e3766960","https://ameblo.jp/zukatakara/entry-12976766311.html","男闘呼組","starto-6d003fb18aa50441","2026-08-27T08:31:43+00:00",["otokogumi"],["maeda-koyo","narita-shoji","okamoto-kenichi","takahashi-kazuya"],[],["starto"],[]]];

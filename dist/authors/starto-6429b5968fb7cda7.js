@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["186869812ef138e6a9df","https://pritznn.hatenablog.com/entry/20120106","ジャニーズ楽曲大賞2009～2010","starto-6429b5968fb7cda7","2012-01-05T15:00:00+00:00",["v6"],["domoto-koichi","inohara-yoshihiko","ohno-satoshi","sakamoto-masayuki","takizawa-hideaki"],[],["culture","starto"],["music"]]];

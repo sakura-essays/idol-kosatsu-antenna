@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a797196dd03246dc6b37","https://note.com/genji_tokio75/n/nff93c782f816","改めて聴き直そうvol.4「少年隊シングル編」","genji_tokio75","2026-01-23T13:13:46+00:00",["shonentai"],["nomura-yoshio"],[],["starto"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["644fdb1a1b23c6354585","https://note.com/kishithemechanic/n/na9e7770a2d9a","高速データストリーム受信と高効率な並行処理の実現。Rust／Tokioで待ちの積み重なりを減らす","kishithemechanic","2026-11-24T01:44:42+00:00",["tokio"],[],[],["starto"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2168eb66d79d4d3eaa99","https://note.com/2sjxxx/n/n2f48391113ff","【推しごと】MeseMoa. 47ツアー宮城《番外編》Keep the faith〜不思議な縁を感じた話【懐古オタク】","2sjxxx","2026-10-04T10:40:47+00:00",["kat-tun"],[],[],["starto"],["live","fandom"]]];

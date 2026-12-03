@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["28a8f747bbe93c392c10","https://ameblo.jp/shibaraku-1152ppo/entry-12556109251.html","ジャニーズ事務所には、フォーリーブスに続くアイドルとしてジュークボックスがいた！","starto-6d917c4be9b18db9","2019-12-11T13:46:27+00:00",["four-leaves","junior"],["egi-toshio","kita-koji","orimo-masao"],[],["culture","starto"],["industry"]]];

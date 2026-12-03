@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a49946ebad776e828afe","https://note.com/goedu_dandan27/n/nf7385357d2b7","君のステージでは君がスター〜赤西仁「アイナルホウエ」が教えてくれたこと〜","goedu_dandan27","2026-11-19T08:11:09+00:00",["jin-akanishi"],["akanishi-jin"],[],["jp-male","starto"],["music"]]];

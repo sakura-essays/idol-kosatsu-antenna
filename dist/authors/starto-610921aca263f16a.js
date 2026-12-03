@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8af02e7c8a467d2db13c","https://koz101010.blog.jp/archives/8846062.html","ここ最近のジャニーズのMVは本気度が違う","starto-610921aca263f16a","2021-05-19T02:15:16+00:00",["king-prince","sixtones"],["jesse","raul","takahashi-kaito"],[],["starto"],["music"]]];

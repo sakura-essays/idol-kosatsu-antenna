@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f967db314884be8f068f","https://note.com/licca_sept/n/n35f7671afcba","歌い継ぐ人、トニセン──トニコン2026『唄う人 踊る人』全曲感想","licca_sept","2026-08-22T02:32:42+00:00",["20th-century"],["nagano-hiroshi"],[],["starto"],["music","live","performance"]]];

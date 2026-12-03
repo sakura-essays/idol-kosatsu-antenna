@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["de002e9547d528f2c21a","https://note.com/hulc12_257/n/n6372967165e5","1987.11.26【ガラスの十代】","hulc12_257","2026-11-26T10:33:28+00:00",["hikaru-genji"],[],[],["starto"],["music"]]];

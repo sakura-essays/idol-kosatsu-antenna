@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3ecf89746c0db27bc1dc","https://note.com/nanairo_techo/n/nadf7ddccb927","【推し活遍歴】KAT-TUNからWEST.まで。ジャニオタ歴24年の思い出を振り返ってみた🌈","nanairo_techo","2026-10-30T15:06:16+00:00",["arashi","kat-tun","super-eight","west"],["akanishi-jin","kamiyama-tomohiro","okura-tadayoshi","shigeoka-daiki"],[],["culture","starto"],["fandom"]]];

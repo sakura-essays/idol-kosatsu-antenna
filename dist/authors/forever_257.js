@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cd97dd8d13c6f2d110fb","https://note.com/forever_257/n/nced29d1a4802","全曲紹介「ガラスの十代」","forever_257","2026-11-25T08:13:15+00:00",["hikaru-genji"],["morohoshi-kazumi","yamamoto-junichi"],[],["starto"],["performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6551e8f3a3a12230e9e9","https://note.com/tmtm_tm5/n/n6e05a451885c","Kis-My-Ft2のオタクのMBTI調査をしました","tmtm_tm5","2026-10-29T15:05:51+00:00",["kis-my-ft2"],["miyata-toshiya","tamamori-yuta"],[],["starto"],["fandom"]]];

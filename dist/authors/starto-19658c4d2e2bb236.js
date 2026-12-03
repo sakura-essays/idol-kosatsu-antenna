@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a2abcf58abba66521c55","https://wing-kame2.seesaa.net/article/40833905.html","cartoon KAT-TUN Ⅱ You 5/5大阪2部","starto-19658c4d2e2bb236","2007-05-05T14:58:33+00:00",["kat-tun"],["taguchi-junnosuke","tanaka-koki"],[],["starto"],["music","performance"]]];

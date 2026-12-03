@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["68a90d544bc3c217a461","https://www.shinobu-review.jp/mt/archives/2005/1001140607.html","ジャニーズ事務所『SMAP SAMPLE TOUR FOR 62 DAYS「SMAPとイク？」』09/28-29東京ドーム","starto-7f24e0451eba9188","2005-10-01",["smap"],["inagaki-goro","katori-shingo","kimura-takuya","kusanagi-tsuyoshi"],[],["culture","starto"],["industry"]]];

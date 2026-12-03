@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["135590a4c440e2ef4f1d","https://ebisuma.hatenablog.com/entry/20041214/p1","新曲＆X’Smap","starto-4936e1ef786fca32","2004-12-13T15:00:00+00:00",["smap"],[],[],["starto"],["music"]]];

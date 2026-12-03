@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["521951cbf23002793b91","https://note.com/sen_920/n/ne64f91a4ecd5","自担と同じ時間を生きていたい、という境地","sen_920","2026-11-07T13:40:28+00:00",["kis-my-ft2"],[],[],["culture","starto"],["performance"]]];

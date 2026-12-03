@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["21ca1763f4e3f8c770f8","https://cinema.ne.jp/article/detail/46118","【徹底解説】KinKi Kidsコンサート、ぶっちゃけ「どれから観ればいい？」","starto-59a99f6e247a4d50","2021-03-14T02:00:00+00:00",["kinki"],[],[],["starto"],["live"]]];

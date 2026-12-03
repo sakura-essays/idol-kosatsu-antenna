@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6cb596e4f9ae5f31967f","https://sakusakula.hatenablog.com/entry/2018/09/27/132206","【関ジャニ∞GR8EST】札幌で勝手に失望したけど東京公演で見事にやられた話","starto-29725d85e43e83a7","2018-09-27T04:22:06+00:00",["super-eight"],[],[],["starto"],["live"]]];
