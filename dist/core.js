@@ -32,7 +32,7 @@ function filter(rows, filters, groups = []) {
     (!category || a.category_ids.includes(category)) &&
     (!group || a.group_ids.includes(group)) &&
     (!topic || a.topic_ids.includes(topic)) &&
-    (!era || Math.floor(Number(day(a.published_at).slice(0, 4)) / 10) * 10 === Number(era)) &&
+    (!era || (a.era ?? Math.floor(Number(day(a.published_at).slice(0, 4)) / 10) * 10) === Number(era)) &&
     (!author || a.author_id === author) &&
     (!scope || a.scopes?.has(scope)));
 }

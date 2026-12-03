@@ -7,9 +7,32 @@ const names=(ids,k)=>ids.map(id=>maps[k].get(id)?.name||id);
 const design = D.visual;
 const scopeLabels = new Map([['', 'すべて'], ['women', '女性アイドル'], ['men', '男性アイドル'], ['cross', '横断・業界']]);
 const publisherNames = {note:'note', hatena:'はてなブログ', ameba:'Ameba'};
-const rows=D.articles.map(a=>({...a,scopes:C.articleScopes(a,maps.groups,design),search:C.norm([a.title,writers.get(a.author_id)?.name,...['groups','members','songs','categories','topics'].flatMap(k=>(a[{groups:'group_ids',members:'member_ids',songs:'song_ids',categories:'category_ids',topics:'topic_ids'}[k]]||[]).flatMap(id=>{const x=maps[k].get(id);return x?[x.name,...(x.aliases||[])]:[]})),...(a.keywords||[])].join(' '))}));
-function search(items,filters){return C.filter(items,filters,D.taxonomy.groups)}
-let shown=30,selected=[],author=window.PRESET_AUTHOR||'',scope='',randomOrder=C.shuffle(rows),writerOrder=C.shuffle(D.authors);
+const searchFields = {
+  group_ids: maps.groups, member_ids: maps.members, song_ids: maps.songs,
+  category_ids: maps.categories, topic_ids: maps.topics,
+};
+const termsByField = Object.entries(searchFields).map(([field, lookup]) => [field,
+  new Map([...lookup].map(([id, row]) => [id, [row.name, ...(row.aliases || [])].join(' ')])),
+]);
+const rows = D.articles.map(a => ({
+  ...a,
+  era: Math.floor(Number(C.day(a.published_at).slice(0, 4)) / 10) * 10,
+  scopes: C.articleScopes(a, maps.groups, design),
+  search: C.norm([a.title, writers.get(a.author_id)?.name,
+    ...termsByField.flatMap(([field, lookup]) => (a[field] || []).map(id => lookup.get(id))),
+    ...(a.keywords || []),
+  ].join(' ')),
+}));
+const rowsByAuthor = new Map();
+for (const row of rows) {
+  if (!rowsByAuthor.has(row.author_id)) rowsByAuthor.set(row.author_id, []);
+  rowsByAuthor.get(row.author_id).push(row);
+}
+function search(items, filters) {
+  const pool = items === rows && filters.author ? rowsByAuthor.get(filters.author) || [] : items;
+  return C.filter(pool, filters, D.taxonomy.groups);
+}
+let shown=30,selected=[],author=window.PRESET_AUTHOR||'',scope='',randomOrder,writerOrder=C.shuffle(D.authors);
 function tone(key, id) {
   return design.tones[design[key][id] || design.default];
 }
@@ -65,7 +88,7 @@ function article(a) {
 function options(id,list,first){const prev=$(id).value;$(id).replaceChildren(new Option(first,''),...list.map(x=>new Option(x.name,x.id)));if(list.some(x=>x.id===prev))$(id).value=prev}
 function groupOptions(){const cat=$('category').value,q=C.norm($('group-query').value);const attached=new Set(rows.filter(a=>a.category_ids.includes(cat)).flatMap(a=>a.group_ids));options('group',D.taxonomy.groups.filter(g=>(!cat||g.category_id===cat||attached.has(g.id))&&(!q||[g.name,...g.aliases].some(n=>C.norm(n).includes(q)))),'すべてのグループ・ソロ')}
 function current(){return {q:$('query').value,category:$('category').value,group:$('group').value,topic:$('topic').value,era:$('era').value,author,scope}}
-function renderArticles(){const f=current();let found=search($('sort').value==='random'?randomOrder:rows,f);found=[...found];if($('sort').value==='old')found.sort((a,b)=>a.published_at.localeCompare(b.published_at));else if($('sort').value!=='random')found.sort((a,b)=>b.published_at.localeCompare(a.published_at));selected=$('sort').value==='balanced'?C.balanced(found):found;
+function renderArticles(){const f=current();const sort=$('sort').value;const found=search(sort==='random'?(randomOrder ||= C.shuffle(rows)):rows,f);if(sort==='old')found.sort((a,b)=>a.published_at.localeCompare(b.published_at));selected=$('sort').value==='balanced'?C.balanced(found):found;
 $('count').textContent=`${found.length.toLocaleString()} 件`;$('articles').innerHTML=selected.length?selected.slice(0,shown).map(article).join(''):'<div class="empty"><strong>この条件では、まだ見つかりません。</strong><p>検索語を短くするか、分類・年代をひとつ外して探してみてください。</p></div>';$('more').hidden=shown>=selected.length;$('active-author').textContent=author?`${writers.get(author)?.name||author} の記事`:'';
 const picks=D.pickups.filter(p=>found.some(a=>a.url===p.url));$('pickups').hidden=!picks.length||Boolean(f.q||author||f.topic||f.era);$('pickup-list').innerHTML=picks.map(p=>`<div class="pickup-entry">${article(found.find(a=>a.url===p.url))}<p class="pickup-note">${escape(p.note)}</p></div>`).join('');
 const params=new URLSearchParams();for(const [k,v] of Object.entries(f))if(v)params.set(k,v);if($('sort').value!=='balanced')params.set('sort',$('sort').value);history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));}
@@ -82,7 +105,7 @@ function render(){
   isWriters?renderWriters():renderArticles();renderConditions();window.AntennaAnalytics?.update({...current(),sort:$('sort').value},parseInt($('count').textContent.replace(/,/g,''),10)||0)
 }
 function renderConditions(){const f=current(),labels={category:'categories',group:'groups',topic:'topics'};const chips=[];for(const key of ['q','category','group','topic','era']){if(!f[key])continue;const label=key==='q'?`検索：${f[key]}`:key==='era'?f[key]+'年代':maps[labels[key]].get(f[key])?.name||f[key];chips.push(`<button type="button" data-clear="${key}" aria-label="${escape(label)}の条件を解除">${escape(label)} <span aria-hidden="true">×</span></button>`)}$('active-filters').innerHTML=chips.join('');const n=['category','group','topic','era'].filter(k=>f[k]).length;$('filter-status').textContent=n?`${n}条件 選択中`:'';for(const link of document.querySelectorAll('[data-theme]'))link.setAttribute('aria-current',String(link.dataset.theme===f.topic));}
-options('category',D.taxonomy.categories,'すべての大分類');options('topic',D.taxonomy.topics,'すべてのテーマ');groupOptions();options('era',[...new Set(rows.map(a=>Math.floor(Number(C.day(a.published_at).slice(0,4))/10)*10))].sort((a,b)=>b-a).map(n=>({id:String(n),name:n+'年代'})),'すべての年代');
+options('category',D.taxonomy.categories,'すべての大分類');options('topic',D.taxonomy.topics,'すべてのテーマ');groupOptions();options('era',[...new Set(rows.map(a=>a.era))].sort((a,b)=>b-a).map(n=>({id:String(n),name:n+'年代'})),'すべての年代');
 const params=new URLSearchParams(location.search);for(const [key,id] of [['q','query'],['category','category'],['topic','topic'],['era','era'],['sort','sort']])if(params.has(key))$(id).value=params.get(key);groupOptions();if(params.has('group'))$('group').value=params.get('group');if(params.get('author')&&writers.has(params.get('author')))author=params.get('author');
 if (scopeLabels.has(params.get('scope'))) scope = params.get('scope');
 $('scope-controls').innerHTML = [...scopeLabels].map(([id,name]) =>
@@ -127,7 +150,7 @@ $('theme-links').addEventListener('click',e=>{const link=e.target.closest('[data
 $('active-filters').addEventListener('click',e=>{const button=e.target.closest('[data-clear]');if(!button)return;const key=button.dataset.clear;$(key==='q'?'query':key).value='';if(key==='category')groupOptions();shown=30;clearDraw();render();$('reset').focus({preventScroll:true});});
 $('search-form').addEventListener('submit',e=>{e.preventDefault();clearTimeout(timer);shown=30;clearDraw();render();window.AntennaAnalytics?.flushSearch();$('results').scrollIntoView({block:'start'});$('results').focus({preventScroll:true});});
 $('close-draw').onclick=()=>{clearDraw();$('random').focus({preventScroll:true});};
-for(const id of ['category','group','topic','era','sort'])$(id).addEventListener('change',()=>{if(id==='category')groupOptions();if(id==='sort')randomOrder=C.shuffle(rows);shown=30;clearDraw();render()});
+for(const id of ['category','group','topic','era','sort'])$(id).addEventListener('change',()=>{if(id==='category')groupOptions();if(id==='sort')randomOrder=undefined;shown=30;clearDraw();render()});
 let timer;for(const id of ['query','group-query'])$(id).addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{if(id==='group-query')groupOptions();shown=30;clearDraw();render()},100)});
 $('reset').onclick=()=>{for(const id of ['query','category','group','group-query','topic','era'])$(id).value='';groupOptions();$('sort').value='balanced';author=window.PRESET_AUTHOR||'';scope='';shown=30;clearDraw();render()};
 $('more').onclick=()=>{shown+=30;render();window.AntennaAnalytics?.track('more_results',{shown_count:shown})};
