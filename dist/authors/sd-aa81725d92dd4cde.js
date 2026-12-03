@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["18aab28c6ccddd6591bf","https://note.com/a8091sn/n/n384d4327be94","それぞれの序破急　げんじぶライブ特大感情感想文","sd-aa81725d92dd4cde","2025-07-23T12:54:29+00:00",["genjibu"],["takato-okura","kosaku-koizumi","masaya-sakuragi","ryota-nagano","jun-muto","kazuto-mokudai","kaname-yoshizawa"],[],["ebidan","jp-male","stardust"],["live","music","performance"]]];

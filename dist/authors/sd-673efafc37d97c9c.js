@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b4ffbded67c0ab3332d2","https://note.com/shin1101_tasy/n/n85fdd74396d3","【ばってん少女隊 / いぎなり東北産】『地方創生ライブ ～ばってん東北産～ in 福岡』感想　(2022.10.09　福岡UNITEDLAB)","sd-673efafc37d97c9c","2022-11-15T16:00:33+00:00",["batten","tohoku"],[],[],["jp-female","stapla","stardust"],["live","music","performance"]]];

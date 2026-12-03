@@ -635174,24 +635174,27 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "b0aab9c88b9c5082fde8",
-    "status": "pending",
-    "reason": "insufficient_context",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-12-03T21:14:33.141840+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:21:52.238239+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
-    "site_added_at": "2026-12-01T14:49:39.785740+00:00",
-    "title_changed": true
+    "site_added_at": "2026-12-01T14:49:39.785740+00:00"
   },
   {
     "url": "https://note.com/oh1yeah1111/n/nf2d2263f1f07",
@@ -1364181,8 +1364184,8 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "6270f374cc4182f1b19d",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -1364193,16 +1364196,19 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:40.163166+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:00.083440+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/babilog/n/n4e7ae1b54002",
@@ -1396539,28 +1396545,33 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "9be9ee6665fa7c164844",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "tohoku"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "shinju-kichise"
+    ],
     "song_ids": [],
     "category_ids": [
       "jp-female",
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:40.475797+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:00.408082+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/agodan/n/n5c052dca7165",
@@ -1400593,28 +1400604,34 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "6f3e316ba2a3c3fdd830",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "team-shachi"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "honoka-akimoto"
+    ],
     "song_ids": [],
     "category_ids": [
       "jp-female",
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "history",
+      "live"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:40.511864+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:00.447405+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/drharu0232/n/naee801f02072",
@@ -1416253,22 +1416270,34 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "fa4997a766e656c18556",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
-    "group_ids": [],
-    "member_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "dish"
+    ],
+    "member_ids": [
+      "takumi-kitamura"
+    ],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "ebidan",
+      "jp-male",
+      "stardust"
+    ],
+    "topic_ids": [
+      "media",
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:40.652876+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:00.604696+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://nekosan-2nd.hatenablog.com/entry/2021/01/13/221026",
@@ -1434976,8 +1435005,8 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "b4ffbded67c0ab3332d2",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "batten",
       "tohoku"
@@ -1434989,16 +1435018,21 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:40.841680+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:00.783891+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/shin1101_tasy/n/nae25da83baa2",
@@ -1446629,28 +1446663,58 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "94c9fcdbd3472910d304",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "ebidan"
+      "bullet-train",
+      "dish",
+      "ebichu",
+      "ebidan",
+      "magic-boyz",
+      "momoclo",
+      "tokisen"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "kanako-momota",
+      "shiori-tamai",
+      "ayaka-sasaki",
+      "rika-mayama",
+      "ayaka-yasumoto",
+      "mirei-hoshina",
+      "hinata-kashiwagi",
+      "kaho-kobayashi",
+      "riko-nakayama",
+      "kanami-tsujino",
+      "hitoka-sakai",
+      "haruka-koizumi",
+      "takumi-kitamura",
+      "toi-tachibana",
+      "masaki-yabe",
+      "daichi-izumi",
+      "ryuji-kobayashi"
+    ],
     "song_ids": [],
     "category_ids": [
       "ebidan",
+      "jp-female",
       "jp-male",
+      "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:40.950351+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:00.904370+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/sd_023/n/n324916802362",
@@ -1489074,8 +1489138,8 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "f6d9e599e3cad9795c81",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "amefurasshi"
     ],
@@ -1489086,16 +1489150,19 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.318668+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.313324+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/gambaranai_3/n/n4eeae8ad5c06",
@@ -1490936,28 +1491003,41 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "18aab28c6ccddd6591bf",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "genjibu"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "takato-okura",
+      "kosaku-koizumi",
+      "masaya-sakuragi",
+      "ryota-nagano",
+      "jun-muto",
+      "kazuto-mokudai",
+      "kaname-yoshizawa"
+    ],
     "song_ids": [],
     "category_ids": [
       "ebidan",
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.337089+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.334063+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://oow99.hatenablog.com/entry/2023/07/26/143634",
@@ -1508223,10 +1508303,11 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "4edf95709dbcb8119c3f",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "ebidan"
+      "ebidan",
+      "sakurashimeji"
     ],
     "member_ids": [],
     "song_ids": [],
@@ -1508235,16 +1508316,19 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.495619+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.508196+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/hina0216/n/ndc25cd34ca31",
@@ -1509775,10 +1509859,12 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "be398c3b81d8dd129673",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "stapla"
+      "amefurasshi",
+      "stapla",
+      "ukka"
     ],
     "member_ids": [],
     "song_ids": [],
@@ -1509787,16 +1509873,20 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.509775+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.523983+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/simokitazawa1/n/n066876e0895d",
@@ -1510425,8 +1510515,8 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "4be5a09e37528e98d3f1",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "momoclo"
     ],
@@ -1510439,16 +1510529,23 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "media",
+      "member",
+      "music",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.517166+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.532558+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/simokitazawa1/n/n4bb53f04631c",
@@ -1514626,8 +1514723,8 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "94c587c7d3c92e4f8d9f",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "tokisen"
     ],
@@ -1514640,16 +1514737,20 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "history",
+      "performance"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.557519+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.576913+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/haru_1683/n/n4ff7dd76200f",
@@ -1520053,28 +1520154,35 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "5e0c07e8526de182d242",
-    "status": "pending",
-    "reason": "確認後のタイトル変更・再確認待ち",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "tokisen"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "kanami-tsujino"
+    ],
     "song_ids": [],
     "category_ids": [
       "jp-female",
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "pending",
+      "result": "published",
       "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-03T21:14:41.606296+00:00",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T21:22:01.630679+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T21:21:47.324176+00:00"
   },
   {
     "url": "https://note.com/rumie_241103/n/nbcca47bc9955",
