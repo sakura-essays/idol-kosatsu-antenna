@@ -7289,5 +7289,836 @@
     "verification": "坂道考察アンテナの登録・公開記事・直近RSS取得記録を照合。新着は総合版の記事単位の判定を適用。",
     "sister_source_id": "toshixxx",
     "auto_class": "C"
+  },
+  {
+    "id": "aerodynamik",
+    "name": "aerodynamik",
+    "blog_name": "Aerodynamik - 航空力学",
+    "url": "https://aerodynamik.hatenablog.com",
+    "feed": "https://aerodynamik.hatenablog.com/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "perfume"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2025-12-04T14:58:21+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "ayayakan",
+    "name": "ayayakan",
+    "blog_name": "あやや缶",
+    "url": "https://ayayakan.hatenablog.com",
+    "feed": "https://ayayakan.hatenablog.com/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "hello-project",
+      "matsuura-aya",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2026-11-29T21:25:00+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "beentocanaan",
+    "name": "beentocanaan",
+    "blog_name": "カナンを夢見ながら",
+    "url": "https://beentocanaan.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "perfume"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://beentocanaan.hatenadiary.org/rss",
+    "last_feed_article": "2011-07-09T15:00:00+00:00"
+  },
+  {
+    "id": "cozysb",
+    "name": "cozysb",
+    "blog_name": "a cozy place",
+    "url": "https://cozysb.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "arashi"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://cozysb.hatenadiary.org/rss",
+    "last_feed_article": "2013-11-11T06:10:06+00:00"
+  },
+  {
+    "id": "crow2",
+    "name": "crow2",
+    "blog_name": "くろうのだらオタ日記",
+    "url": "https://crow2.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://crow2.hatenadiary.org/rss",
+    "last_feed_article": "2018-09-02T16:01:27+00:00"
+  },
+  {
+    "id": "drifter-2181",
+    "name": "小娘（乗田綾子）",
+    "blog_name": "小娘のつれづれ",
+    "url": "https://drifter-2181.hateblo.jp",
+    "feed": "https://drifter-2181.hateblo.jp/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "akb48",
+      "berryz",
+      "c-ute",
+      "hello-project",
+      "morning",
+      "smap"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2026-10-27T09:10:36+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "drifter-kenken",
+    "name": "おなかちゃん／kenken76",
+    "blog_name": "kenken76 雑文天国～場外編～",
+    "url": "https://ameblo.jp/drifter-kenken",
+    "feed": null,
+    "enabled": true,
+    "platform": "Ameba",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "angerme",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "unverified_feed": "http://rssblog.ameba.jp/drifter-kenken/rss20.xml"
+  },
+  {
+    "id": "edo17",
+    "name": "yaguchi_m",
+    "blog_name": "能天気日常（ほぼモーニング娘。とハロプロ）",
+    "url": "https://edo17.hatenablog.jp",
+    "feed": "https://edo17.hatenablog.jp/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "angerme",
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2026-05-30T08:05:45+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "estpolis",
+    "name": "チー",
+    "blog_name": "アナザーディメンション",
+    "url": "https://estpolis.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "WordPress",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "hello-project",
+      "matsuura-aya",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。"
+  },
+  {
+    "id": "g-rokkor",
+    "name": "g_rokkor",
+    "blog_name": "thousands of gems",
+    "url": "https://g-rokkor.hatenadiary.org",
+    "feed": "https://g-rokkor.hatenadiary.org/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "angerme",
+      "momoclo",
+      "ske48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2026-11-28T05:13:06+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "gul--dukat",
+    "name": "キングダムの民",
+    "blog_name": "LR",
+    "url": "https://ameblo.jp/gul--dukat",
+    "feed": null,
+    "enabled": true,
+    "platform": "Ameba",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "unverified_feed": "http://rssblog.ameba.jp/gul--dukat/rss20.xml"
+  },
+  {
+    "id": "ikimassyoi",
+    "name": "arym",
+    "blog_name": "○○○○○○。でいきまっしょい。",
+    "url": "https://www.ikimassyoi.info",
+    "feed": null,
+    "enabled": true,
+    "platform": "個人サイト",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。"
+  },
+  {
+    "id": "iks03",
+    "name": "ikethin",
+    "blog_name": "Modern Age Idol",
+    "url": "https://iks03.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "akb48",
+      "hello-project",
+      "nogizaka46"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://iks03.hatenablog.com/rss",
+    "last_feed_article": "2026-01-04T08:11:50+00:00"
+  },
+  {
+    "id": "jasmines",
+    "name": "Girls.Music",
+    "blog_name": "Girls.Music blog mix",
+    "url": "https://jasmines.tea-nifty.com/pine",
+    "feed": null,
+    "enabled": true,
+    "platform": "ココログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "akb48",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://jasmines.tea-nifty.com/pine/rss.xml",
+    "last_feed_article": "2025-05-09T06:15:13+00:00"
+  },
+  {
+    "id": "kairaiongaku",
+    "name": "kairaiongaku",
+    "blog_name": "傀儡音楽",
+    "url": "https://kairaiongaku.hateblo.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "c-ute",
+      "hello-project",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://kairaiongaku.hateblo.jp/rss"
+  },
+  {
+    "id": "katokitiz",
+    "name": "katokitiz",
+    "blog_name": "シン・くりごはんが嫌い",
+    "url": "https://katokitiz.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "snsd"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://katokitiz.hatenablog.com/rss",
+    "last_feed_article": "2025-01-26T20:33:24+00:00"
+  },
+  {
+    "id": "kenji0625",
+    "name": "KENJI0625",
+    "blog_name": "松浦亜弥応援ブログ(Aya-michi)",
+    "url": "https://kenji0625.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "matsuura-aya"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://kenji0625.hatenadiary.org/rss",
+    "last_feed_article": "2017-07-16T02:27:23+00:00"
+  },
+  {
+    "id": "kind",
+    "name": "KIND",
+    "blog_name": "KINDの日記＠はてな",
+    "url": "https://kind.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "perfume"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://kind.hatenadiary.org/rss",
+    "last_feed_article": "2009-03-26T15:00:00+00:00"
+  },
+  {
+    "id": "kitakogane-aoi",
+    "name": "北小金 葵",
+    "blog_name": "北小金 葵の「悲しみにつばをかけろ」",
+    "url": "https://kitakogane-aoi.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "akb48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://kitakogane-aoi.hatenadiary.org/rss",
+    "last_feed_article": "2018-09-01T15:00:00+00:00"
+  },
+  {
+    "id": "madori927",
+    "name": "madori927",
+    "blog_name": "マドリdiary",
+    "url": "https://madori927.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "perfume"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://madori927.hatenadiary.org/rss",
+    "last_feed_article": "2024-02-20T13:50:25+00:00"
+  },
+  {
+    "id": "mfluder",
+    "name": "mfluder",
+    "blog_name": "mfluderの日記",
+    "url": "https://mfluder.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "momoclo"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://mfluder.hatenablog.com/rss",
+    "last_feed_article": "2026-03-22T11:43:56+00:00"
+  },
+  {
+    "id": "michinao",
+    "name": "michinao",
+    "blog_name": "朝飯前。",
+    "url": "https://michinao.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "angerme",
+      "momoclo",
+      "ske48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://michinao.hatenablog.com/rss",
+    "last_feed_article": "2018-08-28T15:00:00+00:00"
+  },
+  {
+    "id": "nhokuto",
+    "name": "nhokuto",
+    "blog_name": "桃のとうげんきょう",
+    "url": "https://nhokuto.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "angerme",
+      "momoclo",
+      "ske48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://nhokuto.hatenadiary.org/rss",
+    "last_feed_article": "2026-10-25T13:16:19+00:00"
+  },
+  {
+    "id": "oolt",
+    "name": "oolt",
+    "blog_name": "雲の磁力",
+    "url": "https://oolt.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "kara"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://oolt.hatenadiary.org/rss",
+    "last_feed_article": "2011-12-17T15:00:00+00:00"
+  },
+  {
+    "id": "pocketjourney",
+    "name": "PikaKING",
+    "blog_name": "Pocket Journey",
+    "url": "https://pocketjourney.hatenablog.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "arashi"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://pocketjourney.hatenablog.jp/rss",
+    "last_feed_article": "2022-02-25T14:00:00+00:00"
+  },
+  {
+    "id": "rearonion",
+    "name": "azinger",
+    "blog_name": "うしろの玉ねぎ",
+    "url": "https://rearonion.hatenablog.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://rearonion.hatenablog.jp/rss",
+    "last_feed_article": "2024-12-01T14:30:11+00:00"
+  },
+  {
+    "id": "sasagimame",
+    "name": "sasagimame",
+    "blog_name": "over and over",
+    "url": "https://sasagimame.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "arashi",
+      "kinki",
+      "v6"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://sasagimame.hatenablog.com/rss",
+    "last_feed_article": "2026-08-30T07:57:26+00:00"
+  },
+  {
+    "id": "screwflysolver",
+    "name": "screwflysolver",
+    "blog_name": "甘辛LOVER",
+    "url": "https://screwflysolver.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "kara",
+      "snsd"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://screwflysolver.hatenablog.com/rss",
+    "last_feed_article": "2026-01-14T09:09:15+00:00"
+  },
+  {
+    "id": "shokusaishunkan",
+    "name": "食彩旬感（ブログ引越テスト中）",
+    "blog_name": "食彩旬感（ブログ引越テスト中）",
+    "url": "https://shokusaishunkan.blog.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "livedoor Blog",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "kara"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://shokusaishunkan.blog.jp/index.rdf",
+    "last_feed_article": "2011-12-31T13:29:32+00:00"
+  },
+  {
+    "id": "sibarouma",
+    "name": "青島玄武",
+    "blog_name": "カルバートン・スミスの告白",
+    "url": "https://ameblo.jp/sibarouma",
+    "feed": null,
+    "enabled": true,
+    "platform": "Ameba",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "beyooooonds",
+      "hello-project",
+      "juice"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "unverified_feed": "http://rssblog.ameba.jp/sibarouma/rss20.xml"
+  },
+  {
+    "id": "skicco",
+    "name": "skicco",
+    "blog_name": "SKiCCO REPORT",
+    "url": "https://skicco.hateblo.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "akb48",
+      "berryz",
+      "hello-project",
+      "matsuura-aya",
+      "momoclo"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://skicco.hateblo.jp/rss",
+    "last_feed_article": "2026-12-02T12:23:47+00:00"
+  },
+  {
+    "id": "tedpapa",
+    "name": "AKB48 チームBのファンより（共同執筆）",
+    "blog_name": "AKB48 チームBのファンより",
+    "url": "https://tedpapa.hatenablog.com",
+    "feed": "https://tedpapa.hatenablog.com/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "akb48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2026-12-02T11:40:47+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "telemusume",
+    "name": "mochamacha",
+    "blog_name": "テレ娘。",
+    "url": "https://telemusume.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "c-ute",
+      "hello-project",
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://telemusume.hatenablog.com/rss",
+    "last_feed_article": "2017-12-30T15:23:30+00:00"
+  },
+  {
+    "id": "the-smap",
+    "name": "aizo_k",
+    "blog_name": "THE★SMAP",
+    "url": "https://the-smap.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "smap"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://the-smap.hatenablog.com/rss"
+  },
+  {
+    "id": "tk-mokami",
+    "name": "tk-mokami",
+    "blog_name": "えだは",
+    "url": "https://tk-mokami.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "angerme",
+      "momoclo",
+      "ske48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://tk-mokami.hatenablog.com/rss",
+    "last_feed_article": "2026-07-08T11:37:01+00:00"
+  },
+  {
+    "id": "tokyu8795",
+    "name": "まいきゅう",
+    "blog_name": "まいきゅうの日記",
+    "url": "https://tokyu8795.hatenablog.jp",
+    "feed": "https://tokyu8795.hatenablog.jp/rss",
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "active",
+    "groups": [
+      "morning"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "last_feed_article": "2026-11-28T14:30:00+00:00",
+    "auto_class": "C"
+  },
+  {
+    "id": "tormenta",
+    "name": "La-tormenta-5",
+    "blog_name": "トーニー、トーニー",
+    "url": "https://tormenta.exblog.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "livedoor Blog",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "arashi"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://tormenta.exblog.jp/index.xml",
+    "last_feed_article": "2006-08-06T09:29:17+00:00"
+  },
+  {
+    "id": "tubokura",
+    "name": "tubokura",
+    "blog_name": "tubokura’s essentials",
+    "url": "https://tubokura.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "akb48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://tubokura.hatenablog.com/rss",
+    "last_feed_article": "2011-10-29T15:00:00+00:00"
+  },
+  {
+    "id": "tvhumazu",
+    "name": "tvhumazu",
+    "blog_name": "テレビの土踏まず",
+    "url": "https://tvhumazu.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [
+      "perfume"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://tvhumazu.hatenablog.com/rss",
+    "last_feed_article": "2026-01-10T13:57:36+00:00"
+  },
+  {
+    "id": "uminohi",
+    "name": "uminohi",
+    "blog_name": "うみのひの日記",
+    "url": "https://uminohi.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "akb48"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://uminohi.hatenadiary.org/rss",
+    "last_feed_article": "2007-07-31T15:00:00+00:00"
+  },
+  {
+    "id": "uniuo",
+    "name": "uniuo",
+    "blog_name": "The workers are goin’ home",
+    "url": "https://uniuo.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "momoclo"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://uniuo.hatenablog.com/rss",
+    "last_feed_article": "2023-11-22T09:26:12+00:00"
+  },
+  {
+    "id": "w-0w0-w",
+    "name": "わをん",
+    "blog_name": "ワンワンわを〜ん",
+    "url": "https://ameblo.jp/w-0w0-w",
+    "feed": null,
+    "enabled": true,
+    "platform": "Ameba",
+    "publication_mode": "standard",
+    "source_status": "archive-only",
+    "groups": [
+      "hello-project"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "unverified_feed": "http://rssblog.ameba.jp/w-0w0-w/rss20.xml"
+  },
+  {
+    "id": "wink-killer",
+    "name": "haruna26",
+    "blog_name": "ときめきマシンガン",
+    "url": "https://wink-killer.hateblo.jp",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "nogizaka46",
+      "timelesz"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://wink-killer.hateblo.jp/rss",
+    "last_feed_article": "2021-05-29T12:06:18+00:00"
+  },
+  {
+    "id": "yukarinblog",
+    "name": "yukarinblog",
+    "blog_name": "ゆかりんblog",
+    "url": "https://yukarinblog.hatenadiary.org",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "sporadic",
+    "groups": [],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://yukarinblog.hatenadiary.org/rss",
+    "last_feed_article": "2026-11-19T13:00:58+00:00"
+  },
+  {
+    "id": "yuribossa",
+    "name": "intheflight",
+    "blog_name": "星屑日記",
+    "url": "https://yuribossa.hatenablog.com",
+    "feed": null,
+    "enabled": true,
+    "platform": "はてなブログ",
+    "publication_mode": "standard",
+    "source_status": "inactive",
+    "groups": [
+      "momoclo",
+      "nogizaka46"
+    ],
+    "verified_at": "2026-12-03",
+    "verification": "公開元でブログ名、公開本文と元の公開日を照合。過去記事を個別確認。",
+    "archived_feed": "https://yuribossa.hatenablog.com/rss",
+    "last_feed_article": "2017-08-31T14:40:06+00:00"
   }
 ]

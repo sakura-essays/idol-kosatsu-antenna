@@ -3,6 +3,7 @@ import collections,datetime as dt,html,json,shutil,re,hashlib
 from feed import ROOT,read,write
 from catalog import load_catalog
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
+OPTIONAL_FIELDS=('byline','edition','keywords')
 
 def visual_settings(taxonomy):
     design = read(ROOT/'config/group-colors.json', {})
@@ -33,7 +34,14 @@ def script_json(value):
 
 
 def compact_articles(articles):
-    return [[article[field] for field in FIELDS] for article in articles]
+    rows = []
+    for article in articles:
+        fields = [article[field] for field in FIELDS]
+        optional = [article.get(key) for key in OPTIONAL_FIELDS]
+        while optional and not optional[-1]:
+            optional.pop()
+        rows.append(fields + optional)
+    return rows
 
 
 def write_article_data(out, articles, by_author):
@@ -61,11 +69,21 @@ def build():
     if len({s['id'] for s in sources})!=len(sources):raise ValueError('Duplicate author ID')
     for s in sources:
         if not re.fullmatch('[a-zA-Z0-9_-]+',s['id']):raise ValueError('Unsafe author ID')
-    articles=[{k:a.get(k,[]) for k in FIELDS} for a in records if a['status']=='published'];articles.sort(key=lambda a:a['published_at'],reverse=True)
+    articles = [
+        {key: record.get(key, []) for key in FIELDS}
+        | {key: record[key] for key in OPTIONAL_FIELDS if record.get(key)}
+        for record in records if record['status'] == 'published'
+    ]
+    articles.sort(key=lambda article: article['published_at'], reverse=True)
     groups={g['id']:g['name'] for g in tax['groups']}
     by_author=collections.defaultdict(list)
     for a in articles:by_author[a['author_id']].append(a)
-    authors=[{k:s[k] for k in ('id','name','url','platform')}|{'count':len(by_author[s['id']]),'groups':sorted({groups[g] for a in by_author[s['id']] for g in a['group_ids']})} for s in sources if by_author[s['id']]]
+    authors = [
+        {k: s[k] for k in ('id', 'name', 'url', 'platform', 'blog_name') if k in s}
+        | {'count': len(by_author[s['id']]),
+           'groups': sorted({groups[g] for a in by_author[s['id']] for g in a['group_ids']})}
+        for s in sources if by_author[s['id']]
+    ]
     available={a['url'] for a in articles};picks=[]
     for p in read(ROOT/'config/pickups.json',[]):
         if p['url'] in available and p.get('reviewed_at') and p.get('criteria') and 1<=len(p.get('note',''))<=160 and p['url'] not in {x['url'] for x in picks}:picks.append({'url':p['url'],'note':p['note']})
@@ -87,7 +105,7 @@ def build():
               pickups=picks[:6],visual=visual_settings(tax),articleCount=len(articles),
               parts=parts,eras=eras,topicCounts=topic_counts,
               attachedGroups={key: sorted(value) for key, value in attached.items()})
-    fields=script_json(FIELDS)
+    fields=script_json(FIELDS + OPTIONAL_FIELDS)
     unpack="const d=window.ANTENNA;d.partsData=[];d.unpack=rows=>rows.map(row=>{const article={};fields.forEach((field,i)=>article[field]=row[i]);return article;});d.articles=d.unpack(d.articles);"
     (out/'data.js').write_text('window.ANTENNA='+script_json(data)+';\n{const fields='+fields+';'+unpack+'}\n',encoding='utf-8')
     template=(ROOT/'web/index.html').read_text()

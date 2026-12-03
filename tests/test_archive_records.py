@@ -6,7 +6,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
+from archive_backfill import listing, usable
 from archive_records import archive_batches
+from article_page import Page
 from build import FIELDS, write_article_data
 from feed import write
 
@@ -54,6 +56,34 @@ class ArchiveRecordsTest(unittest.TestCase):
         articles, _ = self.load(records)
         self.assertEqual(len(articles), 1)
 
+
+    def test_legacy_pages_use_the_visible_publication_day(self):
+        entries = [
+            ('https://sample.blog.fc2.com/blog-entry-12.html',
+             '<span class="blog_content_date"><span>2006</span>/<span>11</span>/<span>03</span>23:37</span>'
+             '<div class="blog_entry_body">ステージについて</div>', '2006-11-03'),
+            ('https://sample.tea-nifty.com/pine/2005/12/article.html',
+             '<h2>2005年12月27日 (火)</h2><div class="entry-body">ステージについて</div>', '2005-12-27'),
+        ]
+        for url, markup, day in entries:
+            with self.subTest(url=url):
+                self.assertEqual(Page(url, markup).article()[:2], ('ステージについて', day))
+                without_day = '<div class="entry-body">2005年12月25日公演について</div>'
+                self.assertIsNone(Page(url, without_day).article()[1])
+
+    def test_legacy_blog_lists_are_distinct_from_article_links(self):
+        source = {'url': 'https://sample.tea-nifty.com/pine', 'platform': 'ココログ'}
+
+        class Example:
+            def get(self, url):
+                return (b'<a href="/pine/2005/12/index.html">Dec</a>'
+                        b'<a href="/pine/2005/12/article.html">Essay</a>'
+                        b'<a href="/other/2005/12/article.html">Other</a>'), {}
+
+        items, links, _, _ = listing(source, source['url'], Example())
+        self.assertEqual(items, [{'url': source['url'] + '/2005/12/article.html'}])
+        self.assertEqual(links, [source['url'] + '/2005/12/index.html'])
+        self.assertFalse(usable(links[0], source))
 
     def test_public_archive_chunks_and_author_data_keep_every_row_in_order(self):
         output = self.root / 'dist'

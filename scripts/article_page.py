@@ -1,15 +1,16 @@
 """Extract the visible article and advertised feeds from supported public HTML."""
+import datetime as dt
 import json
 import re
 from html.parser import HTMLParser
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from feed import date, plain
 
 VOID = set('area base br col embed hr img input link meta param source track wbr'.split())
 LINES = set('p div li section h1 h2 h3 h4 br blockquote tr'.split())
 NO_CONTENT = set('style script noscript nav aside footer svg form iframe button template'.split())
-BODY_CLASSES = set('entry-content entryContent entry-body article-body articleBody article__body post-content post-body e-content entryBody blogbody blogBody skin-entryBody post__body article-content articleText'.split())
+BODY_CLASSES = set('entry-content entryContent entry-body article-body articleBody article__body post-content post-body e-content entryBody blogbody blogBody skin-entryBody post__body article-content articleText blog_entry_body'.split())
 
 
 class Page(HTMLParser):
@@ -25,6 +26,11 @@ class Page(HTMLParser):
         self.structured = []
         self.script = None
         self.available = True
+        host = urlsplit(url).hostname or ''
+        self.fc2_date = host.endswith('.blog.fc2.com')
+        self.cocolog_date = host.endswith(('.tea-nifty.com', '.cocolog-nifty.com'))
+        self.visible_dates = []
+        self.date_capture = None
         self.exclude_quotations = exclude_quotations
         self.feed(data.decode('utf-8', errors='replace') if isinstance(data, bytes) else data)
 
@@ -63,6 +69,10 @@ class Page(HTMLParser):
                 self.metadata[prop] = attr['content']
                 if prop == 'article:tag':
                     self.tags.append(attr['content'])
+        if self.date_capture is None and (
+                self.fc2_date and 'blog_content_date' in classes
+                or self.cocolog_date and tag == 'h2'):
+            self.date_capture = (tag, len(self.stack), [])
         if tag == 'time' and attr.get('datetime') and 'date' not in self.metadata and not excluded:
             self.metadata['date'] = attr['datetime']
 
@@ -72,6 +82,9 @@ class Page(HTMLParser):
             self.handle_endtag(tag)
 
     def handle_endtag(self, tag):
+        if self.date_capture and tag == self.date_capture[0] and len(self.stack) == self.date_capture[1]:
+            self.visible_dates.append(''.join(self.date_capture[2]))
+            self.date_capture = None
         if tag == 'script' and self.script is not None:
             try:
                 self.structured.append(json.loads(''.join(self.script)))
@@ -87,6 +100,8 @@ class Page(HTMLParser):
                 break
 
     def handle_data(self, data):
+        if self.date_capture:
+            self.date_capture[2].append(data)
         if self.script is not None:
             self.script.append(data)
         if self.stack and self.stack[-1][1] and not self.stack[-1][2]:
@@ -112,5 +127,15 @@ class Page(HTMLParser):
                     structured_body = row['articleBody']
         if not body and self.available and structured_body:
             body = plain(structured_body)
+        if not published:
+            for text in self.visible_dates:
+                pattern = (r'^\s*(\d{4})/(\d{1,2})/(\d{1,2})'
+                           if self.fc2_date else r'^\s*(\d{4})年\s*(\d{1,2})月\s*(\d{1,2})日')
+                if found := re.match(pattern, text):
+                    try:
+                        published = dt.date(*map(int, found.groups())).isoformat()
+                        break
+                    except ValueError:
+                        continue
         # Only the visible DOM is read for paid articles. Title/date never substitutes for body.
         return body, published, tuple(dict.fromkeys(t for t in self.tags if 0 < len(t) <= 60))

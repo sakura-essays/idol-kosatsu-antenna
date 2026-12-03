@@ -42,11 +42,17 @@ TOPICS = {
 }
 NOTE_MAGAZINE = re.compile(r'/m/m[a-zA-Z0-9]+(?:/archive(?:/\d{4}-\d{2})?|/hashtag/[^/]+)?/?$')
 ARCHIVE_PATH = re.compile(r'/archive(?:/\d{4}(?:/\d{1,2})?|/category/[^/]+)?/?$|/entrylist(?:-\d+)?\.html$|/page-\d+\.html$')
+FC2_LIST = re.compile(r'/blog-date-\d{6,8}(?:-\d+)?\.html$')
+COCOLOG_LIST = re.compile(r'/(?:\d{4}/\d{2}|cat\d+|akb48)/index\.html$')
+COCOLOG_ARTICLE = re.compile(r'/\d{4}/\d{2}/(?!index\.html$)[^/]+\.html$')
 ARTICLE_PATH = re.compile(r'/entry/|/entry-\d+\.html$|/blog-entry-\d+\.html$|/n/n[a-zA-Z0-9]+$')
 
 
 def usable(url, source):
-    return owned(url, source) and bool(ARTICLE_PATH.search(urlsplit(url).path))
+    path = urlsplit(url).path
+    return owned(url, source) and bool(
+        ARTICLE_PATH.search(path) or (source['platform'] == 'ココログ' and COCOLOG_ARTICLE.search(path))
+    )
 
 
 def next_fragments(data):
@@ -132,8 +138,12 @@ def listing(source, url, network):
             continue
         if usable(target, source):
             items[target] = {'url': target}
-        elif owned(target, source) and ARCHIVE_PATH.search(urlsplit(target).path) and target != url:
-            links.append(target)
+        elif owned(target, source) and target != url:
+            path = urlsplit(target).path
+            if (ARCHIVE_PATH.search(path) or
+                    (source['platform'] == 'FC2ブログ' and FC2_LIST.search(path)) or
+                    (source['platform'] == 'ココログ' and COCOLOG_LIST.search(path))):
+                links.append(target)
     if not items:
         raise ValueError('public blog listing yielded no article links')
     if url == initial_listing(source) and not links:
@@ -167,6 +177,12 @@ def verify_page(row, source, classifier, network):
                 for x in (record, *record.get('@graph', [])) if isinstance(x, dict)]
     title = next((x['headline'] for x in metadata if isinstance(x.get('headline'), str)), None)
     title = title or page.metadata.get('og:title') or row.get('title')
+    if title and source.get('blog_name'):
+        for separator in (' - ', ': '):
+            suffix = separator + source['blog_name']
+            if title.endswith(suffix):
+                title = title.removesuffix(suffix)
+                break
     if not title or not isinstance(title, str):
         return 'unavailable', '元記事の見出しを確認できない', {}
     # Hatena appends the blog title to og:title when JSON-LD has no headline.

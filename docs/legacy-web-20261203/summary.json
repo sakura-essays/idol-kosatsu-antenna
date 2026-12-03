@@ -1,0 +1,61 @@
+{
+  "date_jst": "2026-12-03",
+  "base": "b19f8e19496847ff4e6cd85f6259b0cfeb1c9697",
+  "candidate_sites": 685,
+  "checked_sites": 356,
+  "reachable_sites": 147,
+  "site_fetch_not_confirmed": 209,
+  "article_checks": 1333,
+  "outcomes": {
+    "保留": 956,
+    "除外候補": 83,
+    "取得できず": 142,
+    "採用": 136,
+    "確認待ち": 15,
+    "既存・保留": 1,
+    "閉鎖": 2
+  },
+  "new_sources": 45,
+  "sources_with_new_articles": 46,
+  "archive_only_sources": 38,
+  "verified_feeds_not_polled": 32,
+  "no_advertised_feed_found": 2,
+  "feed_not_confirmed": 6,
+  "inactive_sources": 17,
+  "articles_added": 136,
+  "eras_added": {
+    "2005～2009年": 43,
+    "2010～2015年": 40,
+    "2016～2020年": 27,
+    "2021年以降": 16,
+    "2000～2004年": 10
+  },
+  "known_review_selection_not_found": [],
+  "oldest": {
+    "url": "https://estpolis.com/2001/12/24502.html",
+    "title": "2001年のモーニング娘。をメンバーが振り返る、テレビ東京「日曜ビッグスペシャル」の感想(2001年12月23日放送)",
+    "author_id": "estpolis",
+    "published_at": "2001-12-27T00:01:20+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "公開本文・原公開日を確認。年末番組を比較し、メンバーの語りを中心に置く演出を考察。原公開日を表示する著者による再編集版",
+    "verification_url": "https://estpolis.com/2001/12/24502.html",
+    "classification": {
+      "group_ids": [
+        "morning"
+      ],
+      "member_ids": [],
+      "song_ids": [],
+      "category_ids": [
+        "hello"
+      ],
+      "topic_ids": [
+        "media",
+        "history"
+      ]
+    },
+    "edition": "著者による再編集版",
+    "related_original_archive": "https://estpolis.com/2001-2004/"
+  },
+  "queued_urls": 2988,
+  "archives_linked": 0
+}
