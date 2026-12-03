@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
 
 from archive_records import batch_paths, batch_rows
 from article_page import Page
@@ -92,14 +93,36 @@ def note_list(data, source):
 def listing(source, url, network):
     data, _ = network.get(url)
     if source['platform'] == 'note':
-        items, total, ended = note_list(data, source)
-        if not ended or '/m/' in urlsplit(url).path:
-            home = re.escape(source['url'].rstrip('/'))
-            candidates = dict.fromkeys(re.findall(r'href="(' + home + r'/m/[^"?#]+)"', data.decode('utf-8', errors='replace')))
-            links = [target for target in candidates if target != url and NOTE_MAGAZINE.search(urlsplit(target).path)]
-        else:
-            links = []
-        return items, links, total if url == initial_listing(source) else None, ended
+        home = re.escape(source['url'].rstrip('/'))
+        html = data.decode('utf-8', errors='replace')
+        candidates = dict.fromkeys(re.findall(r'href="(' + home + r'/m/[^"?#]+)"', html))
+        links = [target for target in candidates if target != url and NOTE_MAGAZINE.search(urlsplit(target).path)]
+        try:
+            items, total, ended = note_list(data, source)
+        except ValueError:
+            if not links:
+                raise
+            items, total, ended = [], None, False
+        return items, links if not ended or '/m/' in urlsplit(url).path else [], total, ended
+    if urlsplit(url).path.endswith('.xml'):
+        if b'<!DOCTYPE' in data.upper() or b'<!ENTITY' in data.upper():
+            raise ValueError('DTD/entities not allowed')
+        try:
+            xml = ElementTree.fromstring(data)
+        except ElementTree.ParseError as exc:
+            raise ValueError('public sitemap unavailable') from exc
+        items, links = [], []
+        for elem in xml.iter():
+            if elem.tag.rsplit('}', 1)[-1] != 'loc' or not elem.text:
+                continue
+            target = canonical(elem.text)
+            if usable(target, source):
+                items.append({'url': target})
+            elif owned(target, source) and urlsplit(target).path.endswith('.xml'):
+                links.append(target)
+        if not items and not links:
+            raise ValueError('public sitemap yielded no owned links')
+        return items, links, None, not links
     page = Page(url, data)
     items, links = {}, []
     for href, _ in page.links:
@@ -113,6 +136,8 @@ def listing(source, url, network):
             links.append(target)
     if not items:
         raise ValueError('public blog listing yielded no article links')
+    if url == initial_listing(source) and not links:
+        links.append(source['url'].rstrip('/') + '/sitemap.xml')
     return list(items.values()), list(dict.fromkeys(links)), None, not links
 
 
@@ -138,7 +163,9 @@ def verify_page(row, source, classifier, network):
     url = page.metadata.get('canonical') or page.metadata.get('og:url')
     if not url or canonical(url) != row['url'] or not body or not valid_date(published):
         return 'unavailable', '記事の公開URL・元の公開日・公開本文を確認できない', {}
-    title = next((x.get('headline') for x in page.structured if isinstance(x, dict) and x.get('headline')), None)
+    metadata = [x for record in page.structured if isinstance(record, dict)
+                for x in (record, *record.get('@graph', [])) if isinstance(x, dict)]
+    title = next((x['headline'] for x in metadata if isinstance(x.get('headline'), str)), None)
     title = title or page.metadata.get('og:title') or row.get('title')
     if not title or not isinstance(title, str):
         return 'unavailable', '元記事の見出しを確認できない', {}
@@ -239,7 +266,7 @@ def candidate_rows(sources, records, sibling, scans, checked, protected, classif
     for id, scan in scans.items():
         for row in scan.get('articles', {}).values():
             url = row['url']
-            found[url] = {**row, 'author_id': id, 'channel': 'listing', **found.get(url, {})}
+            found[url] = {'channel': 'listing', **row, 'author_id': id, **found.get(url, {})}
     for url, row in found.items():
         ident = row['author_id']
         stage = checked.get(url, {}).get('result')
@@ -334,6 +361,8 @@ def scan_listing(source, previous, network, levels, now):
     articles = dict(previous.get('articles', {}))
     public_count = previous.get('public_count')
     ended = previous.get('ended', False)
+    errors = dict(previous.get('errors', {}))
+    failed = []
     error = None
     for _ in range(levels):
         if not queue:
@@ -345,7 +374,15 @@ def scan_listing(source, previous, network, levels, now):
             break
         except (ValueError, OSError) as exc:
             error = f'HTTP {exc.code}' if isinstance(exc, HTTPError) else str(exc)[:140]
-            break
+            errors[url] = error
+            if isinstance(exc, HTTPError) and exc.code in (429, 503):
+                break
+            if isinstance(exc, RobotsDenied) or (isinstance(exc, HTTPError) and exc.code in (404, 410)):
+                visited.add(queue.pop(0))
+            else:
+                failed.append(queue.pop(0))
+            continue
+        errors.pop(url, None)
         queue.pop(0)
         visited.add(url)
         queue.extend(u for u in more if u not in visited and u not in queue)
@@ -354,8 +391,10 @@ def scan_listing(source, previous, network, levels, now):
             articles[row['url']] = row
     if not visited and not error:
         return None
+    queue.extend(url for url in failed if url not in queue)
     return {'checked_at': now.isoformat(), 'public_count': public_count, 'visited': sorted(visited),
-            'articles': articles, 'next': queue, 'ended': ended and not queue, 'error': error}
+            'articles': articles, 'next': queue, 'ended': ended and not queue and not errors,
+            'error': error, 'errors': errors}
 
 
 def read_progress(path):
@@ -418,6 +457,18 @@ def run(args):
     survey = read_progress(args.progress)
     scans = survey.setdefault('listings', {})
     checked = survey.setdefault('articles', {})
+    if args.seeds:
+        by_profile = {profile_key(s['url']): s for s in sources.values()}
+        for url in read(args.seeds, []):
+            url = canonical(url)
+            parts = urlsplit(url)
+            if parts.hostname == 'note.com':
+                home = parts._replace(path='/' + parts.path.split('/')[1], query='', fragment='').geturl()
+                candidate = by_profile.get(profile_key(home))
+            else:
+                candidate = next((s for s in sources.values() if usable(url, s)), None)
+            if candidate and usable(url, candidate):
+                survey.setdefault('seeds', {}).setdefault(candidate['id'], {})[url] = {'url': url, 'channel': 'search'}
     network = PublicNetwork(seconds=args.seconds, interval=0.9)
     order = report_orders(sources, records, sibling, scans, classifier)
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
@@ -427,7 +478,7 @@ def run(args):
                 not scans.get(s) or scans[s].get('next') or args.rescan)]
             jobs = jobs[:args.scan]
             futures = {pool.submit(scan_listing, sources[s], scans.get(s, {}) if not args.rescan else {
-                **scans.get(s, {}), 'next': [initial_listing(s)]
+                **scans.get(s, {}), 'next': list(dict.fromkeys([initial_listing(sources[s]), *scans.get(s, {}).get('next', [])]))
             }, network, args.pages, now): s for s in jobs}
             for i, future in enumerate(concurrent.futures.as_completed(futures), 1):
                 source = futures[future]
@@ -438,7 +489,11 @@ def run(args):
         write_progress(args.progress, survey)
         if args.review:
             network.end = time.monotonic() + args.seconds
-            buckets = candidate_rows(sources, records, sibling, scans, checked, protected, classifier, now)
+            candidate_scans = {**scans}
+            for ident, rows in survey.get('seeds', {}).items():
+                listing = scans.get(ident, {})
+                candidate_scans[ident] = {**listing, 'articles': {**rows, **listing.get('articles', {})}}
+            buckets = candidate_rows(sources, records, sibling, candidate_scans, checked, protected, classifier, now)
             ranks = {ident: idx for idx, ident in enumerate(order)}
             buckets = [entry for entry in buckets if entry[0][1] in ranks]
             buckets.sort(key=lambda x: ranks[x[0][1]])
@@ -469,6 +524,7 @@ if __name__ == '__main__':
     parser.add_argument('--sister', type=Path, help='read-only checkout of the Sakamichi archive')
     parser.add_argument('--progress', type=Path, required=True)
     parser.add_argument('--export', type=Path, help='write reviewed decisions as a new config/archive batch')
+    parser.add_argument('--seeds', type=Path, help='JSON array of public article URLs obtained from search or links')
     parser.add_argument('--author', action='append', help='limit this batch to a registered author ID, repeatable')
     parser.add_argument('--rescan', action='store_true', help='refresh the public listing start URL and follow newly exposed links')
     parser.add_argument('--scan', type=int, default=0, help='number of authors to investigate in this execution')

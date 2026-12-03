@@ -1,5 +1,5 @@
 """Build public metadata and static, directly addressable author pages."""
-import collections,html,json,shutil,re,hashlib
+import collections,datetime as dt,html,json,shutil,re,hashlib
 from feed import ROOT,read,write
 from catalog import load_catalog
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
@@ -27,6 +27,35 @@ def visual_settings(taxonomy):
         raise ValueError('Unknown group scope')
     return design
 
+def script_json(value):
+    return (json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+            .replace('<', '\\u003c').replace(chr(0x2028), '\\u2028').replace(chr(0x2029), '\\u2029'))
+
+
+def compact_articles(articles):
+    return [[article[field] for field in FIELDS] for article in articles]
+
+
+def write_article_data(out, articles, by_author):
+    archive = out / 'archive-data'
+    shutil.rmtree(archive, ignore_errors=True)
+    archive.mkdir()
+    parts = []
+    for start in range(300, len(articles), 2000):
+        content = 'window.ANTENNA.partsData[' + str(len(parts)) + ']=' + script_json(
+            compact_articles(articles[start:start + 2000])) + ';\n'
+        digest = hashlib.sha256(content.encode()).hexdigest()[:16]
+        path = 'archive-data/articles-' + digest + '.js'
+        (out / path).write_text(content, encoding='utf-8')
+        parts.append(path)
+    for author_id, entries in by_author.items():
+        if not entries:
+            continue
+        content = 'window.ANTENNA.authorArticles=' + script_json(compact_articles(entries)) + ';\n'
+        (out / 'authors' / (author_id + '.js')).write_text(content, encoding='utf-8')
+    return parts
+
+
 def build():
     records,sources,tax=load_catalog();settings=read(ROOT/'config/settings.json',{})
     if len({s['id'] for s in sources})!=len(sources):raise ValueError('Duplicate author ID')
@@ -42,13 +71,25 @@ def build():
         if p['url'] in available and p.get('reviewed_at') and p.get('criteria') and 1<=len(p.get('note',''))<=160 and p['url'] not in {x['url'] for x in picks}:picks.append({'url':p['url'],'note':p['note']})
     out=ROOT/'dist';out.mkdir(exist_ok=True)
     for p in (ROOT/'web').iterdir():shutil.copy2(p,out/p.name)
-    # Store shared field names once. Decode to the public objects used by the UI and analytics.
-    data=dict(articles=[[a[field] for field in FIELDS] for a in articles],authors=authors,taxonomy=tax,
-              settings=settings,pickups=picks[:6],visual=visual_settings(tax))
-    payload=json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
-    fields=json.dumps(FIELDS,separators=(',',':'))
-    unpack="window.ANTENNA.articles=window.ANTENNA.articles.map(row=>{const article={};fields.forEach((field,i)=>article[field]=row[i]);return article;});"
-    (out/'data.js').write_text('window.ANTENNA='+payload+';\n{const fields='+fields+';'+unpack+'}\n')
+    ad=out/'authors';shutil.rmtree(ad,ignore_errors=True);ad.mkdir()
+    parts = write_article_data(out, articles, by_author)
+    topic_counts = collections.Counter(topic for article in articles for topic in article['topic_ids'])
+    attached = collections.defaultdict(set)
+    for article in articles:
+        for category in article['category_ids']:
+            attached[category].update(article['group_ids'])
+    japan = dt.timezone(dt.timedelta(hours=9))
+    def decade(value):
+        year = int(value[:4]) if len(value) == 10 else dt.datetime.fromisoformat(value).astimezone(japan).year
+        return year // 10 * 10
+    eras = sorted({decade(a['published_at']) for a in articles}, reverse=True)
+    data=dict(articles=compact_articles(articles[:300]),authors=authors,taxonomy=tax,settings=settings,
+              pickups=picks[:6],visual=visual_settings(tax),articleCount=len(articles),
+              parts=parts,eras=eras,topicCounts=topic_counts,
+              attachedGroups={key: sorted(value) for key, value in attached.items()})
+    fields=script_json(FIELDS)
+    unpack="const d=window.ANTENNA;d.partsData=[];d.unpack=rows=>rows.map(row=>{const article={};fields.forEach((field,i)=>article[field]=row[i]);return article;});d.articles=d.unpack(d.articles);"
+    (out/'data.js').write_text('window.ANTENNA='+script_json(data)+';\n{const fields='+fields+';'+unpack+'}\n',encoding='utf-8')
     template=(ROOT/'web/index.html').read_text()
     for asset in ('data.js','core.js','app.js','analytics.js','style.css'):
         version=hashlib.sha256((out/asset).read_bytes()).hexdigest()[:12];template=template.replace('"'+asset+'"','"'+asset+'?v='+version+'"')
@@ -63,11 +104,14 @@ def build():
         body=body.replace('{{FALLBACK}}','<ul>'+''.join('<li><a href="'+esc(a['url'],quote=True)+'">'+esc(a['title'])+'</a></li>' for a in rows[:40])+'</ul>')
         if path.startswith('authors/'):body=body.replace('<head>','<head><base href="../">')
         if preset:body=body.replace('</head>',preset+'</head>')
+        if path.startswith('authors/'):
+            asset=path.removesuffix('.html')+'.js'
+            version=hashlib.sha256((out/asset).read_bytes()).hexdigest()[:12]
+            body=body.replace('<script src="core.js', '<script src="'+asset+'?v='+version+'"></script><script src="core.js')
         body=body.replace('<title>アイドル考察アンテナ</title>','<title>'+esc(heading)+'｜アイドル考察アンテナ</title>')
         (out/path).write_text(body)
     page('index.html','人気の大小を離れて、アイドルを読む。',articles)
     page('writers.html','書き手から、違う景色へ。',articles,'<script>window.VIEW="writers";</script>')
-    ad=out/'authors';shutil.rmtree(ad,ignore_errors=True);ad.mkdir()
     for a in authors:page('authors/'+a['id']+'.html',a['name']+' の記事',by_author[a['id']],'<script>window.PRESET_AUTHOR='+json.dumps(a['id'])+';</script>')
     (out/'.nojekyll').touch()
     paths=['index.html','writers.html','about.html']+['authors/'+a['id']+'.html' for a in authors]

@@ -1,3 +1,4 @@
+import json
 import sys
 import tempfile
 import unittest
@@ -6,6 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 from archive_records import archive_batches
+from build import FIELDS, write_article_data
 from feed import write
 
 
@@ -51,3 +53,26 @@ class ArchiveRecordsTest(unittest.TestCase):
         records = {self.url: {'author_id': 'writer', 'status': 'published', 'decision': {'method': 'human'}}}
         articles, _ = self.load(records)
         self.assertEqual(len(articles), 1)
+
+
+    def test_public_archive_chunks_and_author_data_keep_every_row_in_order(self):
+        output = self.root / 'dist'
+        (output / 'authors').mkdir(parents=True)
+        records = [
+            {field: (self.row['published_at'] if field == 'published_at' else index)
+             for field in FIELDS}
+            for index in range(4350)
+        ]
+        own = records[300:302]
+        parts = write_article_data(output, records, {'writer': own, 'empty': []})
+        self.assertEqual(len(parts), 3)
+
+        def rows(path):
+            script = (output / path).read_text()
+            return json.loads(script.split('=', 1)[1].strip().removesuffix(';'))
+
+        flat = [record for path in parts for record in rows(path)]
+        self.assertEqual([r[0] for r in flat], list(range(300, 4350)))
+        self.assertEqual(flat[0][FIELDS.index('published_at')], '2024-04-02')
+        self.assertEqual(rows('authors/writer.js'), flat[:2])
+        self.assertFalse((output / 'authors/empty.js').exists())

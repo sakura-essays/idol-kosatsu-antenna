@@ -1,0 +1,155 @@
+[
+  {
+    "size": 3735,
+    "bytes_raw_gzip": {
+      "bootstrap": [
+        247796,
+        65627
+      ],
+      "all_parts": [
+        1128777,
+        359970
+      ],
+      "author": [
+        261063,
+        70376
+      ]
+    },
+    "samples": {
+      "index": {
+        "first_ms": 1049,
+        "complete_ms": 2597,
+        "count": "3,735 件",
+        "search_ms": 106,
+        "search_count": "15 件",
+        "draw_ms": 18,
+        "draw_date": "2025-06-23T05:02:52+00:00"
+      },
+      "authors/lively_fennel526.html": {
+        "first_ms": 843,
+        "complete_ms": 848,
+        "count": "46 件",
+        "search_ms": 71,
+        "search_count": "4 件",
+        "draw_ms": 19,
+        "draw_date": "2026-10-09T23:22:44+00:00"
+      },
+      "writers.html": {
+        "first_ms": 842,
+        "complete_ms": 2487,
+        "count": "861 人"
+      }
+    }
+  },
+  {
+    "size": 5000,
+    "bytes_raw_gzip": {
+      "bootstrap": [
+        249151,
+        55646
+      ],
+      "all_parts": [
+        1439140,
+        389183
+      ],
+      "author": [
+        265127,
+        60557
+      ]
+    },
+    "samples": {
+      "index": {
+        "first_ms": 774,
+        "complete_ms": 2583,
+        "count": "5,000 件",
+        "search_ms": 98,
+        "search_count": "16 件",
+        "draw_ms": 18,
+        "draw_date": "2024-10-29"
+      },
+      "authors/lively_fennel526.html": {
+        "first_ms": 786,
+        "complete_ms": 794,
+        "count": "56 件",
+        "search_ms": 77,
+        "search_count": "5 件",
+        "draw_ms": 17,
+        "draw_date": "2026-09-05"
+      }
+    }
+  },
+  {
+    "size": 10000,
+    "bytes_raw_gzip": {
+      "bootstrap": [
+        251162,
+        52045
+      ],
+      "all_parts": [
+        2704330,
+        482152
+      ],
+      "author": [
+        290713,
+        58103
+      ]
+    },
+    "samples": {
+      "index": {
+        "first_ms": 744,
+        "complete_ms": 3213,
+        "count": "10,000 件",
+        "search_ms": 103,
+        "search_count": "37 件",
+        "draw_ms": 18,
+        "draw_date": "2026-10-30T11:25:27+00:00"
+      },
+      "authors/lively_fennel526.html": {
+        "first_ms": 758,
+        "complete_ms": 762,
+        "count": "138 件",
+        "search_ms": 79,
+        "search_count": "12 件",
+        "draw_ms": 14,
+        "draw_date": "2026-10-04T00:03:24+00:00"
+      }
+    }
+  },
+  {
+    "size": 20000,
+    "bytes_raw_gzip": {
+      "bootstrap": [
+        250634,
+        47373
+      ],
+      "all_parts": [
+        5272141,
+        610973
+      ],
+      "author": [
+        319710,
+        54610
+      ]
+    },
+    "samples": {
+      "index": {
+        "first_ms": 742,
+        "complete_ms": 4105,
+        "count": "20,000 件",
+        "search_ms": 122,
+        "search_count": "76 件",
+        "draw_ms": 20,
+        "draw_date": "2023-04-12T14:39:04+00:00"
+      },
+      "authors/lively_fennel526.html": {
+        "first_ms": 770,
+        "complete_ms": 774,
+        "count": "241 件",
+        "search_ms": 86,
+        "search_count": "21 件",
+        "draw_ms": 12,
+        "draw_date": "2026-09-05"
+      }
+    }
+  }
+]

@@ -2,6 +2,10 @@
 const D=window.ANTENNA,C=window.AntennaCore,$=id=>document.getElementById(id);
 const maps={};for(const k of ['groups','categories','members','songs','topics'])maps[k]=new Map(D.taxonomy[k].map(x=>[x.id,x]));
 const writers=new Map(D.authors.map(x=>[x.id,x]));
+const params = new URLSearchParams(location.search);
+const localAuthor = Boolean(D.authorArticles && (!writers.has(params.get('author')) || params.get('author') === window.PRESET_AUTHOR));
+if (localAuthor) D.articles = D.unpack(D.authorArticles);
+let archiveReady = localAuthor || !D.parts.length;
 const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const names=(ids,k)=>ids.map(id=>maps[k].get(id)?.name||id);
 const design = D.visual;
@@ -14,20 +18,26 @@ const searchFields = {
 const termsByField = Object.entries(searchFields).map(([field, lookup]) => [field,
   new Map([...lookup].map(([id, row]) => [id, [row.name, ...(row.aliases || [])].join(' ')])),
 ]);
-const rows = D.articles.map(a => ({
-  ...a,
-  era: Math.floor(Number(C.day(a.published_at).slice(0, 4)) / 10) * 10,
-  scopes: C.articleScopes(a, maps.groups, design),
-  search: C.norm([a.title, writers.get(a.author_id)?.name,
-    ...termsByField.flatMap(([field, lookup]) => (a[field] || []).map(id => lookup.get(id))),
-    ...(a.keywords || []),
-  ].join(' ')),
-}));
-const rowsByAuthor = new Map();
-for (const row of rows) {
-  if (!rowsByAuthor.has(row.author_id)) rowsByAuthor.set(row.author_id, []);
-  rowsByAuthor.get(row.author_id).push(row);
+function prepareRows(articles) {
+  return articles.map(a => ({
+    ...a,
+    era: Math.floor(Number(C.day(a.published_at).slice(0, 4)) / 10) * 10,
+    scopes: C.articleScopes(a, maps.groups, design),
+    search: C.norm([a.title, writers.get(a.author_id)?.name,
+      ...termsByField.flatMap(([field, lookup]) => (a[field] || []).map(id => lookup.get(id))),
+      ...(a.keywords || []),
+    ].join(' ')),
+  }));
 }
+let rows = prepareRows(D.articles);
+const rowsByAuthor = new Map();
+function indexAuthors(articles) {
+  for (const row of articles) {
+    if (!rowsByAuthor.has(row.author_id)) rowsByAuthor.set(row.author_id, []);
+    rowsByAuthor.get(row.author_id).push(row);
+  }
+}
+indexAuthors(rows);
 function search(items, filters) {
   const pool = items === rows && filters.author ? rowsByAuthor.get(filters.author) || [] : items;
   return C.filter(pool, filters, D.taxonomy.groups);
@@ -86,7 +96,7 @@ function article(a) {
   </article>`;
 }
 function options(id,list,first){const prev=$(id).value;$(id).replaceChildren(new Option(first,''),...list.map(x=>new Option(x.name,x.id)));if(list.some(x=>x.id===prev))$(id).value=prev}
-function groupOptions(){const cat=$('category').value,q=C.norm($('group-query').value);const attached=new Set(rows.filter(a=>a.category_ids.includes(cat)).flatMap(a=>a.group_ids));options('group',D.taxonomy.groups.filter(g=>(!cat||g.category_id===cat||attached.has(g.id))&&(!q||[g.name,...g.aliases].some(n=>C.norm(n).includes(q)))),'すべてのグループ・ソロ')}
+function groupOptions(){const cat=$('category').value,q=C.norm($('group-query').value);const attached=new Set(D.attachedGroups[cat] || []);options('group',D.taxonomy.groups.filter(g=>(!cat||g.category_id===cat||attached.has(g.id))&&(!q||[g.name,...g.aliases].some(n=>C.norm(n).includes(q)))),'すべてのグループ・ソロ')}
 function current(){return {q:$('query').value,category:$('category').value,group:$('group').value,topic:$('topic').value,era:$('era').value,author,scope}}
 function renderArticles(){const f=current();const sort=$('sort').value;const found=search(sort==='random'?(randomOrder ||= C.shuffle(rows)):rows,f);if(sort==='old')found.sort((a,b)=>a.published_at.localeCompare(b.published_at));selected=$('sort').value==='balanced'?C.balanced(found):found;
 $('count').textContent=`${found.length.toLocaleString()} 件`;$('articles').innerHTML=selected.length?selected.slice(0,shown).map(article).join(''):'<div class="empty"><strong>この条件では、まだ見つかりません。</strong><p>検索語を短くするか、分類・年代をひとつ外して探してみてください。</p></div>';$('more').hidden=shown>=selected.length;$('active-author').textContent=author?`${writers.get(author)?.name||author} の記事`:'';
@@ -102,11 +112,11 @@ function render(){
   else $('results-heading').style.removeProperty('--section-ink');
   $('results-heading').textContent = group ? group.name + (isWriters ? 'の書き手' : 'の記事') : isWriters ? '書き手一覧' : '記事一覧';
   for (const button of $('scope-controls').children) button.setAttribute('aria-pressed', String(button.dataset.scope === scope));
-  isWriters?renderWriters():renderArticles();renderConditions();window.AntennaAnalytics?.update({...current(),sort:$('sort').value},parseInt($('count').textContent.replace(/,/g,''),10)||0)
+  isWriters?renderWriters():renderArticles();renderConditions();if(!archiveReady)return;window.AntennaAnalytics?.update({...current(),sort:$('sort').value},parseInt($('count').textContent.replace(/,/g,''),10)||0)
 }
 function renderConditions(){const f=current(),labels={category:'categories',group:'groups',topic:'topics'};const chips=[];for(const key of ['q','category','group','topic','era']){if(!f[key])continue;const label=key==='q'?`検索：${f[key]}`:key==='era'?f[key]+'年代':maps[labels[key]].get(f[key])?.name||f[key];chips.push(`<button type="button" data-clear="${key}" aria-label="${escape(label)}の条件を解除">${escape(label)} <span aria-hidden="true">×</span></button>`)}$('active-filters').innerHTML=chips.join('');const n=['category','group','topic','era'].filter(k=>f[k]).length;$('filter-status').textContent=n?`${n}条件 選択中`:'';for(const link of document.querySelectorAll('[data-theme]'))link.setAttribute('aria-current',String(link.dataset.theme===f.topic));}
-options('category',D.taxonomy.categories,'すべての大分類');options('topic',D.taxonomy.topics,'すべてのテーマ');groupOptions();options('era',[...new Set(rows.map(a=>a.era))].sort((a,b)=>b-a).map(n=>({id:String(n),name:n+'年代'})),'すべての年代');
-const params=new URLSearchParams(location.search);for(const [key,id] of [['q','query'],['category','category'],['topic','topic'],['era','era'],['sort','sort']])if(params.has(key))$(id).value=params.get(key);groupOptions();if(params.has('group'))$('group').value=params.get('group');if(params.get('author')&&writers.has(params.get('author')))author=params.get('author');
+options('category',D.taxonomy.categories,'すべての大分類');options('topic',D.taxonomy.topics,'すべてのテーマ');groupOptions();options('era',D.eras.map(n=>({id:String(n),name:n+'年代'})),'すべての年代');
+for(const [key,id] of [['q','query'],['category','category'],['topic','topic'],['era','era'],['sort','sort']])if(params.has(key))$(id).value=params.get(key);groupOptions();if(params.has('group'))$('group').value=params.get('group');if(params.get('author')&&writers.has(params.get('author')))author=params.get('author');
 if (scopeLabels.has(params.get('scope'))) scope = params.get('scope');
 $('scope-controls').innerHTML = [...scopeLabels].map(([id,name]) =>
   `<button type="button" data-scope="${id}" aria-controls="results" aria-pressed="false">${name}</button>`).join('');
@@ -137,13 +147,13 @@ document.querySelector('.reading-main').addEventListener('click', event => {
   $('results').scrollIntoView({block:'start'});
   $('results').focus({preventScroll:true});
 });
-$('stats').innerHTML=`<span class="stat"><strong>${D.articles.length.toLocaleString()}</strong>記事</span><span class="stat"><strong>${D.authors.length.toLocaleString()}</strong>人の書き手</span>`;
+$('stats').innerHTML=`<span class="stat"><strong>${D.articleCount.toLocaleString()}</strong>記事</span><span class="stat"><strong>${D.authors.length.toLocaleString()}</strong>人の書き手</span>`;
 document.body.dataset.view=isWriters?'writers':author?'author':'articles';
 document.querySelector(`[data-nav="${isWriters?'writers':'articles'}"]`).setAttribute('aria-current','page');
 if(isWriters)$('intro-description').textContent='ひとりの視点から、次の文章へ。気になる書き手を見つけてください。';
 else if(author){const w=writers.get(author);$('intro-description').textContent=`${w?.name||author} が書いた、アイドルの考察・批評・感想。`;}
-const themeCounts=new Map(D.taxonomy.topics.map(t=>[t.id,rows.filter(a=>a.topic_ids.includes(t.id)).length]));
-$('theme-links').innerHTML=[{id:'',name:'すべての視点'},...D.taxonomy.topics].map(t=>`<a class="theme-link" data-theme="${escape(t.id)}" href="${isWriters?'writers':'index'}.html${t.id?'?topic='+encodeURIComponent(t.id):''}">${escape(t.name)}<span>${t.id?themeCounts.get(t.id):rows.length}</span></a>`).join('');
+const themeCounts=D.topicCounts;
+$('theme-links').innerHTML=[{id:'',name:'すべての視点'},...D.taxonomy.topics].map(t=>`<a class="theme-link" data-theme="${escape(t.id)}" href="${isWriters?'writers':'index'}.html${t.id?'?topic='+encodeURIComponent(t.id):''}">${escape(t.name)}<span>${t.id?(themeCounts[t.id] || 0):D.articleCount}</span></a>`).join('');
 const desktop=matchMedia('(min-width:861px)');function indexState(){ $('topic-index').open=desktop.matches;$('discovery').open=desktop.matches; }indexState();desktop.addEventListener('change',indexState);
 if(['category','group','topic','era'].some(k=>params.get(k)))$('filter-details').open=true;
 $('theme-links').addEventListener('click',e=>{const link=e.target.closest('[data-theme]');if(!link||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();$('topic').value=link.dataset.theme;shown=30;clearDraw();render();$('results').scrollIntoView({block:'start'});$('results').focus({preventScroll:true});});
@@ -154,6 +164,44 @@ for(const id of ['category','group','topic','era','sort'])$(id).addEventListener
 let timer;for(const id of ['query','group-query'])$(id).addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{if(id==='group-query')groupOptions();shown=30;clearDraw();render()},100)});
 $('reset').onclick=()=>{for(const id of ['query','category','group','group-query','topic','era'])$(id).value='';groupOptions();$('sort').value='balanced';author=window.PRESET_AUTHOR||'';scope='';shown=30;clearDraw();render()};
 $('more').onclick=()=>{shown+=30;render();window.AntennaAnalytics?.track('more_results',{shown_count:shown})};
-for(const old of [false,true])$(old?'old-random':'random').onclick=()=>{const cutoff=new Date(Date.now()-30*86400000).toISOString();const pool=search(rows,current()).filter(a=>!old||a.published_at<cutoff);const a=C.draw(pool);$('draw-panel').hidden=false;$('draw-result').innerHTML=a?article(a):'<p class="empty">この条件で抽選できる記事はありません。</p>';$('draw-heading').textContent=old?'時を越えて、めぐり合った一篇':'めぐり合った一篇';$('draw-panel').setAttribute('tabindex','-1');$('draw-panel').scrollIntoView({block:'start'});$('draw-panel').focus({preventScroll:true});window.AntennaAnalytics?.track('random_draw',{draw_type:old?'past':'all',has_result:String(Boolean(a)),article_id:a?.id||''});window.AntennaAnalytics?.observe()};
+for(const old of [false,true])$(old?'old-random':'random').onclick=()=>{if(!archiveReady)return;const cutoff=new Date(Date.now()-30*86400000).toISOString();const pool=search(rows,current()).filter(a=>!old||a.published_at<cutoff);const a=C.draw(pool);$('draw-panel').hidden=false;$('draw-result').innerHTML=a?article(a):'<p class="empty">この条件で抽選できる記事はありません。</p>';$('draw-heading').textContent=old?'時を越えて、めぐり合った一篇':'めぐり合った一篇';$('draw-panel').setAttribute('tabindex','-1');$('draw-panel').scrollIntoView({block:'start'});$('draw-panel').focus({preventScroll:true});window.AntennaAnalytics?.track('random_draw',{draw_type:old?'past':'all',has_result:String(Boolean(a)),article_id:a?.id||''});window.AntennaAnalytics?.observe()};
 if(isWriters){$('discovery').hidden=true;$('sort').parentElement.hidden=true;$('more').textContent='さらに30人を見る';const b=document.createElement('button');b.className='quiet';b.textContent='書き手を並べ直す';b.onclick=()=>{writerOrder=C.shuffle(D.authors);render();window.AntennaAnalytics?.track('writer_shuffle')};$('active-author').append(b)}
+function loadPart(url, index) {
+  if (D.partsData[index]) return Promise.resolve();
+  return new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = url;
+    script.onload = () => D.partsData[index] ? resolve() : reject(new Error(url));
+    script.onerror = () => { script.remove(); reject(new Error(url)); };
+    document.head.append(script);
+  });
+}
+async function loadArchive() {
+  const status = $('archive-status');
+  const retry = $('archive-retry');
+  const drawButtons = [$('random'), $('old-random')];
+  status.hidden = false;
+  status.textContent = '全記事を読み込み中です。';
+  retry.hidden = true;
+  drawButtons.forEach(button => { button.disabled = true; });
+  try {
+    await Promise.all(D.parts.map(loadPart));
+    const extra = D.partsData.flatMap(part => D.unpack(part));
+    D.articles = D.articles.concat(extra);
+    D.partsData = [];
+    const additionalRows = prepareRows(extra);
+    rows = rows.concat(additionalRows);
+    indexAuthors(additionalRows);
+    archiveReady = true;
+    randomOrder = undefined;
+    status.hidden = true;
+    drawButtons.forEach(button => { button.disabled = false; });
+    render();
+  } catch {
+    status.textContent = '全記事を読み込めませんでした。';
+    retry.hidden = false;
+  }
+}
+$('archive-retry').addEventListener('click', loadArchive);
 render();
+if (!archiveReady) setTimeout(loadArchive, 0);
