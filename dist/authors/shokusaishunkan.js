@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["99b504c80aefaec3fb91","https://shokusaishunkan.blog.jp/archives/2816449.html","MステS.L. KARA","shokusaishunkan","2011-12-26T07:27:27+00:00",["kara"],[],[],["kpop"],["media","live"]]];

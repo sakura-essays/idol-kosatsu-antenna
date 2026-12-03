@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["658379698de7de1c9899","https://g-rokkor.hatenadiary.org/entry/2010/08/31/002902","アイドルユニットサマーフェスティバル2010（100830）","g-rokkor","2010-08-30T15:29:02+00:00",["momoclo","ske48","angerme"],[],[],["48","hello","jp-female"],["live","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fc148c67a8fb574f5e85","https://madori927.hatenadiary.org/entry/20070916/p2","今週の一曲","madori927","2007-09-15T15:00:00+00:00",["perfume"],[],[],["jp-female"],["music","industry"]]];

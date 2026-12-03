@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0cfa336e73b1b9416717","https://kind.hatenadiary.org/entry/20080110/p4","音楽版“俺ミシュラン”2007その4","kind","2008-01-09T15:00:00+00:00",["perfume"],[],[],["jp-female"],["music","performance"]]];

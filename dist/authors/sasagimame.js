@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["895ec70df2846e54f8b7","https://sasagimame.hatenablog.com/entry/20061204/1165235387","ジャニーズ楽曲大賞2006","sasagimame","2006-12-04T12:29:47+00:00",["v6","arashi","kinki"],[],[],["starto"],["music","performance"]]];

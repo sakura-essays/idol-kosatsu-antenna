@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["682d461bf7b95628bbc9","https://katokitiz.hatenablog.com/entry/20110615/1308097427","少女時代の時代","katokitiz","2011-06-15T00:23:47+00:00",["snsd"],[],[],["kpop"],["music","performance"]]];

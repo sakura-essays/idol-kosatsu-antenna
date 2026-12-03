@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7941866c4438bb1f23e4","https://ameblo.jp/drifter-kenken/entry-12778266746.html","第21回ハロプロ楽曲大賞'22","drifter-kenken","2022-12-07T13:58:30+00:00",["hello-project","angerme"],[],[],["hello"],["music","performance"]]];

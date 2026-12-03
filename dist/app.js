@@ -23,7 +23,7 @@ function prepareRows(articles) {
     ...a,
     era: Math.floor(Number(C.day(a.published_at).slice(0, 4)) / 10) * 10,
     scopes: C.articleScopes(a, maps.groups, design),
-    search: C.norm([a.title, writers.get(a.author_id)?.name,
+    search: C.norm([a.title, a.byline, writers.get(a.author_id)?.name, writers.get(a.author_id)?.blog_name,
       ...termsByField.flatMap(([field, lookup]) => (a[field] || []).map(id => lookup.get(id))),
       ...(a.keywords || []),
     ].join(' ')),
@@ -83,12 +83,13 @@ function platform(writer) {
 function article(a) {
   const writer = writers.get(a.author_id);
   const topics = names(a.topic_ids,'topics');
+  if (a.edition) topics.push(a.edition);
   const tags = topics.map(t=>`<span class="tag">${escape(t)}</span>`).join('');
   return `<article class="article">
     <div class="article-kicker"><div class="article-groups">${groupLabels(a).join('')}</div></div>
     <h3><a href="${escape(a.url)}" rel="external">${escape(a.title)}</a></h3>
     <div class="article-bottom">
-      <div class="meta"><a href="authors/${escape(a.author_id)}.html">${escape(writer?.name||a.author_id)}</a>
+      <div class="meta"><a href="authors/${escape(a.author_id)}.html">${escape(a.byline || writer?.name || a.author_id)}</a>
       <span class="article-platform">${escape(platform(writer))}</span>
       <time datetime="${escape(a.published_at)}">${escape(C.day(a.published_at).replace(/-/g,'.'))}</time></div>
       ${tags ? `<div class="tags">${tags}</div>` : ''}
@@ -102,7 +103,7 @@ function renderArticles(){const f=current();const sort=$('sort').value;const fou
 $('count').textContent=`${found.length.toLocaleString()} 件`;$('articles').innerHTML=selected.length?selected.slice(0,shown).map(article).join(''):'<div class="empty"><strong>この条件では、まだ見つかりません。</strong><p>検索語を短くするか、分類・年代をひとつ外して探してみてください。</p></div>';$('more').hidden=shown>=selected.length;$('active-author').textContent=author?`${writers.get(author)?.name||author} の記事`:'';
 const picks=D.pickups.filter(p=>found.some(a=>a.url===p.url));$('pickups').hidden=!picks.length||Boolean(f.q||author||f.topic||f.era);$('pickup-list').innerHTML=picks.map(p=>`<div class="pickup-entry">${article(found.find(a=>a.url===p.url))}<p class="pickup-note">${escape(p.note)}</p></div>`).join('');
 const params=new URLSearchParams();for(const [k,v] of Object.entries(f))if(v)params.set(k,v);if($('sort').value!=='balanced')params.set('sort',$('sort').value);history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));}
-function renderWriters(){const f=current();const ids=new Set(search(rows,{...f,author:''}).map(a=>a.author_id));const list=writerOrder.filter(w=>ids.has(w.id));$('count').textContent=`${list.length} 人`;$('articles').innerHTML=list.length?'<div class="writer-grid">'+list.slice(0,shown).map(w=>`<article class="writer"><p class="writer-platform">${escape(w.platform)}</p><h2><a href="authors/${escape(w.id)}.html">${escape(w.name)} <span aria-hidden="true">→</span></a></h2><p>${w.count} 記事を収録</p><p>${escape(w.groups.join(' / '))}</p><a class="writer-source" href="${escape(w.url)}" rel="external">元のブログ・noteへ ↗</a></article>`).join('')+'</div>':'<div class="empty"><strong>この条件の書き手は見つかりません。</strong><p>検索語や絞り込み条件を変えてみてください。</p></div>';$('more').hidden=shown>=list.length;
+function renderWriters(){const f=current();const ids=new Set(search(rows,{...f,author:''}).map(a=>a.author_id));const list=writerOrder.filter(w=>ids.has(w.id));$('count').textContent=`${list.length} 人`;$('articles').innerHTML=list.length?'<div class="writer-grid">'+list.slice(0,shown).map(w=>`<article class="writer"><p class="writer-platform">${escape(w.platform)}</p><h2><a href="authors/${escape(w.id)}.html">${escape(w.name)} <span aria-hidden="true">→</span></a></h2><p>${w.count} 記事を収録</p><p>${escape(w.groups.join(' / '))}</p><a class="writer-source" href="${escape(w.url)}" rel="external">${escape(w.blog_name || '元のブログ・noteへ')} ↗</a></article>`).join('')+'</div>':'<div class="empty"><strong>この条件の書き手は見つかりません。</strong><p>検索語や絞り込み条件を変えてみてください。</p></div>';$('more').hidden=shown>=list.length;
 const params=new URLSearchParams();for(const [k,v] of Object.entries(f))if(v)params.set(k,v);history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));}
 const isWriters=window.VIEW==='writers';
 function clearDraw(){ $('draw-result').replaceChildren();$('draw-panel').hidden=true; }

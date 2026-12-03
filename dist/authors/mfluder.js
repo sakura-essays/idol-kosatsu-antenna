@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e3b636a953f43af0856b","https://mfluder.hatenablog.com/entry/20090719/p1","ヤマダ電機Presents 〜ももいろクローバーJAPANツアー2009 ももいろTyphooooon!〜 @ テックランド博多本店 13:00- , 15:00- , 17:00-","mfluder","2009-07-18T15:00:00+00:00",["momoclo"],[],[],["jp-female"],["live","performance"]]];

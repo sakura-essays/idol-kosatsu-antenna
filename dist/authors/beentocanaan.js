@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["31c92404167b35545d25","https://beentocanaan.hatenadiary.org/entry/20070822/p1","Perfume 「ポリリズム」","beentocanaan","2007-08-21T15:00:03+00:00",["perfume"],[],[],["jp-female"],["music","industry"]]];
