@@ -11,10 +11,10 @@ AMBIGUOUS={'嵐','超特急','Perfume','SEVENTEEN','TWICE','・・・・・・�
 def digest(s):return hashlib.sha256(s.encode()).hexdigest()
 def taxonomy_hash(tax):return digest(json.dumps(tax,ensure_ascii=False,sort_keys=True))
 def evidence(title,text,tax):
-    from catalog import suggest,match
+    from catalog import automatic_group_aliases, suggest,match
     whole=title+' '+text
     def groups(value):
-        return [g['id'] for g in tax['groups'] if any(a not in AMBIGUOUS and match(a,value) for a in [g['name']]+g.get('aliases',[])) or (g['name'] in AMBIGUOUS and any(c.isalnum() for c in g['name']) and match(g['name'],value) and re.search(CONTEXT,value))]
+        return [g['id'] for g in tax['groups'] if any(a not in AMBIGUOUS and match(a,value) for a in automatic_group_aliases(g)) or (g['name'] in automatic_group_aliases(g) and g['name'] in AMBIGUOUS and any(c.isalnum() for c in g['name']) and match(g['name'],value) and re.search(CONTEXT,value))]
     tg,bg=groups(title),groups(text)
     body_subject=bool(bg) and all(any(match(a,text[:400]) and len(re.findall(re.escape(a),text,re.I))>=2 for a in [g['name']]+g.get('aliases',[])) for g in tax['groups'] if g['id'] in bg)
     title_culture=bool(re.search(CULTURE,title))
@@ -22,7 +22,7 @@ def evidence(title,text,tax):
     inferred=[];title_inferred=[]
     if re.search(CONTEXT,whole):
         for m in tax.get('members',[]):
-            if len(m['name'])>=4 and match(m['name'],whole):
+            if m.get('infer_group', True) and len(m['name'])>=4 and match(m['name'],whole):
                 inferred+=m['group_ids']
                 if match(m['name'],title) and re.search(r'アイドル|ライブ|コンサート|公演|歌唱|歌詞|楽曲|卒業|ステージ',whole):title_inferred+=m['group_ids']
         for s in tax.get('songs',[]):

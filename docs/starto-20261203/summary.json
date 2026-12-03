@@ -1,0 +1,924 @@
+{
+  "base": "bfc3b36e9d22c59068c02220d94aaec7e4a8e29e",
+  "before": {
+    "total_sources": 997,
+    "total_public_articles": 4016,
+    "total_public_writers": 917,
+    "registered": 156,
+    "writers": 132,
+    "articles": 389,
+    "feeds": 146,
+    "total_feeds": 909,
+    "by_decade": {
+      "2000": 4,
+      "2010": 13,
+      "2020": 372
+    },
+    "by_platform": {
+      "note": 94,
+      "はてなブログ": 11,
+      "livedoor Blog": 1,
+      "hatena": 6,
+      "ameba": 44
+    },
+    "public_by_platform": {
+      "note": 78,
+      "はてなブログ": 11,
+      "livedoor Blog": 1,
+      "hatena": 3,
+      "ameba": 39
+    },
+    "articles_by_platform": {
+      "note": 195,
+      "livedoor Blog": 1,
+      "ameba": 152,
+      "hatena": 4,
+      "はてなブログ": 37
+    },
+    "groups": {
+      "ae-group": {
+        "articles": 4,
+        "writers": 4
+      },
+      "yuma-nakayama": {
+        "articles": 0,
+        "writers": 0
+      },
+      "shigeaki-kato": {
+        "articles": 0,
+        "writers": 0
+      },
+      "trainee-tobe": {
+        "articles": 0,
+        "writers": 0
+      },
+      "yoshio-nomura": {
+        "articles": 0,
+        "writers": 0
+      },
+      "sho-hirano": {
+        "articles": 0,
+        "writers": 0
+      },
+      "ambitious-jr": {
+        "articles": 0,
+        "writers": 0
+      },
+      "abc-z": {
+        "articles": 0,
+        "writers": 0
+      },
+      "7order": {
+        "articles": 3,
+        "writers": 2
+      },
+      "number-i": {
+        "articles": 173,
+        "writers": 46
+      },
+      "imp": {
+        "articles": 3,
+        "writers": 3
+      },
+      "tackey-tsubasa": {
+        "articles": 0,
+        "writers": 0
+      },
+      "goro-inagaki": {
+        "articles": 0,
+        "writers": 0
+      },
+      "four-leaves": {
+        "articles": 0,
+        "writers": 0
+      },
+      "bzai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "bisyonen": {
+        "articles": 0,
+        "writers": 0
+      },
+      "kazunari-ninomiya": {
+        "articles": 0,
+        "writers": 0
+      },
+      "key-to-lit": {
+        "articles": 0,
+        "writers": 0
+      },
+      "hiromitsu-kitamitsu": {
+        "articles": 0,
+        "writers": 0
+      },
+      "king-prince": {
+        "articles": 32,
+        "writers": 22
+      },
+      "love-tune": {
+        "articles": 0,
+        "writers": 0
+      },
+      "timelesz": {
+        "articles": 25,
+        "writers": 18
+      },
+      "shibugakitai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "go-morita": {
+        "articles": 0,
+        "writers": 0
+      },
+      "foryou": {
+        "articles": 0,
+        "writers": 0
+      },
+      "super-eight": {
+        "articles": 9,
+        "writers": 7
+      },
+      "kansai-junior": {
+        "articles": 0,
+        "writers": 0
+      },
+      "kis-my-ft2": {
+        "articles": 10,
+        "writers": 9
+      },
+      "7-men-samurai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "atsuhiko-sato": {
+        "articles": 0,
+        "writers": 0
+      },
+      "yuta-jinguji": {
+        "articles": 0,
+        "writers": 0
+      },
+      "toshihiko-tahara": {
+        "articles": 0,
+        "writers": 0
+      },
+      "masahiko-kondo": {
+        "articles": 0,
+        "writers": 0
+      },
+      "special-jr": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tomohisa-yamashita": {
+        "articles": 0,
+        "writers": 0
+      },
+      "ken-miyake": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tsuyoshi-domoto": {
+        "articles": 0,
+        "writers": 0
+      },
+      "hikaru-genji": {
+        "articles": 0,
+        "writers": 0
+      },
+      "junichi-okada": {
+        "articles": 0,
+        "writers": 0
+      },
+      "musical-academy": {
+        "articles": 0,
+        "writers": 0
+      },
+      "coming-century": {
+        "articles": 0,
+        "writers": 0
+      },
+      "junior": {
+        "articles": 0,
+        "writers": 0
+      },
+      "v6": {
+        "articles": 5,
+        "writers": 4
+      },
+      "acees": {
+        "articles": 0,
+        "writers": 0
+      },
+      "kat-tun": {
+        "articles": 9,
+        "writers": 4
+      },
+      "hihi-jets": {
+        "articles": 0,
+        "writers": 0
+      },
+      "katsuhide-uekusa": {
+        "articles": 0,
+        "writers": 0
+      },
+      "subaru-shibutani": {
+        "articles": 0,
+        "writers": 0
+      },
+      "shonen-ninja": {
+        "articles": 0,
+        "writers": 0
+      },
+      "kento-nakajima": {
+        "articles": 0,
+        "writers": 0
+      },
+      "naniwa": {
+        "articles": 21,
+        "writers": 17
+      },
+      "shonentai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "question-jr": {
+        "articles": 0,
+        "writers": 0
+      },
+      "sixtones": {
+        "articles": 56,
+        "writers": 31
+      },
+      "ya-ya-yah": {
+        "articles": 0,
+        "writers": 0
+      },
+      "bad-jr": {
+        "articles": 0,
+        "writers": 0
+      },
+      "new-map": {
+        "articles": 0,
+        "writers": 0
+      },
+      "hideaki-takizawa": {
+        "articles": 0,
+        "writers": 0
+      },
+      "20th-century": {
+        "articles": 0,
+        "writers": 0
+      },
+      "the-good-bye": {
+        "articles": 0,
+        "writers": 0
+      },
+      "ryo-nishikido": {
+        "articles": 0,
+        "writers": 0
+      },
+      "smap": {
+        "articles": 32,
+        "writers": 16
+      },
+      "yuta-kishi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tanokin": {
+        "articles": 0,
+        "writers": 0
+      },
+      "koji-uchiumi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "noriyuki-higashiyama": {
+        "articles": 0,
+        "writers": 0
+      },
+      "toma-ikuta": {
+        "articles": 0,
+        "writers": 0
+      },
+      "boys-be": {
+        "articles": 0,
+        "writers": 0
+      },
+      "howzit": {
+        "articles": 0,
+        "writers": 0
+      },
+      "jun-matsumoto": {
+        "articles": 0,
+        "writers": 0
+      },
+      "otokogumi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "kazukiyo-nishikiori": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tsuyoshi-kusanagi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "shunsuke-kazama": {
+        "articles": 0,
+        "writers": 0
+      },
+      "hiromi-go": {
+        "articles": 0,
+        "writers": 0
+      },
+      "go-go-kids": {
+        "articles": 0,
+        "writers": 0
+      },
+      "four-tops": {
+        "articles": 0,
+        "writers": 0
+      },
+      "west": {
+        "articles": 6,
+        "writers": 4
+      },
+      "hey-say-jump": {
+        "articles": 5,
+        "writers": 4
+      },
+      "arashi": {
+        "articles": 40,
+        "writers": 29
+      },
+      "koichi-domoto": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tsubasa-imai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "takuya-kimura": {
+        "articles": 0,
+        "writers": 0
+      },
+      "travis-japan": {
+        "articles": 12,
+        "writers": 10
+      },
+      "kinki": {
+        "articles": 12,
+        "writers": 12
+      },
+      "tokio": {
+        "articles": 0,
+        "writers": 0
+      },
+      "issei": {
+        "articles": 0,
+        "writers": 0
+      },
+      "jin-akanishi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "snowman": {
+        "articles": 43,
+        "writers": 23
+      },
+      "news": {
+        "articles": 0,
+        "writers": 0
+      },
+      "shingo-katori": {
+        "articles": 0,
+        "writers": 0
+      },
+      "lil-kansai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "rockon-social-club": {
+        "articles": 0,
+        "writers": 0
+      },
+      "class-seven": {
+        "articles": 0,
+        "writers": 0
+      }
+    }
+  },
+  "after_batch": {
+    "total_sources": 1378,
+    "total_public_articles": 5115,
+    "total_public_writers": 1298,
+    "registered": 538,
+    "writers": 514,
+    "articles": 1488,
+    "feeds": 327,
+    "total_feeds": 1089,
+    "by_decade": {
+      "2000": 42,
+      "2010": 649,
+      "2020": 797
+    },
+    "by_platform": {
+      "note": 229,
+      "はてなブログ": 212,
+      "livedoor Blog": 4,
+      "hatena": 6,
+      "ameba": 44,
+      "Seesaa": 5,
+      "Ameba": 29,
+      "個人ブログ": 6,
+      "エキサイトブログ": 2,
+      "個人サイト": 1
+    },
+    "public_by_platform": {
+      "note": 213,
+      "はてなブログ": 212,
+      "livedoor Blog": 4,
+      "hatena": 3,
+      "ameba": 39,
+      "Seesaa": 5,
+      "Ameba": 29,
+      "個人ブログ": 6,
+      "エキサイトブログ": 2,
+      "個人サイト": 1
+    },
+    "articles_by_platform": {
+      "個人ブログ": 16,
+      "note": 334,
+      "Ameba": 47,
+      "livedoor Blog": 5,
+      "ameba": 152,
+      "Seesaa": 6,
+      "個人サイト": 1,
+      "hatena": 4,
+      "はてなブログ": 919,
+      "エキサイトブログ": 4
+    },
+    "groups": {
+      "ae-group": {
+        "articles": 15,
+        "writers": 10
+      },
+      "yuma-nakayama": {
+        "articles": 1,
+        "writers": 1
+      },
+      "shigeaki-kato": {
+        "articles": 1,
+        "writers": 1
+      },
+      "trainee-tobe": {
+        "articles": 0,
+        "writers": 0
+      },
+      "yoshio-nomura": {
+        "articles": 0,
+        "writers": 0
+      },
+      "sho-hirano": {
+        "articles": 0,
+        "writers": 0
+      },
+      "ambitious-jr": {
+        "articles": 1,
+        "writers": 1
+      },
+      "abc-z": {
+        "articles": 70,
+        "writers": 31
+      },
+      "7order": {
+        "articles": 13,
+        "writers": 6
+      },
+      "number-i": {
+        "articles": 175,
+        "writers": 48
+      },
+      "imp": {
+        "articles": 7,
+        "writers": 7
+      },
+      "tackey-tsubasa": {
+        "articles": 14,
+        "writers": 14
+      },
+      "goro-inagaki": {
+        "articles": 0,
+        "writers": 0
+      },
+      "four-leaves": {
+        "articles": 8,
+        "writers": 8
+      },
+      "bzai": {
+        "articles": 6,
+        "writers": 6
+      },
+      "bisyonen": {
+        "articles": 2,
+        "writers": 2
+      },
+      "kazunari-ninomiya": {
+        "articles": 0,
+        "writers": 0
+      },
+      "key-to-lit": {
+        "articles": 13,
+        "writers": 10
+      },
+      "hiromitsu-kitamitsu": {
+        "articles": 1,
+        "writers": 1
+      },
+      "king-prince": {
+        "articles": 51,
+        "writers": 36
+      },
+      "love-tune": {
+        "articles": 20,
+        "writers": 9
+      },
+      "timelesz": {
+        "articles": 99,
+        "writers": 56
+      },
+      "shibugakitai": {
+        "articles": 1,
+        "writers": 1
+      },
+      "go-morita": {
+        "articles": 0,
+        "writers": 0
+      },
+      "foryou": {
+        "articles": 13,
+        "writers": 6
+      },
+      "super-eight": {
+        "articles": 75,
+        "writers": 40
+      },
+      "kansai-junior": {
+        "articles": 25,
+        "writers": 12
+      },
+      "kis-my-ft2": {
+        "articles": 100,
+        "writers": 54
+      },
+      "7-men-samurai": {
+        "articles": 5,
+        "writers": 4
+      },
+      "atsuhiko-sato": {
+        "articles": 0,
+        "writers": 0
+      },
+      "yuta-jinguji": {
+        "articles": 0,
+        "writers": 0
+      },
+      "toshihiko-tahara": {
+        "articles": 1,
+        "writers": 1
+      },
+      "masahiko-kondo": {
+        "articles": 0,
+        "writers": 0
+      },
+      "special-jr": {
+        "articles": 2,
+        "writers": 2
+      },
+      "tomohisa-yamashita": {
+        "articles": 2,
+        "writers": 2
+      },
+      "ken-miyake": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tsuyoshi-domoto": {
+        "articles": 0,
+        "writers": 0
+      },
+      "hikaru-genji": {
+        "articles": 21,
+        "writers": 14
+      },
+      "junichi-okada": {
+        "articles": 1,
+        "writers": 1
+      },
+      "musical-academy": {
+        "articles": 0,
+        "writers": 0
+      },
+      "coming-century": {
+        "articles": 17,
+        "writers": 13
+      },
+      "junior": {
+        "articles": 44,
+        "writers": 31
+      },
+      "v6": {
+        "articles": 143,
+        "writers": 67
+      },
+      "acees": {
+        "articles": 4,
+        "writers": 4
+      },
+      "kat-tun": {
+        "articles": 111,
+        "writers": 61
+      },
+      "hihi-jets": {
+        "articles": 18,
+        "writers": 10
+      },
+      "katsuhide-uekusa": {
+        "articles": 0,
+        "writers": 0
+      },
+      "subaru-shibutani": {
+        "articles": 6,
+        "writers": 4
+      },
+      "shonen-ninja": {
+        "articles": 1,
+        "writers": 1
+      },
+      "kento-nakajima": {
+        "articles": 5,
+        "writers": 4
+      },
+      "naniwa": {
+        "articles": 34,
+        "writers": 24
+      },
+      "shonentai": {
+        "articles": 17,
+        "writers": 12
+      },
+      "question-jr": {
+        "articles": 0,
+        "writers": 0
+      },
+      "sixtones": {
+        "articles": 116,
+        "writers": 67
+      },
+      "ya-ya-yah": {
+        "articles": 0,
+        "writers": 0
+      },
+      "bad-jr": {
+        "articles": 0,
+        "writers": 0
+      },
+      "new-map": {
+        "articles": 7,
+        "writers": 5
+      },
+      "hideaki-takizawa": {
+        "articles": 1,
+        "writers": 1
+      },
+      "20th-century": {
+        "articles": 33,
+        "writers": 24
+      },
+      "the-good-bye": {
+        "articles": 0,
+        "writers": 0
+      },
+      "ryo-nishikido": {
+        "articles": 1,
+        "writers": 1
+      },
+      "smap": {
+        "articles": 79,
+        "writers": 48
+      },
+      "yuta-kishi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tanokin": {
+        "articles": 5,
+        "writers": 5
+      },
+      "koji-uchiumi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "noriyuki-higashiyama": {
+        "articles": 0,
+        "writers": 0
+      },
+      "toma-ikuta": {
+        "articles": 0,
+        "writers": 0
+      },
+      "boys-be": {
+        "articles": 0,
+        "writers": 0
+      },
+      "howzit": {
+        "articles": 2,
+        "writers": 2
+      },
+      "jun-matsumoto": {
+        "articles": 0,
+        "writers": 0
+      },
+      "otokogumi": {
+        "articles": 8,
+        "writers": 5
+      },
+      "kazukiyo-nishikiori": {
+        "articles": 0,
+        "writers": 0
+      },
+      "tsuyoshi-kusanagi": {
+        "articles": 0,
+        "writers": 0
+      },
+      "shunsuke-kazama": {
+        "articles": 0,
+        "writers": 0
+      },
+      "hiromi-go": {
+        "articles": 0,
+        "writers": 0
+      },
+      "go-go-kids": {
+        "articles": 0,
+        "writers": 0
+      },
+      "four-tops": {
+        "articles": 0,
+        "writers": 0
+      },
+      "west": {
+        "articles": 60,
+        "writers": 31
+      },
+      "hey-say-jump": {
+        "articles": 74,
+        "writers": 37
+      },
+      "arashi": {
+        "articles": 151,
+        "writers": 93
+      },
+      "koichi-domoto": {
+        "articles": 2,
+        "writers": 2
+      },
+      "tsubasa-imai": {
+        "articles": 0,
+        "writers": 0
+      },
+      "takuya-kimura": {
+        "articles": 3,
+        "writers": 3
+      },
+      "travis-japan": {
+        "articles": 66,
+        "writers": 34
+      },
+      "kinki": {
+        "articles": 67,
+        "writers": 47
+      },
+      "tokio": {
+        "articles": 47,
+        "writers": 28
+      },
+      "issei": {
+        "articles": 0,
+        "writers": 0
+      },
+      "jin-akanishi": {
+        "articles": 3,
+        "writers": 3
+      },
+      "snowman": {
+        "articles": 88,
+        "writers": 43
+      },
+      "news": {
+        "articles": 91,
+        "writers": 40
+      },
+      "shingo-katori": {
+        "articles": 0,
+        "writers": 0
+      },
+      "lil-kansai": {
+        "articles": 5,
+        "writers": 4
+      },
+      "rockon-social-club": {
+        "articles": 0,
+        "writers": 0
+      },
+      "class-seven": {
+        "articles": 0,
+        "writers": 0
+      }
+    }
+  },
+  "added_writers": 381,
+  "writers_with_added_articles": 387,
+  "new_writers_with_more_than_one_article": 186,
+  "added_articles": 1099,
+  "new_article_decades": {
+    "2020": 425,
+    "2010": 636,
+    "2000": 38
+  },
+  "new_source_platforms": {
+    "Seesaa": 5,
+    "はてなブログ": 201,
+    "Ameba": 29,
+    "個人ブログ": 6,
+    "livedoor Blog": 3,
+    "エキサイトブログ": 2,
+    "note": 134,
+    "個人サイト": 1
+  },
+  "article_platforms": {
+    "Seesaa": 6,
+    "はてなブログ": 882,
+    "Ameba": 47,
+    "個人ブログ": 16,
+    "livedoor Blog": 4,
+    "エキサイトブログ": 4,
+    "note": 139,
+    "個人サイト": 1
+  },
+  "new_feeds": 180,
+  "new_archived_verified_feeds": 164,
+  "candidate_profiles": 2225,
+  "unregistered_candidate_profiles": 2180,
+  "attempted_profile_urls": 974,
+  "retrieved_profile_urls": 830,
+  "article_and_listing_urls": 3346,
+  "reviews": {
+    "保留": 629,
+    "取得不可": 425,
+    "本文適合": 1154,
+    "一覧": 699,
+    "除外": 412,
+    "対象外": 27
+  },
+  "validation_omissions": {
+    "本文適合のうち観察が薄い（保留）": 37,
+    "公演情報の一覧または対象外の公演": 5,
+    "既出URL・除外判断を保持": 10,
+    "メモ・告知（保留）": 1,
+    "同一URL": 1,
+    "同一記事本文": 1
+  },
+  "failed_url_reasons": {
+    "curl: (28) Connection timed out after 23002 milliseconds": 248,
+    "公開HTTPSホストを確認できない": 34,
+    "HTTP 404": 29,
+    "429/503後の待機": 20,
+    "curl: (28) Connection timed out after 23001 milliseconds": 19,
+    "robots.txt HTTP 503": 13,
+    "curl: (28) Connection timed out after 23003 milliseconds": 11,
+    "robots.txt: disallow": 9,
+    "curl: (28) Operation timed out after 23000 milliseconds with 0 bytes received": 7,
+    "curl: (28) Operation timed out after 23001 milliseconds with 0 bytes received": 7,
+    "robots.txt HTTP 302": 6,
+    "HTTP 503": 6,
+    "curl: (28) Connection timed out after 23004 milliseconds": 3,
+    "robots.txt HTTP 403": 2,
+    "curl: (28) Operation timed out after 23002 milliseconds with 0 bytes received": 2,
+    "curl: (28) Operation timed out after 23000 milliseconds with 97501 bytes received": 1,
+    "curl: (28) Operation timed out after 23000 milliseconds with 48359 bytes received": 1,
+    "curl: (28) Operation timed out after 23001 milliseconds with 150433 bytes received": 1,
+    "curl: (28) Operation timed out after 23000 milliseconds with 38614 bytes received": 1,
+    "curl: (28) Operation timed out after 23000 milliseconds with 77477 bytes received": 1,
+    "curl: (28) Operation timed out after 23000 milliseconds with 72833 bytes received": 1,
+    "curl: (28) Connection timed out after 23000 milliseconds": 1,
+    "curl: (28) Connection timed out after 23007 milliseconds": 1,
+    "curl: (28) Connection timed out after 23005 milliseconds": 1
+  }
+}

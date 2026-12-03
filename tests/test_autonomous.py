@@ -76,6 +76,21 @@ class AutonomousTests(unittest.TestCase):
         self.assertEqual(records[self.url]['published_at'],'2026-11-01T00:00:00Z')
         self.assertEqual(records[self.url]['site_added_at'],self.now.isoformat())
 
+    def test_dictionary_update_keeps_an_already_verified_title(self):
+        article = self.article('2026-11-24T00:00:00Z')
+        records = {self.url: article}
+        apply(records, [self.source], [], {}, self.tax, settings=self.settings, now=self.now)
+        self.assertEqual(article['status'], 'published')
+        article['title_changed'] = True
+        article['auto_evidence']['taxonomy_hash'] = 'previous dictionary'
+        apply(records, [self.source], [], {}, self.tax, settings=self.settings, now=self.now)
+        self.assertEqual(article['status'], 'published')
+        self.assertEqual(article['group_ids'], ['akb48'])
+        article['title'] = '変更後の記事'
+        article['title_changed'] = True
+        apply(records, [self.source], [], {}, self.tax, settings=self.settings, now=self.now)
+        self.assertEqual(article['status'], 'pending')
+
     def test_old_override_exclusion_and_opt_out_win(self):
         for mod in ({'articles':{self.url:{'status':'excluded'}}},{'blocked_authors':[self.source['url']]},
                     {'blocked_urls':[self.url+'?utm_source=a']},{'blocked_authors':['writer']}):

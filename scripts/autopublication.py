@@ -3,7 +3,7 @@ import datetime as dt
 import functools
 import re
 
-from catalog import norm
+from catalog import automatic_group_aliases, norm
 from feed import fiction_guard
 from publication import AMBIGUOUS, digest
 
@@ -31,7 +31,7 @@ PRIVACY = r'(?:自宅住所|自宅の住所|本名と住所|携帯番号|個人�
 REPRINT = r'(?:無断転載(?:です|しました)|(?:元記事|ニュース|記事本文)(?:の|を)(?:全文転載|丸ごと転載))'
 AMBIGUOUS_NAMES = {norm(x) for x in AMBIGUOUS} | {norm(x) for x in (
     '=LOVE', 'LOVE', 'HANA', 'INI', 'ME:I', 'ASP', 'BiS', 'IMP.', 'TOBE', 'ACE',
-    'KARA', 'IU', 'TXT', 'RIIZE', 'IVE', 'EXO', 'V6', '龍宮城', 'ISSUE', 'SWEET STEADY', 'MORE STAR', 'WEST.',
+    'KARA', 'IU', 'TXT', 'NEWS', 'Question?', 'B.A.D.', 'B.A.D', 'SpeciaL', 'AmBitious', 'キテレツ', 'RIIZE', 'IVE', 'EXO', 'V6', '龍宮城', 'ISSUE', 'SWEET STEADY', 'MORE STAR', 'WEST.',
     'LinQ', 'タイトル未定', 'りんご娘', 'Task have Fun', 'fishbowl', 'おこさまぷれ〜と。'
 )}
 NOISE = re.compile(r'^\s*(?:続きをみる|続きを読む|記事へのリアクション)[。\s]*$', re.I)
@@ -64,15 +64,16 @@ class Classifier:
     def __init__(self, taxonomy):
         self.groups = {g['id']: g['category_id'] for g in taxonomy['groups']}
         self.aliases = _alias_pattern(tuple((a, g['id']) for g in taxonomy['groups']
-                                            for a in [g['name'], *g.get('aliases', [])]))
+                                            for a in automatic_group_aliases(g)))
         self.members = tuple(taxonomy.get('members', []))
         self.songs = tuple(taxonomy.get('songs', []))
 
     def subjects(self, value):
         ids = _match(value, self.aliases, contextual=True)
         if re.search(CONTEXT, value, re.I):
+            normalized = norm(value)
             for m in self.members:
-                if len(m['name']) >= 4 and norm(m['name']) in norm(value):
+                if m.get('infer_group', True) and len(m['name']) >= 4 and norm(m['name']) in normalized:
                     ids.update(m['group_ids'])
         return ids
 

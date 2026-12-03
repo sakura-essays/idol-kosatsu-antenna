@@ -40,7 +40,7 @@ function indexAuthors(articles) {
 indexAuthors(rows);
 function search(items, filters) {
   const pool = items === rows && filters.author ? rowsByAuthor.get(filters.author) || [] : items;
-  return C.filter(pool, filters, D.taxonomy.groups);
+  return C.filter(pool, filters, D.taxonomy.groups, D.taxonomy.members);
 }
 let shown=30,selected=[],author=window.PRESET_AUTHOR||'',scope='',randomOrder,writerOrder=C.shuffle(D.authors);
 function tone(key, id) {

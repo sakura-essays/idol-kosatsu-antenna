@@ -8,8 +8,15 @@ def match(alias,text):
     a=norm(alias);t=norm(text)
     return bool(re.search(r'(?<![a-z0-9])'+re.escape(a)+r'(?![a-z0-9])',t)) if a.isascii() else a in t
 
+def automatic_group_aliases(group):
+    if group.get('search_only'):
+        return ()
+    search_only = set(group.get('search_only_aliases', ()))
+    return tuple(alias for alias in (group['name'], *group.get('aliases', []))
+                 if alias not in search_only)
+
 def suggest(title,tax):
-    groups=[g['id'] for g in tax['groups'] if any(match(a,title) for a in [g['name']]+g.get('aliases',[]))]
+    groups=[g['id'] for g in tax['groups'] if any(match(a,title) for a in automatic_group_aliases(g))]
     # A person can only be suggested inside an already identified group context.
     members=[m['id'] for m in tax.get('members',[]) if set(groups)&set(m['group_ids']) and any(match(a,title) for a in [m['name']]+m.get('aliases',[]))]
     songs=[s['id'] for s in tax.get('songs',[]) if s['group_id'] in groups and any(match(a,title) for a in [s['name']]+s.get('aliases',[]))]
@@ -83,8 +90,14 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
                 elif (before[0]!='published' and not a.get('archive_released_on')
                       and timestamp(a['published_at']) < now-dt.timedelta(days=3)):
                     a['status'],a['reason']='archive','historical_release_budget'
+            title_confirmed = not a.get('title_changed') or any(
+                prior.get('version') == AUTO_VERSION
+                and prior.get('title_hash') == digest(a['title'])
+                and prior.get('result') == 'published'
+                for prior in (a.get('page_evidence', {}), a.get('auto_evidence', {}))
+            )
             if (before[0]=='published' and before[2]=='automatic' and not o and migration.get('enabled',False)
-                and valid_date(a.get('published_at')) and not a.get('title_changed')
+                and valid_date(a.get('published_at')) and title_confirmed
                 and reason not in {'explicit_privacy_or_reprint','fiction','legacy_explicit_exclusion'}
                 and not (status=='excluded' and ev and ev.get('origin')=='page')
                 and (a.get('origin') != 'person' or a.get('page_evidence', {}).get('person_rule') == PERSON_RULE)
@@ -121,6 +134,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
         if u in blocked or a['author_id'] in blocked_authors or not source or a['author_id'] in stopped:
             a['status']='excluded';a['reason']='掲載停止（再取得防止）';method='block'
         if autonomous and a['status']=='published':
+            a.pop('title_changed', None)
             a['site_added_at']=a.get('site_added_at') or (a.get('decision',{}).get('decided_at') if before[0]=='published' else today) or today
         current=(a['status'],a['reason'],method)
         if before!=current or a.get('decision',{}).get('rule_version')!=rule_version:

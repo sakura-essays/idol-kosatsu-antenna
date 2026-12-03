@@ -34,3 +34,15 @@ assert.equal(C.filter(scopedRows, {scope:'men'}).length, 3);
 assert.equal(C.filter(scopedRows, {scope:'cross'}).length, 4);
 assert.deepEqual(C.filter(scopedRows, {scope:'cross', group:'akb48'}), [scopedRows[2]]);
 assert.deepEqual(C.filter(scopedRows, {scope:'men', category:'kpop'}), [scopedRows[0]]);
+
+
+const oldAndCurrent = [{id:'kinki',name:'DOMOTO',aliases:['KinKi Kids','キンキ']}];
+const historic = {...a, group_ids:['kinki'], search:C.norm('KinKi Kids DOMOTO キンキ')};
+assert.deepEqual(C.filter([historic], {q:'KinKi Kids'}, oldAndCurrent), [historic]);
+assert.deepEqual(C.filter([historic], {q:'DOMOTO'}, oldAndCurrent), [historic]);
+const solo = {id:'takuya-kimura',name:'木村拓哉',aliases:['キムタク']};
+const person = {id:'kimura-takuya',name:'木村拓哉',aliases:['キムタク']};
+const groupPeriod = {...a, group_ids:['smap'], member_ids:[person.id], search:C.norm('木村拓哉 キムタク SMAP')};
+const soloPeriod = {...a, group_ids:[solo.id], search:C.norm('木村拓哉 キムタク ソロ')};
+const incidental = {...a, search:C.norm('木村拓哉への言及')};
+assert.deepEqual(C.filter([groupPeriod,soloPeriod,incidental], {q:'木村拓哉'}, [solo], [person]), [groupPeriod,soloPeriod]);

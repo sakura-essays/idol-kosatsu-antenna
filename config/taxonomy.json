@@ -14,7 +14,14 @@
     },
     {
       "id": "starto",
-      "name": "STARTO・旧ジャニーズ関連"
+      "name": "STARTO・旧ジャニーズ関連",
+      "aliases": [
+        "STARTO ENTERTAINMENT",
+        "STARTO",
+        "旧ジャニーズ",
+        "ジャニーズ事務所",
+        "ジャニーズ"
+      ]
     },
     {
       "id": "jp-female",
@@ -187,20 +194,26 @@
       "id": "arashi",
       "name": "嵐",
       "category_id": "starto",
-      "aliases": []
+      "aliases": [
+        "ARASHI"
+      ]
     },
     {
       "id": "smap",
       "name": "SMAP",
       "category_id": "starto",
-      "aliases": []
+      "aliases": [
+        "スマップ"
+      ]
     },
     {
       "id": "kinki",
-      "name": "KinKi Kids",
+      "name": "DOMOTO",
       "category_id": "starto",
       "aliases": [
-        "DOMOTO"
+        "KinKi Kids",
+        "キンキ",
+        "キンキキッズ"
       ]
     },
     {
@@ -543,7 +556,10 @@
       "id": "timelesz",
       "name": "timelesz",
       "aliases": [
-        "Sexy Zone"
+        "Sexy Zone",
+        "セクゾ",
+        "セクシーゾーン",
+        "タイムレス"
       ],
       "category_id": "starto",
       "kind": "group"
@@ -812,7 +828,9 @@
       "name": "Hey! Say! JUMP",
       "category_id": "starto",
       "aliases": [
-        "Hey!Say!JUMP"
+        "Hey!Say!JUMP",
+        "Hey! Say! JUMP!",
+        "平成ジャンプ"
       ]
     },
     {
@@ -828,7 +846,8 @@
       "name": "WEST.",
       "category_id": "starto",
       "aliases": [
-        "ジャニーズWEST"
+        "ジャニーズWEST",
+        "ジャニスト"
       ]
     },
     {
@@ -844,7 +863,9 @@
       "id": "v6",
       "name": "V6",
       "category_id": "starto",
-      "aliases": []
+      "aliases": [
+        "ブイロク"
+      ]
     },
     {
       "id": "kis-my-ft2",
@@ -858,14 +879,18 @@
       "id": "kat-tun",
       "name": "KAT-TUN",
       "category_id": "starto",
-      "aliases": []
+      "aliases": [
+        "カトゥーン"
+      ]
     },
     {
       "id": "super-eight",
       "name": "SUPER EIGHT",
       "category_id": "starto",
       "aliases": [
-        "関ジャニ∞"
+        "関ジャニ∞",
+        "関ジャニ",
+        "関ジャニエイト"
       ]
     },
     {
@@ -980,7 +1005,8 @@
       "name": "Number_i",
       "category_id": "jp-male",
       "aliases": [
-        "ナンバーアイ"
+        "ナンバーアイ",
+        "Number i"
       ]
     },
     {
@@ -1039,7 +1065,9 @@
       "id": "7order",
       "name": "7ORDER",
       "category_id": "jp-male",
-      "aliases": []
+      "aliases": [
+        "セブンオーダー"
+      ]
     },
     {
       "id": "shinee",
@@ -1207,6 +1235,588 @@
       "aliases": [
         "fromis9"
       ]
+    },
+    {
+      "id": "four-leaves",
+      "name": "フォーリーブス",
+      "category_id": "starto",
+      "aliases": [
+        "フォー・リーブス",
+        "Four Leaves"
+      ]
+    },
+    {
+      "id": "tanokin",
+      "name": "たのきんトリオ",
+      "category_id": "starto",
+      "aliases": [
+        "たのきん"
+      ]
+    },
+    {
+      "id": "shibugakitai",
+      "name": "シブがき隊",
+      "category_id": "starto",
+      "aliases": [
+        "シブガキ隊"
+      ]
+    },
+    {
+      "id": "shonentai",
+      "name": "少年隊",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "hikaru-genji",
+      "name": "光GENJI",
+      "category_id": "starto",
+      "aliases": [
+        "光GENJI SUPER 5",
+        "光ゲンジ"
+      ]
+    },
+    {
+      "id": "otokogumi",
+      "name": "男闘呼組",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "tokio",
+      "name": "TOKIO",
+      "category_id": "starto",
+      "aliases": [
+        "トキオ"
+      ]
+    },
+    {
+      "id": "tackey-tsubasa",
+      "name": "タッキー＆翼",
+      "category_id": "starto",
+      "aliases": [
+        "タッキー&翼",
+        "タキツバ"
+      ]
+    },
+    {
+      "id": "news",
+      "name": "NEWS",
+      "category_id": "starto",
+      "aliases": [
+        "ジャニーズNEWS"
+      ]
+    },
+    {
+      "id": "abc-z",
+      "name": "A.B.C-Z",
+      "category_id": "starto",
+      "aliases": [
+        "A.B.C.Z",
+        "A.B.C-Z.",
+        "ABC-Z",
+        "エービーシーズィー"
+      ]
+    },
+    {
+      "id": "junior",
+      "name": "ジュニア",
+      "category_id": "starto",
+      "aliases": [
+        "ジャニーズJr.",
+        "ジャニーズJr",
+        "ジャニーズジュニア",
+        "STARTOジュニア"
+      ],
+      "search_only_aliases": [
+        "ジュニア"
+      ]
+    },
+    {
+      "id": "kansai-junior",
+      "name": "関西ジュニア",
+      "category_id": "starto",
+      "aliases": [
+        "関西ジャニーズJr.",
+        "関西ジャニーズJr",
+        "関ジュ"
+      ]
+    },
+    {
+      "id": "20th-century",
+      "name": "20th Century",
+      "category_id": "starto",
+      "aliases": [
+        "トニセン"
+      ]
+    },
+    {
+      "id": "coming-century",
+      "name": "Coming Century",
+      "category_id": "starto",
+      "aliases": [
+        "カミセン"
+      ]
+    },
+    {
+      "id": "four-tops",
+      "name": "Four Tops",
+      "category_id": "starto",
+      "aliases": [
+        "FourTops"
+      ]
+    },
+    {
+      "id": "musical-academy",
+      "name": "Musical Academy",
+      "category_id": "starto",
+      "aliases": [
+        "ミュージカルアカデミー"
+      ]
+    },
+    {
+      "id": "ya-ya-yah",
+      "name": "Ya-Ya-yah",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "question-jr",
+      "name": "Question?",
+      "category_id": "starto",
+      "aliases": [
+        "ジャニーズJr. Question?"
+      ]
+    },
+    {
+      "id": "bad-jr",
+      "name": "B.A.D.",
+      "category_id": "starto",
+      "aliases": [
+        "B.A.D"
+      ]
+    },
+    {
+      "id": "bisyonen",
+      "name": "美 少年",
+      "category_id": "starto",
+      "aliases": [
+        "ジャニーズJr. 美少年",
+        "東京B少年",
+        "Sexy美少年"
+      ]
+    },
+    {
+      "id": "hihi-jets",
+      "name": "HiHi Jets",
+      "category_id": "starto",
+      "aliases": [
+        "HiHiJets",
+        "HiHi Jet"
+      ]
+    },
+    {
+      "id": "7-men-samurai",
+      "name": "7 MEN 侍",
+      "category_id": "starto",
+      "aliases": [
+        "7MEN侍",
+        "7 MEN侍"
+      ]
+    },
+    {
+      "id": "shonen-ninja",
+      "name": "少年忍者",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "lil-kansai",
+      "name": "Lil かんさい",
+      "category_id": "starto",
+      "aliases": [
+        "Lilかんさい",
+        "リトかん"
+      ]
+    },
+    {
+      "id": "ambitious-jr",
+      "name": "AmBitious",
+      "category_id": "starto",
+      "aliases": [
+        "関西ジュニア AmBitious"
+      ]
+    },
+    {
+      "id": "boys-be",
+      "name": "Boys be",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "acees",
+      "name": "ACEes",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "key-to-lit",
+      "name": "KEY TO LIT",
+      "category_id": "starto",
+      "aliases": [
+        "キテレツ"
+      ]
+    },
+    {
+      "id": "bzai",
+      "name": "B&ZAI",
+      "category_id": "starto",
+      "aliases": [
+        "バンザイ"
+      ]
+    },
+    {
+      "id": "go-go-kids",
+      "name": "Go!Go!kids",
+      "category_id": "starto",
+      "aliases": [
+        "Go! Go! kids"
+      ]
+    },
+    {
+      "id": "special-jr",
+      "name": "SpeciaL",
+      "category_id": "starto",
+      "aliases": [
+        "Jr.SP"
+      ]
+    },
+    {
+      "id": "foryou",
+      "name": "ふぉ～ゆ～",
+      "category_id": "starto",
+      "aliases": [
+        "ふぉ〜ゆ〜",
+        "ふぉーゆー"
+      ]
+    },
+    {
+      "id": "love-tune",
+      "name": "Love-tune",
+      "category_id": "starto",
+      "aliases": [
+        "Love tune"
+      ]
+    },
+    {
+      "id": "the-good-bye",
+      "name": "THE GOOD-BYE",
+      "category_id": "starto",
+      "aliases": [
+        "ザ・グッバイ"
+      ]
+    },
+    {
+      "id": "koji-uchiumi",
+      "name": "内海光司",
+      "category_id": "starto",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "atsuhiko-sato",
+      "name": "佐藤アツヒロ",
+      "category_id": "starto",
+      "aliases": [
+        "佐藤敦啓"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "new-map",
+      "name": "新しい地図",
+      "category_id": "jp-male",
+      "aliases": []
+    },
+    {
+      "id": "rockon-social-club",
+      "name": "Rockon Social Club",
+      "category_id": "jp-male",
+      "aliases": [
+        "ロックオンソーシャルクラブ"
+      ]
+    },
+    {
+      "id": "class-seven",
+      "name": "CLASS SEVEN",
+      "category_id": "jp-male",
+      "aliases": []
+    },
+    {
+      "id": "trainee-tobe",
+      "name": "TOBE TRAINEE",
+      "category_id": "jp-male",
+      "aliases": []
+    },
+    {
+      "id": "hiromi-go",
+      "name": "郷ひろみ",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "toshihiko-tahara",
+      "name": "田原俊彦",
+      "category_id": "jp-male",
+      "aliases": [
+        "トシちゃん"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "masahiko-kondo",
+      "name": "近藤真彦",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "yoshio-nomura",
+      "name": "野村義男",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "ken-miyake",
+      "name": "三宅健",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "hideaki-takizawa",
+      "name": "滝沢秀明",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "tsuyoshi-domoto",
+      "name": "堂本剛",
+      "category_id": "jp-male",
+      "aliases": [
+        "ENDRECHERI",
+        ".ENDRECHERI."
+      ],
+      "search_only": true
+    },
+    {
+      "id": "koichi-domoto",
+      "name": "堂本光一",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "tomohisa-yamashita",
+      "name": "山下智久",
+      "category_id": "jp-male",
+      "aliases": [
+        "山P"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "jin-akanishi",
+      "name": "赤西仁",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "kazunari-ninomiya",
+      "name": "二宮和也",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "jun-matsumoto",
+      "name": "松本潤",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "subaru-shibutani",
+      "name": "渋谷すばる",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "ryo-nishikido",
+      "name": "錦戸亮",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "kento-nakajima",
+      "name": "中島健人",
+      "category_id": "jp-male",
+      "aliases": [
+        "ケンティー"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "takuya-kimura",
+      "name": "木村拓哉",
+      "category_id": "jp-male",
+      "aliases": [
+        "キムタク"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "junichi-okada",
+      "name": "岡田准一",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "go-morita",
+      "name": "森田剛",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "yuta-kishi",
+      "name": "岸優太",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "yuta-jinguji",
+      "name": "神宮寺勇太",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "sho-hirano",
+      "name": "平野紫耀",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "tsuyoshi-kusanagi",
+      "name": "草彅剛",
+      "category_id": "jp-male",
+      "aliases": [
+        "草なぎ剛",
+        "草薙剛"
+      ],
+      "search_only": true
+    },
+    {
+      "id": "goro-inagaki",
+      "name": "稲垣吾郎",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "shingo-katori",
+      "name": "香取慎吾",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "yuma-nakayama",
+      "name": "中山優馬",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "hiromitsu-kitamitsu",
+      "name": "北山宏光",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "shunsuke-kazama",
+      "name": "風間俊介",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "toma-ikuta",
+      "name": "生田斗真",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "shigeaki-kato",
+      "name": "加藤シゲアキ",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "tsubasa-imai",
+      "name": "今井翼",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "kazukiyo-nishikiori",
+      "name": "錦織一清",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "katsuhide-uekusa",
+      "name": "植草克秀",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "noriyuki-higashiyama",
+      "name": "東山紀之",
+      "category_id": "jp-male",
+      "aliases": [],
+      "search_only": true
+    },
+    {
+      "id": "howzit",
+      "name": "Howzit",
+      "category_id": "starto",
+      "aliases": []
+    },
+    {
+      "id": "issei",
+      "name": "ISSEI",
+      "category_id": "jp-male",
+      "aliases": [
+        "金指一世"
+      ],
+      "search_only": true
     }
   ],
   "members": [
@@ -1291,6 +1901,1505 @@
         "hinatazaka46"
       ],
       "association_note": "この記事で扱うグループ活動の文脈。現在の在籍・所属期間を自動確定する情報ではない。"
+    },
+    {
+      "id": "nakai-masahiro",
+      "name": "中居正広",
+      "aliases": [],
+      "group_ids": [
+        "smap"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kimura-takuya",
+      "name": "木村拓哉",
+      "aliases": [
+        "キムタク"
+      ],
+      "group_ids": [
+        "smap"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "inagaki-goro",
+      "name": "稲垣吾郎",
+      "aliases": [],
+      "group_ids": [
+        "smap",
+        "new-map"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kusanagi-tsuyoshi",
+      "name": "草彅剛",
+      "aliases": [
+        "草なぎ剛",
+        "草薙剛"
+      ],
+      "group_ids": [
+        "smap",
+        "new-map"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "katori-shingo",
+      "name": "香取慎吾",
+      "aliases": [],
+      "group_ids": [
+        "smap",
+        "new-map"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mori-katsuyuki",
+      "name": "森且行",
+      "aliases": [],
+      "group_ids": [
+        "smap"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ohno-satoshi",
+      "name": "大野智",
+      "aliases": [
+        "大野くん",
+        "大野さん"
+      ],
+      "group_ids": [
+        "arashi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sakurai-sho",
+      "name": "櫻井翔",
+      "aliases": [],
+      "group_ids": [
+        "arashi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "aiba-masaki",
+      "name": "相葉雅紀",
+      "aliases": [],
+      "group_ids": [
+        "arashi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ninomiya-kazunari",
+      "name": "二宮和也",
+      "aliases": [],
+      "group_ids": [
+        "arashi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "matsumoto-jun",
+      "name": "松本潤",
+      "aliases": [],
+      "group_ids": [
+        "arashi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "domoto-koichi",
+      "name": "堂本光一",
+      "aliases": [],
+      "group_ids": [
+        "kinki"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "domoto-tsuyoshi",
+      "name": "堂本剛",
+      "aliases": [],
+      "group_ids": [
+        "kinki"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sakamoto-masayuki",
+      "name": "坂本昌行",
+      "aliases": [],
+      "group_ids": [
+        "v6",
+        "20th-century"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nagano-hiroshi",
+      "name": "長野博",
+      "aliases": [],
+      "group_ids": [
+        "v6",
+        "20th-century"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "inohara-yoshihiko",
+      "name": "井ノ原快彦",
+      "aliases": [],
+      "group_ids": [
+        "v6",
+        "20th-century"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "morita-go",
+      "name": "森田剛",
+      "aliases": [],
+      "group_ids": [
+        "v6",
+        "coming-century"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miyake-ken",
+      "name": "三宅健",
+      "aliases": [],
+      "group_ids": [
+        "v6",
+        "coming-century"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "okada-junichi",
+      "name": "岡田准一",
+      "aliases": [],
+      "group_ids": [
+        "v6",
+        "coming-century"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "joshima-shigeru",
+      "name": "城島茂",
+      "aliases": [],
+      "group_ids": [
+        "tokio"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yamaguchi-tatsuya",
+      "name": "山口達也",
+      "aliases": [],
+      "group_ids": [
+        "tokio"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kokubun-taichi",
+      "name": "国分太一",
+      "aliases": [],
+      "group_ids": [
+        "tokio"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "matsuoka-masahiro",
+      "name": "松岡昌宏",
+      "aliases": [],
+      "group_ids": [
+        "tokio"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nagase-tomoya",
+      "name": "長瀬智也",
+      "aliases": [],
+      "group_ids": [
+        "tokio"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nishikiori-kazukiyo",
+      "name": "錦織一清",
+      "aliases": [],
+      "group_ids": [
+        "shonentai"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "uekusa-katsuhide",
+      "name": "植草克秀",
+      "aliases": [],
+      "group_ids": [
+        "shonentai"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "higashiyama-noriyuki",
+      "name": "東山紀之",
+      "aliases": [],
+      "group_ids": [
+        "shonentai"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tahara-toshihiko",
+      "name": "田原俊彦",
+      "aliases": [],
+      "group_ids": [
+        "tanokin"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kondo-masahiko",
+      "name": "近藤真彦",
+      "aliases": [],
+      "group_ids": [
+        "tanokin"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nomura-yoshio",
+      "name": "野村義男",
+      "aliases": [],
+      "group_ids": [
+        "tanokin"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yakumaru-hirohide",
+      "name": "薬丸裕英",
+      "aliases": [],
+      "group_ids": [
+        "shibugakitai"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "motoki-masahiro",
+      "name": "本木雅弘",
+      "aliases": [],
+      "group_ids": [
+        "shibugakitai"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fukawa-toshikazu",
+      "name": "布川敏和",
+      "aliases": [],
+      "group_ids": [
+        "shibugakitai"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "uchiumi-koji",
+      "name": "内海光司",
+      "aliases": [],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sato-atsuhiro",
+      "name": "佐藤アツヒロ",
+      "aliases": [
+        "佐藤敦啓"
+      ],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "osawa-mikio",
+      "name": "大沢樹生",
+      "aliases": [],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "morohoshi-kazumi",
+      "name": "諸星和己",
+      "aliases": [],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sato-hiroki",
+      "name": "佐藤寛之",
+      "aliases": [],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yamamoto-junichi",
+      "name": "山本淳一",
+      "aliases": [],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "akasaka-akira",
+      "name": "赤坂晃",
+      "aliases": [],
+      "group_ids": [
+        "hikaru-genji"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "narita-shoji",
+      "name": "成田昭次",
+      "aliases": [],
+      "group_ids": [
+        "otokogumi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takahashi-kazuya",
+      "name": "高橋和也",
+      "aliases": [],
+      "group_ids": [
+        "otokogumi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "okamoto-kenichi",
+      "name": "岡本健一",
+      "aliases": [],
+      "group_ids": [
+        "otokogumi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "maeda-koyo",
+      "name": "前田耕陽",
+      "aliases": [],
+      "group_ids": [
+        "otokogumi"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takizawa-hideaki",
+      "name": "滝沢秀明",
+      "aliases": [],
+      "group_ids": [
+        "tackey-tsubasa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "imai-tsubasa",
+      "name": "今井翼",
+      "aliases": [],
+      "group_ids": [
+        "tackey-tsubasa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "koyama-keiichiro",
+      "name": "小山慶一郎",
+      "aliases": [],
+      "group_ids": [
+        "news"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "masuda-takahisa",
+      "name": "増田貴久",
+      "aliases": [],
+      "group_ids": [
+        "news"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kato-shigeaki",
+      "name": "加藤シゲアキ",
+      "aliases": [],
+      "group_ids": [
+        "news"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tegoshi-yuya",
+      "name": "手越祐也",
+      "aliases": [],
+      "group_ids": [
+        "news"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nishikido-ryo",
+      "name": "錦戸亮",
+      "aliases": [],
+      "group_ids": [
+        "news",
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yamashita-tomohisa",
+      "name": "山下智久",
+      "aliases": [],
+      "group_ids": [
+        "news"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yokoyama-yu",
+      "name": "横山裕",
+      "aliases": [],
+      "group_ids": [
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "murakami-shingo",
+      "name": "村上信五",
+      "aliases": [],
+      "group_ids": [
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "maruyama-ryuhei",
+      "name": "丸山隆平",
+      "aliases": [],
+      "group_ids": [
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yasuda-shota",
+      "name": "安田章大",
+      "aliases": [],
+      "group_ids": [
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "okura-tadayoshi",
+      "name": "大倉忠義",
+      "aliases": [],
+      "group_ids": [
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shibutani-subaru",
+      "name": "渋谷すばる",
+      "aliases": [],
+      "group_ids": [
+        "super-eight"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kamenashi-kazuya",
+      "name": "亀梨和也",
+      "aliases": [],
+      "group_ids": [
+        "kat-tun"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "akanishi-jin",
+      "name": "赤西仁",
+      "aliases": [],
+      "group_ids": [
+        "kat-tun"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "taguchi-junnosuke",
+      "name": "田口淳之介",
+      "aliases": [],
+      "group_ids": [
+        "kat-tun"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tanaka-koki",
+      "name": "田中聖",
+      "aliases": [],
+      "group_ids": [
+        "kat-tun"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ueda-tatsuya",
+      "name": "上田竜也",
+      "aliases": [],
+      "group_ids": [
+        "kat-tun"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nakamaru-yuichi",
+      "name": "中丸雄一",
+      "aliases": [],
+      "group_ids": [
+        "kat-tun"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yamada-ryosuke",
+      "name": "山田涼介",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "chinen-yuri",
+      "name": "知念侑李",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nakajima-yuto",
+      "name": "中島裕翔",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "arioka-daiki",
+      "name": "有岡大貴",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takaki-yuya",
+      "name": "髙木雄也",
+      "aliases": [
+        "高木雄也"
+      ],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "inoo-kei",
+      "name": "伊野尾慧",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yaotome-hikaru",
+      "name": "八乙女光",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yabu-kota",
+      "name": "薮宏太",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "okamoto-keito",
+      "name": "岡本圭人",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "morimoto-ryutaro",
+      "name": "森本龍太郎",
+      "aliases": [],
+      "group_ids": [
+        "hey-say-jump"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kitayama-hiromitsu",
+      "name": "北山宏光",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "senga-kento",
+      "name": "千賀健永",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miyata-toshiya",
+      "name": "宮田俊哉",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yokoo-wataru",
+      "name": "横尾渉",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fujigaya-taisuke",
+      "name": "藤ヶ谷太輔",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tamamori-yuta",
+      "name": "玉森裕太",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nikaido-takashi",
+      "name": "二階堂高嗣",
+      "aliases": [],
+      "group_ids": [
+        "kis-my-ft2"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sato-shori",
+      "name": "佐藤勝利",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kikuchi-fuma",
+      "name": "菊池風磨",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "matsushima-so",
+      "name": "松島聡",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nakajima-kento",
+      "name": "中島健人",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "marius-yo",
+      "name": "マリウス葉",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "teranishi-takuto",
+      "name": "寺西拓人",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hara-yoshitaka",
+      "name": "原嘉孝",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hashimoto-masaki",
+      "name": "橋本将生",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "inomata-shuto",
+      "name": "猪俣周杜",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shinozuka-taiki",
+      "name": "篠塚大輝",
+      "aliases": [],
+      "group_ids": [
+        "timelesz"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hashimoto-ryosuke",
+      "name": "橋本良亮",
+      "aliases": [],
+      "group_ids": [
+        "abc-z"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "totsuka-shota",
+      "name": "戸塚祥太",
+      "aliases": [],
+      "group_ids": [
+        "abc-z"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kawai-fumito",
+      "name": "河合郁人",
+      "aliases": [],
+      "group_ids": [
+        "abc-z"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "goseki-koichi",
+      "name": "五関晃一",
+      "aliases": [],
+      "group_ids": [
+        "abc-z"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tsukada-ryoichi",
+      "name": "塚田僚一",
+      "aliases": [],
+      "group_ids": [
+        "abc-z"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shigeoka-daiki",
+      "name": "重岡大毅",
+      "aliases": [],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kiriyama-akito",
+      "name": "桐山照史",
+      "aliases": [],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nakama-junta",
+      "name": "中間淳太",
+      "aliases": [],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kamiyama-tomohiro",
+      "name": "神山智洋",
+      "aliases": [],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fujii-ryusei",
+      "name": "藤井流星",
+      "aliases": [],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hamada-takahiro",
+      "name": "濵田崇裕",
+      "aliases": [
+        "濱田崇裕"
+      ],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kotaki-nozomu",
+      "name": "小瀧望",
+      "aliases": [],
+      "group_ids": [
+        "west"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nagase-ren",
+      "name": "永瀬廉",
+      "aliases": [],
+      "group_ids": [
+        "king-prince"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takahashi-kaito",
+      "name": "髙橋海人",
+      "aliases": [
+        "高橋海人"
+      ],
+      "group_ids": [
+        "king-prince"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hirano-sho",
+      "name": "平野紫耀",
+      "aliases": [],
+      "group_ids": [
+        "king-prince",
+        "number-i"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "jinguji-yuta",
+      "name": "神宮寺勇太",
+      "aliases": [],
+      "group_ids": [
+        "king-prince",
+        "number-i"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kishi-yuta",
+      "name": "岸優太",
+      "aliases": [],
+      "group_ids": [
+        "king-prince",
+        "number-i"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "iwahashi-genki",
+      "name": "岩橋玄樹",
+      "aliases": [],
+      "group_ids": [
+        "king-prince"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "jesse",
+      "name": "ジェシー",
+      "aliases": [],
+      "group_ids": [
+        "sixtones"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kyomoto-taiga",
+      "name": "京本大我",
+      "aliases": [],
+      "group_ids": [
+        "sixtones"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kochi-yugo",
+      "name": "髙地優吾",
+      "aliases": [
+        "高地優吾"
+      ],
+      "group_ids": [
+        "sixtones"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "morimoto-shintaro",
+      "name": "森本慎太郎",
+      "aliases": [],
+      "group_ids": [
+        "sixtones"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tanaka-juri",
+      "name": "田中樹",
+      "aliases": [],
+      "group_ids": [
+        "sixtones"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "iwamoto-hikaru",
+      "name": "岩本照",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fukazawa-tatsuya",
+      "name": "深澤辰哉",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "raul",
+      "name": "ラウール",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "watanabe-shota",
+      "name": "渡辺翔太",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "mukai-koji",
+      "name": "向井康二",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "abe-ryohei",
+      "name": "阿部亮平",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "meguro-ren",
+      "name": "目黒蓮",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miyadate-ryota",
+      "name": "宮舘涼太",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sakuma-daisuke",
+      "name": "佐久間大介",
+      "aliases": [],
+      "group_ids": [
+        "snowman"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nishihata-daigo",
+      "name": "西畑大吾",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "onishi-ryusei",
+      "name": "大西流星",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "michieda-shunsuke",
+      "name": "道枝駿佑",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "takahashi-kyohei",
+      "name": "高橋恭平",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nagao-kento",
+      "name": "長尾謙杜",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fujiwara-joichiro",
+      "name": "藤原丈一郎",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "ohashi-kazuya",
+      "name": "大橋和也",
+      "aliases": [],
+      "group_ids": [
+        "naniwa"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "miyachika-kaito",
+      "name": "宮近海斗",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nakamura-kaito",
+      "name": "中村海人",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "shimekake-ryuya",
+      "name": "七五三掛龍也",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kawashima-noel",
+      "name": "川島如恵留",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yoshizawa-shizuya",
+      "name": "吉澤閑也",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "matsuda-genta",
+      "name": "松田元太",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "matsukura-kaito",
+      "name": "松倉海斗",
+      "aliases": [],
+      "group_ids": [
+        "travis-japan"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "suezawa-seiya",
+      "name": "末澤誠也",
+      "aliases": [],
+      "group_ids": [
+        "ae-group"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kusama-richard",
+      "name": "草間リチャード敬太",
+      "aliases": [],
+      "group_ids": [
+        "ae-group"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kojima-ken",
+      "name": "小島健",
+      "aliases": [],
+      "group_ids": [
+        "ae-group"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sano-masaya",
+      "name": "佐野晶哉",
+      "aliases": [],
+      "group_ids": [
+        "ae-group"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "masakado-yoshinori",
+      "name": "正門良規",
+      "aliases": [],
+      "group_ids": [
+        "ae-group"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "fukumoto-taisei",
+      "name": "福本大晴",
+      "aliases": [],
+      "group_ids": [
+        "ae-group"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "aoyama-takashi",
+      "name": "青山孝史",
+      "aliases": [],
+      "group_ids": [
+        "four-leaves"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kita-koji",
+      "name": "北公次",
+      "aliases": [],
+      "group_ids": [
+        "four-leaves"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "orimo-masao",
+      "name": "おりも政夫",
+      "aliases": [],
+      "group_ids": [
+        "four-leaves"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "egi-toshio",
+      "name": "江木俊夫",
+      "aliases": [],
+      "group_ids": [
+        "four-leaves"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yasui-kentaro",
+      "name": "安井謙太郎",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sanada-yuma",
+      "name": "真田佑馬",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "morita-myuto",
+      "name": "森田美勇人",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "morohoshi-shoki",
+      "name": "諸星翔希",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "hagiya-keigo",
+      "name": "萩谷慧悟",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "abe-aran",
+      "name": "阿部顕嵐",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "nagatsuma-reo",
+      "name": "長妻怜央",
+      "aliases": [],
+      "group_ids": [
+        "7order",
+        "love-tune"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "sato-arata",
+      "name": "佐藤新",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "moto-shunsuke",
+      "name": "基俊介",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "suzuki-taiga",
+      "name": "鈴木大河",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kageyama-takuya",
+      "name": "影山拓也",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "matsui-minato",
+      "name": "松井奏",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "yokohara-yuki",
+      "name": "横原悠毅",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "tsubaki-taiga",
+      "name": "椿泰我",
+      "aliases": [],
+      "group_ids": [
+        "imp"
+      ],
+      "infer_group": false
+    },
+    {
+      "id": "kanasashi-issei",
+      "name": "金指一世",
+      "aliases": [
+        "ISSEI"
+      ],
+      "group_ids": [
+        "bisyonen",
+        "issei"
+      ],
+      "infer_group": false
     }
   ],
   "songs": [
