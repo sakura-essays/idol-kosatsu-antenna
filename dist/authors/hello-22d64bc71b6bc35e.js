@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["25b400266504d958ed30","https://michael-ordon.hatenadiary.org/entry/20070708","Berryz工房「告白の噴水広場」オリコンランキング4位","hello-22d64bc71b6bc35e","2007-07-07T15:00:00+00:00",["berryz"],[],[],["hello"],["industry","music"],null,"旧はてなダイアリーから移行"]];

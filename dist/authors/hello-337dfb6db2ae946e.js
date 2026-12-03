@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["68b548911eb99f3ef1b8","https://douglas.hatenadiary.org/entry/20051123/p1","ハロプロ楽曲大賞2005","hello-337dfb6db2ae946e","2005-11-22T15:00:01+00:00",["berryz","hello-project","morning"],[],[],["hello"],["music"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];

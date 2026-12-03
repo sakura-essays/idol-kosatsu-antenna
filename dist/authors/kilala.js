@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d636eae6ac686e340d82","https://note.com/kilala/n/n4be611b1bef7","Juice=Juice Concert 2026 UP TO 11  MORE！ MORE！のLVに行ってきました","kilala","2026-06-14T00:14:57+00:00",["juice"],["danbara-ruru","inoue-rei"],[],["hello"],["live","performance"]]];

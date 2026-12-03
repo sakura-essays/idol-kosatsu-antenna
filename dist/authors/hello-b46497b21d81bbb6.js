@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c3a2973e7a7aa6b38a8f","https://causeway.hatenadiary.org/entry/20091208/p1","第8回ハロプロ楽曲大賞2009","hello-b46497b21d81bbb6","2009-12-07T15:00:00+00:00",["berryz","hello-project","mano-erina","morning"],[],[],["hello","jp-female"],["music"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];

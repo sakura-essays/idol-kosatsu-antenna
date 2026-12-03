@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4e399f0c1f958a5a25d6","https://marimaid.hatenadiary.org/entry/20041128/1101606726","ハロ楽曲大賞","hello-2f51f05ec1162999","2004-11-28T01:52:06+00:00",["matsuura-aya","morning","morning-sakura"],[],[],["hello"],["music"],null,"旧はてなダイアリーから移行"]];

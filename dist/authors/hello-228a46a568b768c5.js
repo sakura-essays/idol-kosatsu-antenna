@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b6529d1fbbe25ad726f7","https://momo-chissa2.hatenadiary.org/entry/20071203/1196698886","第6回ハロプロ楽曲大賞2007","hello-228a46a568b768c5","2007-12-02T16:21:26+00:00",["abe-natsumi","berryz","c-ute","hello-project"],["abe-natsumi"],[],["hello","jp-female"],["music"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];

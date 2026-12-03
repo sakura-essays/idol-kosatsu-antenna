@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c47d8df7c19b8171e519","https://koiwai-butter.hatenadiary.org/entry/20140324/p2","Berryz工房楽曲大賞2004-2014","hello-c9217705d56bcf55","2014-03-23T15:00:01+00:00",["berryz","hello-project"],["tsunku"],[],["hello"],["music"],null,"旧はてなダイアリーから移行"]];

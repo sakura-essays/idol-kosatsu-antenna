@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8a9e033e79a1f024fd68","https://flagburner.hatenadiary.org/entry/20091207/1260177429","2009年ハロプロ楽曲大賞の投票内容","hello-5a78d5164342c8a6","2009-12-07T09:17:09+00:00",["hello-project","morning"],[],[],["hello"],["music"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];

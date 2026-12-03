@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["30c3cd092d704f2452bd","https://specialrevolutiondiary21.hatenablog.com/entry/20061221/p1","「京都秋旅レポ（完結編1）〜「1日で収まるはずが、『はてなブログ』に勝っちゃった！？」〜","hello-5c09224f5182ac09","2006-12-20T15:00:00+00:00",["hello-project"],[],[],["hello"],["fandom"]]];

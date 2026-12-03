@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0e05e94b2dccf436b699","https://marutsu.hatenadiary.org/entry/20071202/1196603227","ハロプロ楽曲大賞2007","hello-08241177a70786c6","2007-12-02T13:47:07+00:00",["c-ute","hello-project"],["hagiwara-mai"],[],["hello"],["music","performance"],null,"旧はてなダイアリーから移行",["ハロプロ楽曲大賞"]]];
