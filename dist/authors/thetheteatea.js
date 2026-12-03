@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e19408e2fdea79a7a98a","https://note.com/thetheteatea/n/n34ed6eaeeb08","サッカー記者が「コロナ禍新規」のアイドルオタクになっていった話","thetheteatea","2023-12-23T20:20:17+00:00",["hinatazaka46","sakurazaka46"],[],[],["sakamichi"],["fandom"]]];

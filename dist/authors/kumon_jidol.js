@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0852efbe71bcb27510ac","https://note.com/kumon_jidol/n/n08083169ec2d","私的ヲタク史①〜日本のアイドルに辿り着くまで〜","kumon_jidol","2026-09-27T11:20:29+00:00",["equal-love"],[],[],["jp-female"],[]]];

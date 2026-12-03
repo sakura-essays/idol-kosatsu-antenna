@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["05f8dd92f2b9012f2b0f","https://haru46g.hatenablog.com/entry/2018/12/21/113803","【ライブ納め】アンダーライブ関東シリーズ in 武蔵野の森スポーツプラザ","haru46g","2018-12-21T02:38:03+00:00",["nogizaka46"],[],[],["sakamichi"],["industry","live","music","performance"]]];

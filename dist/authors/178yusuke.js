@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2d7d2481a2492fdb3554","https://note.com/178yusuke/n/n2d8e5c475942","aubergeを振り返る-裏のテーマ-","178yusuke","2026-11-28T13:21:47+00:00",[],[],[],["culture"],[]],["f7f33781767ac49577dd","https://note.com/178yusuke/n/n0b0e310a0f16","推しを持つ、ということ","178yusuke","2026-11-25T09:18:26+00:00",["akb48"],[],[],["48"],[]]];

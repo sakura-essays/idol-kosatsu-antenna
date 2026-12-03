@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d195d47fa3eeaf4f0eed","https://ameblo.jp/sho--1/entry-12980557101.html","10月5日　とき宣　日本武道館","auto-f535e39052ee5dd0","2026-10-06T11:00:17+00:00",["ebichu","team-shachi","tokisen"],[],[],["jp-female"],[]]];

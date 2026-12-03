@@ -35534,8 +35534,8 @@
       "observed_at": "2026-11-25T02:01:10.023084+00:00"
     },
     "id": "343ba3a7a7cd6d877233",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -35544,13 +35544,15 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T14:03:27.286287+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:49.880283+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "backlog",
@@ -35595,7 +35597,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/dnf48/n/nbc58daf2d14c",
@@ -47587,8 +47590,8 @@
       "observed_at": "2026-11-25T02:01:20.488750+00:00"
     },
     "id": "e58435d61b8b59b4e06b",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
@@ -47598,10 +47601,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-27T08:11:42.052559+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:50.001917+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "backlog",
@@ -47642,7 +47645,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/yas21/n/n8f81608f68c7",
@@ -71758,8 +71762,8 @@
       "observed_at": "2026-11-25T02:01:52.608511+00:00"
     },
     "id": "a6ac60f94b5638e7fa2b",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "hinatazaka46",
       "sakurazaka46"
@@ -71772,10 +71776,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-27T14:04:37.771881+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:50.256785+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "backlog",
@@ -71819,7 +71823,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/lively_fennel526/n/n5c4afe769c5f",
@@ -93018,8 +93023,8 @@
       "observed_at": "2026-11-25T02:02:11.858406+00:00"
     },
     "id": "ccabeef4f5c39a604c19",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "hinatazaka46",
       "sakurazaka46"
@@ -93029,13 +93034,15 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:17.840102+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:50.468368+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -93081,7 +93088,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/kn_ykh_1985/n/n20b23df591a1",
@@ -95164,8 +95172,8 @@
       "observed_at": "2026-11-25T02:02:15.544839+00:00"
     },
     "id": "94d296235174a1180f78",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48",
       "nogizaka46",
@@ -95179,13 +95187,15 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "history"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:52.312801+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:50.507565+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -95214,7 +95224,8 @@
       "origin": "rss",
       "truncated": true,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/watashitouta/n/n479bf53ec51b",
@@ -100962,8 +100973,8 @@
       "observed_at": "2026-11-25T02:02:23.504838+00:00"
     },
     "id": "ae95db69254f5b1eb4cc",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "nearly-joy"
     ],
@@ -100975,10 +100986,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:18.004504+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:50.574540+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -101023,7 +101034,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/tyarumera16/n/nbb1b466c9bab",
@@ -132399,8 +132411,8 @@
       "observed_at": "2026-11-25T02:02:50.379897+00:00"
     },
     "id": "9384cad2d01e71673570",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "angerme"
     ],
@@ -132409,13 +132421,15 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:52.717999+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:50.896145+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -132439,7 +132453,8 @@
       "origin": "rss",
       "truncated": true,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/azuma333/n/nbbbda47c858a",
@@ -150344,8 +150359,8 @@
       "observed_at": "2026-11-25T02:03:12.704765+00:00"
     },
     "id": "72c9ccf23bdffc7c95a6",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "enhypen"
     ],
@@ -150354,13 +150369,15 @@
     "category_ids": [
       "kpop"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:18.900380+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.087330+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -150405,7 +150422,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/ngc__3/n/n3a16cbc97f57",
@@ -156326,8 +156344,8 @@
       "observed_at": "2026-11-25T02:03:18.286734+00:00"
     },
     "id": "83e87534e460540b28bd",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "tokisen"
     ],
@@ -156339,10 +156357,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:18.990676+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.139892+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -156387,7 +156405,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/muteki_dead1/n/n863d7520dcc0",
@@ -171566,8 +171585,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "058ab9512cd6bf89b8ae",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "bullet-train",
       "mazzel",
@@ -171578,16 +171597,19 @@
     "category_ids": [
       "jp-male"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.179965+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.329250+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://natumikan0704.hatenablog.com/entry/2026/03/23/102934",
@@ -183281,8 +183303,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "1897b3a31c0ff88cf697",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -183294,13 +183316,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.356482+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.494251+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/mokuseido/n/n206afaef2133",
@@ -183708,8 +183731,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "ba1c1b3126883159f000",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "number-i"
     ],
@@ -183718,16 +183741,19 @@
     "category_ids": [
       "jp-male"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "industry"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.365876+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.502705+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/shotakingyo/n/n154406fab901",
@@ -183804,8 +183830,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "220beb42783105fcad75",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "snh48"
     ],
@@ -183817,10 +183843,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-28T08:01:43.594990+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.504151+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -183844,7 +183870,8 @@
       "origin": "page",
       "truncated": true,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/natsuki9200/n/n25d8dee796bf",
@@ -188885,8 +188912,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "c973c28a3633f2675ac2",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "milk"
     ],
@@ -188898,13 +188925,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.454805+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.585690+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/murataerika/n/n36281cd6faa2",
@@ -205918,8 +205946,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "064ae198c00e14cd4716",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "twice"
     ],
@@ -205928,13 +205956,15 @@
     "category_ids": [
       "kpop"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-28T13:53:19.866057+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.900949+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -205958,7 +205988,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sparta_cc/n/n370e2efedf22",
@@ -206315,23 +206346,23 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "8510484fa415f1301e7b",
-    "status": "archive",
-    "reason": "historical_release_budget",
-    "group_ids": [
-      "twice"
-    ],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "kpop"
+      "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:20.248163+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.914696+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -206355,7 +206386,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sparta_cc/n/n802dfea60103",
@@ -206643,23 +206675,23 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "db97e88ecdaad2ca7a21",
-    "status": "archive",
-    "reason": "historical_release_budget",
-    "group_ids": [
-      "twice"
-    ],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "kpop"
+      "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:20.265585+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.925739+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -206683,7 +206715,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sparta_cc/n/n0dd4a664cd07",
@@ -206712,8 +206745,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "5191ee202062b245bbe6",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "twice"
     ],
@@ -206722,13 +206755,15 @@
     "category_ids": [
       "kpop"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-28T13:53:19.894698+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.927411+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -206752,7 +206787,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sparta_cc/n/na48ac967140c",
@@ -207010,26 +207046,27 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "41fc8bad7b862d0d36b7",
-    "status": "archive",
-    "reason": "historical_release_budget",
-    "group_ids": [
-      "twice"
-    ],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "kpop"
+      "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.798042+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.936849+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sparta_cc/n/n0a3617596101",
@@ -207060,8 +207097,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "fe04842a17b903d71d45",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "twice"
     ],
@@ -207070,16 +207107,19 @@
     "category_ids": [
       "kpop"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.800964+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.939560+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sparta_cc/n/n385d8c1ae08f",
@@ -208354,8 +208394,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "ede5ccced384ac5608ee",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "angerme",
       "hello-project",
@@ -208370,10 +208410,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:20.316303+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.956134+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -208400,7 +208440,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/oniyamada/n/nbfff778fa8cd",
@@ -210944,9 +210985,10 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "e84d2058ed424699736d",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
+      "angerme",
       "hello-project",
       "juice"
     ],
@@ -210958,13 +211000,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.849018+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.983603+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/junnosuke0222/n/n4ba96899ca58",
@@ -210995,9 +211038,10 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "490309d810231d520e00",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
+      "hello-project",
       "morning"
     ],
     "member_ids": [],
@@ -211005,16 +211049,19 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "history"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:53.849664+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.984211+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/junnosuke0222/n/na540d6648c67",
@@ -211192,8 +211239,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "44a2ec8417303d83ec34",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "hello-project",
       "juice"
@@ -211206,10 +211253,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:20.369916+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:51.986057+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -211234,7 +211281,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/junnosuke0222/n/n74ba4e3c7ba6",
@@ -224683,8 +224731,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "779bfa7d055f53eaccd1",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "be-first"
     ],
@@ -224693,13 +224741,15 @@
     "category_ids": [
       "jp-male"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T19:44:20.730564+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.206518+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -224723,7 +224773,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/chiha_bmsg/n/nfead5a411797",
@@ -225476,8 +225527,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "abae8ddca379f6649cc7",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "be-first"
     ],
@@ -225489,13 +225540,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.092733+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.215643+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/chiha_bmsg/n/n58812ccebe65",
@@ -237243,8 +237295,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "2ac4af0cc74255b28262",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
@@ -237254,10 +237306,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-29T13:54:10.753650+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.395343+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -237279,7 +237331,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/funiklaaa115/n/n8c38770e1f31",
@@ -243979,8 +244032,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "f07ec715d9ce09ad1af4",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "hello-project",
       "juice"
@@ -243990,16 +244043,19 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.382210+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.488578+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/mumujj2026/n/n5a5d5ba8d997",
@@ -248025,8 +248081,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "40837a0966977eabb647",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -248035,13 +248091,15 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.200767+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.533007+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -248065,7 +248123,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/gcarpashi99/n/n311d4cfce75d",
@@ -248643,8 +248702,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "4ca0fcedd5ac061480ff",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -248656,10 +248715,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-29T19:44:02.237245+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.539404+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -248683,7 +248742,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/gcarpashi99/n/n1cb32646129b",
@@ -248714,8 +248774,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "6a5dc33cc4c3555db361",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu",
       "momoclo"
@@ -248728,10 +248788,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.208663+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.540001+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -248756,7 +248816,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/gcarpashi99/n/n18187d236b1b",
@@ -248787,8 +248848,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "e2e41eef440f687141fa",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -248800,10 +248861,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.209390+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.540628+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -248827,7 +248888,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/gcarpashi99/n/ncb52601d477d",
@@ -249146,8 +249208,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "1024be021bcc957495a7",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -249159,10 +249221,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.213612+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.544507+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -249186,7 +249248,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/gcarpashi99/n/n4e1f0e4bb4a4",
@@ -255503,8 +255566,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "32722844726b00bc4f57",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -255513,13 +255576,15 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.325703+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.646195+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -255543,7 +255608,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/r_i_kbu8904/n/n6b4fe85ac19b",
@@ -255787,8 +255853,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "63b09ae0f5931ad42a56",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -255797,13 +255863,15 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.329275+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.649161+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -255827,7 +255895,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/r_i_kbu8904/n/n2f21dfbc24d4",
@@ -259406,24 +259475,29 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "fc32844aa3a93eaa4880",
-    "status": "archive",
-    "reason": "historical_release_budget",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "festive",
+      "ilife",
+      "mameshiba"
+    ],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "culture"
+      "jp-female"
     ],
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.601303+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.693408+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/shotakingyo/n/n57178794b6fb",
@@ -268600,12 +268674,15 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "5179afaaaeea8f4f0fe0",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "sixtones"
+      "sixtones",
+      "timelesz"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "matsumura-hokuto"
+    ],
     "song_ids": [],
     "category_ids": [
       "starto"
@@ -268613,13 +268690,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.748525+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.824993+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/magic_azalea4790/n/nb0018d366487",
@@ -268806,8 +268884,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "3b2b266c781ddf7a56ab",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "sixtones"
     ],
@@ -268821,10 +268899,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T08:37:50.326306+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.827021+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -268850,7 +268928,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/magic_azalea4790/n/n13e39469c435",
@@ -268881,8 +268960,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "61ade892e802f2862cb7",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "sixtones"
     ],
@@ -268896,10 +268975,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.528201+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.829763+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -268925,7 +269004,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/magic_azalea4790/n/n101c2fefcffb",
@@ -268956,9 +269036,10 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "92e332ad91a73002b16d",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
+      "arashi",
       "sixtones"
     ],
     "member_ids": [],
@@ -268969,13 +269050,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.754500+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.830477+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/magic_azalea4790/n/nd1e82bc9dfb6",
@@ -269617,8 +269699,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "d8b7094f6e82cc34d2d3",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "sixtones"
     ],
@@ -269632,10 +269714,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T02:05:22.540732+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.840391+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -269661,7 +269743,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/magic_azalea4790/n/n74e7cb156d76",
@@ -271168,10 +271251,16 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "adbf7a0ad3a194dd9f66",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "hello-project"
+      "angerme",
+      "beyooooonds",
+      "hello-project",
+      "juice",
+      "ocha-norma",
+      "rosy-chronicle",
+      "tsubaki"
     ],
     "member_ids": [],
     "song_ids": [],
@@ -271181,13 +271270,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.789075+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.862657+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/ditikngesg/n/nd35c0c340400",
@@ -272594,19 +272684,26 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "c77bc39bad36820d4723",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "performance",
+      "member"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-25T04:33:54.814581+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:52.886347+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -272637,7 +272734,8 @@
       "last": "2026-12-01T09:13:57.114046+00:00",
       "cause": "insufficient_context",
       "next": "2026-12-03T09:13:57.114046+00:00"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/siragen/n/n0090c2c40b02",
@@ -284805,8 +284903,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "5105923be197aca048f4",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "nearly-joy"
     ],
@@ -284815,16 +284913,19 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:54.998030+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.051132+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/clever_bobcat524/n/n9dc4b1f1d93e",
@@ -284979,8 +285080,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "924f98ca65c505cdad7c",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -284989,16 +285090,19 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.003373+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.055974+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/clever_bobcat524/n/nc3aab09e5b5d",
@@ -285227,8 +285331,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "3bf6475e53765b29fd97",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ebichu"
     ],
@@ -285237,16 +285341,19 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.010993+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.062725+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/clever_bobcat524/n/n9ecfc0244bd4",
@@ -285277,8 +285384,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "20ff6dd10c99b4c86aa6",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "fruits-zipper"
     ],
@@ -285287,16 +285394,19 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.012383+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.063993+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/clever_bobcat524/n/n0b55dd4a02ef",
@@ -285327,8 +285437,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "d26adc1e4233ab8f13a9",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "juice"
     ],
@@ -285337,16 +285447,19 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.014858+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.066198+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/clever_bobcat524/n/n8da752ddf177",
@@ -285467,19 +285580,24 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "aa3636d0f805e48b5af4",
-    "status": "pending",
-    "reason": "insufficient_context",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-25T04:33:55.018069+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.069162+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -285510,7 +285628,8 @@
       "last": "2026-12-01T14:49:39.785740+00:00",
       "cause": "insufficient_context",
       "next": "2026-12-03T14:49:39.785740+00:00"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/clever_bobcat524/n/na74b7e3d04b4",
@@ -304424,8 +304543,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "6dd67f3f838956d6b0d7",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "ske48"
     ],
@@ -304434,16 +304553,19 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.332786+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.362138+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/vast_zebra839/n/n6ed4a2a6c2af",
@@ -310110,8 +310232,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "05f8f43d293d7eece2e4",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "fruits-zipper"
     ],
@@ -310120,16 +310242,19 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.429030+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.447949+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/oshi_eigo/n/nb2b9fc9614fe",
@@ -312033,8 +312158,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "7b8ac75d6441f16cf0c5",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "milk"
     ],
@@ -312046,13 +312171,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:55.469384+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.483713+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/just_relax1631/n/n3a52938c1aba",
@@ -320772,8 +320898,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "7a0daba92113ff788d9f",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "fruits-zipper"
     ],
@@ -320787,10 +320913,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T08:12:59.269216+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.596300+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -320816,7 +320942,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/dekaikinba/n/n9250b060ca47",
@@ -321193,8 +321320,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "68fd7f62a6282f502326",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "fruits-zipper"
     ],
@@ -321208,10 +321335,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T08:12:59.278866+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.601584+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -321237,7 +321364,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/ryotaroh_note/n/n5a65215e79e8",
@@ -330271,21 +330399,23 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "b95616e6ba84a21ef7e6",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-02T03:06:55.212566+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.761474+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -330307,7 +330437,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/kabenok017/n/n3d56e085dd20",
@@ -343907,8 +344038,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "c589945fc5c2bc180f7b",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "number-i"
     ],
@@ -343920,10 +344051,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T08:12:59.896424+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:53.972061+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -343947,7 +344078,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sakebitaidake/n/nb9f6bdea35e3",
@@ -355079,8 +355211,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "97507be31f7b97d61cc0",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
@@ -355090,10 +355222,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-02T15:05:34.637544+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.138999+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -355115,7 +355247,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/underground_ceo/n/n99446a4c94b4",
@@ -358289,8 +358422,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "04474b5cbb6bdfacd7de",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "be-first"
     ],
@@ -358302,10 +358435,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T08:13:00.270197+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.197251+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -358329,7 +358462,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/real_minnow8037/n/nd20ee832a400",
@@ -369120,8 +369254,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "9c7b89ae735a0d5fb514",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "king-prince"
     ],
@@ -369133,10 +369267,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T08:13:00.525897+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.351926+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -369160,7 +369294,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/lil21_/n/nadc0c6fb0f7d",
@@ -374759,22 +374894,41 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "a7b8e3f8c08022b49847",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bigbang",
+      "bts",
+      "candy-tune",
+      "exo",
+      "gidle",
+      "ive",
+      "le-sserafim",
+      "nmixx",
+      "red-velvet",
+      "shinee",
+      "snsd",
+      "stray-kids",
+      "twice",
+      "zb1"
+    ],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
+    "category_ids": [
+      "jp-female",
+      "kpop"
+    ],
     "topic_ids": [],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-25T04:33:56.554528+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.500476+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/innervision_dai/n/nec932e5227cc",
@@ -378358,8 +378512,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "b6dc589ca539df3cccfa",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -378371,10 +378525,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T08:13:00.878463+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.626964+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -378398,7 +378552,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/akb48_beyond/n/n282c80b50e17",
@@ -382676,24 +382831,32 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "9322bc4bab1ca6dcf8be",
-    "status": "archive",
-    "reason": "historical_release_budget",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "ebichu",
+      "snowman"
+    ],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "culture"
+      "jp-female",
+      "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "fandom"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:56.720910+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.734119+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/ebc_tkrn_1224/n/nd821bf7894fd",
@@ -383519,8 +383682,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "ff316f941b700b8d65e9",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "milk"
     ],
@@ -383532,13 +383695,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:56.731490+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.744507+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/mphz/n/n52d0106df372",
@@ -385445,8 +385609,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "0f3cd65af095455a88d3",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48",
       "hkt48",
@@ -385463,13 +385627,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:56.755904+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.767894+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://sonakason.hatenablog.com/entry/2025/12/11/220034",
@@ -385593,8 +385758,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "9c484d1ea65d8c111e4e",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48",
       "hkt48",
@@ -385611,13 +385776,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:56.757742+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.769716+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/airis_17ken/n/n213b352778b3",
@@ -391223,8 +391389,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "298bc296ee523c427a61",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "number-i"
     ],
@@ -391233,16 +391399,19 @@
     "category_ids": [
       "jp-male"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "performance"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:56.848772+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:54.856187+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sora_ao_i/n/nd27634f04711",
@@ -412109,22 +412278,27 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "591cb3df72750327eec7",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
+    "category_ids": [
+      "48"
+    ],
     "topic_ids": [],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-25T04:33:57.277373+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:55.246043+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/eeee1124/n/nc16fafc15756",
@@ -417676,10 +417850,11 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "93a1a8d51a16c56ec33f",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "ae-group"
+      "ae-group",
+      "west"
     ],
     "member_ids": [],
     "song_ids": [],
@@ -417689,13 +417864,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:57.425812+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:55.381103+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/jazzy_honest2390/n/n542182a2636d",
@@ -446883,8 +447059,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "2c99c36af884ca20f4ca",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "angerme",
       "beyooooonds",
@@ -446905,13 +447081,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:57.935725+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:55.848616+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://ameblo.jp/madeintohoku/entry-12939198795.html",
@@ -470749,10 +470926,12 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "131edc8677d43bf8e36c",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "timelesz"
+      "snowman",
+      "timelesz",
+      "travis-japan"
     ],
     "member_ids": [],
     "song_ids": [],
@@ -470762,13 +470941,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:58.320457+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:56.201463+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/hanamaru_00/n/n50b2d1ce6468",
@@ -475446,8 +475626,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "8b8ff9518e9ec862fc8b",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -475459,10 +475639,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T19:50:35.185945+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:56.290602+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -475486,7 +475666,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/midori_akb/n/nb9a556fef324",
@@ -480622,8 +480803,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "4beca289ad8ef426bc56",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "xg"
     ],
@@ -480635,10 +480816,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T19:50:35.327971+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:56.395596+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -480662,7 +480843,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/re_na_wakatake/n/naba7a5d34760",
@@ -484295,8 +484477,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "9336a7b3a835aa92a578",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -484307,13 +484489,15 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T19:50:35.410129+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:56.456005+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -484339,7 +484523,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/bobbi_martin/n/naeb519c54212",
@@ -487113,8 +487298,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "f9e79deb9d9823b484d3",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "beyooooonds"
     ],
@@ -487126,10 +487311,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-26T19:50:35.462019+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:56.495594+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -487153,7 +487338,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/beyo_5nds/n/n9f144f0f7116",
@@ -494091,8 +494277,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "b3ec8b5b1fabfb884308",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "snsd",
       "tvxq"
@@ -494105,13 +494291,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-25T04:33:58.750817+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:56.602133+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/kinakolove/n/nba3852031230",
@@ -545891,22 +546078,27 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "06b4f6191a3eda3f3742",
-    "status": "pending",
-    "reason": "insufficient_context",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-11-28T02:02:32.376986+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:57.523829+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/tsubura261283/n/ne794fb797330",
@@ -550996,8 +551188,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "772125792f1b3a2ffddc",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "festive"
     ],
@@ -551009,13 +551201,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-28T02:02:32.564351+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:57.635085+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/isshin_chiko/n/n4bb9d2466430",
@@ -565188,8 +565381,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "9c806d9ca90a08dfe27d",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48"
     ],
@@ -565198,16 +565391,19 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-29T01:59:48.452210+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:57.882085+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/nissy_323/n/na4f9c9cdf999",
@@ -587219,8 +587415,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "8004930f873f4f06f6dd",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "snsd",
       "zb1"
@@ -587230,13 +587426,15 @@
     "category_ids": [
       "kpop"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T02:11:14.027022+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.250024+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -587261,7 +587459,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/kumo_021/n/nf160cf823099",
@@ -592208,8 +592407,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "4c3c5f55f92dbf94a873",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "akb48",
       "klp48"
@@ -592222,10 +592421,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-11-30T02:11:14.130846+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.359420+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -592250,7 +592449,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/zunchan0811/n/nb1436c01161c",
@@ -612534,24 +612734,27 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "b6ada161aa2f5a377e1f",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "fandom"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-01T02:54:02.336748+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.728948+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/polaris_note00/n/n85a40e50597a",
@@ -612846,24 +613049,27 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "edd26dc6177f0cd6e160",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "history"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-01T02:54:02.353234+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.733654+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/polaris_note00/n/nd76b9da1e282",
@@ -613570,22 +613776,30 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "0c2f7609eef794ba2ee7",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bts",
+      "le-sserafim"
+    ],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "kpop"
+    ],
+    "topic_ids": [
+      "industry"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-12-01T02:54:02.374538+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.752057+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/you_your_yumu2/n/n0a48152fd209",
@@ -615288,8 +615502,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "83f45980a0bf6c215b4c",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "nearly-joy"
     ],
@@ -615298,13 +615512,15 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-01T09:20:23.180048+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.785781+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -615328,7 +615544,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/toshi_apr/n/nf8b60c85f240",
@@ -620182,8 +620399,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "bd4c417fcd1e7f1d5a88",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "king-prince",
       "number-i"
@@ -620197,13 +620414,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-01T02:54:02.516833+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.878636+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://ameblo.jp/7788877/entry-12986172246.html",
@@ -621761,23 +621979,26 @@
     ],
     "author_id": "auto-4aaf696b68c391f9",
     "id": "37754c27012c2f21a8ac",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-01T02:56:56.187458+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:58.907432+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/fts48_official/n/n210bff02fd9d",
@@ -651538,8 +651759,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "48054fe54e89818eb655",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "sakurazaka46"
     ],
@@ -651553,10 +651774,10 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-02T09:20:09.546283+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:12:59.460751+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -651582,7 +651803,8 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/sonkami/n/n26cddc0148e7",
@@ -997182,8 +997404,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "4f0194be8628588ab159",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "mazzel"
     ],
@@ -997192,16 +997414,19 @@
     "category_ids": [
       "jp-male"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T03:22:57.043704+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:06.538041+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/pure_willet460/n/nacd5a26eeafa",
@@ -1001578,8 +1001803,8 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "e0f6a4549924c25eecad",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "snowman"
     ],
@@ -1001591,13 +1001816,14 @@
     "topic_ids": [],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T03:22:57.248418+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:06.609482+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00"
   },
   {
     "url": "https://note.com/isdkmrki/n/nd14dd5166007",
@@ -1031090,6 +1031316,955 @@
       "method": "human",
       "reason": "元記事を確認・掲載承認済み",
       "decided_at": "2026-12-03T05:59:47.283398+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://buridaikon.hatenablog.com/entry/2017/11/24/204811",
+    "title": "乃木坂46中元日芽香さんの卒業に寄せて",
+    "author_id": "buridaikon",
+    "published_at": "2017-11-24T11:48:11+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://buridaikon.hatenablog.com/entry/2017/11/24/204811",
+    "origin": "manual",
+    "status": "published",
+    "id": "1dfe067cf8240493384a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "nogizaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.753246+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/clean_nerine445/n/n2a89e8ea59e6",
+    "title": "【推し活記録】(2/3)「映画ちいかわ 人魚の島の秘密」カレー大作戦の戦略分析を真面目にやってみた！｜あんばー",
+    "author_id": "clean_nerine445",
+    "published_at": "2026-08-21T12:40:15+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/clean_nerine445/n/n2a89e8ea59e6",
+    "origin": "manual",
+    "status": "published",
+    "id": "499bce666c03209e4e44",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "media",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.755489+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kabenok017/n/n0200624e585d",
+    "title": "おくレポ #0｜地下アイドルオタク、ライブレポを仕方なく売ります。｜かべのおく",
+    "author_id": "kabenok017",
+    "published_at": "2026-03-02T15:43:13+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/kabenok017/n/n0200624e585d",
+    "origin": "manual",
+    "status": "published",
+    "id": "bce924ca68888070f9cb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "live",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.757368+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kabenok017/n/n51a875009ddf",
+    "title": "地下アイドルオタクは推しメンとの「ズレ」をどのように解釈しているか｜かべのおく",
+    "author_id": "kabenok017",
+    "published_at": "2026-05-09T03:45:31+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/kabenok017/n/n51a875009ddf",
+    "origin": "manual",
+    "status": "published",
+    "id": "944f9262a906a80e8cd7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "member",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.759256+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kershaw_rough22/n/n3bfda8f5161c",
+    "title": "【随時更新】ラフり隊note部一覧【入部歓迎】｜かーしょう",
+    "author_id": "kershaw_rough22",
+    "published_at": "2026-05-02T15:49:05+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/kershaw_rough22/n/n3bfda8f5161c",
+    "origin": "manual",
+    "status": "published",
+    "id": "abfe4b6e6d193b197b85",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "equal-love",
+      "nogizaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.760629+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kouzu34/n/n960965a7cacc",
+    "title": "はじめに──なぜ「テクニック」ではなく「作法」なのか｜こうず",
+    "author_id": "kouzu34",
+    "published_at": "2026-07-19T02:21:09+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/kouzu34/n/n960965a7cacc",
+    "origin": "manual",
+    "status": "published",
+    "id": "b0d16c01f1a0354e2fc2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.762207+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/lively_fennel526/n/n161d88fab86d",
+    "title": "秋元康は『人を見る目』があるのか。それとも『人を置く場所』を考えるのが上手いのか｜深山1234｜感情の置き場",
+    "author_id": "lively_fennel526",
+    "published_at": "2026-09-15T22:57:24+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/lively_fennel526/n/n161d88fab86d",
+    "origin": "manual",
+    "status": "published",
+    "id": "ed70092223d897b9c613",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48",
+      "nogizaka46"
+    ],
+    "member_ids": [
+      "maeda-atsuko",
+      "nishino-nanase"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "creators"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.764356+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/lively_fennel526/n/ne94f7940a325",
+    "title": "秋元康は、なぜ「知らない人にも知られているアイドル」を作れたのかーーAKB48、坂道シリーズから考える｜深山1234｜感情の置き場",
+    "author_id": "lively_fennel526",
+    "published_at": "2026-09-24T03:26:09+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/lively_fennel526/n/ne94f7940a325",
+    "origin": "manual",
+    "status": "published",
+    "id": "9db56e07972adb225133",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48",
+      "fruits-zipper",
+      "hkt48",
+      "niziu",
+      "nmb48",
+      "nogizaka46",
+      "sakurazaka46",
+      "ske48",
+      "xg"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "creators"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.766794+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/lively_fennel526/n/ned53bc4602c4",
+    "title": "坂道選抜『Audition』MVはなぜ少し怖いのか――青葉坂46の光と、その残酷さ｜深山1234｜感情の置き場",
+    "author_id": "lively_fennel526",
+    "published_at": "2026-09-25T19:25:28+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/lively_fennel526/n/ned53bc4602c4",
+    "origin": "manual",
+    "status": "published",
+    "id": "8aef03697a9ea66e1675",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hinatazaka46",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "member_ids": [
+      "kosaka-nao"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.768674+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/malymo_rinne/n/n7dd7d7f5ef33",
+    "title": "052.陽だまりの定点観測者―吉田綾乃クリスティー、その「終わり」を見つめて―｜まりも🇫🇮",
+    "author_id": "malymo_rinne",
+    "published_at": "2026-05-28T11:00:09+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/malymo_rinne/n/n7dd7d7f5ef33",
+    "origin": "manual",
+    "status": "published",
+    "id": "a9a3c02401dbc7b4c1cd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "nogizaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.770593+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/malymo_rinne/n/na9fd7337f70c",
+    "title": "031.自己満足という名の矜持─オタ活はなぜ「ただ乗り」で崩れるのか─｜まりも🇫🇮",
+    "author_id": "malymo_rinne",
+    "published_at": "2026-04-15T05:22:49+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/malymo_rinne/n/na9fd7337f70c",
+    "origin": "manual",
+    "status": "published",
+    "id": "15dc4e4e64ec6556db8e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.772416+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/malymo_rinne/n/naf30fe2f1ce5",
+    "title": "058.シリーズ「推しという選択」#07 山下瞳月―センター適性と「ギャップ」の構造｜まりも🇫🇮",
+    "author_id": "malymo_rinne",
+    "published_at": "2026-06-08T07:53:29+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/malymo_rinne/n/naf30fe2f1ce5",
+    "origin": "manual",
+    "status": "published",
+    "id": "d8b8dae317abab1addeb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.774468+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/r_i_kbu8904/n/n18528a24c9f1",
+    "title": "2025.5.6.(火) AKB48_20th Year 春コンサート2025「2日目・昼」レポ｜kbu★☆☆☆☆",
+    "author_id": "r_i_kbu8904",
+    "published_at": "2025-05-10T02:15:49+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/r_i_kbu8904/n/n18528a24c9f1",
+    "origin": "manual",
+    "status": "published",
+    "id": "caad02d0a5342d5b8b73",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "live"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.776033+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sakura_hinata46/n/n01b26e212c41",
+    "title": "【毎日note #053】受け止めて、記すー紅白歌合戦出場者を知った私から、発表前の私へ｜まさたか（川島　雅隆）",
+    "author_id": "sakura_hinata46",
+    "published_at": "2025-11-15T12:45:22+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sakura_hinata46/n/n01b26e212c41",
+    "origin": "manual",
+    "status": "published",
+    "id": "6aac5b9ef8c14408cb6d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hinatazaka46",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.778119+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sakura_hinata46/n/n023ee1cf4b4b",
+    "title": "【毎日note #071】推し活における個人的認知心理学史｜まさたか（川島　雅隆）",
+    "author_id": "sakura_hinata46",
+    "published_at": "2025-12-03T07:08:32+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sakura_hinata46/n/n023ee1cf4b4b",
+    "origin": "manual",
+    "status": "published",
+    "id": "92b76a4fa55ebc20defb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.779727+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sakura_hinata46/n/nd796e7356cea",
+    "title": "少しずつ始まった秋元康の作詞移譲に、坂道の未来を考察してみるnote #120｜まさたか（川島　雅隆）",
+    "author_id": "sakura_hinata46",
+    "published_at": "2026-01-21T13:58:38+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sakura_hinata46/n/nd796e7356cea",
+    "origin": "manual",
+    "status": "published",
+    "id": "1c0494865e7c5c62389a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hinatazaka46",
+      "nmb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "creators"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.781689+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/siragen/n/n3ca600a73ac5",
+    "title": "「関係性を消費する」って、本当に悪いことなの？",
+    "author_id": "siragen",
+    "published_at": "2026-09-29T21:07:09+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/siragen/n/n3ca600a73ac5",
+    "origin": "manual",
+    "status": "published",
+    "id": "f1253cdaf978b7f7e151",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "member",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.782954+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/siragen/n/n47f6768080ba",
+    "title": "『愛 MUST BE』を聴いて、『シンクロニシティ』がスピじゃなくなった話",
+    "author_id": "siragen",
+    "published_at": "2026-10-29T21:03:36+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/siragen/n/n47f6768080ba",
+    "origin": "manual",
+    "status": "published",
+    "id": "de1f64b3ef6da23298ef",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.783733+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/siragen/n/n7c0654a8682d",
+    "title": "そして谷口愛季は神になった | 櫻坂『愛 MUST BE』感想",
+    "author_id": "siragen",
+    "published_at": "2026-09-17T00:19:04+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/siragen/n/n7c0654a8682d",
+    "origin": "manual",
+    "status": "published",
+    "id": "a62fb967896abca833fa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.784540+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/siragen/n/n81c8ceae3371",
+    "title": "山川宇衣ちゃん、宮本武蔵だったのかもしれない | 四期生ライブを語りたい",
+    "author_id": "siragen",
+    "published_at": "2026-10-18T21:01:01+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/siragen/n/n81c8ceae3371",
+    "origin": "manual",
+    "status": "published",
+    "id": "89b4335a5977af01378e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.785319+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/siragen/n/nd46e31a76d4c",
+    "title": "大園玲ちゃんの魅力を語らせてほしい",
+    "author_id": "siragen",
+    "published_at": "2025-01-31T21:22:46+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/siragen/n/nd46e31a76d4c",
+    "origin": "manual",
+    "status": "published",
+    "id": "424a179ffabaa791224b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.785940+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/siragen/n/nede94313e1b2",
+    "title": "櫻坂16枚目シングルが素晴らしすぎたので語りたい",
+    "author_id": "siragen",
+    "published_at": "2026-10-14T21:03:22+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/siragen/n/nede94313e1b2",
+    "origin": "manual",
+    "status": "published",
+    "id": "0a25365f535f062ed34a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [
+      "sakura-genkyo"
+    ],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.786596+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sonkami/n/n03a54b5056e6",
+    "title": "#52 ローソン合同ライブで感じた、日向坂46の魅力｜SON｜エンタメから組織を学ぶ",
+    "author_id": "sonkami",
+    "published_at": "2026-02-04T00:39:48+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sonkami/n/n03a54b5056e6",
+    "origin": "manual",
+    "status": "published",
+    "id": "8306d5a5bce5fef1041a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hinatazaka46",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "member_ids": [
+      "kanemura-miku",
+      "kosaka-nao"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "live"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.788416+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sonkami/n/n056522ea4dfc",
+    "title": "#56 戦い続けた彼女たち── 武元唯衣さんの卒業ブログから感じた\"強いグループ\"櫻坂｜SON｜エンタメから組織を学ぶ",
+    "author_id": "sonkami",
+    "published_at": "2026-02-07T20:54:45+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sonkami/n/n056522ea4dfc",
+    "origin": "manual",
+    "status": "published",
+    "id": "acf700f608c84defb615",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.790898+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sonkami/n/n05d591c8877f",
+    "title": "#11 櫻坂46 4期生ドキュメンタリー Ep08①～プロの現場を体感し徐々に櫻坂へなっていく少女達～｜SON｜エンタメから組織を学ぶ",
+    "author_id": "sonkami",
+    "published_at": "2025-06-26T05:57:36+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sonkami/n/n05d591c8877f",
+    "origin": "manual",
+    "status": "published",
+    "id": "c015d93cf1886c57a635",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin",
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.793263+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/sonkami/n/n07c1ccd94dda",
+    "title": "#34 アニメ×櫻坂×リアルが新しい櫻坂の成長曲線？｜SON｜エンタメから組織を学ぶ",
+    "author_id": "sonkami",
+    "published_at": "2025-09-06T12:56:59+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/sonkami/n/n07c1ccd94dda",
+    "origin": "manual",
+    "status": "published",
+    "id": "054d5f419c7065d94f3b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.794986+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/turquesa/n/n07e726756798",
+    "title": "新大久保アイドルの実態を知れた日｜ほりすた",
+    "author_id": "turquesa",
+    "published_at": "2024-05-18T14:45:10+00:00",
+    "verified_at": "2026-12-03",
+    "verification": "原文の公開本文と元の公開日で批評・分析の文脈を確認",
+    "verification_url": "https://note.com/turquesa/n/n07e726756798",
+    "origin": "manual",
+    "status": "published",
+    "id": "477adcf1bc3f8daf903a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bts",
+      "enhypen",
+      "le-sserafim",
+      "newjeans",
+      "seventeen",
+      "stray-kids",
+      "txt",
+      "zb1"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "kpop"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T06:12:49.503865+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-03T06:13:07.796254+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"

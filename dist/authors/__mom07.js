@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6c764d3cfe4dcb340a6c","https://note.com/__mom07/n/na6dfaa9e251d","好きを伝えたい 。","__mom07","2026-11-20T08:20:33+00:00",["king-prince","naniwa","sixtones","timelesz","travis-japan"],[],[],["starto"],[]]];

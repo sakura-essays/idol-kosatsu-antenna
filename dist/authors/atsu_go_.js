@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["776791572f03abb1aead","https://note.com/atsu_go_/n/ncf24ea492bac","「君がくれた空色の絵の具で」 大野愛実 × Aqua Timez","atsu_go_","2026-08-15T09:34:29+00:00",["hinatazaka46"],[],[],["sakamichi"],["member"]]];

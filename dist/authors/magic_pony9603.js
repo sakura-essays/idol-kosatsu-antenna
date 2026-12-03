@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7dfad631064bbb0f9adf","https://note.com/magic_pony9603/n/n11f449880b1e","ハロプロがレコ大を受賞したことについてXの小さな言い争いが気になったから書いたこと","magic_pony9603","2026-11-23T13:52:29+00:00",["hello-project"],[],[],["hello"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0277c2770bbdaeeaf66c","https://note.com/shima_enaga__/n/n0e0f5bd4c29d","冬のアイドルソング10選","shima_enaga__","2026-11-21T14:29:17+00:00",["akb48","milk","momoclo","nmb48","nogizaka46","not-equal-me","tokisen"],[],[],["48","jp-female","jp-male","sakamichi"],[]]];

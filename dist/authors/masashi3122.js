@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6072f0d79c9d59eafc70","https://note.com/masashi3122/n/n1dd98c95b7f1","続・乃木坂46にみる「ブランド戦略」","masashi3122","2022-11-02T18:02:36+00:00",["nogizaka46"],[],[],["sakamichi"],[]]];

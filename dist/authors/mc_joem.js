@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7981e286e90cf35ab428","https://note.com/mc_joem/n/nddd2f6a1069b","推しメン－自身の購入行動からの分析","mc_joem","2023-08-19T00:18:55+00:00",["hinatazaka46"],[],[],["sakamichi"],["fandom","industry"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d517b6563977e3c6847c","https://note.com/lofty_lotus1637/n/nc03320b84c85","BE:FIRSTの推しを親戚のおばさん気分でハラハラして観た映画『RYUJI』がくれた温かい時間","lofty_lotus1637","2026-11-02T22:36:28+00:00",["be-first"],[],[],["jp-male"],[]]];

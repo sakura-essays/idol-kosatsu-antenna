@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8970eba82fe78efe21cb","https://note.com/1421191035/n/nb8abc0df8597","【流れ弾】櫻坂46の\"楽曲的戦略\"を大学生が考察","1421191035","2021-10-18T06:54:32+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

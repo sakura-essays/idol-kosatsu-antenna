@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["657951142e646c3f1084","https://note.com/skka770/n/nfdd744ca9587","2026.12.02　11月に聴いた曲とシンデレラ","skka770","2026-12-02T14:13:29+00:00",["not-equal-me"],[],[],["jp-female"],[]]];

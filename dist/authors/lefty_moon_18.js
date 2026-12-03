@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["88b7655efdeb2d3bc6f6","https://note.com/lefty_moon_18/n/n7144b906f66e","Are we UDAGAWA GENERATION？【櫻坂46 「UDAGAWA GENERATION」　感想","lefty_moon_18","2025-02-19T13:53:26+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

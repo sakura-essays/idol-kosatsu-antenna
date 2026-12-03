@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d405daaf40ea6f198500","https://note.com/haraharakamone/n/n84ee6cc56487","FRUITS ZIPPERが好きだからこそ、今「プロジェクト」として考えたいこと","haraharakamone","2026-10-11T17:01:17.000+09:00",["fruits-zipper"],[],[],["jp-female"],["industry","fandom"]]];

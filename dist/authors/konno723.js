@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["24456467c500af0e15e8","https://note.com/konno723/n/nf937b7236b1e","永遠より長い一瞬〜あの頃、私の青春そのものだった〜","konno723","2025-09-26T12:24:59+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["912e0b9b70640ca92cba","https://note.com/mb_0517/n/nae66bfe1b823","綺麗な色、嫌いな色、昔好きだったはずの色","mb_0517","2026-11-22T14:43:57+00:00",["bullet-train","momoclo"],[],[],["jp-female","jp-male"],[]]];

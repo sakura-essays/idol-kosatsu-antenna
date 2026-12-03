@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["432dd388ff37a9b0f42c","https://note.com/elysian_ew/n/nc68e699bb458","2か月後に解散するアイドルと出会った話","elysian_ew","2026-11-15T19:58:25.000+09:00",["exwhyz"],[],[],["jp-female"],["music","live","fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["87e73654570e0fcacd25","https://note.com/r1242/n/nd80d9d40ce1e","アイドル楽曲大賞2026の投票をするぞ","r1242","2026-12-02T10:12:19+00:00",[],[],[],["culture"],[]],["e0f6ecb9f8a96a7d7202","https://note.com/r1242/n/n6346ff652d60","18thひなた坂46ライブの感想を書きました、高く跳ぶための助走","r1242","2026-10-14T03:54:17+00:00",["hinatazaka46"],[],[],["sakamichi"],["live","performance"]]];

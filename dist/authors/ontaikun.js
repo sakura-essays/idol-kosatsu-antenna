@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["12efcb6439b6c1048e31","https://note.com/ontaikun/n/nc1214f284f2c","乃木坂46 42ndSG UNDER LIVE Day2 in TOKYO METROPOLITAN GYMNASIUM","ontaikun","2026-10-04T11:59:01+00:00",["nogizaka46"],[],[],["sakamichi"],["live","performance"]]];

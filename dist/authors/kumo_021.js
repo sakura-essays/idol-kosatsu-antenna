@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8004930f873f4f06f6dd","https://note.com/kumo_021/n/n3b70ec1e2210","K-POPオタクをして得たこと。推しがいなくなって感じたあれこれ","kumo_021","2026-03-16T00:34:22+00:00",["snsd","zb1"],[],[],["kpop"],["fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e45e4d9d8f2597e82703","https://note.com/makmoph/n/n5b43bd822a88","推してないのに、なぜ歌える？ KAWAII LAB.の広がり方がうますぎる。","makmoph","2026-09-24T07:27:12+00:00",["candy-tune","cutie-street","fruits-zipper"],[],[],["jp-female"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0896fcf74ff3c89195a3","https://note.com/torurisan/n/n7ea61dd4a182","アイドル現場でのお気持ち表明","torurisan","2026-11-17T04:40:52+00:00",[],[],[],["culture"],[]],["d194758b749ca2b60bfc","https://note.com/torurisan/n/n90603385ab04","アイドルのライブの価値について","torurisan","2026-11-12T03:27:36+00:00",[],[],[],["culture"],[]]];

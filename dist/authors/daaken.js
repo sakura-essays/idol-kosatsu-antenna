@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["767524fa597e21118dec","https://note.com/daaken/n/n7665c9d2754b","櫻坂46-新参者 二〇二五 LIVE at THEATER MILANO-Zaを最前列から観た感想","daaken","2025-11-24T13:37:24+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom","industry","live","music","performance"]]];

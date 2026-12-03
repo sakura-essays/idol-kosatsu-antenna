@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5465557a9ac43b43086d","https://ameblo.jp/idolopenchat/entry-12753176965.html","【まとめ】音が止まっても歌は止まらない","auto-b036aaf2f1b7c96f","2026-10-31T10:55:41+00:00",["bybbit","festive","momoclo"],[],[],["jp-female"],[]]];

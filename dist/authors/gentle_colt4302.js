@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4dc15b6246a3edfa1614","https://note.com/gentle_colt4302/n/ne9bd157f58fa","初めてのK-POPライブ🎤 娘よ、推し被りは許さんのかっ！？推しは推せるうちに推すのだ☝️Part.3","gentle_colt4302","2026-10-27T05:16:38+00:00",["stray-kids"],[],[],["kpop"],[]]];

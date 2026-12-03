@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c220a635b70daed67d29","https://note.com/tsubura261283/n/n00601cd78860","推し活とこころ #3　推しでしんどくなるということ","tsubura261283","2026-11-21T14:19:58+00:00",[],[],[],["culture"],[]],["06b4f6191a3eda3f3742","https://note.com/tsubura261283/n/n2b1a47092d5d","推し活とこころを考える #1","tsubura261283","2026-11-12T08:20:52+00:00",[],[],[],["culture"],["fandom"]]];

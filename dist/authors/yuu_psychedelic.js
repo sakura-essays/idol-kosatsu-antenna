@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1b3fae0530769f67018e","https://note.com/yuu_psychedelic/n/n30a723cd695b","【坂岡的百枚 #71】欅坂46『真っ白なものは汚したくなる』","yuu_psychedelic","2025-11-17T10:06:00+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

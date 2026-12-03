@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["51357e6d58f813b45d37","https://note.com/cool_tiger9409/n/n3affac43b2f2","「乃木坂46」と「IS:SUE」の参戦で沸くTIF2026。16年の歴史と新星の初ステージが紡ぐ熱狂","cool_tiger9409","2026-06-25T05:48:45+00:00",["akb48","cutie-street","equal-love","issue","nogizaka46"],[],[],["48","jp-female","sakamichi"],["history"]]];

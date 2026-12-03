@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["93dd76d6497cff6ef12c","https://note.com/yoshikaze0118/n/n307b8eb13f3c","BiS解散10周年　フリーライブ参戦して思ったこと","yoshikaze0118","2024-07-09T13:18:03.000+09:00",["bis-idol"],[],[],["jp-female"],["live","fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bb6ac74061fcfc002c5c","https://note.com/logi_love78/n/ndd59d9c176c8","MAMA2026参戦🔥","logi_love78","2026-11-21T09:26:06+00:00",["andteam","bigbang","enhypen","le-sserafim","zb1"],[],[],["jp-male","kpop"],[]]];

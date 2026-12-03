@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6355080f0e26d60f3d42","https://note.com/yui_avocet1955/n/n8fd4590db6aa","Le Sserafim 台北公演Part2","yui_avocet1955","2026-11-15T17:08:41.000+09:00",["le-sserafim"],[],[],["kpop"],["live","fandom"]]];

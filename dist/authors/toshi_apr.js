@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["83f45980a0bf6c215b4c","https://note.com/toshi_apr/n/nca9bbe81b7a7","ももかわいくして、なお余りあり｜≒JOY全国ツアー2026 大宮公演","toshi_apr","2026-09-03T13:17:30+00:00",["nearly-joy"],[],[],["jp-female"],["live"]]];

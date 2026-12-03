@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7e5022da98214b103fd6","https://note.com/kuchinakatax/n/nec3b394658c9","「好きなアイドルわかる？」とAIに聞いてみた—コンテキストを貯めると何が変わるか","kuchinakatax","2026-11-17T04:44:55+00:00",["equal-love"],[],[],["jp-female"],[]]];

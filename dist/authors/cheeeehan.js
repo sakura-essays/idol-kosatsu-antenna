@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["abcbdc7f2003f77e1bc1","https://note.com/cheeeehan/n/n61f0e9bab97a","映画「ゼンブオブトーキョー」をいまさらちゃんと観る","cheeeehan","2026-09-23T09:00:56+00:00",["hinatazaka46"],[],[],["sakamichi"],[]]];

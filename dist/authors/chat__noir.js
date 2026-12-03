@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b4bc06c705a7cec1e92f","https://note.com/chat__noir/n/nebe29c402ba5","遅ればせながら櫻坂四期生「新参者」公演感想文","chat__noir","2025-12-04T16:08:11+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom","industry","live","performance"]]];

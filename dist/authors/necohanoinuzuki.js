@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3790d4adb381ecb06ce0","https://note.com/necohanoinuzuki/n/n0b1c5e131627","『UDAGAWA GENERATION』が森田ひかるセンター楽曲であることの意味","necohanoinuzuki","2025-02-04T13:42:58+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom","industry","member","music"]]];

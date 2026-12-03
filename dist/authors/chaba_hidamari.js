@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["da680c585c7cce5a8d07","https://note.com/chaba_hidamari/n/n0e59e0d3a524","IS:SUE \"CONNECT\"MV考察：映画「マトリックス」のオマージュについて","chaba_hidamari","2024-11-23T05:01:45+00:00",["issue"],[],[],["jp-female"],["music","media"]]];

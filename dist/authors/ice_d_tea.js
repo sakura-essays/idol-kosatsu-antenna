@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4ce7d72732c3fbd5e3b7","https://note.com/ice_d_tea/n/n5e37629a3d71","悲愴な物語  （櫻坂46『自業自得』）","ice_d_tea","2024-06-06T14:20:53+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2ac4af0cc74255b28262","https://note.com/funiklaaa115/n/n35a13f93cb66","「Stars.」(2025)-タイのアイドルBUS(because of you I shine)の曲の感想を言いたい-","funiklaaa115","2026-02-18T13:55:25+00:00",[],[],[],["culture"],[]]];

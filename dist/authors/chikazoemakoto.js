@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3aa8e677812db72f29eb","https://note.com/chikazoemakoto/n/n492f5df016ea","日向坂46「君はハニーデュー」は、推しは特別で僕が最古参という意味のアイドルファンニコニコの歌【感想・考察】","chikazoemakoto","2025-02-27T16:51:00+00:00",["hinatazaka46"],[],[],["sakamichi"],["fandom"]]];

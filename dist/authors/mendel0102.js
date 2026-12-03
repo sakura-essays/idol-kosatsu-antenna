@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6c8b1a93b0eac0e2bcac","https://note.com/mendel0102/n/nba99bd247824","でも次の方向へ向かってるのは確かだ　AFASG遠征記","mendel0102","2026-07-09T13:18:05+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom","live"]]];

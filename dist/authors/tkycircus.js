@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["722f944ce337c34cd1c6","https://note.com/tkycircus/n/na0cb92f8b329","概念から見る 「惜別」","tkycircus","2025-06-03T03:18:54+00:00",["hinatazaka46"],[],[],["sakamichi"],["fandom","industry"]]];

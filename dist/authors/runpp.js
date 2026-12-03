@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dfde49302e838403fa06","https://note.com/runpp/n/n6474a43e7293","【欅坂46】楽曲に登場する『僕』は3年半の時を経てどのように成長したのか。「僕と君の世界」を歌詞から考察してみた - 前篇","runpp","2019-12-27T11:23:43+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["75a019a4e02aa34afe48","https://note.com/idle_kenkyu/n/n1d450e13da62","MV分析  日向坂46『円周率』   #21","idle_kenkyu","2026-05-19T16:39:09+00:00",["hinatazaka46"],[],[],["sakamichi"],["music","performance"]]];

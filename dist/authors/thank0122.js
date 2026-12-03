@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["878f2136c0cc5c8bc6bc","https://note.com/thank0122/n/naa525eba44e5","アイドルのオタクをしながら思ったこと。","thank0122","2022-07-31T11:55:28+00:00",["hinatazaka46"],[],[],["sakamichi"],["fandom","industry"]]];

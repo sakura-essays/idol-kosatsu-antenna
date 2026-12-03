@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ab890c89949d608c7dd4","https://note.com/rrrrrnrn27/n/ne2abcf967c26","「らしさって何？」自問自答し続けた少女の答えとは・・・　『角を曲がる』 歌詞分析","rrrrrnrn27","2020-05-07T02:51:09+00:00",["sakurazaka46"],[],[],["sakamichi"],["industry","live","music"]]];

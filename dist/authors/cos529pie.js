@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4d742ec31a68b2e967b5","https://note.com/cos529pie/n/n1810fab033b2","好きな歌詞3選（SUPER BEAVER、=LOVE、物語シリーズ）","cos529pie","2026-11-17T05:56:25+00:00",["equal-love"],[],[],["jp-female"],[]]];

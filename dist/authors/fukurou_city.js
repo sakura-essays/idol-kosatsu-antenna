@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1ddf1c3fc5186a03e9c2","https://note.com/fukurou_city/n/n027174a36ec4","[(移転掲載)伝説の２日間の記録]深川麻衣(乃木坂46) 卒業コンサートレポート 2016年６月15・16日 静岡エコパアリーナ","fukurou_city","2025-03-15T03:00:06+00:00",["nogizaka46"],[],[],["sakamichi"],["live"]]];

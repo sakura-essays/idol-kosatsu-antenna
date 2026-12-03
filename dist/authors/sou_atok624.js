@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ed721002cf7b74e74f89","https://note.com/sou_atok624/n/n74c4f52911fa","KAWAII LAB. SOUTHメンバーがデビューする際は関東拠点がいいのか九州拠点がいいのか論争についての1オタクの意見を述べてみた","sou_atok624","2026-11-21T00:39:47+00:00",["hkt48"],[],[],["48"],[]]];

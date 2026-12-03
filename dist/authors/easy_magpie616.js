@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fec88aa2ee8538842677","https://note.com/easy_magpie616/n/n4f079d7a634a","SEVENTEENと束草の海から、今、そしてこれから。――2026年10月、バックダンサー問題に思うこと","easy_magpie616","2026-10-28T10:59:18+00:00",["seventeen"],[],[],["kpop"],[]]];

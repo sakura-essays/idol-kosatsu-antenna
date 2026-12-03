@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4f67f3c375da30125639","https://ameblo.jp/actsem/entry-12986079257.html","BTS 11/30","auto-8dbd3383ab361faf","2026-11-30T01:58:06+00:00",["bts"],[],[],["kpop"],[]],["d1781322888267b40224","https://ameblo.jp/actsem/entry-12985312834.html","BTS World Tour in 高雄 Day3","auto-8dbd3383ab361faf","2026-11-22T08:39:50+00:00",["bts"],[],[],["kpop"],[]]];

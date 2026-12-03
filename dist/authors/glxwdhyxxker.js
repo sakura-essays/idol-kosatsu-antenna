@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e48f00b21edb85df4472","https://note.com/glxwdhyxxker/n/ne17708331f68","きみと追いかけてゆける風が好きだよ","glxwdhyxxker","2026-11-24T04:14:09+00:00",["bullet-train","kis-my-ft2","milk","momoclo","sixtones","super-dragon"],["matsumura-hokuto"],[],["jp-female","jp-male","starto"],[]]];

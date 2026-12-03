@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["238e800bd5f0685df049","https://note.com/eminus/n/ndd7298be1eab","kpopガールズグループのダンスについてのＡＩさんとの会話","eminus","2026-11-02T17:04:15+00:00",["aespa","blackpink","itzy","le-sserafim","me-i","newjeans","niziu","perfume","snsd","tvxq","twice","xg"],[],[],["jp-female","kpop"],[]]];

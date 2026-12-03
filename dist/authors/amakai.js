@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["177d22584fcdb3336bd6","https://note.com/amakai/n/nf0c47e0243f0","高瀬さんの卒業を見届けてきました","amakai","2025-05-01T16:41:08+00:00",["hinatazaka46"],[],[],["sakamichi"],["industry","live","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d484b1ea75ba28dff428","https://note.com/kuroihitsuzi46/n/nef05cefd58d2","溢れ出した言いたかったこと思うままにノートに書き留めた","kuroihitsuzi46","2024-05-14T19:13:49+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom","industry"]]];

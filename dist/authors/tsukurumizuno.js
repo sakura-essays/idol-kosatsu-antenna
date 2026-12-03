@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["925a28fbcb34d8fdf2fc","https://note.com/tsukurumizuno/n/n6f69aeab6559","元SKE48ヲタが日向坂46に見た幻影の正体 ― ドキュメンタリー『3年目のデビュー』感想","tsukurumizuno","2020-09-12T09:24:00+00:00",["hinatazaka46","ske48"],[],[],["48","sakamichi"],[]]];

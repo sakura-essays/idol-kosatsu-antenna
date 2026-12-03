@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5ace8798c162b40c33fe","https://note.com/applegalleon/n/n919928ab31e6","青葉坂46は坂道縮小均衡へのステップ","applegalleon","2026-08-18T12:53:12+00:00",["hinatazaka46","nogizaka46","sakurazaka46"],[],[],["sakamichi"],["industry"]]];

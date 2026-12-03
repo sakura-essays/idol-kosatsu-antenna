@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8d4b2c72deffde4bbfa2","https://note.com/kyuuriman46/n/n8f9e511d4e10","別冊櫻坂を語るだけ①②〜14th Single BACKS LIVE!!〜","kyuuriman46","2026-05-17T01:27:17+00:00",["sakurazaka46"],[],[],["sakamichi"],["live"]]];

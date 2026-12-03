@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9fd7a2cc83b69f504091","https://note.com/iorisukicontents/n/n48720a915bcf","≒JOY「ロックスター様」の個人的な考察( ᎔˘꒳˘᎔)最初から汚い人だった","iorisukicontents","2026-11-11T23:28:38.000+09:00",["nearly-joy"],[],[],["jp-female"],["music"]]];

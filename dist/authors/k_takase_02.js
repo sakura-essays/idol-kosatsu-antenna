@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1fad6d1411b156ef2d30","https://note.com/k_takase_02/n/nddf5923f295f","欅坂46THE LAST LIVEを語る。（Day1）","k_takase_02","2020-10-19T12:55:36+00:00",["sakurazaka46"],[],[],["sakamichi"],["live"]]];

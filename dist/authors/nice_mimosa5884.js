@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["36b2dc8316e07671520d","https://note.com/nice_mimosa5884/n/na24e570bc06d","抵抗と呪いと絶望と――欅坂46の歌唱世界――","nice_mimosa5884","2025-04-09T13:25:38+00:00",["sakurazaka46"],[],[],["sakamichi"],["music"]]];

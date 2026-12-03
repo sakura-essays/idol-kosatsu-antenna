@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8646cd4e99fcb1a8e2a3","https://note.com/risootasan/n/n0e1d6b25ba7c","【考察1】CANDY TUNEの新曲について","risootasan","2026-09-16T12:34:15+00:00",["candy-tune"],[],[],["jp-female"],[]]];

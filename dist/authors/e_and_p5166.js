@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b3b662727c338d44509b","https://note.com/e_and_p5166/n/nb2894ea82aba","一人の古参が見た「語るなら未来を」【新参者最終公演感想】","e_and_p5166","2023-12-06T09:01:54+00:00",["sakurazaka46"],[],[],["sakamichi"],["live"]]];

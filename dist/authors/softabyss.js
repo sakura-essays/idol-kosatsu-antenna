@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c63f3a04b435cb19fc86","https://note.com/softabyss/n/ncdfe6b0749e5","続・BOYNEXTDOORの「収録曲」が、こんなにも好きな理由｜KNOCK ON Vol.2の余韻","softabyss","2026-11-18T18:06:14+00:00",[],[],[],["culture"],[]]];

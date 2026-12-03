@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1322b0be28a3bef2d8ff","https://note.com/oseti_46/n/ndeb82d08932f","2024年のハマりソングと振り返り","oseti_46","2024-12-31T13:06:12+00:00",["hinatazaka46"],[],[],["sakamichi"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e6d74b226a4051ee833f","https://kompeito-factory.hatenablog.com/entry/2023/11/12/234000","櫻坂46 7thシングル「承認欲求」個人PV感想[後編]","kompeito-factory","2023-11-12T14:40:00+00:00",["sakurazaka46"],[],[],["sakamichi"],["music","performance"]]];

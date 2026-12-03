@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2e7f224e27a2e4747a1c","https://note.com/inti_machine/n/nd02ed002dcd3","「美少女ゲームの臨界点」から「欅坂46」へ──作家・批評家、佐藤心さんインタビュー(後編)","inti_machine","2024-12-20T08:50:00+00:00",["sakurazaka46"],[],[],["sakamichi"],[]]];

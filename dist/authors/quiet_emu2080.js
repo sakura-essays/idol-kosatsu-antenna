@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8176f620a5104f44fd99","https://note.com/quiet_emu2080/n/n5534e0f61752","佐々木舞香が「僕のヒロイン」を歌った日。20年PMが考えた「支える仕事」の価値","quiet_emu2080","2026-09-19T08:58:53+00:00",["equal-love"],[],[],["jp-female"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["57abb76f2130a430ba14","https://note.com/mick_nice/n/n6d70483421b1","夜空ノムコウ/SMAPのコード進行考察","mick_nice","2023-01-06T03:32:27+00:00",["smap"],[],["smap-yozora"],["starto"],["music"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b3cb6f1c1f858b733b04","https://note.com/umatarooo/n/n1672afed10ba","”推し活は”やめることにした話","umatarooo","2026-11-24T10:36:30+00:00",[],[],[],["culture"],[]],["8abe293ce5d61bf7cfd1","https://note.com/umatarooo/n/nc0da63bab0ea","推しの所属したグループが2ヶ月で終わった話","umatarooo","2026-11-13T02:34:59+00:00",[],[],[],["culture"],[]]];

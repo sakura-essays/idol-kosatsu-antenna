@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8203faa33889c73357b8","https://ameblo.jp/dejavu1998/entry-12985871834.html","御堂筋ランウェイ 2026 御堂筋スペシャルLIVE","auto-49d9940e97e502b0","2026-11-28T08:00:00+00:00",["akb48"],["maeda-atsuko"],[],["48"],[]]];

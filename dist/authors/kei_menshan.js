@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8e3bc6d83b50b763f79b","https://note.com/kei_menshan/n/n63490aa9f364","1年。","kei_menshan","2025-10-31T20:47:10+00:00",["nogizaka46"],[],[],["sakamichi"],["industry","live"]]];

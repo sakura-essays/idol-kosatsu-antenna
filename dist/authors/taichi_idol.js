@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c8b27948c44ade3e8b29","https://note.com/taichi_idol/n/n8d1490758703","幕張のライブで私はCANDYTUNEにハマった🍬","taichi_idol","2026-09-23T23:07:53+00:00",["candy-tune"],[],[],["jp-female"],[]]];

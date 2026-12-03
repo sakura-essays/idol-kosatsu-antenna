@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7c8f78142c5088a6ec97","https://note.com/yiyi_sakuradron/n/na4493bb2946d","物事をどう描くか:櫻坂46『なぜ 恋をして来なかったんだろう？』","yiyi_sakuradron","2026-03-16T07:39:33+00:00",["sakurazaka46"],[],[],["sakamichi"],["industry","music"]]];

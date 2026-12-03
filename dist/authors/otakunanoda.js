@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["64e6d9b58d6fbb7b615b","https://note.com/otakunanoda/n/nb29f1c2865ba","STARTOオタク必見｜「これ、認知されてる？」推しに認知されるまでに起きたこと。","otakunanoda","2026-09-15T15:14:43+00:00",[],[],[],["culture"],[]]];

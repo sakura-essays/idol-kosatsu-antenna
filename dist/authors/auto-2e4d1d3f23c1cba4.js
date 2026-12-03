@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["17832aa9c3ca0a7ef417","https://ameblo.jp/0470921747/entry-12985302970.html","AKB48「M.T.に捧ぐ」アルバム2ショット11/22写真会〜","auto-2e4d1d3f23c1cba4","2026-11-22T11:42:56+00:00",["akb48"],[],[],["48"],[]]];

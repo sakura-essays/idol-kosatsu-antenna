@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["515848c8aaa7a6ebf4ff","https://note.com/quirky_fish3481/n/n13c5e197f2b7","久しぶりのAKB劇場公演①","quirky_fish3481","2026-10-16T22:55:45+00:00",["akb48"],["maeda-atsuko"],[],["48"],[]],["beee4d130ac3d41b381d","https://note.com/quirky_fish3481/n/nf7d5491bf0db","AKB48 サンコンコン観戦記②","quirky_fish3481","2026-09-30T03:46:44+00:00",["akb48"],[],[],["48"],[]]];

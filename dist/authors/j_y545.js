@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["70e797df3d45f24c3ed8","https://note.com/j_y545/n/n7ceb76311d9f","アイドルの「推し」ってどうやって決める？という話","j_y545","2023-04-21T15:04:40+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom","industry","live","member","performance"]]];

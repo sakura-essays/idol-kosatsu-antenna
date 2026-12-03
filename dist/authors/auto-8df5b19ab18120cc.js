@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bf092d9a6220362f5913","https://ameblo.jp/tadano2015/entry-12985782966.html","「推し」という病（加山竜司著/文春新書）","auto-8df5b19ab18120cc","2026-11-27T13:09:00+00:00",[],[],[],["culture"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["34c6f871124ea019af0f","https://note.com/miami_blue/n/n2ce188af8d5f","【ライブレポ】AGESTOCK2026 in WASEDA ARENA 〜CANDY TUNE SPECIAL LIVE〜","miami_blue","2026-11-16T19:36:51.000+09:00",["candy-tune"],[],[],["jp-female"],["live","performance","fandom"]]];

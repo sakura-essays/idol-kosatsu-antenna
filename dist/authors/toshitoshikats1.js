@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["91a36407aa2451304274","https://note.com/toshitoshikats1/n/n4257b9ee7fc6","おとなの遠足in群馬聖地巡礼　2023.11.26","toshitoshikats1","2023-12-10T13:28:08+00:00",["hinatazaka46"],[],[],["sakamichi"],["industry","live","music"]]];

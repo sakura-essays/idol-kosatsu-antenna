@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["94efb8869cbb3e65ea15","https://note.com/hajirihiroki/n/n262008c7584d","「FRUITS ZIPPER 全国ホールツアー2026『Secret Code』9/30大阪公演1日目inグランキューブ大阪」を見に行ってきたきもち","hajirihiroki","2026-10-09T11:50:18+00:00",["fruits-zipper"],[],[],["jp-female"],[]]];

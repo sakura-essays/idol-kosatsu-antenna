@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c8bd1622faa4bc2bb1fa","https://note.com/tender_macaw547/n/naf70cb72b83b","『韓国文化はどのように受け入れられたか』～“好き”から考える日韓文化交流～リテラ探求学習研究レポート","tender_macaw547","2026-11-11T07:00:00+00:00",["bts","kara"],[],[],["kpop"],[]]];

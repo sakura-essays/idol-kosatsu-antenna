@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3f86fff540217dc2f923","https://note.com/super_eider4334/n/nb637ced72820","今さらですがRe:MindをNetflixで一気見しました","super_eider4334","2025-05-10T11:39:52+00:00",["hinatazaka46"],[],[],["sakamichi"],[]]];

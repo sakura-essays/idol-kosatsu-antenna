@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4f0194be8628588ab159","https://note.com/pure_willet460/n/n5c38126c8ebc","MAZZELのワンマンライブに初参戦した話","pure_willet460","2025-09-05T09:36:21+00:00",["mazzel"],[],[],["jp-male"],["live"]]];

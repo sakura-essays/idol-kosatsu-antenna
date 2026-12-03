@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ac9c0e75905173bf3453","https://note.com/euphoric_0128/n/n09a2347f43da","大好きだと叫べるまで","euphoric_0128","2026-11-20T12:36:11+00:00",["bullet-train","da-ice","hey-say-jump","tokisen"],[],[],["jp-female","jp-male","starto"],[]]];

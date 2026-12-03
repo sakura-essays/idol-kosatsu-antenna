@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["131edc8677d43bf8e36c","https://note.com/hanamaru_00/n/n11878b5e3a65","timelesz projectを考える","hanamaru_00","2025-02-23T05:30:50+00:00",["snowman","timelesz","travis-japan"],[],[],["starto"],[]]];

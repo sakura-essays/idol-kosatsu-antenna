@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["eb055417d6ce01f6ca64","https://note.com/nihongo109tamaki/n/na3ef0b4ff902","グラミー賞アジアンポップ部門に思う｜にほんご塾＠ドイツ_たまき","nihongo109tamaki","2026-10-05T14:58:29+00:00",["blackpink","bts","stray-kids"],[],[],["kpop"],[]]];

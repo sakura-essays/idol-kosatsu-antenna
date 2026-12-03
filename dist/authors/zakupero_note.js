@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["920329d828c132b5ae92","https://note.com/zakupero_note/n/ne2890dab354a","初めてJuice=Juiceのライブに行ったら、想像以上に感動した話。【9/22 広島公演】","zakupero_note","2026-09-26T15:24:18+00:00",["berryz","hello-project","juice"],[],[],["hello"],[]]];

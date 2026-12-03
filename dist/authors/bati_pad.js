@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e2ef5adffbf7f7d2f8c6","https://note.com/bati_pad/n/n5acd172038a5","初めてABCZのライブへ行った感想","bati_pad","2026-10-18T12:36:55+00:00",["naniwa","nearly-joy"],[],[],["jp-female","starto"],[]]];

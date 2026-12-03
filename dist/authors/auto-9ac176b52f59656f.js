@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b4dbad6cc406fb93ae96","https://ameblo.jp/ryanryan1975/entry-12983759098.html","10/18 AKB48「RESET」公演＠AKB48劇場","auto-9ac176b52f59656f","2026-11-06T23:11:58+00:00",["akb48"],[],[],["48"],[]]];

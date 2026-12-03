@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["48282174d00c592302b2","https://note.com/kuzenzetsugo/n/n28e5a83002d5","#3_10 乃木坂46のブランド継続性を、選抜の加入期と卒業から考える回②データ分析","kuzenzetsugo","2021-10-26T13:18:00+00:00",["nogizaka46"],[],[],["sakamichi"],["industry"]]];

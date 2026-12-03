@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c826746e35eefb755d75","https://ameblo.jp/blue-blue-blue-keroyon11/entry-12985637972.html","今日の有名人　エトセトラ","auto-b991d012bb1fc6a0","2026-11-25T15:11:11+00:00",["akb48","arashi"],["maeda-atsuko"],[],["48","starto"],[]]];

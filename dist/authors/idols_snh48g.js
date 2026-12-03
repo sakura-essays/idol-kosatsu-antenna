@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2eb93a20dfa8804a8bda","https://note.com/idols_snh48g/n/ne216048494dd","AKB48「Oh my pumpkin!」歌詞考察記事","idols_snh48g","2025-07-19T01:49:50+00:00",["akb48"],[],[],["48"],["music"]]];

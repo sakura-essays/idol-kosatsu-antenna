@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2cb223a644dc4d99b2c8","https://asu-travel.hatenablog.com/entry/2017/10/15/162013","乃木坂46「僕の衝動」のMVを勝手に考察してみた！～「アイドルになった彼女達」と「サカノボル」はなし～","asu-travel","2017-10-15T07:20:13+00:00",["nogizaka46"],[],[],["sakamichi"],["industry","live","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2424bd5fedf993afc005","https://note.com/soutanopapa0722/n/n7f6d66908c48","大女優の入口『茶々』を乃木坂46の井上和が演じた。","soutanopapa0722","2026-08-13T03:44:25+00:00",["nogizaka46"],[],[],["sakamichi"],["member"]]];

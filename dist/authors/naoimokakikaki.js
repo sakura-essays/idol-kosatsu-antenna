@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7549bd4e93a413ca6132","https://note.com/naoimokakikaki/n/n1268a1c95002","9年越しの「はじめまして」","naoimokakikaki","2023-02-20T10:38:12+00:00",["nogizaka46"],[],[],["sakamichi"],["fandom","industry","live","music","performance"]]];

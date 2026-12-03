@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2ef132bfa1d8e738fe31","https://note.com/ohanabatakeparty/n/n6efe821c6408","セイハロー。セイグッパイ。","ohanabatakeparty","2026-10-30T15:37:51.000+09:00",["gang-parade"],[],[],["jp-female"],["history","fandom"]]];

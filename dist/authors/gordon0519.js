@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2a4f499a2051b60444a4","https://note.com/gordon0519/n/nbd42b0587629","僕目線から見る坂道(◢ ⁴⁶)の魅力・素晴らしさ〜これからの課題","gordon0519","2023-05-31T14:19:33+00:00",["hinatazaka46","nogizaka46","sakurazaka46"],[],[],["sakamichi"],["industry"]]];

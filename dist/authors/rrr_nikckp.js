@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ba75f72437e806bb3192","https://note.com/rrr_nikckp/n/n8930c50bd2b9","REBON / BUGS LIFE / DIGITAL GIRL／Number_i","rrr_nikckp","2026-09-26T10:54:55+00:00",["bts","number-i"],[],[],["jp-male","kpop"],[]]];

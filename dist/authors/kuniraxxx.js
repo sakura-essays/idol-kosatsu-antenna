@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0f17c2f9cfb16a62377c","https://note.com/kuniraxxx/n/nfc6cde047fde","#85　日向坂で会いましょう「芸術の秋！新たな才能発掘バトル！（2）」感想","kuniraxxx","2023-10-25T12:02:43+00:00",["hinatazaka46"],[],[],["sakamichi"],["fandom","industry","live","media","music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4c7f39f627e2bf60774b","https://note.com/mattsu_memo/n/n3dddab891e77","櫻坂46　2nd TOUR 2022 \"As you know?\" 東京day1参戦記","mattsu_memo","2022-11-09T03:00:04+00:00",["sakurazaka46"],[],[],["sakamichi"],["live"]]];

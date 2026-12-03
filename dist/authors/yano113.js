@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8879b853cbcae26b0221","https://note.com/yano113/n/n2c8be0a523b4","「僕だけの天使を見つけた」という物語","yano113","2025-11-30T16:30:06.000+09:00",["hkt48"],[],[],["48"],["live","performance","member"]]];

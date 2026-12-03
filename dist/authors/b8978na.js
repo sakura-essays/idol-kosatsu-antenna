@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0defa033f8e6e5b1edbd","https://note.com/b8978na/n/nafb2ee8ee5a3","SEVENTEENのライブに初めて行ったときの話","b8978na","2024-02-22T08:29:22+00:00",["seventeen"],[],[],["kpop"],["live","fandom"]]];

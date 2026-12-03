@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c6b57031ca21db851f31","https://pastabolognese.hatenablog.com/entry/2023/03/28/000000","2023.3.28","pastabolognese","2023-03-27T15:00:00+00:00",["nogizaka46","sakurazaka46"],[],[],["sakamichi"],["fandom","industry","music"]]];

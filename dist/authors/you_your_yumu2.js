@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0c2f7609eef794ba2ee7","https://note.com/you_your_yumu2/n/na76e22707e88","【放送直前考察】決算資料から読み解くHYBEの野望。なぜ新オーディションの合格者は「たった1人の日本人」なのか？","you_your_yumu2","2026-02-22T07:14:18+00:00",["bts","le-sserafim"],[],[],["kpop"],["industry"]]];

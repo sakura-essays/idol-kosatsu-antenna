@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["55bd2ac5399df9777b09","https://note.com/tomslife/n/nfc23bb20cb9f","「櫻坂46＝アイドル」は半分ホントで半分ウソだと思う【新せ界　感想】","tomslife","2023-11-02T15:33:00+00:00",["sakurazaka46"],[],[],["sakamichi"],[]]];

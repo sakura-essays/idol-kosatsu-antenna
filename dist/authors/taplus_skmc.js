@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["57b71a45734856d60157","https://note.com/taplus_skmc/n/n0e9da5030411","坂道シリーズの選抜制度について思うこと","taplus_skmc","2023-07-31T00:36:18+00:00",["hinatazaka46"],[],[],["sakamichi"],["industry"]]];

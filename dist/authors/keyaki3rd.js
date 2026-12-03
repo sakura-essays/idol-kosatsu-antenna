@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f44951c1cc0f64417fa7","https://note.com/keyaki3rd/n/na6256441d84c","成仏、失敗。――拝啓、成仏したはずの私へ。","keyaki3rd","2026-11-01T11:46:35+00:00",["sakurazaka46"],[],[],["sakamichi"],["fandom"]]];

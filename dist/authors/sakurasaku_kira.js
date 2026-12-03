@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fa5b51d6d8fbbbff715e","https://note.com/sakurasaku_kira/n/nd8eadb9080a9","【ギャップに沼る】櫻坂46の綺麗&可愛い曲","sakurasaku_kira","2025-11-30T01:00:27+00:00",["sakurazaka46"],[],[],["sakamichi"],["industry"]]];

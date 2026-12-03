@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e999dae658a6bfa8a610","https://note.com/rayseimiya/n/n817b908622a0","菅井友香との出会いから卒業まで","rayseimiya","2022-12-14T09:49:43+00:00",["sakurazaka46"],[],[],["sakamichi"],["member"]]];

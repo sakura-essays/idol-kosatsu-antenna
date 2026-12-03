@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ba0d7045804d57ed5175","https://note.com/richnoise/n/n009e48061906","坂道シリーズ 名歌詞・名フレーズ46選","richnoise","2022-02-20T10:23:34+00:00",["nogizaka46","sakurazaka46"],[],[],["sakamichi"],["industry","live","music","performance"]]];

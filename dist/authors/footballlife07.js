@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["adfdd17f1f3ad7a66206","https://note.com/footballlife07/n/n305c92153947","Documentary of KEYAKIZAKA 46「僕たちの嘘と真実」感想&考察 ~Discord discord~","footballlife07","2020-09-07T13:36:00+00:00",["sakurazaka46"],[],[],["sakamichi"],[]]];

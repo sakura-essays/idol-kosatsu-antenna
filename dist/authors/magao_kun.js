@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ce40d5a176de596159e7","https://note.com/magao_kun/n/n880652312049","そういえばタモさんを見てないな","magao_kun","2026-11-03T14:54:59+00:00",["number-i"],[],[],["jp-male"],[]],["a54db50700323b49ad27","https://note.com/magao_kun/n/n99eda683c8c8","実はヒヤッとしていた","magao_kun","2026-09-29T08:55:42+00:00",["number-i"],[],[],["jp-male"],[]]];

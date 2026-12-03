@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["27e7346938672316bc08","https://note.com/nm1984/n/n3d624ea3b8e2","フィロソフィーのダンス The Last Dance ～DFP Forever！～の Blu-rayを観た","nm1984","2026-09-24T08:18:51.000+09:00",["philosophy-dance"],[],[],["jp-female"],["live","performance","history"]]];

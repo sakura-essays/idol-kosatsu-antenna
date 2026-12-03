@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["36b337dd1be442786034","https://note.com/idol_information/n/nd230ba24ceb3","【=LOVE】佐々木舞香にガチ恋してしまう理由とは？圧倒的歌唱力と沼るファン心理を徹底分析","idol_information","2026-10-18T13:17:25+00:00",["equal-love"],[],[],["jp-female"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["636969e79b91a26e958c","https://note.com/nissy_323/n/nbef936c514d4","八木愛月のいる今のAKB48 - AKB48 THREE CONCEPTS LIVE -","nissy_323","2026-10-01T01:52:57+00:00",["akb48"],[],[],["48"],[]],["9c806d9ca90a08dfe27d","https://note.com/nissy_323/n/n1523dabe23b6","推しメンがAKBのセンターになった話","nissy_323","2025-12-28T12:21:06+00:00",["akb48"],[],[],["48"],["member"]]];

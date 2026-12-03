@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["724ac08357201a1f571d","https://note.com/mya_shota/n/nab7eb47e26eb","『しゅーぱーきゅるりんコア〜〜カワイイ・リアリズム宣言〜』の感想","mya_shota","2026-11-14T23:15:05.000+09:00",["kyurushite"],[],[],["jp-female"],["live","performance"]]];

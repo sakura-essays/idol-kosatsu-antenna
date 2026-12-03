@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["99d450736decf555589f","https://note.com/gam_note/n/na537667d26c0","乃木坂46の代打について思う事","gam_note","2022-03-05T15:49:09+00:00",["nogizaka46"],[],[],["sakamichi"],["industry"]]];
