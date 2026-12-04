@@ -209256,19 +209256,26 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "1a2efb0d9e12d449616c",
-    "status": "pending",
-    "reason": "collect_article_evidence",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "angerme"
+    ],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "member",
+      "history"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "collect_article_evidence",
-      "decided_at": "2026-12-03T12:02:53.690582+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T02:53:07.073002+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
@@ -209294,7 +209301,11 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "person_ids": [
+      "hashisako-rin"
+    ],
+    "site_added_at": "2026-12-04T02:53:04.462179+00:00"
   },
   {
     "url": "https://momojisa.hatenablog.com/entry/2016/08/28/082528",
@@ -658026,13 +658037,17 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "id": "844b013668a223274f79",
-    "status": "published",
-    "reason": "original_idol_commentary",
+    "status": "excluded",
+    "reason": "管理者による保留・除外",
     "group_ids": [
-      "milk",
-      "smap"
+      "smap",
+      "milk"
     ],
-    "member_ids": [],
+    "member_ids": [
+      "kusanagi-tsuyoshi",
+      "hayato-sano",
+      "jinto-yoshida"
+    ],
     "song_ids": [],
     "category_ids": [
       "ebidan",
@@ -658044,18 +658059,13 @@
     "auto_candidate": "pending",
     "site_added_at": "2026-12-02T09:13:13.932687+00:00",
     "decision": {
-      "result": "published",
-      "method": "automatic",
-      "reason": "original_idol_commentary",
-      "decided_at": "2026-12-02T09:17:07.473872+00:00",
+      "result": "excluded",
+      "method": "human",
+      "reason": "管理者による保留・除外",
+      "decided_at": "2026-12-04T02:53:13.409812+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new",
-    "person_ids": [
-      "hayato-sano",
-      "jinto-yoshida",
-      "kusanagi-tsuyoshi"
-    ]
+    "migration_cohort": "new"
   },
   {
     "url": "https://ameblo.jp/7788877/entry-12986206507.html",
@@ -1129220,22 +1129230,32 @@
       "taxonomy_hash": "78d74fc2567a4f1cb2f515d5ac35fa40aaca9ff8a92ed509b7831f75db2fbaae"
     },
     "id": "79176c17bcd38d43cada",
-    "status": "pending",
-    "reason": "collect_article_evidence",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "history"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "collect_article_evidence",
-      "decided_at": "2026-12-03T12:16:57.863364+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T02:53:22.840542+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "yamaguchi-momoe"
+    ],
+    "site_added_at": "2026-12-04T02:53:04.462179+00:00"
   },
   {
     "url": "https://note.com/aka_kab/n/n4b822cc58ec2",
@@ -1191247,22 +1191267,32 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "19e5ea0f8940e0d508fa",
-    "status": "pending",
-    "reason": "insufficient_context",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "member",
+      "media",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-12-03T13:02:17.609429+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T02:53:23.802397+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "nishikido-ryo"
+    ],
+    "site_added_at": "2026-12-04T02:53:04.462179+00:00"
   },
   {
     "url": "https://note.com/rose81/n/n8262eed42d0d",
@@ -1319739,7 +1319769,10 @@
       "decided_at": "2026-12-03T13:02:19.024518+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "ishikawa-rika"
+    ]
   },
   {
     "url": "https://bluephobos.hatenadiary.org/entry/20060606/p2",
@@ -1327011,7 +1327044,11 @@
       "decided_at": "2026-12-03T13:02:19.124921+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "haga-akane",
+      "yokoyama-reina"
+    ]
   },
   {
     "url": "https://kairaiongaku.hateblo.jp/entry/20251004/tsubaki",
@@ -1332886,7 +1332923,10 @@
       "decided_at": "2026-12-03T13:02:19.204930+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "iida-kaori"
+    ]
   },
   {
     "url": "https://ogi061.hatenadiary.org/entry/20050710/p1",
@@ -1361581,7 +1361621,8 @@
     },
     "migration_cohort": "new",
     "person_ids": [
-      "p-1969c9eefe7a561e12"
+      "p-1969c9eefe7a561e12",
+      "tsugunaga-momoko"
     ]
   },
   {
@@ -1521091,22 +1521132,36 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "a5dd8fbfc3c3cb0407dd",
-    "status": "pending",
-    "reason": "insufficient_context",
-    "group_ids": [],
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "ebichu"
+    ],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "jp-female",
+      "stapla",
+      "stardust"
+    ],
+    "topic_ids": [
+      "member",
+      "live",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-12-03T21:14:41.582811+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T02:53:31.462623+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "yuno-kokubo"
+    ],
+    "site_added_at": "2026-12-04T02:53:04.462179+00:00"
   },
   {
     "url": "https://note.com/kazuikkun/n/nbaf21482253d",
