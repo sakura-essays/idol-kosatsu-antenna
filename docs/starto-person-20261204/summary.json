@@ -2972,7 +2972,7 @@
     "queried_people": 166,
     "candidate_urls": 3642,
     "candidate_urls_with_screening_result": 1288,
-    "source_body_and_date": 712,
+    "source_body_and_date": 706,
     "screening_results": {
       "qualified": 168,
       "insufficient_subject": 533,
@@ -2998,7 +2998,10 @@
     "before_index_gzip_bytes": 842166,
     "after_index_gzip_bytes": 872686,
     "after_internal_articles": 29364,
-    "newly_attributed_preexisting_public_articles": 1
+    "newly_attributed_preexisting_public_articles": 1,
+    "source_text_and_date_including_partial_access": 712,
+    "new_individual_writer_profiles": 40,
+    "new_editorial_sources": 7
   },
   "new_published_by_decade": {
     "2000": 7,
@@ -3172,5 +3175,17 @@
     "hasegawa-jun": "長谷川純",
     "machida-shingo": "町田慎吾",
     "inaba-hikaru": "稲葉光"
+  },
+  "publication": {
+    "workflow_run": 47338281811,
+    "conclusion": "success",
+    "visible_public_total": 7155,
+    "visible_writers": 1778,
+    "visible_kimura_theme_results": 18,
+    "python_tests": 76,
+    "javascript_regressions": "passed",
+    "index_asset": "data.js?v=17d439be2e02",
+    "verified_edited_urls": 92,
+    "public_kimura_person_count": 19
   }
 }
