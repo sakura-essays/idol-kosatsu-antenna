@@ -50,6 +50,10 @@ class PersonSubjectsTests(unittest.TestCase):
                 self.assertEqual(result['classification']['group_ids'],
                                  ['matsuura-aya'] if name == '松浦亜弥' else [])
 
+    def test_nickname_in_cast_list_is_not_a_person_subject(self):
+        matches = self.people.from_title("なぜ面白い？ キムタクら豪華共演をレビュー", [])
+        self.assertNotIn("kimura-takuya", matches)
+
     def test_comparison_and_whitespace_spellings(self):
         result = self.assess('前田 敦子と藤吉夏鈴の演技を比べる',
                              '前田敦子の台詞を置く位置が独特で面白い。藤吉夏鈴の視線を外すタイミングも面白い。')
