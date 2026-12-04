@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4da6e64494dfe503c470","https://note.com/manpukunajinsei_/n/n707729de5131","#JIN_HBDay","manpukunajinsei_","2026-10-30T12:03:06+00:00",["number-i"],[],[],["jp-male"],[]]];
