@@ -90,12 +90,15 @@ class PersonDiscoveryTests(unittest.TestCase):
         sources = []
         merge_sources(sources, d.writers)
         self.assertEqual(merge_articles(articles,sources,d.state,self.fingerprint), 2)
-        apply(articles, sources, [], {}, self.tax, settings={'autonomous':True, 'enabled':True}, now=self.now)
+        apply(articles, sources, [], {}, self.tax, settings={'autonomous':True, 'enabled':True}, now=self.now,
+              people=d.classifier.people)
         self.assertEqual(articles[FIRST]['status'], 'archive')
         articles[FIRST]['archive_released_on'] = self.now.date().isoformat()
-        apply(articles, sources, [], {}, self.tax, settings={'autonomous':True, 'enabled':True}, now=self.now)
+        apply(articles, sources, [], {}, self.tax, settings={'autonomous':True, 'enabled':True}, now=self.now,
+              people=d.classifier.people)
         self.assertEqual(articles[FIRST]['status'], 'published')
-        self.assertEqual(articles[FIRST]['group_ids'], ['sakurazaka46'])
+        self.assertEqual(articles[FIRST]['group_ids'], [])
+        self.assertEqual(articles[FIRST]['person_ids'], d.queue[FIRST]['people'])
         self.assertEqual(merge_articles(articles,sources,d.state,self.fingerprint), 0)
         self.assertEqual(self.discovery().run(), report)
 

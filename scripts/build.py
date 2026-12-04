@@ -1,9 +1,9 @@
 """Build public metadata and static, directly addressable author pages."""
 import collections,datetime as dt,html,json,shutil,re,hashlib
 from feed import ROOT,read,write
-from catalog import load_catalog
+from catalog import load_catalog, match
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
-OPTIONAL_FIELDS=('byline','edition','keywords')
+OPTIONAL_FIELDS=('byline','edition','keywords','person_ids')
 
 def visual_settings(taxonomy):
     design = read(ROOT/'config/group-colors.json', {})
@@ -64,8 +64,59 @@ def write_article_data(out, articles, by_author):
     return parts
 
 
+def person_data(people, articles):
+    counts = collections.Counter(ident for article in articles for ident in article.get('person_ids', []))
+    return [
+        {'id': person['id'], 'name': person['name'], 'count': counts[person['id']]}
+        | {key: person[key] for key in ('aliases', 'nicknames', 'reading', 'roles') if person.get(key)}
+        | {'groups': {group: {key: relation[key] for key in ('status', 'start', 'end') if key in relation}
+                      for group, relation in person['memberships'].items()}}
+        for person in people.values()
+    ]
+
+
+def person_coverage(directory, articles, tax, design):
+    people = {row['id']: row for row in directory}
+    group_categories = {row['id']: row['category_id'] for row in tax['groups']}
+    dates = collections.defaultdict(set)
+    decades = collections.Counter()
+    cultures = collections.Counter()
+    scopes = collections.Counter()
+    no_group_in_title = 0
+    post_career = 0
+    for article in articles:
+        ids = article.get('person_ids', [])
+        if not ids:
+            continue
+        year = int(article['published_at'][:4])
+        decade = year // 10 * 10
+        decades[decade] += 1
+        groups = {group for ident in ids for group in people[ident]['groups']}
+        for ident in ids:
+            dates[ident].add(decade)
+        cultures.update({group_categories.get(group, 'culture') for group in groups} or {'culture'})
+        scopes.update({scope for group in groups
+                       if (scope := design['group_scopes'].get(group) or
+                           design['category_scopes'].get(group_categories.get(group)))}
+                      or {'unknown'})
+        title = article['title']
+        no_group_in_title += not any(match(alias, title) for row in tax['groups']
+                                     if not row.get('search_only') and row['id'] in article['group_ids']
+                                     for alias in (row['name'], *row.get('aliases', []))
+                                     if alias not in row.get('search_only_aliases', []))
+        post_career += bool(re.search(r'(?:卒業|脱退|解散|退所|転身|独立)後|転身して', title))
+    return {
+        'people': len(people), 'represented': len(dates), 'tagged_articles': sum(decades.values()),
+        'without_group_term_in_title': no_group_in_title, 'explicit_post_career_title': post_career,
+        'spanning_decades': sum(len(values) > 1 for values in dates.values()),
+        'by_decade': dict(sorted(decades.items())), 'by_person_culture': dict(cultures),
+        'by_person_group_scope': dict(scopes),
+        'article_count_distribution': dict(sorted(collections.Counter(row['count'] for row in directory).items())),
+    }
+
+
 def build():
-    records,sources,tax=load_catalog();settings=read(ROOT/'config/settings.json',{})
+    records,sources,tax,people=load_catalog(include_people=True);settings=read(ROOT/'config/settings.json',{})
     if len({s['id'] for s in sources})!=len(sources):raise ValueError('Duplicate author ID')
     for s in sources:
         if not re.fullmatch('[a-zA-Z0-9_-]+',s['id']):raise ValueError('Unsafe author ID')
@@ -101,8 +152,11 @@ def build():
         year = int(value[:4]) if len(value) == 10 else dt.datetime.fromisoformat(value).astimezone(japan).year
         return year // 10 * 10
     eras = sorted({decade(a['published_at']) for a in articles}, reverse=True)
+    directory = person_data(people.people, articles)
+    design = visual_settings(tax)
     data=dict(articles=compact_articles(articles[:300]),authors=authors,taxonomy=tax,settings=settings,
-              pickups=picks[:6],visual=visual_settings(tax),articleCount=len(articles),
+              people=directory,
+              pickups=picks[:6],visual=design,articleCount=len(articles),
               parts=parts,eras=eras,topicCounts=topic_counts,
               attachedGroups={key: sorted(value) for key, value in attached.items()})
     fields=script_json(FIELDS + OPTIONAL_FIELDS)
@@ -146,6 +200,7 @@ def build():
         status['public_snapshot']={'published':len(articles),'writers_with_published_articles':len(authors),
                                    'registered':len(sources),'manual_review':len(review),
                                    'statuses':dict(collections.Counter(a['status'] for a in records))}
+        status['person_coverage'] = person_coverage(directory, articles, tax, design)
         write(status_path,status)
     if not settings.get('autonomous'):
         from rejudge import report

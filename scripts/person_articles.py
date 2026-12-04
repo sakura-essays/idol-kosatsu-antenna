@@ -5,14 +5,12 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
 from article_page import Page
-from autopublication import CONTEXT, VOICE
+from autopublication import VOICE
 from catalog import owned, valid_date
 from discover import NOTE, shared_group_blog
 from feed import canonical, plain
 from person_roster import name_key
 
-STRONG_CONTEXT = re.compile(CONTEXT + r'|表情|視線|目線|まなざし|仕草|発声|声の|声が|台詞|セリフ|沈黙|振る舞い|ステージ|客席', re.I)
-OTHER_CONTEXT = re.compile(r'選手|研究者|教授|市長|議員|弁護士|医師|コーチ|競馬|占い', re.I)
 SPECIFIC = re.compile(r'観[たて]|見[たて]|聴[いた]|聞[いた]|から[はも]|の(?:とき|時)|'
                       r'表情|視線|発声|目線|声[をのが]|台詞|沈黙|歌い|踊り|言(?:い|った)|'
                       r'映(?:っ|る)|場面|姿|発言|番組|映像|舞台|緊張|話し方|写真|振り|'
@@ -67,26 +65,6 @@ def has_name(value, term):
     if key.isascii():
         return bool(ascii_name_pattern(key).search(value))
     return key in name_key(value)
-
-
-def person_groups(person, body, title, tags, classifier, ambiguity):
-    all_groups = set(person['memberships'])
-    explicit = classifier.subjects('\n'.join((title, body, *tags)))
-    matching = [term for term in terms(person) if has_name(body, term) or (
-        has_name(title, term) and any(has_name(tag, term) for tag in tags))]
-    if not matching:
-        return ()
-    confirmed = explicit & all_groups
-    if confirmed:
-        return sorted(confirmed)
-    # Related search pages are only a lead. Ambiguous aliases and homonyms require explicit affiliation.
-    strong = any(qualified and ambiguity.get(key, 1) == 1 for key, qualified in matching)
-    if not strong or explicit or len(all_groups) != 1 or OTHER_CONTEXT.search(title + '\n' + body[:800]):
-        return ()
-    if not any(has_name(title, term) for term in matching) and not any(
-            has_name(tag, term) for term in matching for tag in tags):
-        return ()
-    return sorted(all_groups) if STRONG_CONTEXT.search(body) else ()
 
 
 def first_string(row, *keys):
@@ -147,7 +125,7 @@ def entry_metadata(page, data, fallback=''):
     return plain(title)[:300], plain(author)[:180], body, published, tags, site
 
 
-def inspect_entry(task, source, people, classifier, fingerprint, network, ambiguity):
+def inspect_entry(task, source, classifier, fingerprint, network):
     url = task['url']
     data, _ = network.get(url)
     page = Page(url, data, exclude_quotations=True)
@@ -171,14 +149,12 @@ def inspect_entry(task, source, people, classifier, fingerprint, network, ambigu
                         for link, in_body in page.links)
     if (ANNOUNCEMENT.search(title) or AGGREGATION.search(body) or external_news) and not firsthand:
         return 'excluded', 'announcement_or_reprint_without_observation', None, page
-    groups = set()
-    for ident in task.get('people', []):
-        if ident in people:
-            groups.update(person_groups(people[ident], body, title, tags, classifier, ambiguity))
     # Newspaper listings and quoted copy do not satisfy article-specific observation.
     direct = bool(firsthand and re.search(VOICE, voice_body, re.I) and SPECIFIC.search(voice_body))
-    evidence = classifier.assess(title, body, tags, origin='page', person_groups=groups if direct else ())
-    if evidence['result'] == 'published' and (not direct or (task.get('people') and not groups)):
+    evidence = classifier.assess(title, body, tags, origin='page')
+    expected = {classifier.people.identities.get(ident, ident) for ident in task.get('people', [])}
+    if evidence['result'] == 'published' and (not (direct or evidence['reason'] == 'original_person_commentary') or (
+            expected and not expected.intersection(evidence['classification']['person_ids']))):
         return 'pending', 'unverified_subject_or_observation', None, page
     result = evidence['result']
     if result != 'published':

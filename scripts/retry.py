@@ -8,6 +8,7 @@ from autopublication import VERSION, current, timestamp
 from catalog import valid_date
 from feed import canonical
 from network import Deferred, RobotsDenied
+from people import SUBJECT_RULE
 
 DAY = dt.timedelta(days=1)
 TRANSIENT_CODES = {408, 425, 429, 500, 502, 503, 504}
@@ -15,7 +16,7 @@ TRANSIENT_CODES = {408, 425, 429, 500, 502, 503, 504}
 
 def check_page(article, classifier, network, fingerprint, history=()):
     data, _ = network.get(article['url'])
-    page = Page(article['url'], data)
+    page = Page(article['url'], data, exclude_quotations=True)
     body, published, tags = page.article()
     page_url = page.metadata.get('canonical') or page.metadata.get('og:url')
     if page_url and canonical(page_url) != article['url']:
@@ -43,7 +44,7 @@ def outcome(article, status, fingerprint, now):
     first = timestamp(state.get('first')) or now
     attempts = state.get('attempts', 0) + 1
     state = {'version': VERSION, 'taxonomy_hash': fingerprint, 'first': first.isoformat(),
-             'attempts': attempts, 'last': now.isoformat(), 'cause': status}
+             'attempts': attempts, 'last': now.isoformat(), 'cause': status, 'person_subject_rule': SUBJECT_RULE}
     if status == 'source_not_public':
         state['closed'] = 'source_not_public'
     elif now - first >= DAY * (21 if status == 'temporary_access_failure' else 7) or attempts >= (7 if status == 'temporary_access_failure' else 4):

@@ -17,6 +17,7 @@ from discover import (add_candidate, automatic_class, excluded_source, get_candi
                       note_page_links, primary_family, profile_key, remember_tags, run_discovery)
 from feed import canonical, parse, read, write
 from network import Deferred, PublicNetwork
+from people import SUBJECT_RULE, load_people
 from publication import taxonomy_hash
 from retry import due, recheck, release_archives
 
@@ -29,6 +30,8 @@ def sources_for(root, person_state=None):
     keys = {profile_key(s['url']) for s in sources}
     sources += [s for s in read(root/'state/discovered-sources.json', [])
                 if s['id'] not in ids and profile_key(s['url']) not in keys]
+    archival = read(root/'config/archival-sources.json', [])
+    merge_sources(sources, {profile_key(s['url']): s for s in archival})
     if person_state is None:
         person_state = read(root/STATE, {})
     merge_sources(sources, person_state.get('writers', {}))
@@ -37,7 +40,7 @@ def sources_for(root, person_state=None):
 
 def feed_items(source, old, network, fingerprint):
     headers = {}
-    if old.get('fingerprint') == VERSION + fingerprint:
+    if old.get('fingerprint') == VERSION + fingerprint and old.get('person_subject_rule') == SUBJECT_RULE:
         if old.get('etag'):
             headers['If-None-Match'] = old['etag']
         if old.get('modified'):
@@ -59,7 +62,7 @@ def feed_items(source, old, network, fingerprint):
 def feed_entry(headers, fingerprint, now, classification=None):
     h = {k.lower():v for k,v in headers.items()}
     row = {'etag':h.get('etag'), 'modified':h.get('last-modified'), 'last_success':now.isoformat(),
-           'fingerprint':VERSION + fingerprint}
+           'fingerprint':VERSION + fingerprint, 'person_subject_rule': SUBJECT_RULE}
     if classification:
         row['auto_class'] = classification
     return row
@@ -143,10 +146,17 @@ def recheck_queue(root, records, sources, candidates, discovery_state, classifie
     by_source = {s['id']:s for s in sources}
     manual = {canonical(u) for u in moderation.get('articles',{})}
     migrations = {row['url'] for row in read(root/'config/reassessment.json',{}).get('articles',[])}
-    selected = [a for a in records.values() if a['status']=='pending' and a['url'] not in manual
-                and a.get('auto_candidate') in {'pending','published'}
-                and a.get('reason')!='explicit_manual_source'
-                and a.get('origin')=='rss' and due(a,fingerprint,now)]
+    eligible = [a for a in records.values() if a.get('origin') == 'rss' and a['url'] not in manual
+                and a.get('decision', {}).get('method') != 'block' and a.get('reason') != 'explicit_manual_source']
+    people = [a for a in eligible if a['status'] in ('pending', 'excluded')
+              and classifier.people.title_hints(a['title']) and a.get('reason') in {
+                  'insufficient_context', 'unrelated_topic', 'collect_article_evidence',
+                  'recheck_exhausted:insufficient_context', 'verify_low_frequency_source_excerpt',
+              }
+              and a.get('page_evidence', {}).get('person_subject_rule') != SUBJECT_RULE
+              and a.get('retry', {}).get('person_subject_rule') != SUBJECT_RULE]
+    selected = [a for a in eligible if a['status']=='pending'
+                and a.get('auto_candidate') in {'pending','published'} and due(a,fingerprint,now)]
     def priority(article):
         recent = timestamp(article.get('published_at'))
         ev = article.get('auto_evidence') or article.get('rss_evidence',{})
@@ -154,7 +164,12 @@ def recheck_queue(root, records, sources, candidates, discovery_state, classifie
         started = bool(article.get('retry',{}).get('first'))
         return (article['url'] not in migrations, not started, not (recent and now-recent < dt.timedelta(days=7)),
                 not hint, article.get('first_seen_at',''))
-    selected.sort(key=priority)
+    people.sort(key=lambda a: (a['url'] not in migrations,
+                               not bool((date := timestamp(a.get('published_at'))) and now - date < dt.timedelta(days=7)),
+                               not bool(a.get('page_evidence')), priority(a)))
+    priority_people = people[:max(1, limit // 2)] if limit else []
+    priority_urls = {a['url'] for a in priority_people}
+    selected = priority_people + sorted((a for a in selected if a['url'] not in priority_urls), key=priority)
 
     def check(article):
         source = by_source[article['author_id']]
@@ -248,7 +263,8 @@ def run(root, settings, *, check_limit=300):
     moderation = read(root/'config/moderation.json',{})
     taxonomy = read(root/'config/taxonomy.json',{})
     fingerprint = taxonomy_hash(taxonomy)
-    classifier = Classifier(taxonomy)
+    people = load_people(root, taxonomy)
+    classifier = Classifier(taxonomy, people)
     records = {canonical(a['url']):a for a in read(root/'state/articles.json',[])}
     previous = {u:a['status'] for u,a in records.items()}
     cache = read(root/'state/feeds.json',{})
@@ -273,7 +289,7 @@ def run(root, settings, *, check_limit=300):
         auto_sources.append(source)
         sources.append(source)
     manual, moderation = archive_batches(root, records, sources, manual, moderation)
-    apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now)
+    apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now,people=people)
     network.end = time.monotonic()+360
     # Previously confirmed groups can disambiguate sparse titles. A feed still needs
     # article-specific performance or fandom context before it can pass eligibility.
@@ -284,10 +300,10 @@ def run(root, settings, *, check_limit=300):
     context_sources = [{**s, 'groups':s.get('groups') or [g for g,n in history[s['id']].most_common(3) if n >= 2]}
                        for s in sources]
     rechecked = recheck_queue(root,records,context_sources,candidates,discovery_state,classifier,network,fingerprint,now,check_limit,moderation)
-    apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now)
+    apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now,people=people)
     if settings.get('enabled'):
         release_archives(records,now,settings.get('archive_daily_limit',140),settings.get('archive_author_daily_limit',5))
-        apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now)
+        apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now,people=people)
     pending = [a for a in records.values() if a['status']=='pending' and (a['decision']['method']=='human' or a['reason']=='explicit_manual_source')]
     discovered['found'] = len(set(candidates)-existing_candidates-existing_profiles)
     metrics = summary(records,sources,candidates,now,discovered,previous,rechecked,taken,logs,cache,moderation)

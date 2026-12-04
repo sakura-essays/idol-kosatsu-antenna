@@ -5,6 +5,7 @@ import re
 
 from catalog import automatic_group_aliases, norm
 from feed import fiction_guard
+from people import LISTING, OFF_TOPIC, SUBJECT_RULE, PersonIndex
 from publication import AMBIGUOUS, digest
 
 VERSION = 'eligibility-2.2'
@@ -63,23 +64,18 @@ def _match(value, lookup, contextual=False):
 
 
 class Classifier:
-    def __init__(self, taxonomy):
+    def __init__(self, taxonomy, people=None):
         self.groups = {g['id']: g['category_id'] for g in taxonomy['groups']}
         self.aliases = _alias_pattern(tuple((a, g['id']) for g in taxonomy['groups']
                                             for a in automatic_group_aliases(g)))
         self.members = tuple(taxonomy.get('members', []))
+        self.people = people if people is not None else PersonIndex(taxonomy)
         self.songs = tuple(taxonomy.get('songs', []))
 
     def subjects(self, value):
-        ids = _match(value, self.aliases, contextual=True)
-        if re.search(CONTEXT, value, re.I):
-            normalized = norm(value)
-            for m in self.members:
-                if m.get('infer_group', True) and len(m['name']) >= 4 and norm(m['name']) in normalized:
-                    ids.update(m['group_ids'])
-        return ids
+        return _match(value, self.aliases, contextual=True)
 
-    def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False, person_groups=()):
+    def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False):
         title = title.strip()
         text = '\n'.join(line.strip() for line in text.splitlines() if not NOISE.fullmatch(line))
         text = text[:45_000]
@@ -87,13 +83,17 @@ class Classifier:
         tags = ' '.join(tags)
         title_groups = self.subjects(title)
         tag_groups = self.subjects(tags)
-        groups = set(title_groups) | set(person_groups)
-        topic_title = bool(title_groups or person_groups or re.search(TOPIC + '|' + FANDOM, title, re.I))
+        section_groups = [self.subjects(section) for section in body]
+        inferred_context = tag_groups | set().union(*section_groups[:4])
+        people = self.people.assess(title, body, title_groups, truncated=truncated,
+                                    identity_groups=inferred_context if len(inferred_context) == 1 else set(),
+                                    section_groups=section_groups)
+        groups = set(title_groups)
+        topic_title = bool(title_groups or re.search(TOPIC + '|' + FANDOM, title, re.I))
         topical, voiced, personal = 0, 0, 0
         topic_intro = False
         first_groups = set()
-        for index, section in enumerate(body):
-            subject = self.subjects(section)
+        for index, (section, subject) in enumerate(zip(body, section_groups)):
             explicit = bool(subject or re.search(TOPIC + '|' + FANDOM, section, re.I))
             supported = bool((topic_title or tag_groups or history) and re.search(PERFORMANCE + '|' + FANDOM, section, re.I))
             groups.update(subject)
@@ -117,6 +117,7 @@ class Classifier:
             'group_ids': group_ids,
             'category_ids': category_ids or ['culture'],
             'member_ids': [m['id'] for m in self.members if groups.intersection(m['group_ids']) and norm(m['name']) in norm(whole)],
+            'person_ids': sorted(people),
             'song_ids': [s['id'] for s in self.songs if s['group_id'] in groups and any(x + s['name'] + y in whole for x, y in [('「', '」'), ('『', '』')])],
         }
         title_form = bool(re.search(TITLE_FORM, title))
@@ -152,7 +153,11 @@ class Classifier:
             result, reason = ('pending' if truncated else 'excluded'), 'announcement_or_promotion'
         elif re.search(AD, text) and not (voiced or (topic_title and (title_form or firsthand) and personal>=2)):
             result, reason = ('pending' if truncated else 'excluded'), 'promotion_without_comment'
-        elif has_subject and ((topic_title and personal and (topical or title_form or headline_voice or person_groups or (origin=='page' and personal>=2))) or
+        elif people:
+            result, reason = 'published', 'original_person_commentary'
+        elif self.people.hits(title) and (LISTING.search(title) or (OFF_TOPIC.search(title) and not title_groups)):
+            result, reason = ('pending' if truncated else 'excluded'), 'non_editorial_or_other_person'
+        elif has_subject and ((topic_title and personal and (topical or title_form or headline_voice or (origin=='page' and personal>=2))) or
                               (fan_report and origin=='page') or
                               (strong_body and (voiced or (personal and (title_form or topical >= 3)))) or
                               (described_subject and (origin == 'page' or voiced)) or
@@ -172,9 +177,11 @@ class Classifier:
             result, reason = 'excluded', 'unrelated_topic'
         elif re.search(OTHER, title) and not (topic_title or topical):
             result, reason = ('pending' if truncated else 'excluded'), 'unrelated_topic'
+        if result == 'excluded':
+            classification['person_ids'] = []
         return {'version': VERSION, 'title_hash': digest(title), 'body_hash': digest(text),
                 'body_length': len(text), 'classification': classification, 'result': result,
-                'reason': reason, 'origin': origin, 'truncated': truncated}
+                'reason': reason, 'origin': origin, 'truncated': truncated, 'person_subject_rule': SUBJECT_RULE}
 
 
 def current(article, key, fingerprint):
@@ -202,6 +209,11 @@ def auto_decision(article, source, fingerprint, now):
         rss = None
     else:
         rss = current(article, 'auto_evidence', fingerprint)
+    # Old pending page evidence predates person recognition. Fresh positive RSS
+    # evidence can resolve it, while an explicit old page exclusion still wins.
+    if (page and page['result'] == 'pending' and page.get('person_subject_rule') != SUBJECT_RULE
+            and rss and rss['reason'] == 'original_person_commentary'):
+        page = None
     ev = page or rss
     state = article.get('retry', {})
     if state.get('cause') == 'source_not_public' and state.get('closed') and state.get('version') == VERSION:
@@ -217,7 +229,8 @@ def auto_decision(article, source, fingerprint, now):
                 and (old.get('reason', '').startswith('創作') or old.get('reason') == '無関係な題材の明示')):
             return 'excluded', 'legacy_explicit_exclusion', None
         return 'pending', ev['reason'] if ev else 'collect_article_evidence', ev
-    if ev['result'] == 'published' and page is None and source.get('auto_class') == 'C' and ev['truncated']:
+    if (ev['result'] == 'published' and page is None and source.get('auto_class') == 'C'
+            and ev['truncated'] and ev['reason'] != 'original_person_commentary'):
         if state.get('closed') and state.get('version') == VERSION and state.get('taxonomy_hash') == fingerprint:
             return 'excluded', state['closed'], ev
         return 'pending', 'verify_low_frequency_source_excerpt', ev

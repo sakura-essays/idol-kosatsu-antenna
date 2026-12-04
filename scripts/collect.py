@@ -4,6 +4,7 @@ from feed import ROOT,UA,read,write,fetch,parse,canonical,fiction_guard
 from catalog import owned,apply
 from publication import evidence
 from autopublication import VERSION as AUTO_VERSION
+from people import SUBJECT_RULE
 
 def ingest(records,items,source,*,classifier=None,fingerprint=None,now=None):
     tax=read(ROOT/'config/taxonomy.json',{}) if classifier is None else None
@@ -24,7 +25,8 @@ def ingest(records,items,source,*,classifier=None,fingerprint=None,now=None):
             row['rss_evidence']=evidence(item['title'],item['text'],tax)
         else:
             ev=item.get('auto_evidence',{})
-            if ev.get('version')!=AUTO_VERSION or ev.get('taxonomy_hash')!=fingerprint:
+            if (ev.get('version')!=AUTO_VERSION or ev.get('taxonomy_hash')!=fingerprint
+                    or ev.get('person_subject_rule')!=SUBJECT_RULE):
                 ev=classifier.assess(item['title'],item['text'],item.get('tags',()),
                                      tuple(source.get('groups',())),truncated=item.get('truncated',False))
             ev['taxonomy_hash']=fingerprint

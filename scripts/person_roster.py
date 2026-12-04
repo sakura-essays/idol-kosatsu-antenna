@@ -9,10 +9,11 @@ from urllib.parse import quote, urljoin, urlsplit
 from network import Deferred
 from catalog import norm
 from autopublication import timestamp
+from people import split_name
 
 WIKIS = {'ja': 'https://ja.wikipedia.org/wiki/', 'en': 'https://en.wikipedia.org/wiki/',
          'ko': 'https://ko.wikipedia.org/wiki/'}
-JAPANESE = r'一-龯々〆㐀-䶿𠀀-𪛖ぁ-ゖァ-ヺー'
+JAPANESE = r'一-龯々〆㐀-䶿豈-﫿𠀀-𪛖ぁ-ゖァ-ヺー'
 
 
 def name_key(value):
@@ -165,8 +166,8 @@ class RosterTable(HTMLParser):
         matched = re.fullmatch(rf'\s*([{JAPANESE}・가-힣A-Za-z \-]{{2,42}}?)\s*(?:[（(]([ぁ-ゖァ-ヺー・ ]{{2,42}})[）)])?\s*', raw)
         if not matched or len(name_key(matched[1])) < 2:
             return
-        name = ' '.join(matched[1].split())
-        reading = matched[2] or ''
+        name, ruby = split_name(' '.join(matched[1].split()))
+        reading = matched[2] or ruby
         nicknames = [v.strip() for v in re.split(r'[、,\n／]', fields.get('ニックネーム', '')) if 2 <= len(v.strip()) <= 25]
         relations = {'status': self.status or self.default_status}
         end = fields.get('最終在籍日', fields.get('活動終了日', fields.get('卒業日', '')))
@@ -199,7 +200,8 @@ class Roster:
 
     def index(self, ident, person):
         for group in person['memberships']:
-            self.by_name[group, name_key(person['name'])].add(ident)
+            name, _ = split_name(person['name'])
+            self.by_name[group, name_key(name)].add(ident)
         if person.get('wikidata'):
             self.by_wikidata[person['wikidata']] = ident
 
@@ -218,7 +220,7 @@ class Roster:
                                                'sources': [], 'first_seen': self.now.isoformat()})
         if qid:
             person['wikidata'] = qid
-        if relation and relation.get('status') == 'current':
+        if (relation and relation.get('status') == 'current') or split_name(person['name'])[0] == name:
             aliases = [*aliases, person['name']]
             person['name'] = name
         original = set(person['aliases'])

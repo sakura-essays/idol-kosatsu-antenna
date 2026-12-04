@@ -21,6 +21,7 @@ from discover import excluded_source, profile_key
 from feed import ROOT, canonical, date, read, write
 from network import Deferred, PublicNetwork, RobotsDenied
 from publication import taxonomy_hash
+from people import load_people
 
 NAMED = ('lively_fennel526', 'siragen', 'sonkami', 'malymo_rinne', 'sakura_hinata46')
 STATUS = {'published', 'excluded', 'hold', 'unavailable'}
@@ -189,14 +190,16 @@ def verify_page(row, source, classifier, network):
     if source['platform'] != 'note' and row.get('title') and title.startswith(row['title'] + ' - '):
         title = row['title']
     evidence = classifier.assess(title, body, tags, (), origin='page', truncated=not page.available)
-    if UNRELATED.search(title) and not classifier.subjects(title) and not SUBJECT.search(title):
+    if (UNRELATED.search(title) and not evidence['classification']['person_ids']
+            and not classifier.subjects(title) and not SUBJECT.search(title)):
         return 'excluded', '見出しで主題を別の作品・分野と明示', {}
     if evidence['result'] == 'excluded' or LOW.search(title):
         return 'excluded', evidence['reason'] if evidence['result'] == 'excluded' else '告知・譲渡等', {}
     arguments = set(ARGUMENT.findall(body[:45000]))
     scope = bool(evidence['classification']['group_ids'] or SUBJECT.search(title) or row.get('sister_groups'))
     if evidence['result'] == 'published' and (
-            (STRONG.search(title) and (scope or len(arguments) >= 2))
+            evidence['reason'] == 'original_person_commentary'
+            or (STRONG.search(title) and (scope or len(arguments) >= 2))
             or (len(body) >= 280 and len(arguments) >= 3)
             or (len(body) >= 140 and len(arguments) >= 2 and scope)):
         return 'published', '原文の公開本文と元の公開日で批評・分析の文脈を確認', {
@@ -468,7 +471,7 @@ def export_batch(path, checked, records, protected):
 def run(args):
     now = dt.datetime.now(dt.timezone.utc)
     sources, records, taxonomy, protected, sibling = load_inputs(ROOT, args.sister)
-    classifier = Classifier(taxonomy)
+    classifier = Classifier(taxonomy, load_people(ROOT, taxonomy))
     fingerprint = taxonomy_hash(taxonomy)
     survey = read_progress(args.progress)
     scans = survey.setdefault('listings', {})

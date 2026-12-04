@@ -64,3 +64,22 @@ assert.deepEqual(starFilter({q:'EBiDAN'}), [ebidanOld]);
 assert.deepEqual(starFilter({q:'ももいろクローバー'}), [momocloOld]);
 assert.deepEqual(starFilter({q:'Sakurashimeji'}), [ebidanOld]);
 assert.deepEqual(starFilter({q:'さくらしめじ'}), [ebidanOld]);
+
+const peopleIndex = C.personLookup([
+  {id: 'maeda', name: '前田敦子', reading: 'まえだ あつこ', nicknames: ['あっちゃん']},
+  {id: 'karin', name: '藤吉夏鈴', aliases: ['Karin Fujiyoshi']},
+  {id: 'second-at', name: '別の人物', nicknames: ['あっちゃん']},
+]);
+const personRows = [
+  {id: 'solo', group_ids: [], category_ids: ['culture'], person_ids: ['maeda'], search: '演技の観察'},
+  {id: 'compare', group_ids: [], category_ids: ['culture'], person_ids: ['maeda', 'karin'], search: 'ドラマ評'},
+  {id: 'mention', group_ids: [], category_ids: ['culture'], person_ids: [], search: '前田敦子'},
+];
+assert.deepEqual(C.personQuery('あっちゃん', peopleIndex), []);
+assert.deepEqual(C.personQuery('前田 敦子', peopleIndex), ['maeda']);
+assert.deepEqual(C.filter(personRows, {q: 'まえだあつこ'}, [], [], [], peopleIndex).map(row => row.id),
+  ['solo', 'compare']);
+assert.deepEqual(C.filter(personRows, {q: '前田敦子、Karin Fujiyoshi'}, [], [], [], peopleIndex).map(row => row.id),
+  ['compare']);
+assert.deepEqual(C.filter(personRows, {person: 'karin'}, [], [], [], peopleIndex).map(row => row.id),
+  ['compare']);

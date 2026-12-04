@@ -19,9 +19,10 @@ from feed import canonical, parse, read, write
 from network import Deferred, PublicNetwork, RobotsDenied
 from person_articles import RULE_VERSION, article_url, has_name, inspect_entry, terms
 from person_roster import Roster, error_name, name_key
+from people import load_people
 
 QUERIES = ('', '考察', '感想', '批評', '魅力', '表現', '歌唱', 'ダンス', '演技',
-           'ライブ', '卒業', 'センター', '選抜', '人物像', 'アイドル論')
+           'ライブ', '卒業', 'キャリア', 'インタビュー', '違和感', '人物像', 'アイドル論')
 CHANNELS = ('note-person', 'ameba-person', 'hatena-bookmark-person')
 DAY = dt.timedelta(days=1)
 STATE = 'state/person-discovery.json'
@@ -169,7 +170,6 @@ class Discovery:
         self.group_found = collections.Counter()
         self.media_found = collections.Counter()
         self.route_metrics = {}
-        self.ambiguity = collections.Counter()
 
     def save(self):
         write(self.path, self.state)
@@ -206,7 +206,7 @@ class Discovery:
 
     def selected_people(self, channel, limit):
         candidates = []
-        for ident, person in self.roster.people.items():
+        for ident, person in self.search_people.items():
             row = self.history.get(ident, {}).get(channel, {})
             if (timestamp(row.get('next')) or self.now) > self.now or row.get('last_attempt', '')[:10] == self.now.date().isoformat():
                 continue
@@ -218,7 +218,7 @@ class Discovery:
             coverage = min((self.group_writers[g] for g in groups), default=0)
             articles = max(row.get('accepted', 0), self.group_counts[ident])
             historical = any(v.get('status') in ('former', 'no_longer_listed') for v in groups.values())
-            date = person['first_seen']
+            date = person.get('first_seen', '')
             score = (bool(previous), coverage // 3, articles, not historical, date)
             candidates.append((ident, previous, row.get('last_attempt', ''), tries, score))
         oldest = sorted(candidates, key=lambda item: (item[2], item[1], item[3], item[0]))[:(limit+1)//2]
@@ -244,15 +244,15 @@ class Discovery:
             if bootstrap:
                 seeds = {name_key(row['name']): i for i, row in enumerate(
                     [*self.config.get('seeds', []), *self.taxonomy.get('members', [])])}
-                first = sorted((ident for ident, person in self.roster.people.items() if name_key(person['name']) in seeds
+                first = sorted((ident for ident, person in self.search_people.items() if name_key(person['name']) in seeds
                                 and not self.history.get(ident, {}).get(channel, {}).get('last_attempt')),
-                               key=lambda ident: seeds[name_key(self.roster.people[ident]['name'])])
+                               key=lambda ident: seeds[name_key(self.search_people[ident]['name'])])
                 shortlist = list(dict.fromkeys([*first[:limit // 2], *shortlist]))[:limit]
             for ident in shortlist:
-                person = self.roster.people[ident]
+                person = self.search_people[ident]
                 row = self.history.setdefault(ident, {}).setdefault(channel, {})
                 name, modifier = search_query(person, row.get('round', 0))
-                if channel == 'hatena-bookmark-person' and not any(
+                if channel == 'hatena-bookmark-person' and person['memberships'] and not any(
                         strong and key == name_key(name) for key, strong in terms(person)):
                     affiliation = next(iter(person['memberships']))
                     modifier = self.roster.groups[affiliation]['name'] + (' ' + modifier if modifier else '')
@@ -475,8 +475,8 @@ class Discovery:
 
         def check(task):
             try:
-                return inspect_entry(task, self.author(task['candidate']), self.roster.people, self.classifier,
-                                     self.fingerprint, self.network, self.ambiguity)
+                return inspect_entry(task, self.author(task['candidate']), self.classifier,
+                                     self.fingerprint, self.network)
             except (OSError, ValueError) as exc:
                 return 'error', error_name(exc), exc, None
 
@@ -547,8 +547,19 @@ class Discovery:
         self.roster.seed(self.taxonomy, self.config)
         self.set_budget(67)
         self.roster.refresh(self.config, self.network, self.errors)
-        for person in self.roster.people.values():
-            self.ambiguity.update(set(key for key, _ in terms(person)))
+        self.classifier.people = load_people(self.path.parent.parent, self.taxonomy, self.state)
+        # Keep existing query cursors for roster identities and add people
+        # without a group, plus taxonomy entries that a roster has yet to see.
+        self.search_people = {}
+        present = set()
+        for ident, row in self.roster.people.items():
+            target = self.classifier.people.identities[ident]
+            if target in present:
+                continue
+            present.add(target)
+            self.search_people[ident] = {**row, **self.classifier.people.people[target]}
+        self.search_people.update({ident: row for ident, row in self.classifier.people.people.items()
+                                   if ident not in present})
         self.save()
         backlog = self.unchecked >= self.open_limit
         # A draining initial backlog can admit a small daily person-search batch.
@@ -581,10 +592,11 @@ class Discovery:
                 del self.writers[key]
         if revisit:
             self.state['last_recheck'] = self.now.isoformat()
-        checked = sum(any(channel.get('last_success') for channel in row.values()) for row in self.history.values())
+        checked = sum(any(channel.get('last_success') for channel in self.history.get(ident, {}).values())
+                      for ident in self.search_people)
         statuses = collections.Counter(a['status'] for a in self.queue.values())
-        active_people = len(self.roster.people)
-        group_coverage = collections.Counter(g for person in self.roster.people.values() for g in person['memberships'])
+        active_people = len(self.search_people)
+        group_coverage = collections.Counter(g for person in self.search_people.values() for g in person['memberships'])
         report = {**self.metrics, 'last_run': self.now.isoformat(), 'people': active_people,
                   'searched_people': checked, 'unsearched_people': active_people-checked,
                   'groups_in_taxonomy': len(self.roster.groups), 'groups_with_people': len(group_coverage),

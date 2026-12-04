@@ -28,7 +28,7 @@ def suggest(title, tax):
     matched = [group for group in tax['groups']
                if any(alias_search(alias)(text) for alias in automatic_group_aliases(group))]
     groups = {group['id'] for group in matched}
-    # A person can only be suggested inside an already identified group context.
+    # Preserve legacy group-context member IDs for existing manual decisions.
     members = [person['id'] for person in tax.get('members', [])
                if groups.intersection(person['group_ids'])
                and any(alias_search(alias)(text) for alias in [person['name'], *person.get('aliases', [])])]
@@ -54,7 +54,7 @@ def valid_date(value):
         return bool(d.tzinfo) and d<=dt.datetime.now(dt.timezone.utc)+dt.timedelta(minutes=10)
     except (TypeError,ValueError): return False
 
-def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
+def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=None):
     src={s['id']:s for s in sources}; blocked={canonical(u) for u in moderation.get('blocked_urls',[])}
     blocked_authors=set(moderation.get('blocked_authors',[]))
     from discover import excluded_source
@@ -80,6 +80,8 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
     today=now.isoformat()
     from autopublication import auto_decision,timestamp,VERSION as AUTO_VERSION
     from person_articles import RULE_VERSION as PERSON_RULE
+    from people import PersonIndex
+    people = people if people is not None else PersonIndex(tax)
     rule_version=AUTO_VERSION if autonomous else VERSION
 
     backlog=set(migration.get('backlog_urls',[])); released=set(migration.get('released_urls',[]))
@@ -90,6 +92,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
         a['id']=hashlib.sha256(u.encode()).hexdigest()[:20]
         a['status']='pending';a['reason']='記事単位の確認待ち'
         a.update(suggest(a['title'],tax));a['topic_ids']=[]
+        a.pop('person_ids', None)
         o=decisions.get(u,{})
         method='automatic'
         source=src.get(a['author_id'],{})
@@ -157,6 +160,22 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
                                         for category in collections_by_group.get(group, ())})
         if u in blocked or a['author_id'] in blocked_authors or not source or a['author_id'] in stopped:
             a['status']='excluded';a['reason']='掲載停止（再取得防止）';method='block'
+        if a['status'] in ('published', 'archive'):
+            explicit = o.get('person_ids') if o.get('reviewed_title') == a['title'] else None
+            if explicit is not None:
+                if not isinstance(explicit, list) or not set(explicit) <= people.people.keys():
+                    raise ValueError('Unknown person_ids')
+                matched = set(explicit)
+            elif 'person_ids' in a:
+                matched = set(a['person_ids']) & people.people.keys()
+            else:
+                matched = people.from_title(a['title'], a['group_ids'])
+            if matched:
+                a['person_ids'] = sorted(matched)
+            else:
+                a.pop('person_ids', None)
+        else:
+            a.pop('person_ids', None)
         if autonomous and a['status']=='published':
             a.pop('title_changed', None)
             a['site_added_at']=a.get('site_added_at') or (a.get('decision',{}).get('decided_at') if before[0]=='published' else today) or today
@@ -166,26 +185,29 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None):
         a['migration_cohort']='backlog' if u in backlog else 'new'
     return records
 
-def load_catalog():
+def load_catalog(*, include_people=False):
     from archive_records import archive_batches
     from autonomous import sources_for
     from person_discovery import STATE, merge_articles
     from publication import taxonomy_hash
     from retry import release_archives
+    from people import load_people
 
     person_state = read(ROOT/STATE, {})
     sources = sources_for(ROOT, person_state)
     tax = read(ROOT/'config/taxonomy.json', {})
+    people = load_people(ROOT, tax, person_state)
     records = {canonical(a['url']): a for a in read(ROOT/'state/articles.json', [])}
     added = merge_articles(records, sources, person_state, taxonomy_hash(tax))
     manual = read(ROOT/'config/manual_articles.json', [])
     moderation = read(ROOT/'config/moderation.json', {})
     settings = read(ROOT/'config/publication.json', {})
     manual, moderation = archive_batches(ROOT, records, sources, manual, moderation)
-    apply(records, sources, manual, moderation, tax, settings=settings)
+    apply(records, sources, manual, moderation, tax, settings=settings, people=people)
     if added and settings.get('enabled') and settings.get('autonomous'):
         now = dt.datetime.now(dt.timezone.utc)
         release_archives(records, now, settings.get('archive_daily_limit', 140),
                          settings.get('archive_author_daily_limit', 5))
-        apply(records, sources, manual, moderation, tax, settings=settings, now=now)
-    return list(records.values()), sources, tax
+        apply(records, sources, manual, moderation, tax, settings=settings, now=now, people=people)
+    result = (list(records.values()), sources, tax)
+    return (*result, people) if include_people else result
