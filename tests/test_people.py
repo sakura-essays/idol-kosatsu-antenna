@@ -81,6 +81,15 @@ class PersonSubjectsTests(unittest.TestCase):
         self.assertEqual(people.hits('芸能花子'), set())
         self.assertEqual(people.hits('芸能花子', {'one'}), {'first'})
 
+    def test_page_review_with_sales_footer_and_copied_news(self):
+        title = '【役者解剖】錦戸亮が捨てたもの'
+        body = ('錦戸亮の役者としての動きを見る。怒鳴る前に身体が答えを出す演技が独特だ。'
+                '言葉より先に手が動く。その順番が視線を変える。\n購入はこちら')
+        self.assertEqual(self.assess(title, body, origin='page')['reason'], 'original_person_commentary')
+        headline = '草彅剛のダンスにファンから反響'
+        digest = '草彅剛のダンスにファンから反響。ファンが素晴らしいと絶賛。\nYahoo! ニュース 引用'
+        self.assertEqual(self.assess(headline, digest, origin='page')['reason'], 'news_roundup')
+
     def test_evidence_rss_or_page_and_editorial_stop(self):
         url = 'https://note.com/person-example/n/n123'
         source = {'id':'writer', 'url':'https://note.com/person-example',

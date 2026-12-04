@@ -30,6 +30,8 @@ NEWS = r'お知らせ|告知|ニュース|速報|転載|プレスリリース|�
 OTHER = r'今日の(?:夕食|昼食|朝食)|料理レシピ|家計簿|株式投資|FX投資|競馬予想|天気予報|コスメ収納|ポケモン(?:対戦|育成)|小説(?:感想|レビュー)|映画(?:鑑賞|レビュー)'
 PRIVACY = r'(?:自宅住所|自宅の住所|本名と住所|携帯番号|個人の電話番号|実家の住所).{0,18}(?:晒[すし]|特定した|公開(?:します|する)|暴露)'
 REPRINT = r'(?:無断転載(?:です|しました)|(?:元記事|ニュース|記事本文)(?:の|を)(?:全文転載|丸ごと転載))'
+NEWS_ROUNDUP = r'(?:大反響|と話題|ファンから反響|ネット反響)|^(?:【|★)?(?:芸能ニュース|ニュースまとめ)'
+NEWS_CREDIT = r'(?:ニュース|スポーツ紙|編集部|芸能メディア).{0,8}(?:より|から)?\s*(?:引用|転載)'
 AMBIGUOUS_NAMES = {norm(x) for x in AMBIGUOUS} | {norm(x) for x in (
     '=LOVE', 'LOVE', 'HANA', 'INI', 'ME:I', 'ASP', 'BiS', 'IMP.', 'TOBE', 'ACE',
     'KARA', 'IU', 'TXT', 'NEWS', 'Question?', 'B.A.D.', 'B.A.D', 'SpeciaL', 'AmBitious', 'キテレツ', 'RIIZE', 'IVE', 'EXO', 'V6', '龍宮城', 'ISSUE', 'SWEET STEADY', 'MORE STAR', 'WEST.',
@@ -138,6 +140,8 @@ class Classifier:
         result, reason = 'pending', 'insufficient_context'
         if re.search(PRIVACY, whole) or re.search(REPRINT, whole):
             result, reason = 'excluded', 'explicit_privacy_or_reprint'
+        elif re.search(NEWS_ROUNDUP, title + '\n' + text[:300]) and re.search(NEWS_CREDIT, text):
+            result, reason = ('pending' if truncated else 'excluded'), 'news_roundup'
         elif not groups and re.search(r'私は.{0,35}アイドル(?:でも|で(?:は|も)|じゃ)ない', text[:500]):
             result, reason = ('pending' if truncated else 'excluded'), 'unrelated_topic'
         elif guard and not (guard[0]=='pending' and (fiction_topic or
@@ -151,7 +155,9 @@ class Classifier:
             result,reason=('pending' if truncated else 'excluded'),'announcement_or_promotion'
         elif re.search(NEWS + '|' + AD, title) and not (personal and (voiced or title_form or headline_voice or (topic_title and personal>=2 and firsthand))):
             result, reason = ('pending' if truncated else 'excluded'), 'announcement_or_promotion'
-        elif re.search(AD, text) and not (voiced or (topic_title and (title_form or firsthand) and personal>=2)):
+        elif re.search(AD, text) and not (
+                voiced or (topic_title and (title_form or firsthand) and personal>=2)
+                or (origin == 'page' and not truncated and people and not re.search(AD + '|' + NEWS, title))):
             result, reason = ('pending' if truncated else 'excluded'), 'promotion_without_comment'
         elif people:
             result, reason = 'published', 'original_person_commentary'

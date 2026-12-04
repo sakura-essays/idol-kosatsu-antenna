@@ -152,6 +152,7 @@ def recheck_queue(root, records, sources, candidates, discovery_state, classifie
               and classifier.people.title_hints(a['title']) and a.get('reason') in {
                   'insufficient_context', 'unrelated_topic', 'collect_article_evidence',
                   'recheck_exhausted:insufficient_context', 'verify_low_frequency_source_excerpt',
+                  'promotion_without_comment',
               }
               and a.get('page_evidence', {}).get('person_subject_rule') != SUBJECT_RULE
               and a.get('retry', {}).get('person_subject_rule') != SUBJECT_RULE]
