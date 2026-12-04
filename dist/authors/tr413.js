@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c5b284cf1b61358c1461","https://note.com/tr413/n/n66c06add46c7","裏切られてもむせび泣いても、香取慎吾は前を向く：『凪待ち』レビュー","tr413","2019-07-08T13:26:30+00:00",[],[],[],["starto"],["media","member"],null,null,null,["katori-shingo"]]];

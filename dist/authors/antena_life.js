@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fce545e49fc404bbdf3a","https://note.com/antena_life/n/n220781fd1c13","キムタク","antena_life","2026-09-14T11:11:08+00:00",[],[],[],["starto"],["member"],null,null,null,["kimura-takuya"]]];

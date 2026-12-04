@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c1db2b9d88f509371e3f","https://kumogakure.hatenablog.com/entry/2020/10/02/023325","『ミッドナイトスワン』──草薙剛の「引き」の演技がすばらしい（★★★★★）","auto-b03534b46f938d03","2020-10-01T17:33:25+00:00",[],[],[],["starto"],["media","member","performance"],null,null,null,["kusanagi-tsuyoshi"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f288d4cd2a73fa861450","https://note.com/surf_literature/n/n1b69259e9a09","「令和では形式張った時間を生きてちゃだめですよ」と話す堂本剛は最高でした。ENDRECHERI at 横浜アリーナ","surf_literature","2019-06-01T13:31:34+00:00",[],[],[],["starto"],["history","live","member","music"],null,null,null,["domoto-tsuyoshi"]]];

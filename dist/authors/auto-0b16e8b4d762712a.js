@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ae8b1247162343f3274b","https://jump-dream-room.hatenablog.com/entry/2016/10/11/090444","中居正広司会の音楽番組「UTAGE秋の祭典！２０１６年１０日４日/テレビ感想＆あらすじネタバレ注意・KABAちゃんが振付をし、梅沢富美男さんが着付けとメイクと歌を歌うのを担当し、キスマイメンバーで舞祭組の横尾渉さんと二…","auto-0b16e8b4d762712a","2016-10-11T00:04:44+00:00",[],[],[],["starto"],["media","member","music","performance"],null,null,null,["yokoo-wataru"]]];

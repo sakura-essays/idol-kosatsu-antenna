@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2ca5a8e7467891929cd3","https://taku6100.hatenablog.com/entry/2019/02/22/065736","映画『半世界』 ……稲垣吾郎と池脇千鶴の演技が素晴らしい秀作……","auto-5bb62e00d401a06d","2019-02-21T21:57:36+00:00",[],[],[],["starto"],["media","member","performance"],null,null,null,["inagaki-goro"]]];

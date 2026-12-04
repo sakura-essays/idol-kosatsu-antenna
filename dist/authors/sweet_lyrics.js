@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["0113c476f56957cf9670","https://note.com/sweet_lyrics/n/n683724fb79a7","秋元康の歌詞はダサい。作詞なんて誰でもできる。","sweet_lyrics","2025-09-09T13:37:50+00:00",["akb48"],[],[],["48"],["member","music","creators"],null,null,null,["akimoto-yasushi"]]];
+window.ANTENNA.authorArticles=[["0113c476f56957cf9670","https://note.com/sweet_lyrics/n/n683724fb79a7","秋元康の歌詞はダサい。作詞なんて誰でもできる。","sweet_lyrics","2025-09-09T13:37:50+00:00",["akb48"],[],[],["48"],["creators","member","music"],null,null,null,["akimoto-yasushi"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8b5bf08a9a93dd9c491e","https://note.com/socool/n/na916816932a2","平野紫耀の歌声のおいしい所","socool","2026-09-25T01:09:27+00:00",[],[],[],["starto"],["member","performance"],null,null,null,["hirano-sho"]]];

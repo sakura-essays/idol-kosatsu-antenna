@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["992c6c434e57b03660aa","https://www.cinra.net/index.php/article/202206-kimuratakuya_hrstmcl","『未来への10カウント』木村拓哉の俳優としての魅力とは？「おじさんになったキムタク」をとくと見よ","auto-0e64e7a08287a5ef","2022-06-02",[],[],[],["starto"],["history","media","member"],"成馬零一",null,null,["kimura-takuya"]]];

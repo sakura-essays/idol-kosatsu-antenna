@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9839a597b5fe2183c4a3","https://note.com/ryo1984fukushima/n/n5c4a73ba7ea3","ある映画ファンが涙を流した木村拓哉の一言。","ryo1984fukushima","2024-11-25T00:13:49+00:00",[],[],[],["starto"],["media","member"],null,null,null,["kimura-takuya"]]];

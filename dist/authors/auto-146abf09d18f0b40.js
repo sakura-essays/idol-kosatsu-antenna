@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["688e7017d3a48e97d344","https://bunshun.jp/articles/-/1146","木村拓哉「A LIFE」に見る“職人技”と“鮮度”","auto-146abf09d18f0b40","2017-01-29T02:00:00+00:00",[],[],[],["starto"],["media","member"],"片町 由似子",null,null,["kimura-takuya"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c843f4c8d48b7be9a387","https://joshi-spa.jp/1305933","退所から約5年――役者として再ブレイク中の錦戸亮、妖しい＆怪しい“危ないキャラ”こそ真骨頂だった？","auto-97829f60c8c516aa","2024-06-19T06:46:56+00:00",[],[],[],["starto"],["history","media","member"],null,null,null,["nishikido-ryo"]]];

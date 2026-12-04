@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5b338847c159ca5795f8","https://kazunokotan.hatenablog.com/entry/kyojyo-kimura_takuya","「教場」はキムタク、フジテレビにとって起死回生の一作となるか？","auto-243d839df2d4185d","2020-01-14T15:00:15+00:00",[],[],[],["starto"],["media","member"],null,null,null,["kimura-takuya"]]];

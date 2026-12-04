@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["db1e4ed1f158ac37a34a","https://note.com/signalright/n/na22669475125","公営競技ネット配信黎明期仲間同士で、森且行選手SG優勝日本一を語り合う","signalright","2020-11-11T11:54:24+00:00",[],[],[],["starto"],["member"],null,null,null,["mori-katsuyuki"]]];

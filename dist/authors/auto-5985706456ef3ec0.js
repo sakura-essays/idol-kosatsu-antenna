@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d3626f8dda46c9a7c85f","https://mikiki.tokyo.jp/articles/-/46270","郷ひろみが30代で挑んだ〈昭和のトップアイドル〉からの脱皮――86～94年のライブ映像が蘇る「GOLDEN STAGE」を徹底解剖!","auto-5985706456ef3ec0","2026-10-09T03:00:00+00:00",[],[],[],["starto"],["history","live","member","performance"],"大窪 由香",null,null,["go-hiromi"]]];

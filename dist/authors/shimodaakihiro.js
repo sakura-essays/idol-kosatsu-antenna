@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dd38bc0148ec65312232","https://note.com/shimodaakihiro/n/n6b9f44474d3b","木村拓哉という“頑張らないスター”","shimodaakihiro","2024-02-25T13:53:35+00:00",[],[],[],["starto"],["member"],null,null,null,["kimura-takuya"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cbcb539a346eece6be84","https://nikkan-spa.jp/2106782","「相葉雅紀の“演技力”に批判」は正当なのか。真面目、誠実…“幅が狭い”役柄ゆえの意外な評価とは","auto-1dde33d682b89d61","2025-07-23T06:52:55+00:00",[],[],[],["starto"],["media","member","performance"],null,null,null,["aiba-masaki"]]];

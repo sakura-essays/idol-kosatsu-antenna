@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bc701d37d3c74541f8ab","https://ameblo.jp/conconcinema/entry-12441001440.html","やはりSMAPは特別だった。スター・木村拓哉と俳優・稲垣吾郎の二つの映画。","auto-2fdda21c2190ec74","2019-02-19T22:25:12+00:00",["smap"],[],[],["starto"],["media","member"],null,null,null,["inagaki-goro","kimura-takuya"]]];

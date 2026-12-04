@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dc3bcdf96a2c7e2dda7a","https://kensakumaigo.hatenablog.com/entry/20160131/p1","香取慎吾さんの年齢相応の演技への挑戦","auto-0ae853f43c6b388f","2016-01-30T15:00:00+00:00",[],[],[],["starto"],["media","member","performance"],null,null,null,["katori-shingo"]]];

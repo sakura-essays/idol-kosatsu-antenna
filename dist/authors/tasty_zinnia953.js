@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["11e8eba0e0d49e9cec95","https://note.com/tasty_zinnia953/n/n6c5cde1365f6","［映画レビュー］2021年公開、岡田准一主演『燃えよ剣』。憎まれても、追われても、それでもけっして剣を捨てなかった男の生き様！","tasty_zinnia953","2026-03-21T10:19:09+00:00",[],[],[],["starto"],["media","member"],null,null,null,["okada-junichi"]]];

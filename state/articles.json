@@ -36325,7 +36325,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -61186,7 +61188,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -69325,7 +69329,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -72992,7 +72998,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -74149,8 +74157,8 @@
       "48"
     ],
     "topic_ids": [
-      "member",
-      "creators"
+      "creators",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -81229,7 +81237,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -81313,7 +81323,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -81993,7 +82005,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -87785,9 +87799,9 @@
       "sakamichi"
     ],
     "topic_ids": [
+      "creators",
       "member",
-      "music",
-      "creators"
+      "music"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -88458,7 +88472,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -88823,7 +88839,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -93876,7 +93894,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -93987,7 +94007,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -94830,9 +94852,9 @@
       "sakamichi"
     ],
     "topic_ids": [
+      "creators",
       "member",
-      "music",
-      "creators"
+      "music"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -107823,7 +107845,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -112723,7 +112747,9 @@
       "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -116399,7 +116425,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -117066,7 +117094,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -117154,7 +117184,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -136375,9 +136407,9 @@
       "jp-female"
     ],
     "topic_ids": [
-      "member",
+      "fandom",
       "live",
-      "fandom"
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -152373,7 +152405,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -165905,7 +165939,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -185593,7 +185629,10 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
     "auto_candidate": "pending",
     "decision": {
       "result": "published",
@@ -190463,7 +190502,9 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -200192,7 +200233,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -213881,8 +213924,8 @@
       "hello"
     ],
     "topic_ids": [
-      "member",
-      "history"
+      "history",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -216377,7 +216420,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -225465,8 +225510,8 @@
       "jp-female"
     ],
     "topic_ids": [
-      "member",
-      "creators"
+      "creators",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -229013,7 +229058,9 @@
       "jp-female",
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -240580,7 +240627,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -257108,7 +257157,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -257882,7 +257933,9 @@
       "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -273408,7 +273461,9 @@
       "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -273623,7 +273678,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -275303,7 +275360,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -276618,7 +276677,10 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
     "auto_candidate": "pending",
     "decision": {
       "result": "published",
@@ -296260,7 +296322,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -296414,7 +296478,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -297295,8 +297361,8 @@
       "stardust"
     ],
     "topic_ids": [
-      "member",
-      "live"
+      "live",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -297689,8 +297755,8 @@
       "stardust"
     ],
     "topic_ids": [
-      "member",
-      "history"
+      "history",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -298628,7 +298694,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -299378,7 +299446,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -299471,7 +299541,9 @@
       "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -319630,7 +319702,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -319699,7 +319773,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -319829,7 +319905,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -346490,7 +346568,11 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
       "result": "published",
@@ -346567,8 +346649,8 @@
       "starto"
     ],
     "topic_ids": [
-      "member",
-      "fandom"
+      "fandom",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -348756,7 +348838,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -378949,7 +379033,9 @@
       "jp-female",
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -424977,7 +425063,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -447691,7 +447779,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -458689,7 +458779,9 @@
       "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -458849,7 +458941,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -460551,7 +460645,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -470289,7 +470385,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -505667,7 +505765,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -511730,7 +511830,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -528511,7 +528613,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -528630,7 +528734,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -580773,7 +580879,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -584015,7 +584123,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -611545,8 +611655,8 @@
     ],
     "author_id": "auto-7b893f89a9e540e4",
     "id": "ee5a4bc9517f8f510c16",
-    "status": "excluded",
-    "reason": "掲載停止（再取得防止）",
+    "status": "pending",
+    "reason": "person_body_recheck_required",
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
@@ -611555,10 +611665,10 @@
     "topic_ids": [],
     "auto_candidate": "pending",
     "decision": {
-      "result": "excluded",
-      "method": "block",
-      "reason": "掲載停止（再取得防止）",
-      "decided_at": "2026-11-30T08:21:31.588992+00:00",
+      "result": "pending",
+      "method": "automatic",
+      "reason": "person_body_recheck_required",
+      "decided_at": "2026-12-04T12:50:45.296117+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"
@@ -612976,6 +613086,7 @@
     "archive_released_on": "2026-12-02",
     "site_added_at": "2026-12-02T03:00:32.710254+00:00",
     "person_ids": [
+      "kimura-takuya",
       "maeda-atsuko"
     ]
   },
@@ -641809,7 +641920,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -669950,7 +670063,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -679921,7 +680036,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -680415,7 +680532,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -680495,7 +680614,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -681041,7 +681162,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -688119,7 +688242,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -689068,7 +689193,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -689567,7 +689694,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -690351,7 +690480,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -694496,7 +694627,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -696918,7 +697051,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -698738,7 +698873,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -701580,7 +701717,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -702861,7 +703000,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -704834,7 +704975,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -705306,7 +705449,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -707359,7 +707504,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -707609,7 +707756,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -707741,7 +707890,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -708925,7 +709076,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -709696,7 +709849,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -709830,7 +709985,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -711366,7 +711523,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -711447,7 +711606,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -711612,7 +711773,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -711898,7 +712061,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -712036,7 +712201,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -712121,7 +712288,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -713274,7 +713443,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -713354,7 +713525,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -713526,7 +713699,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -713781,7 +713956,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -716821,7 +716998,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -718282,7 +718461,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -720160,7 +720341,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -720705,7 +720888,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -726377,7 +726562,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -727638,7 +727825,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -728313,7 +728502,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -728632,7 +728823,9 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -740122,7 +740315,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -746462,7 +746657,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -746854,7 +747051,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -749678,7 +749877,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -754329,7 +754530,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -754797,7 +755000,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -755265,7 +755470,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -755650,7 +755857,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -761165,7 +761374,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -761218,7 +761429,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -761411,7 +761624,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -765386,7 +765601,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -768438,7 +768655,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -778120,7 +778339,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -781443,7 +781664,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -783114,7 +783337,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -783519,8 +783744,8 @@
       "sakamichi"
     ],
     "topic_ids": [
-      "member",
-      "creators"
+      "creators",
+      "member"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -787222,7 +787447,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -787528,7 +787755,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -789119,7 +789348,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -791976,7 +792207,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -792446,7 +792679,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -793247,7 +793482,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -793778,7 +794015,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -794166,7 +794405,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -795105,7 +795346,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -796369,7 +796612,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -799636,7 +799881,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -800538,7 +800785,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -807245,7 +807494,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -809546,7 +809797,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -809783,7 +810036,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -809868,7 +810123,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -810007,7 +810264,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -810091,7 +810350,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -810302,7 +810563,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -816494,7 +816757,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -840956,7 +841221,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -857744,7 +858011,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -860561,7 +860830,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -871804,7 +872075,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -892361,7 +892634,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -894108,7 +894383,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -897936,7 +898213,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -908297,7 +908576,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -909227,7 +909508,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -909526,7 +909809,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -918896,7 +919181,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -919091,7 +919378,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -927993,7 +928282,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -967845,7 +968136,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -983139,7 +983432,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -984498,7 +984793,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -986493,7 +986790,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -990697,7 +990996,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -991795,7 +992096,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -991928,7 +992231,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -992287,7 +992592,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -992576,7 +992883,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -995848,7 +996157,9 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -996227,7 +996538,9 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -996730,7 +997043,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -996970,7 +997285,9 @@
       "48",
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1001384,7 +1001701,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1001497,7 +1001816,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1002010,7 +1002331,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1002071,7 +1002394,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1002132,7 +1002457,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1002249,7 +1002576,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1005679,7 +1006008,9 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1006292,7 +1006623,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1012474,7 +1012807,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1012701,7 +1013036,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1012754,7 +1013091,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1012875,7 +1013214,9 @@
       "48",
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1013159,7 +1013500,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1015948,7 +1016291,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1019348,7 +1019693,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1031396,7 +1031743,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-02T23:47:35.205777+00:00",
     "decision": {
@@ -1045658,7 +1046007,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-03T03:16:07.411276+00:00",
     "decision": {
@@ -1078750,9 +1079101,10 @@
       "starto"
     ],
     "topic_ids": [
+      "history",
       "live",
-      "performance",
-      "history"
+      "member",
+      "performance"
     ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-03T06:43:22.542508+00:00",
@@ -1079330,22 +1079682,30 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "7c91bc735fe2d595f34e",
-    "status": "pending",
-    "reason": "insufficient_context",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-12-03T13:02:16.181719+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:50:54.255017+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "katori-shingo"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00"
   },
   {
     "url": "https://edo17.hatenablog.jp/entry/2026/05/30/170545",
@@ -1083720,7 +1084080,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1099085,7 +1099447,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1118241,7 +1118605,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1118496,7 +1118862,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1118900,7 +1119268,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1118982,7 +1119352,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1119189,7 +1119561,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1119481,7 +1119855,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1120141,7 +1120517,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1134133,7 +1134511,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1144435,7 +1144815,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1148559,7 +1148941,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1148955,7 +1149339,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1153844,22 +1154230,33 @@
       "taxonomy_hash": "78d74fc2567a4f1cb2f515d5ac35fa40aaca9ff8a92ed509b7831f75db2fbaae"
     },
     "id": "f328d8ed40d65356409a",
-    "status": "pending",
-    "reason": "collect_article_evidence",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "collect_article_evidence",
-      "decided_at": "2026-12-03T12:16:57.632556+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:50:55.636972+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "inohara-yoshihiko",
+      "miyake-ken"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00"
   },
   {
     "url": "https://note.com/1ichi15/n/n6ccbd2c139a0",
@@ -1159214,9 +1159611,9 @@
       "culture"
     ],
     "topic_ids": [
+      "history",
       "member",
-      "music",
-      "history"
+      "music"
     ],
     "auto_candidate": "pending",
     "decision": {
@@ -1175767,7 +1176164,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1176188,7 +1176587,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1191495,32 +1191896,33 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "2a2e2bb27b5c968ab3cd",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "coming-century",
       "v6"
     ],
-    "member_ids": [
-      "morita-go"
-    ],
+    "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-04T03:04:04.715359+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:50:56.310822+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
     "person_ids": [
       "morita-go"
-    ]
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00"
   },
   {
     "url": "https://note.com/kareisun/n/n93caa901869c",
@@ -1212201,7 +1212603,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -1221932,8 +1222336,8 @@
       "culture"
     ],
     "topic_ids": [
-      "member",
       "media",
+      "member",
       "performance"
     ],
     "auto_candidate": "pending",
@@ -1232184,7 +1232588,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "published",
@@ -1235581,7 +1235987,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1240076,22 +1240484,31 @@
       "taxonomy_hash": "78d74fc2567a4f1cb2f515d5ac35fa40aaca9ff8a92ed509b7831f75db2fbaae"
     },
     "id": "22a99384448595732fc4",
-    "status": "pending",
-    "reason": "collect_article_evidence",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "member"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "collect_article_evidence",
-      "decided_at": "2026-12-03T12:17:00.548099+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:50:57.194442+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "morita-go"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00"
   },
   {
     "url": "https://note.com/todakamasahiro/n/n234d33f61009",
@@ -1248080,29 +1248497,35 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "4f7e5ac80b7db2079b28",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
       "kat-tun"
     ],
-    "member_ids": [
-      "kamenashi-kazuya",
-      "akanishi-jin"
-    ],
+    "member_ids": [],
     "song_ids": [],
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "history",
+      "live",
+      "member",
+      "performance"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T13:02:17.883089+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:50:57.332198+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kamenashi-kazuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00"
   },
   {
     "url": "https://otakunosoubi.com/entry/2026/08/15/210316",
@@ -1248583,7 +1249006,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1248904,7 +1249329,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1249163,7 +1249590,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1252338,7 +1252767,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1253241,7 +1253672,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1256619,7 +1257052,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1260107,7 +1260542,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1265443,7 +1265880,9 @@
     "category_ids": [
       "jp-male"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1267419,7 +1267858,9 @@
     "category_ids": [
       "culture"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1269065,7 +1269506,9 @@
     "category_ids": [
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1279485,7 +1279928,9 @@
       "starto"
     ],
     "topic_ids": [
-      "live"
+      "live",
+      "member",
+      "music"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-03T11:55:47.074860+00:00",
@@ -1279496,7 +1279941,10 @@
       "decided_at": "2026-12-03T12:03:31.245213+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "shibutani-subaru"
+    ]
   },
   {
     "url": "https://kuzuson.hatenablog.com/entry/2016/09/05/014557",
@@ -1284874,7 +1285322,10 @@
       "decided_at": "2026-12-03T12:03:31.509523+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-7d0bb9e5a1b57a92af"
+    ]
   },
   {
     "url": "https://t-houka.hatenadiary.org/entry/20050727/1122477488",
@@ -1288360,7 +1288811,9 @@
       "starto"
     ],
     "topic_ids": [
-      "music"
+      "member",
+      "music",
+      "performance"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-03T11:55:47.074860+00:00",
@@ -1288445,7 +1288898,9 @@
       "starto"
     ],
     "topic_ids": [
-      "media"
+      "media",
+      "member",
+      "performance"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-03T11:55:47.074860+00:00",
@@ -1288922,7 +1289377,10 @@
       "jp-male",
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-03T11:55:47.074860+00:00",
     "decision": {
@@ -1291174,6 +1291632,9 @@
       "starto"
     ],
     "topic_ids": [
+      "live",
+      "media",
+      "member",
       "performance"
     ],
     "auto_candidate": "pending",
@@ -1295125,6 +1295586,7 @@
       "starto"
     ],
     "topic_ids": [
+      "member",
       "performance"
     ],
     "auto_candidate": "pending",
@@ -1297586,6 +1298048,7 @@
       "starto"
     ],
     "topic_ids": [
+      "member",
       "performance"
     ],
     "auto_candidate": "pending",
@@ -1300655,6 +1301118,7 @@
       "starto"
     ],
     "topic_ids": [
+      "member",
       "music",
       "performance"
     ],
@@ -1303103,7 +1303567,9 @@
       "starto"
     ],
     "topic_ids": [
-      "live"
+      "live",
+      "member",
+      "performance"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-03T11:55:47.074860+00:00",
@@ -1305076,8 +1305542,8 @@
     },
     "migration_cohort": "new",
     "person_ids": [
-      "nakamura-kaito",
-      "p-006d127b2c3d261f36"
+      "abe-aran",
+      "nakamura-kaito"
     ]
   },
   {
@@ -1308792,7 +1309258,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1313348,7 +1313816,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1318494,7 +1318964,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1338327,7 +1338799,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1344133,7 +1344607,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1409492,7 +1409968,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1409795,7 +1410273,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1409858,7 +1410338,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1444256,7 +1444738,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1444551,7 +1445035,9 @@
       "kpop",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1444690,7 +1445176,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1447567,7 +1448055,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1451246,7 +1451736,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1451417,7 +1451909,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1451480,7 +1451974,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1451549,7 +1452045,9 @@
       "stardust",
       "starto"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1451804,7 +1452302,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1453468,7 +1453968,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1453552,7 +1454054,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1461759,7 +1462263,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1461968,7 +1462474,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1483578,7 +1484086,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-03T21:07:24.258253+00:00",
     "decision": {
@@ -1483640,7 +1484150,9 @@
     "category_ids": [
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-03T21:07:24.258253+00:00",
     "decision": {
@@ -1484479,7 +1484991,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1502121,7 +1502635,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1505575,7 +1506091,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1510193,7 +1510711,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1510771,7 +1511291,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1511064,7 +1511586,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1511263,7 +1511787,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1526267,7 +1526793,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1535940,7 +1536468,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1537170,7 +1537700,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1537233,7 +1537765,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1537298,7 +1537832,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1537587,7 +1538123,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1538469,7 +1539007,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1552959,7 +1553499,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1557705,7 +1558247,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1560176,8 +1560720,8 @@
       "stardust"
     ],
     "topic_ids": [
-      "member",
       "live",
+      "member",
       "performance"
     ],
     "auto_candidate": "pending",
@@ -1567989,7 +1568533,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1570332,7 +1570878,9 @@
       "jp-male",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1576302,7 +1576850,9 @@
       "stapla",
       "stardust"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1589448,8 +1589998,8 @@
       "culture"
     ],
     "topic_ids": [
-      "member",
-      "media"
+      "media",
+      "member"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-04T02:43:31.686951+00:00",
@@ -1589525,8 +1590075,8 @@
       "hello"
     ],
     "topic_ids": [
-      "member",
-      "live"
+      "live",
+      "member"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-04T02:43:31.686951+00:00",
@@ -1589733,9 +1590283,9 @@
       "48"
     ],
     "topic_ids": [
+      "creators",
       "member",
-      "music",
-      "creators"
+      "music"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-04T02:43:31.686951+00:00",
@@ -1589882,9 +1590432,9 @@
       "jp-female"
     ],
     "topic_ids": [
-      "member",
+      "history",
       "live",
-      "history"
+      "member"
     ],
     "auto_candidate": "pending",
     "site_added_at": "2026-12-04T02:43:31.686951+00:00",
@@ -1590435,7 +1590985,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-04T02:55:14.213050+00:00",
     "decision": {
@@ -1591190,7 +1591742,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "site_added_at": "2026-12-04T02:55:14.213050+00:00",
     "decision": {
@@ -1596438,7 +1596992,9 @@
     "category_ids": [
       "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1602946,7 +1603502,9 @@
     "category_ids": [
       "sakamichi"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1603009,7 +1603567,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1603072,7 +1603632,9 @@
     "category_ids": [
       "48"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "member"
+    ],
     "auto_candidate": "published",
     "decision": {
       "result": "archive",
@@ -1607311,6 +1607873,2643 @@
       "method": "automatic",
       "reason": "insufficient_context",
       "decided_at": "2026-12-04T08:16:16.788941+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://abcjesnowhiii.hatenablog.jp/entry/2015/11/07/150634",
+    "author_id": "auto-7d0dfa60d45d9012",
+    "title": "岩本照くんがリア恋枠なのは何故か。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2015-11-07T06:06:34+00:00",
+    "verification_url": "https://abcjesnowhiii.hatenablog.jp/entry/2015/11/07/150634",
+    "origin": "manual",
+    "status": "published",
+    "id": "423abaea8b3040aa46ad",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "iwamoto-hikaru"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.324012+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://abcjesnowhiii.hatenablog.jp/entry/2016/08/15/120136",
+    "author_id": "auto-7d0dfa60d45d9012",
+    "title": "サマステ 高橋海人/Snow Man/Love-tune公演②",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2016-08-15T03:01:36+00:00",
+    "verification_url": "https://abcjesnowhiii.hatenablog.jp/entry/2016/08/15/120136",
+    "origin": "manual",
+    "status": "published",
+    "id": "8074df768423c5ed1773",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "takahashi-kaito"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.324850+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://abcjesnowhiii.hatenablog.jp/entry/2017/04/18/132740",
+    "author_id": "auto-7d0dfa60d45d9012",
+    "title": "ジェシーくんに思うこと",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2017-04-18T04:27:40+00:00",
+    "verification_url": "https://abcjesnowhiii.hatenablog.jp/entry/2017/04/18/132740",
+    "origin": "manual",
+    "status": "published",
+    "id": "91c3779d29ce5d5bef6f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "jesse"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.325562+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://abcjesnowhiii.hatenablog.jp/entry/2017/10/28/013613",
+    "author_id": "auto-7d0dfa60d45d9012",
+    "title": "岩本照くんは天性のアイドルだという話。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2017-10-27T16:36:13+00:00",
+    "verification_url": "https://abcjesnowhiii.hatenablog.jp/entry/2017/10/28/013613",
+    "origin": "manual",
+    "status": "published",
+    "id": "c4c6ce882b6597e7b676",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "iwamoto-hikaru"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.326317+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/arii888/entry-12940315443.html",
+    "author_id": "auto-227e8c9bb1eca8fa",
+    "title": "二宮和也ファンミーティング“Show Case”配信の感想。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2025-10-22T14:58:38+00:00",
+    "verification_url": "https://ameblo.jp/arii888/entry-12940315443.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "da7eeaa365d9ad0e803f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ninomiya-kazunari"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.327137+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/conconcinema/entry-12441001440.html",
+    "author_id": "auto-2fdda21c2190ec74",
+    "title": "やはりSMAPは特別だった。スター・木村拓哉と俳優・稲垣吾郎の二つの映画。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-02-19T22:25:12+00:00",
+    "verification_url": "https://ameblo.jp/conconcinema/entry-12441001440.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "bc701d37d3c74541f8ab",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "inagaki-goro",
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.328006+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/dreamiymima/entry-12961211447.html",
+    "author_id": "auto-8fef55cc8d6a5130",
+    "title": "2026　諸星和己ライブ",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-03-28T13:22:54+00:00",
+    "verification_url": "https://ameblo.jp/dreamiymima/entry-12961211447.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "147f310a56932f8331a5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "morohoshi-kazumi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.328719+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/en-snow/entry-12877357494.html",
+    "author_id": "auto-26c0e9d083fc5d71",
+    "title": "香取慎吾の“Circus Funk” Festivalな代々木第一体育館初日！",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2024-12-03T14:44:53+00:00",
+    "verification_url": "https://ameblo.jp/en-snow/entry-12877357494.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "02d86321ad0a07cc987f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "katori-shingo"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.329567+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/meadows75/entry-12795733342.html",
+    "author_id": "auto-6ca56f22d6c7da00",
+    "title": "郷ひろみのライバル達（4）　田原俊彦",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2023-03-28T23:57:16+00:00",
+    "verification_url": "https://ameblo.jp/meadows75/entry-12795733342.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "f7f6dac13dfe4acaa438",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "go-hiromi",
+      "tahara-toshihiko"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.330332+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/uphighnotes/entry-12923570121.html",
+    "author_id": "starto-cef18e495b42cc04",
+    "title": "諸星和己さん Birthday Live～Volt-age55",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2025-08-17T04:47:10+00:00",
+    "verification_url": "https://ameblo.jp/uphighnotes/entry-12923570121.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "76c361ee909a70cdf386",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "morohoshi-kazumi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.331142+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/vivakoviba/entry-12690993007.html",
+    "author_id": "auto-263827ff48b7cc94",
+    "title": "【大優勝】10の作品から選ぶ小島健のベスト演技【主演顔】",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2021-08-08T00:08:39+00:00",
+    "verification_url": "https://ameblo.jp/vivakoviba/entry-12690993007.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "0d3bc8761286c654f2c6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kojima-ken"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.331951+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/vivakoviba/entry-12744219315.html",
+    "author_id": "auto-263827ff48b7cc94",
+    "title": "【第2弾】小島健さんの演技仕事を振り返る【ドラマが待てない】",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2022-06-04T00:00:24+00:00",
+    "verification_url": "https://ameblo.jp/vivakoviba/entry-12744219315.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "74e7f994b54ae2fe870a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kojima-ken"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.332752+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://attt5attt.hatenablog.com/entry/20140801/1406855844",
+    "author_id": "auto-5442037bb1679f57",
+    "title": "怪物くん関連の自アカの呟きまとめ",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2014-08-01T01:17:24+00:00",
+    "verification_url": "https://attt5attt.hatenablog.com/entry/20140801/1406855844",
+    "origin": "manual",
+    "status": "published",
+    "id": "fd0578e88a0a5806f739",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.333494+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://attt5attt.hatenablog.com/entry/20140801/1406855913",
+    "author_id": "auto-5442037bb1679f57",
+    "title": "魔王関連の自アカの呟きまとめ",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2014-08-01T01:18:33+00:00",
+    "verification_url": "https://attt5attt.hatenablog.com/entry/20140801/1406855913",
+    "origin": "manual",
+    "status": "published",
+    "id": "2b09d53dbc945819393c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.334219+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://attt5attt.hatenablog.com/entry/20160509/p1",
+    "author_id": "auto-5442037bb1679f57",
+    "title": "大野智さんの、これまでのラブシーンと、そして世界一難しい恋への期待",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2016-05-08T15:00:00+00:00",
+    "verification_url": "https://attt5attt.hatenablog.com/entry/20160509/p1",
+    "origin": "manual",
+    "status": "published",
+    "id": "e2ff5cffb2e35bd873c1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.335045+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bunshun.jp/articles/-/1146",
+    "author_id": "auto-146abf09d18f0b40",
+    "title": "木村拓哉「A LIFE」に見る“職人技”と“鮮度”",
+    "verified_at": "2026-12-04",
+    "verification": "『A LIFE』を題材に、職業ドラマでの木村拓哉の見せ方を同時代に論じたテレビ評。",
+    "published_at": "2017-01-29T02:00:00+00:00",
+    "verification_url": "https://bunshun.jp/articles/-/1146",
+    "byline": "片町 由似子",
+    "origin": "manual",
+    "status": "published",
+    "id": "688e7017d3a48e97d344",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.335825+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://dyhmfs.hatenablog.jp/entry/2022/11/20/150012",
+    "author_id": "auto-bf79d76abb78b5d8",
+    "title": "第1回佐藤勝利キャラクター総選挙！結果発表（2022）",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2022-11-20T06:00:12+00:00",
+    "verification_url": "https://dyhmfs.hatenablog.jp/entry/2022/11/20/150012",
+    "origin": "manual",
+    "status": "published",
+    "id": "5f1e71e98c790d0e0fe4",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "sato-shori"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.336639+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://dyhmfs.hatenablog.jp/entry/20251127/1764169200",
+    "author_id": "auto-bf79d76abb78b5d8",
+    "title": "祝連ドラ初主演＆祝28歳！第1回松島聡キャラクター総選挙",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2025-11-26T15:00:00+00:00",
+    "verification_url": "https://dyhmfs.hatenablog.jp/entry/20251127/1764169200",
+    "origin": "manual",
+    "status": "published",
+    "id": "150a86a99d8041129676",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsushima-so"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.337469+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://dyhmfs.hatenablog.jp/entry/20261127/1795705200",
+    "author_id": "auto-bf79d76abb78b5d8",
+    "title": "松島聡 歴代ソロパート選手権｜結果発表 ～デビュー15周年・29歳のお誕生日に寄せて～",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-11-26T15:00:00+00:00",
+    "verification_url": "https://dyhmfs.hatenablog.jp/entry/20261127/1795705200",
+    "origin": "manual",
+    "status": "published",
+    "id": "21ff2c6520cd718912a4",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsushima-so"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.338367+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://fujipon.hatenadiary.com/entry/20041124/p1",
+    "author_id": "auto-db6b7b9488007a55",
+    "title": "ハウルの動く城",
+    "verified_at": "2026-12-04",
+    "verification": "抑制した声の演技を『あすなろ白書』と比較し、俳優の既存イメージが役柄にもたらす効果を評している。",
+    "published_at": "2004-11-24",
+    "verification_url": "https://fujipon.hatenadiary.com/entry/20041124/p1",
+    "origin": "manual",
+    "status": "published",
+    "id": "dd8952e3baba75dd8135",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.339057+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://joshi-spa.jp/1305933",
+    "author_id": "auto-97829f60c8c516aa",
+    "title": "退所から約5年――役者として再ブレイク中の錦戸亮、妖しい＆怪しい“危ないキャラ”こそ真骨頂だった？",
+    "verified_at": "2026-12-04",
+    "verification": "退所後の役柄を以前の作品と比較し、危うさを帯びた演技の特徴を論じる。",
+    "published_at": "2024-06-19T06:46:56+00:00",
+    "verification_url": "https://joshi-spa.jp/1305933",
+    "origin": "manual",
+    "status": "published",
+    "id": "c843f4c8d48b7be9a387",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nishikido-ryo"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.339992+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://jump-dream-room.hatenablog.com/entry/2016/10/11/090444",
+    "author_id": "auto-0b16e8b4d762712a",
+    "title": "中居正広司会の音楽番組「UTAGE秋の祭典！２０１６年１０日４日/テレビ感想＆あらすじネタバレ注意・KABAちゃんが振付をし、梅沢富美男さんが着付けとメイクと歌を歌うのを担当し、キスマイメンバーで舞祭組の横尾渉さんと二…",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2016-10-11T00:04:44+00:00",
+    "verification_url": "https://jump-dream-room.hatenablog.com/entry/2016/10/11/090444",
+    "origin": "manual",
+    "status": "published",
+    "id": "ae8b1247162343f3274b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "yokoo-wataru"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.341277+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kazunokotan.hatenablog.com/entry/kyojyo-kimura_takuya",
+    "author_id": "auto-243d839df2d4185d",
+    "title": "「教場」はキムタク、フジテレビにとって起死回生の一作となるか？",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-01-14T15:00:15+00:00",
+    "verification_url": "https://kazunokotan.hatenablog.com/entry/kyojyo-kimura_takuya",
+    "origin": "manual",
+    "status": "published",
+    "id": "5b338847c159ca5795f8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.342109+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kensakumaigo.hatenablog.com/entry/20160131/p1",
+    "author_id": "auto-0ae853f43c6b388f",
+    "title": "香取慎吾さんの年齢相応の演技への挑戦",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2016-01-30T15:00:00+00:00",
+    "verification_url": "https://kensakumaigo.hatenablog.com/entry/20160131/p1",
+    "origin": "manual",
+    "status": "published",
+    "id": "dc3bcdf96a2c7e2dda7a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "katori-shingo"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.342849+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kumogakure.hatenablog.com/entry/2020/10/02/023325",
+    "author_id": "auto-b03534b46f938d03",
+    "title": "『ミッドナイトスワン』──草薙剛の「引き」の演技がすばらしい（★★★★★）",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-10-01T17:33:25+00:00",
+    "verification_url": "https://kumogakure.hatenablog.com/entry/2020/10/02/023325",
+    "origin": "manual",
+    "status": "published",
+    "id": "c1db2b9d88f509371e3f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kusanagi-tsuyoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.343709+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/46270",
+    "author_id": "auto-5985706456ef3ec0",
+    "title": "郷ひろみが30代で挑んだ〈昭和のトップアイドル〉からの脱皮――86～94年のライブ映像が蘇る「GOLDEN STAGE」を徹底解剖!",
+    "verified_at": "2026-12-04",
+    "verification": "1986年から1994年の公演映像に沿って、30代の郷ひろみの歌とライブの転換を振り返る。",
+    "published_at": "2026-10-09T03:00:00+00:00",
+    "verification_url": "https://mikiki.tokyo.jp/articles/-/46270",
+    "byline": "大窪 由香",
+    "origin": "manual",
+    "status": "published",
+    "id": "d3626f8dda46c9a7c85f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "go-hiromi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.344725+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nazpipi.hatenablog.com/entry/2020/12/20/172153",
+    "author_id": "auto-2399f367114f422f",
+    "title": "松本潤さんのソロ曲をもっとJr.に歌ってほしい〜勝手に６選",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-12-20T08:21:53+00:00",
+    "verification_url": "https://nazpipi.hatenablog.com/entry/2020/12/20/172153",
+    "origin": "manual",
+    "status": "published",
+    "id": "348d1af3b9238968be49",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsumoto-jun"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.345548+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nikkan-spa.jp/2106782",
+    "author_id": "auto-1dde33d682b89d61",
+    "title": "「相葉雅紀の“演技力”に批判」は正当なのか。真面目、誠実…“幅が狭い”役柄ゆえの意外な評価とは",
+    "verified_at": "2026-12-04",
+    "verification": "相葉雅紀に繰り返し配される役柄の誠実さを作品ごとに検討する。",
+    "published_at": "2025-07-23T06:52:55+00:00",
+    "verification_url": "https://nikkan-spa.jp/2106782",
+    "origin": "manual",
+    "status": "published",
+    "id": "cbcb539a346eece6be84",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "aiba-masaki"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.346473+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/aidatoji/n/n59ce089efdf9",
+    "author_id": "aidatoji",
+    "title": "木村拓哉はなぜ比喩的表現を用いるのか。",
+    "verified_at": "2026-12-04",
+    "verification": "取材時の答え方から、比喩と具体性の関係を読む。本文末の日付とnote掲載日を区別した。",
+    "published_at": "2018-05-22",
+    "verification_url": "https://note.com/aidatoji/n/n59ce089efdf9",
+    "origin": "manual",
+    "status": "published",
+    "id": "4ea545606cc42a0d3c1c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.347236+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/aidatoji/n/n88204db82371",
+    "author_id": "aidatoji",
+    "title": "そのひとだけのもの。『夜明けのすべて』の松村北斗について。",
+    "verified_at": "2026-12-04",
+    "verification": "登場人物の動作の速度から、設定だけでは説明できない日常の演技を読む。",
+    "published_at": "2024-01-26",
+    "verification_url": "https://note.com/aidatoji/n/n88204db82371",
+    "origin": "manual",
+    "status": "published",
+    "id": "234756eab209c7a3e33a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsumura-hokuto"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.348040+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/antena_life/n/n220781fd1c13",
+    "author_id": "antena_life",
+    "title": "キムタク",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-09-14T11:11:08+00:00",
+    "verification_url": "https://note.com/antena_life/n/n220781fd1c13",
+    "origin": "manual",
+    "status": "published",
+    "id": "fce545e49fc404bbdf3a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.348681+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kokiono/n/n50b0cd143d42",
+    "author_id": "kokiono",
+    "title": "模範としての木村拓哉＜逸脱と強さ＞",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-12-12T11:57:02+00:00",
+    "verification_url": "https://note.com/kokiono/n/n50b0cd143d42",
+    "origin": "manual",
+    "status": "published",
+    "id": "c9e4e70d5bafae2626f2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.349439+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kokiono/n/n5afc63cec032",
+    "author_id": "kokiono",
+    "title": "男・岩橋玄樹の魅力を，タメの男オタ／ジャニーズ研究者の目線で語る",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-12-23T12:00:00+00:00",
+    "verification_url": "https://note.com/kokiono/n/n5afc63cec032",
+    "origin": "manual",
+    "status": "published",
+    "id": "02d5b6530f25ec66129d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "iwahashi-genki"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.350269+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/kokiono/n/n6a0bb9e65d5f",
+    "author_id": "kokiono",
+    "title": "森田剛は怖いけど、カッコ／カワいい。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-12-30T09:30:00+00:00",
+    "verification_url": "https://note.com/kokiono/n/n6a0bb9e65d5f",
+    "origin": "manual",
+    "status": "published",
+    "id": "5ff277f2fed26a99b269",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "morita-go"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.351021+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/lady_go/n/n4d797625edf5",
+    "author_id": "lady_go",
+    "title": "松本潤と藤井流星における ライブ演出の真髄",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-07-10T11:50:14+00:00",
+    "verification_url": "https://note.com/lady_go/n/n4d797625edf5",
+    "origin": "manual",
+    "status": "published",
+    "id": "ab0e1627a636bf7d321b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "fujii-ryusei",
+      "matsumoto-jun"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.351778+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/mikumayutan32/n/n8786e94883a8",
+    "author_id": "mikumayutan32",
+    "title": "振り返ると、いつもそこに木村拓哉がいた",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2025-02-27T22:35:14+00:00",
+    "verification_url": "https://note.com/mikumayutan32/n/n8786e94883a8",
+    "origin": "manual",
+    "status": "published",
+    "id": "98a6272226dffd1cd735",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.352542+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/pocket_tune/n/ne548780d2f8d",
+    "author_id": "pocket_tune",
+    "title": "【ARASHI's Diary】ラッパーとしての櫻井翔",
+    "verified_at": "2026-12-04",
+    "verification": "ドキュメンタリーでの発言と具体曲から、櫻井翔が観客にラップを馴染ませる方法を読む。",
+    "published_at": "2020-06-03T23:04:19+00:00",
+    "verification_url": "https://note.com/pocket_tune/n/ne548780d2f8d",
+    "origin": "manual",
+    "status": "published",
+    "id": "5fce2e6286a8164f2867",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "sakurai-sho"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.353345+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/ryo1984fukushima/n/n5c4a73ba7ea3",
+    "author_id": "ryo1984fukushima",
+    "title": "ある映画ファンが涙を流した木村拓哉の一言。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2024-11-25T00:13:49+00:00",
+    "verification_url": "https://note.com/ryo1984fukushima/n/n5c4a73ba7ea3",
+    "origin": "manual",
+    "status": "published",
+    "id": "9839a597b5fe2183c4a3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.354234+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/shimodaakihiro/n/n6b9f44474d3b",
+    "author_id": "shimodaakihiro",
+    "title": "木村拓哉という“頑張らないスター”",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2024-02-25T13:53:35+00:00",
+    "verification_url": "https://note.com/shimodaakihiro/n/n6b9f44474d3b",
+    "origin": "manual",
+    "status": "published",
+    "id": "dd38bc0148ec65312232",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.354989+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/signalright/n/na22669475125",
+    "author_id": "signalright",
+    "title": "公営競技ネット配信黎明期仲間同士で、森且行選手SG優勝日本一を語り合う",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-11-11T11:54:24+00:00",
+    "verification_url": "https://note.com/signalright/n/na22669475125",
+    "origin": "manual",
+    "status": "published",
+    "id": "db1e4ed1f158ac37a34a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mori-katsuyuki"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.355824+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/since20211031/n/nb82835b18f66",
+    "author_id": "since20211031",
+    "title": "「キムタクは音痴」がわからない話",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-09-06T07:17:39+00:00",
+    "verification_url": "https://note.com/since20211031/n/nb82835b18f66",
+    "origin": "manual",
+    "status": "published",
+    "id": "9c3ea57d03db31402649",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.356658+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/socool/n/na916816932a2",
+    "author_id": "socool",
+    "title": "平野紫耀の歌声のおいしい所",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-09-25T01:09:27+00:00",
+    "verification_url": "https://note.com/socool/n/na916816932a2",
+    "origin": "manual",
+    "status": "published",
+    "id": "8b5bf08a9a93dd9c491e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "hirano-sho"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.357405+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/surf_literature/n/n1b69259e9a09",
+    "author_id": "surf_literature",
+    "title": "「令和では形式張った時間を生きてちゃだめですよ」と話す堂本剛は最高でした。ENDRECHERI at 横浜アリーナ",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-06-01T13:31:34+00:00",
+    "verification_url": "https://note.com/surf_literature/n/n1b69259e9a09",
+    "origin": "manual",
+    "status": "published",
+    "id": "f288d4cd2a73fa861450",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "live",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "domoto-tsuyoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.358367+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/t_o_m_6_6_/n/n5a12675fffec",
+    "author_id": "t_o_m_6_6_",
+    "title": "TOKIOはバンドだし、長瀬智也はミュージシャン",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2025-10-06T02:32:08+00:00",
+    "verification_url": "https://note.com/t_o_m_6_6_/n/n5a12675fffec",
+    "origin": "manual",
+    "status": "published",
+    "id": "57cab401838bc1e1b0b7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokio"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nagase-tomoya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.359164+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/takashizeki/n/n789279347782",
+    "author_id": "takashizeki",
+    "title": "演技レッスン【木村拓哉さんの演技の秘密】",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2021-08-07T02:17:00+00:00",
+    "verification_url": "https://note.com/takashizeki/n/n789279347782",
+    "origin": "manual",
+    "status": "published",
+    "id": "88518794b66fef697e98",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.359916+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/tasty_zinnia953/n/n6c5cde1365f6",
+    "author_id": "tasty_zinnia953",
+    "title": "［映画レビュー］2021年公開、岡田准一主演『燃えよ剣』。憎まれても、追われても、それでもけっして剣を捨てなかった男の生き様！",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2026-03-21T10:19:09+00:00",
+    "verification_url": "https://note.com/tasty_zinnia953/n/n6c5cde1365f6",
+    "origin": "manual",
+    "status": "published",
+    "id": "11e8eba0e0d49e9cec95",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "okada-junichi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.360919+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/tr413/n/n66c06add46c7",
+    "author_id": "tr413",
+    "title": "裏切られてもむせび泣いても、香取慎吾は前を向く：『凪待ち』レビュー",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-07-08T13:26:30+00:00",
+    "verification_url": "https://note.com/tr413/n/n66c06add46c7",
+    "origin": "manual",
+    "status": "published",
+    "id": "c5b284cf1b61358c1461",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "katori-shingo"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.361761+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/yoshirei_note/n/nf404353d363b",
+    "author_id": "yoshirei_note",
+    "title": "木村拓哉は、100均の女をお姫様に変える。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2023-04-24T08:46:15+00:00",
+    "verification_url": "https://note.com/yoshirei_note/n/nf404353d363b",
+    "origin": "manual",
+    "status": "published",
+    "id": "ddfb4ac80f0cf9945c43",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.362537+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ochi-2000.hatenablog.com/entry/2020/02/05/103216",
+    "author_id": "auto-3ee0e346df9088ad",
+    "title": "二階堂高嗣くんに落ちた備忘録",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-02-05T01:32:16+00:00",
+    "verification_url": "https://ochi-2000.hatenablog.com/entry/2020/02/05/103216",
+    "origin": "manual",
+    "status": "published",
+    "id": "91f0bd6d3413dc8d62df",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nikaido-takashi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.363270+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://peat.hatenablog.com/entry/20050405/p1",
+    "author_id": "auto-d5d349f85bf5d985",
+    "title": "「荒神」　新感線",
+    "verified_at": "2026-12-04",
+    "verification": "森田剛の初舞台を、殺陣やキャストとの組み合わせまで含めて記録した2005年の劇評。",
+    "published_at": "2005-04-05",
+    "verification_url": "https://peat.hatenablog.com/entry/20050405/p1",
+    "origin": "manual",
+    "status": "published",
+    "id": "f3866b45a732b4691c34",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "morita-go"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.363964+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pumpkin2686.hatenablog.com/entry/2020/08/04/210943",
+    "author_id": "starto-a7abd1c68a50ab36",
+    "title": "SUMMER PARADISE2020 川島如恵留／中村海人公演を見て",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-08-04T12:09:43+00:00",
+    "verification_url": "https://pumpkin2686.hatenablog.com/entry/2020/08/04/210943",
+    "origin": "manual",
+    "status": "published",
+    "id": "a8cf7b419ffa36cdce6c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kawashima-noel",
+      "nakamura-kaito"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.364785+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ranne0915.hatenablog.jp/entry/2017/06/15/120054",
+    "author_id": "auto-47b08ab0d9fe06fa",
+    "title": "NEVERLANDの住人 〜加藤シゲアキ編①(印象編)〜",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2017-06-15T03:00:54+00:00",
+    "verification_url": "https://ranne0915.hatenablog.jp/entry/2017/06/15/120054",
+    "origin": "manual",
+    "status": "published",
+    "id": "2d3ab559ccc1bb1d1d21",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kato-shigeaki"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.365591+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2021/11/post-902876.html",
+    "author_id": "auto-7b893f89a9e540e4",
+    "title": "木村拓哉の魅力は俳優のみにとどまらない　ソロアーティストとしての素晴らしさ",
+    "verified_at": "2026-12-04",
+    "verification": "作家提供曲を比較し、ロックの緩急と吐息の混じる歌唱の違いを捉える。",
+    "published_at": "2021-11-15T07:00:12+00:00",
+    "verification_url": "https://realsound.jp/2021/11/post-902876.html",
+    "byline": "むらたかもめ",
+    "origin": "manual",
+    "status": "published",
+    "id": "0cbdcbde84d966c92bae",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "live",
+      "media",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.366458+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2026/07/post-2457672.html",
+    "author_id": "auto-7b893f89a9e540e4",
+    "title": "水谷豊が絶賛「本当に素晴らしい」　俳優・稲垣吾郎の演技に宿る“揺らぎ”の表現　伊藤蘭、趣里……縁で繋がる関係性",
+    "verified_at": "2026-12-04",
+    "verification": "水谷豊との対談から、稲垣の接続詞へのこだわりと台本との向き合い方を読む。",
+    "published_at": "2026-07-12T20:50:45+00:00",
+    "verification_url": "https://realsound.jp/2026/07/post-2457672.html",
+    "byline": "佐藤結衣",
+    "origin": "manual",
+    "status": "published",
+    "id": "abec63312ef84470bf36",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "inagaki-goro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.367448+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://saekic.hateblo.jp/entry/2023/02/04/232450",
+    "author_id": "auto-e83261583b2dfc56",
+    "title": "太陽が昇り、君が世界を照らした。（あるいは、いかにして藤原丈一郎というわたしの太陽に廻り逢ってしまったのか、その一部始終）",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2023-02-04T14:24:50+00:00",
+    "verification_url": "https://saekic.hateblo.jp/entry/2023/02/04/232450",
+    "origin": "manual",
+    "status": "published",
+    "id": "51ee35a25368df96b5f1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "fujiwara-joichiro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.368441+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://saekic.hateblo.jp/entry/2024/01/04/230726",
+    "author_id": "auto-e83261583b2dfc56",
+    "title": "anan No.2370 藤原丈一郎 一本気な愛。によせて",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2024-01-04T14:07:26+00:00",
+    "verification_url": "https://saekic.hateblo.jp/entry/2024/01/04/230726",
+    "origin": "manual",
+    "status": "published",
+    "id": "ffbe6576a33873f0bae9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "fujiwara-joichiro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.369249+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://saekic.hateblo.jp/entry/2024/10/10/204559",
+    "author_id": "auto-e83261583b2dfc56",
+    "title": "藤原丈一郎の発話・文章における「ねん」「やよ」のもたらす効能についての一考察",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2024-10-10T11:45:59+00:00",
+    "verification_url": "https://saekic.hateblo.jp/entry/2024/10/10/204559",
+    "origin": "manual",
+    "status": "published",
+    "id": "9ed9a7f906e643ee7a69",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "fujiwara-joichiro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.370101+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://suzuki-naka.hatenadiary.jp/entry/20070912/1194440031",
+    "author_id": "auto-371e6afad621f011",
+    "title": "■",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2007-09-12T12:53:51+00:00",
+    "verification_url": "https://suzuki-naka.hatenadiary.jp/entry/20070912/1194440031",
+    "origin": "manual",
+    "status": "published",
+    "id": "c1f4f850f4050c37e84e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.370731+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://suzuki-naka.hatenadiary.jp/entry/20071101/1194500411",
+    "author_id": "auto-371e6afad621f011",
+    "title": "大野さんのソロ：「Ｒａｉｎ」について　その1",
+    "verified_at": "2026-12-04",
+    "verification": "振付のジャンプ、着地、指先を、DVDで足元が見える範囲まで明示して観察する。",
+    "published_at": "2007-11-01",
+    "verification_url": "https://suzuki-naka.hatenadiary.jp/entry/20071101/1194500411",
+    "origin": "manual",
+    "status": "published",
+    "id": "cf23ed10c83c5ec7f96b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.371508+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://suzuki-naka.hatenadiary.jp/entry/20080423/1208954828",
+    "author_id": "auto-371e6afad621f011",
+    "title": "新しいアルバム",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2008-04-23T12:47:08+00:00",
+    "verification_url": "https://suzuki-naka.hatenadiary.jp/entry/20080423/1208954828",
+    "origin": "manual",
+    "status": "published",
+    "id": "c8f8daf567b96815fc80",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.372187+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://suzuki-naka.hatenadiary.jp/entry/20090712/1247404343",
+    "author_id": "auto-371e6afad621f011",
+    "title": "踊る嵐、踊る大野智。",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2009-07-12T13:12:23+00:00",
+    "verification_url": "https://suzuki-naka.hatenadiary.jp/entry/20090712/1247404343",
+    "origin": "manual",
+    "status": "published",
+    "id": "e88e63977ff0e70e8cb4",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.372884+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://taku6100.hatenablog.com/entry/2019/02/22/065736",
+    "author_id": "auto-5bb62e00d401a06d",
+    "title": "映画『半世界』 ……稲垣吾郎と池脇千鶴の演技が素晴らしい秀作……",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2019-02-21T21:57:36+00:00",
+    "verification_url": "https://taku6100.hatenablog.com/entry/2019/02/22/065736",
+    "origin": "manual",
+    "status": "published",
+    "id": "2ca5a8e7467891929cd3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "inagaki-goro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.373765+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ure.pia.co.jp/articles/-/42188",
+    "author_id": "auto-ef34d27d79086312",
+    "title": "わたしたちは木村拓哉を“畏れる”がゆえに、「キムタク」と口にする――『木村拓哉＝玉手箱』論：第2章",
+    "verified_at": "2026-12-04",
+    "verification": "大衆が作った「キムタク」という像と、生放送のバラエティに本人がもたらす緊張を論じる。",
+    "published_at": "2015-08-06",
+    "verification_url": "https://ure.pia.co.jp/articles/-/42188",
+    "byline": "相田 冬二",
+    "origin": "manual",
+    "status": "published",
+    "id": "f16967711091a32f0876",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.374693+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ure.pia.co.jp/articles/-/42510",
+    "author_id": "auto-ef34d27d79086312",
+    "title": "わたしたちは皆、木村拓哉の「ほんとうの価値」を知らない“同族”である――『木村拓哉＝玉手箱』論：最終章",
+    "verified_at": "2026-12-04",
+    "verification": "『HERO』が「何をやってもキムタク」という評価の基準になった経緯を考える。",
+    "published_at": "2015-08-11",
+    "verification_url": "https://ure.pia.co.jp/articles/-/42510",
+    "byline": "相田 冬二",
+    "origin": "manual",
+    "status": "published",
+    "id": "9154aa1f72584e8fa372",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.375626+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://v-simple.hatenablog.com/entry/2017/07/24/001928",
+    "author_id": "starto-5e47425bcb47d57e",
+    "title": "坂本昌行 伝説のソロ曲『Shelter』",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2017-07-23T15:19:28+00:00",
+    "verification_url": "https://v-simple.hatenablog.com/entry/2017/07/24/001928",
+    "origin": "manual",
+    "status": "published",
+    "id": "36d857ee62e03ceb4c33",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "sakamoto-masayuki"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.376395+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/index.php/article/202206-kimuratakuya_hrstmcl",
+    "author_id": "auto-0e64e7a08287a5ef",
+    "title": "『未来への10カウント』木村拓哉の俳優としての魅力とは？「おじさんになったキムタク」をとくと見よ",
+    "verified_at": "2026-12-04",
+    "verification": "SMAP解散後に木村が演じた師匠や長く生きる人物を読み、加齢とスター像の変化を作品横断で解釈する。",
+    "published_at": "2022-06-02",
+    "verification_url": "https://www.cinra.net/index.php/article/202206-kimuratakuya_hrstmcl",
+    "byline": "成馬零一",
+    "origin": "manual",
+    "status": "published",
+    "id": "992c6c434e57b03660aa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.377326+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xx56xx.hatenablog.com/entry/2014/12/27/002933",
+    "author_id": "auto-67b7ab786f9aa70e",
+    "title": "私が稲垣吾郎さんにハマッた理由",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2014-12-26T15:29:33+00:00",
+    "verification_url": "https://xx56xx.hatenablog.com/entry/2014/12/27/002933",
+    "origin": "manual",
+    "status": "published",
+    "id": "bd05f4202a7c2cdadcca",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "inagaki-goro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.378063+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xx56xx.hatenablog.com/entry/2014/12/29/082703",
+    "author_id": "auto-67b7ab786f9aa70e",
+    "title": "稲垣吾郎に興味を持った人に聴いて欲しい稲垣吾郎ソロ曲５選",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2014-12-28T23:27:03+00:00",
+    "verification_url": "https://xx56xx.hatenablog.com/entry/2014/12/29/082703",
+    "origin": "manual",
+    "status": "published",
+    "id": "b95bd1c0a5bfabfd2d00",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "inagaki-goro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.378857+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xx56xx.hatenablog.com/entry/2015/12/26/233047",
+    "author_id": "auto-67b7ab786f9aa70e",
+    "title": "稲垣吾郎ファン的2015年３大ニュース",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2015-12-26T14:30:47+00:00",
+    "verification_url": "https://xx56xx.hatenablog.com/entry/2015/12/26/233047",
+    "origin": "manual",
+    "status": "published",
+    "id": "26341ea1af1541d3f8ee",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "inagaki-goro"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.379617+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://yabukota-love.hatenablog.jp/entry/2018/01/26/130416",
+    "author_id": "auto-9f42dd1102a8b607",
+    "title": "薮宏太くん♡祝28歳！！！",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2018-01-30T15:00:16+00:00",
+    "verification_url": "https://yabukota-love.hatenablog.jp/entry/2018/01/26/130416",
+    "origin": "manual",
+    "status": "published",
+    "id": "5ac8ddcbe9ba4f2ececa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "yabu-kota"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.380347+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://yakkofeemusiclog.hatenablog.com/entry/2020/04/29/190946",
+    "author_id": "auto-2fe6fa80807f7673",
+    "title": "曲ごとに歌声が変化するアーティスト① 大野智(嵐)",
+    "verified_at": "2026-12-04",
+    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
+    "published_at": "2020-04-29T10:09:46+00:00",
+    "verification_url": "https://yakkofeemusiclog.hatenablog.com/entry/2020/04/29/190946",
+    "origin": "manual",
+    "status": "published",
+    "id": "40d23466825bd87f3ddf",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "ohno-satoshi"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.381157+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://zassikousekisei.blog.jp/archives/50481871.html",
+    "author_id": "auto-d65046ee5eb811da",
+    "title": "山田洋次監督の身の丈の描き方/『武士の一分』木村拓哉",
+    "verified_at": "2026-12-04",
+    "verification": "失明の前後の目線と、相手を見ない殺陣の身体表現を比較する同時代評。",
+    "published_at": "2006-12-04",
+    "verification_url": "https://zassikousekisei.blog.jp/archives/50481871.html",
+    "origin": "manual",
+    "status": "published",
+    "id": "125fcde3498e6f97047b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kimura-takuya"
+    ],
+    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-04T12:51:05.381959+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"

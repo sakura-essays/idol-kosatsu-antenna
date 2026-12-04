@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f3866b45a732b4691c34","https://peat.hatenablog.com/entry/20050405/p1","「荒神」　新感線","auto-d5d349f85bf5d985","2005-04-05",[],[],[],["starto"],["live","media","member","performance"],null,null,null,["morita-go"]]];

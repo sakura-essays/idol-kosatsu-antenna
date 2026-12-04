@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9c3ea57d03db31402649","https://note.com/since20211031/n/nb82835b18f66","「キムタクは音痴」がわからない話","since20211031","2026-09-06T07:17:39+00:00",[],[],[],["starto"],["member","performance"],null,null,null,["kimura-takuya"]]];
