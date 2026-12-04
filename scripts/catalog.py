@@ -162,16 +162,19 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
             a['status']='excluded';a['reason']='掲載停止（再取得防止）';method='block'
         if a['status'] in ('published', 'archive'):
             explicit = o.get('person_ids') if o.get('reviewed_title') == a['title'] else None
+            verified_subject = explicit is not None or 'person_ids' in a
             if explicit is not None:
                 if not isinstance(explicit, list) or not set(explicit) <= people.people.keys():
                     raise ValueError('Unknown person_ids')
                 matched = set(explicit)
             elif 'person_ids' in a:
-                matched = set(a['person_ids']) & people.people.keys()
+                matched = {people.identities.get(ident, ident) for ident in a['person_ids']} & people.people.keys()
             else:
                 matched = people.from_title(a['title'], a['group_ids'])
             if matched:
                 a['person_ids'] = sorted(matched)
+                if verified_subject and any(topic['id'] == 'member' for topic in tax['topics']):
+                    a['topic_ids'] = sorted(set(a['topic_ids']) | {'member'})
             else:
                 a.pop('person_ids', None)
         else:
@@ -186,7 +189,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
     return records
 
 def load_catalog(*, include_people=False):
-    from archive_records import archive_batches
+    from archive_records import apply_person_reviews, archive_batches
     from autonomous import sources_for
     from person_discovery import STATE, merge_articles
     from publication import taxonomy_hash
@@ -209,5 +212,6 @@ def load_catalog(*, include_people=False):
         release_archives(records, now, settings.get('archive_daily_limit', 140),
                          settings.get('archive_author_daily_limit', 5))
         apply(records, sources, manual, moderation, tax, settings=settings, now=now, people=people)
+    apply_person_reviews(ROOT, records, people, tax)
     result = (list(records.values()), sources, tax)
     return (*result, people) if include_people else result

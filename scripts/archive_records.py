@@ -55,3 +55,26 @@ def archive_batches(root, records, sources, manual, moderation):
     return manual + metadata, {
         **moderation, 'articles': {**moderation.get('articles', {}), **overrides}
     }
+
+
+def apply_person_reviews(root, records, people, taxonomy):
+    """Apply verified person topics to published records without changing decisions."""
+    seen = set()
+    topic_ids = {topic['id'] for topic in taxonomy['topics']}
+    for path in batch_paths(root / 'config/person-subjects'):
+        for row in batch_rows(path):
+            url = canonical(row['url'])
+            article = records.get(url)
+            if (url in seen or not row.get('verified_at') or not row.get('verification')
+                    or not set(row['person_ids']) <= people.people.keys()
+                    or not set(row.get('topic_ids', [])) <= topic_ids):
+                raise ValueError(f'Invalid person review in {path}: {url}')
+            seen.add(url)
+            if (not article or article['status'] != 'published' or row['title'] != article['title']
+                    or row['author_id'] != article['author_id']):
+                continue
+            if row['person_ids']:
+                article['person_ids'] = sorted(set(row['person_ids']))
+                article['topic_ids'] = sorted(set(article['topic_ids']) | set(row.get('topic_ids', [])) | {'member'})
+            else:
+                article.pop('person_ids', None)

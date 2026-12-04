@@ -159,10 +159,17 @@ class Discovery:
                             if row.get('status') in ('pending', 'excluded'))
         self.errors = collections.Counter()
         self.metrics = collections.Counter()
-        self.group_counts = collections.Counter()
+        self.person_counts = collections.Counter()
         for row in records.values():
             if row.get('status') == 'published':
-                self.group_counts.update(row.get('discovery_people', []))
+                self.person_counts.update(row.get('person_ids', []))
+        priority_categories = set(self.config.get('priority_categories', []))
+        self.priority_groups = {
+            group['id'] for group in taxonomy['groups']
+            if group['category_id'] in priority_categories
+            or priority_categories.intersection(group.get('collection_category_ids', []))
+        }
+        self.priority_people = set(self.config.get('priority_people', []))
         self.group_writers = collections.Counter(g for source in sources for g in source.get('groups', []))
         self.added = []
         self.reconfirmed = set()
@@ -216,15 +223,22 @@ class Discovery:
             # At least half of each channel's budget follows the oldest-attempt order,
             # including people whose queries have found nothing.
             coverage = min((self.group_writers[g] for g in groups), default=0)
-            articles = max(row.get('accepted', 0), self.group_counts[ident])
+            canonical_id = person.get('id', ident)
+            articles = self.person_counts[canonical_id]
             historical = any(v.get('status') in ('former', 'no_longer_listed') for v in groups.values())
             date = person.get('first_seen', '')
             score = (bool(previous), coverage // 3, articles, not historical, date)
-            candidates.append((ident, previous, row.get('last_attempt', ''), tries, score))
+            focus = bool(self.priority_groups.intersection(groups) or canonical_id in self.priority_people)
+            candidates.append((ident, previous, row.get('last_attempt', ''), tries, score, focus))
         oldest = sorted(candidates, key=lambda item: (item[2], item[1], item[3], item[0]))[:(limit+1)//2]
         chosen = {item[0] for item in oldest}
         priority = sorted((item for item in candidates if item[0] not in chosen),
                           key=lambda item: (item[4], item[2], item[0]))
+        if limit > 1 and not any(item[5] for item in oldest):
+            focused = next((item for item in priority if item[5]), None)
+            if focused:
+                priority.remove(focused)
+                priority.insert(0, focused)
         return [item[0] for item in [*oldest, *priority[:limit-len(oldest)]]]
 
     def searches(self, bootstrap, *, draining=False):
@@ -251,7 +265,10 @@ class Discovery:
             for ident in shortlist:
                 person = self.search_people[ident]
                 row = self.history.setdefault(ident, {}).setdefault(channel, {})
-                name, modifier = search_query(person, row.get('round', 0))
+                attempt = row.get('round', 0)
+                # Publisher tags are exact. Joined name/topic queries belong on
+                # the bookmark search route, which supports multiple terms.
+                name, modifier = search_query(person, attempt if channel == 'hatena-bookmark-person' else 2 * attempt)
                 if channel == 'hatena-bookmark-person' and person['memberships'] and not any(
                         strong and key == name_key(name) for key, strong in terms(person)):
                     affiliation = next(iter(person['memberships']))

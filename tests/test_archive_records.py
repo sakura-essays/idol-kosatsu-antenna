@@ -7,10 +7,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 
 from archive_backfill import listing, usable
-from archive_records import archive_batches
+from archive_records import apply_person_reviews, archive_batches
 from article_page import Page
 from build import FIELDS, write_article_data
 from feed import write
+from people import PersonIndex
 
 
 class ArchiveRecordsTest(unittest.TestCase):
@@ -55,6 +56,25 @@ class ArchiveRecordsTest(unittest.TestCase):
         records = {self.url: {'author_id': 'writer', 'status': 'published', 'decision': {'method': 'human'}}}
         articles, _ = self.load(records)
         self.assertEqual(len(articles), 1)
+
+    def test_subject_review_updates_only_matching_published_metadata(self):
+        tax = {'members': [{'id': 'person', 'name': '山田次郎', 'group_ids': []}],
+               'topics': [{'id': 'member'}, {'id': 'media'}]}
+        write(self.root / 'config/person-subjects/batch.json', [
+            {**self.row, 'person_ids': ['person'], 'topic_ids': ['media']}
+        ])
+        decision = {'method': 'human', 'reason': 'previous decision'}
+        for status, title in [('published', '過去記事'), ('published', '改題後'), ('excluded', '過去記事')]:
+            with self.subTest(status=status, title=title):
+                article = {**self.row, 'status': status, 'title': title, 'topic_ids': [], 'decision': decision}
+                apply_person_reviews(self.root, {self.url: article}, PersonIndex(tax), tax)
+                self.assertEqual(article['status'], status)
+                self.assertEqual(article['decision'], decision)
+                if status == 'published' and title == '過去記事':
+                    self.assertEqual(article['person_ids'], ['person'])
+                    self.assertEqual(article['topic_ids'], ['media', 'member'])
+                else:
+                    self.assertNotIn('person_ids', article)
 
 
     def test_legacy_pages_use_the_visible_publication_day(self):
