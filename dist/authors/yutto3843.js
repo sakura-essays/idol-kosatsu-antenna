@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["5e9cdca140496803eaba","https://note.com/yutto3843/n/n2cc214827b73","北川悠理が歩んだ5年間ー新しい色・光は愛ー　#悠理ちゃんとってもありがとうございました","yutto3843","2023-06-30T14:57:34+00:00",["nogizaka46"],[],[],["sakamichi"],["member"]]];
+window.ANTENNA.authorArticles=[["5e9cdca140496803eaba","https://note.com/yutto3843/n/n2cc214827b73","北川悠理が歩んだ5年間ー新しい色・光は愛ー　#悠理ちゃんとってもありがとうございました","yutto3843","2023-06-30T14:57:34+00:00",["nogizaka46"],[],[],["sakamichi"],["member"],null,null,null,["p-8df18391cc754894e0"]]];

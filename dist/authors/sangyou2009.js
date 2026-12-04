@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["003f834ea7b733ed0dcb","https://note.com/sangyou2009/n/n21f1e33325a3","知っているかなのか？スター性なのか？　前田敦子","sangyou2009","2026-11-21T03:23:25+00:00",["akb48"],["maeda-atsuko"],[],["48"],[]]];
+window.ANTENNA.authorArticles=[["003f834ea7b733ed0dcb","https://note.com/sangyou2009/n/n21f1e33325a3","知っているかなのか？スター性なのか？　前田敦子","sangyou2009","2026-11-21T03:23:25+00:00",["akb48"],["maeda-atsuko"],[],["48"],[],null,null,null,["maeda-atsuko"]]];

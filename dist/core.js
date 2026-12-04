@@ -21,20 +21,49 @@ function articleScopes(article, groups, design){
   if (article.group_ids.length > 1 || scopes.size > 1 || article.category_ids.includes('culture')) scopes.add('cross');
   return scopes;
 }
-function filter(rows, filters, groups = [], members = [], categories = []) {
-  const { q, category, group, topic, era, author, scope } = filters;
+const personKey = value => norm(value).replace(/[\s\u200b]+/g, '');
+function personLookup(people) {
+  const index = new Map();
+  for (const row of people) {
+    for (const value of [row.name, row.reading, ...(row.aliases || []), ...(row.nicknames || [])]) {
+      const key = personKey(value);
+      if (key.length < 2) continue;
+      if (!index.has(key)) index.set(key, new Set());
+      index.get(key).add(row.id);
+    }
+  }
+  return index;
+}
+function personQuery(query, index) {
+  const resolve = value => {
+    const ids = index.get(personKey(value));
+    return ids?.size === 1 ? [...ids][0] : '';
+  };
+  const single = resolve(query);
+  if (single) return [single];
+  const list = query.split(/[、,/／]+/);
+  const terms = (list.length > 1 ? list : query.split(/\s+(?:と\s+)?/)).filter(Boolean);
+  const ids = terms.map(resolve);
+  return ids.length > 1 && ids.every(Boolean) ? [...new Set(ids)] : [];
+}
+function filter(rows, filters, groups = [], members = [], categories = [], people = new Map()) {
+  const { q, category, group, topic, era, author, scope, person } = filters;
   const query = norm(q);
   const terms = query.split(' ').filter(Boolean);
   const matches = item => [item.name, ...(item.aliases || [])].some(alias => norm(alias) === query);
   const family = query && categories.find(matches);
   const exact = family ? [] : groups.filter(matches).map(group => group.id);
-  const person = exact.length && members
+  const legacy = exact.length && members
     .filter(m => [m.name, ...(m.aliases || [])].some(alias => norm(alias) === query))
     .map(m => m.id);
+  const queried = family ? [] : personQuery(query, people);
+  const required = person ? [...new Set([person, ...queried])] : exact.length ? [] : queried;
   return rows.filter(a =>
     (!exact.length || a.group_ids.some(id => exact.includes(id)) ||
-      (person.length && a.member_ids?.some(id => person.includes(id)))) &&
-    (family ? a.category_ids.includes(family.id) : terms.every(term => a.search.includes(term))) &&
+      (legacy.length && a.member_ids?.some(id => legacy.includes(id))) ||
+      (queried.length && queried.every(id => a.person_ids?.includes(id)))) &&
+    (family ? a.category_ids.includes(family.id) : queried.length > 0 || terms.every(term => a.search.includes(term))) &&
+    required.every(id => a.person_ids?.includes(id)) &&
     (!category || a.category_ids.includes(category)) &&
     (!group || a.group_ids.includes(group)) &&
     (!topic || a.topic_ids.includes(topic)) &&
@@ -43,5 +72,5 @@ function filter(rows, filters, groups = [], members = [], categories = []) {
     (!scope || a.scopes?.has(scope)));
 }
 function draw(rows,rng=Math.random){const ids=[...new Set(rows.map(a=>a.author_id))];if(!ids.length)return null;const id=ids[Math.floor(rng()*ids.length)];const own=rows.filter(a=>a.author_id===id);return own[Math.floor(rng()*own.length)]}
-const api={norm,day,shuffle,balanced,articleScopes,filter,draw};root.AntennaCore=api;if(typeof module!=='undefined')module.exports=api;
+const api={norm,day,shuffle,balanced,articleScopes,filter,draw,personKey,personLookup,personQuery};root.AntennaCore=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);

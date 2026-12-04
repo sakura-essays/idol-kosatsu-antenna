@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["dd1245c12182f231a3b5","https://tenkaikou.hatenablog.com/entry/2018/03/10/082550","コーイチ脱退後の超特急","sd-9dc1b4ce8d862edd","2018-03-09T23:25:50+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["performance"]]];
+window.ANTENNA.authorArticles=[["dd1245c12182f231a3b5","https://tenkaikou.hatenablog.com/entry/2018/03/10/082550","コーイチ脱退後の超特急","sd-9dc1b4ce8d862edd","2018-03-09T23:25:50+00:00",["bullet-train"],[],[],["ebidan","jp-male","stardust"],["performance"],null,null,null,["koichi-yoshino"]]];

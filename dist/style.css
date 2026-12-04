@@ -1655,3 +1655,15 @@ a.group-label:hover {
   .meta, .tag { font-size: 11px; }
   .tags { line-height: 1.5; }
 }
+
+.people-search { margin-block: 1rem; }
+.people-search summary { cursor: pointer; font-weight: 700; padding-block: .4rem; }
+.people-search label { display: block; margin: .5rem 0 .3rem; }
+.people-search input { width: 100%; min-height: 2.75rem; padding: .55rem .7rem; font: inherit; }
+.people-search ul { list-style: none; margin: 0; padding: 0; }
+.people-search li { padding: .35rem 0; overflow-wrap: anywhere; }
+.people-search li a { font-weight: 700; }
+.people-search li span, #person-match-count, #person-summary { font-size: .875rem; }
+#person-summary { margin-block: .75rem; overflow-wrap: anywhere; }
+#person-summary p { margin-block: .3rem; }
+.tags a { font-size: .875rem; text-underline-offset: .2em; }

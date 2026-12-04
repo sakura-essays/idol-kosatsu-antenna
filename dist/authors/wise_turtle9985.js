@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["6a8f8d655ad68f81c994","https://note.com/wise_turtle9985/n/ne1fd04594c64","【STARTOに興味がなかったのにここ数年すごい勢いでハマっててビビってる主婦が重岡大毅について思うこと】","wise_turtle9985","2026-10-21T22:49:30+00:00",[],[],[],["culture"],[]]];
+window.ANTENNA.authorArticles=[["6a8f8d655ad68f81c994","https://note.com/wise_turtle9985/n/ne1fd04594c64","【STARTOに興味がなかったのにここ数年すごい勢いでハマっててビビってる主婦が重岡大毅について思うこと】","wise_turtle9985","2026-10-21T22:49:30+00:00",[],[],[],["culture"],[],null,null,null,["shigeoka-daiki"]]];

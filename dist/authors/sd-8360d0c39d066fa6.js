@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["54fbeaf6e8e0a5022e34","https://note.com/don_kabao/n/n50f0b7dc4940","【2026年版】沢村玲(ONE N' ONLY REI)くんを知ってくれた人へ","sd-8360d0c39d066fa6","2026-01-01T15:00:04+00:00",["one-n-only"],["rei-sawamura"],[],["ebidan","jp-male","stardust"],["fandom"]]];
+window.ANTENNA.authorArticles=[["54fbeaf6e8e0a5022e34","https://note.com/don_kabao/n/n50f0b7dc4940","【2026年版】沢村玲(ONE N' ONLY REI)くんを知ってくれた人へ","sd-8360d0c39d066fa6","2026-01-01T15:00:04+00:00",["one-n-only"],["rei-sawamura"],[],["ebidan","jp-male","stardust"],["fandom"],null,null,null,["rei-sawamura"]]];

@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["3b855916ee6c3ae93d54","https://note.com/kentaterunuma/n/n836e097337d3","平手友梨奈を語るとき、僕は無傷でいられなかった（それは当然の話）。","kentaterunuma","2020-01-24T13:05:08+00:00",["sakurazaka46"],[],[],["sakamichi"],[]]];
+window.ANTENNA.authorArticles=[["3b855916ee6c3ae93d54","https://note.com/kentaterunuma/n/n836e097337d3","平手友梨奈を語るとき、僕は無傷でいられなかった（それは当然の話）。","kentaterunuma","2020-01-24T13:05:08+00:00",["sakurazaka46"],[],[],["sakamichi"],[],null,null,null,["p-0899a351f2b801b63e"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b19c07c1a737c9b5eef9","https://note.com/_ouka/n/nb5b9402cebd3","平成生まれの昭和歌謡嗜好－女性歌手編","_ouka","2026-02-14T11:50:18+00:00",[],[],[],["culture"],["member"],null,null,null,["matsuda-seiko","nakamori-akina"]]];

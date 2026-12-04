@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["be80921b43cf4aaa39ca","https://note.com/aidatoji/n/n5c30c9a7fe1d","前田敦子の演技はオノマトペである。","aidatoji","2021-11-30T05:30:58+00:00",[],[],[],["culture"],["member","media"],null,null,null,["maeda-atsuko"]]];
