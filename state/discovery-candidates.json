@@ -32677,7 +32677,8 @@
     "first": "2026-11-25T04:29:46.282858+00:00",
     "status": "registered",
     "additional_articles": [
-      "https://ameblo.jp/mm-12ki/entry-12600191607.html"
+      "https://ameblo.jp/mm-12ki/entry-12600191607.html",
+      "https://ameblo.jp/mm-12ki/entry-12983126912.html"
     ],
     "attempts": 1,
     "last": "2026-12-03T03:16:07.411276+00:00",
@@ -56619,7 +56620,8 @@
     "first": "2026-11-30T19:46:49.850629+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://bltweb.jp/2023/06/23/weekly_fruitszipper38/"
+      "https://bltweb.jp/2023/06/23/weekly_fruitszipper38/",
+      "https://bltweb.jp/2023/12/24/weekly_fruitszipper64/"
     ]
   },
   "sweetweb.jp": {
@@ -56633,7 +56635,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-30T19:46:49.850629+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://sweetweb.jp/archives/110950/"
+    ]
   },
   "note.com/row_your_boat": {
     "id": "row_your_boat",
@@ -74613,6 +74618,19 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-04T02:55:14.213050+00:00",
+    "status": "unverified"
+  },
+  "glitter-official.com": {
+    "id": "auto-c9064f9b85f0b1f1",
+    "url": "https://glitter-official.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://glitter-official.com/2024/09/fruits-zipper_03/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-04T08:08:33.417053+00:00",
     "status": "unverified"
   }
 }
