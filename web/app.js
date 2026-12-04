@@ -28,7 +28,7 @@ function prepareRows(articles) {
   return articles.map(a => ({
     ...a,
     era: Math.floor(Number(C.day(a.published_at).slice(0, 4)) / 10) * 10,
-    scopes: C.articleScopes(a, maps.groups, design),
+    scopes: C.articleScopes(a, maps.groups, design, people),
     search: C.norm([a.title, a.byline, writers.get(a.author_id)?.name, writers.get(a.author_id)?.blog_name,
       ...termsByField.flatMap(([field, lookup]) => (a[field] || []).map(id => lookup.get(id))),
       ...(a.keywords || []),
@@ -88,6 +88,9 @@ function groupLabels(article) {
       .filter(alias => alias !== former && alias.includes(former))
       .sort((a, b) => b.length - a.length);
     const formerText = overlappingNames.reduce((text, alias) => text.replaceAll(alias, ''), title);
+    if (historical.until && C.day(article.published_at) <= historical.until) {
+      return [label('group', id, historical.name + ended, design.tones[historical.tone], name)];
+    }
     if (!formerText.includes(former)) return [currentLabel];
     const formerLabel = label('group', id, historical.name + ended, design.tones[historical.tone], name);
     return title.includes(current) ? [formerLabel, currentLabel] : [formerLabel];

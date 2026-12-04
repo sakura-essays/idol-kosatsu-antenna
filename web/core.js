@@ -4,8 +4,10 @@ const norm=s=>String(s||'').normalize('NFKC').toLocaleLowerCase('ja').replace(/\
 function day(value){if(/^\d{4}-\d{2}-\d{2}$/.test(value))return value;const millis=Date.parse(value);return Number.isFinite(millis)?new Date(millis+9*3600000).toISOString().slice(0,10):''}
 function shuffle(rows,rng=Math.random){const a=[...rows];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function balanced(rows){const buckets=new Map();for(const a of rows){if(!buckets.has(a.author_id))buckets.set(a.author_id,[]);buckets.get(a.author_id).push(a)}let active=[...buckets.values()];const out=[];let index=0;while(active.length){const next=[];for(const a of active){out.push(a[index]);if(a.length>index+1)next.push(a)}active=next;index++}return out}
-function articleScopes(article, groups, design){
-  const scopes = new Set(article.group_ids.map(id =>
+function articleScopes(article, groups, design, people = new Map()){
+  const subjects = article.group_ids.length ? article.group_ids : (article.person_ids || [])
+    .flatMap(id => Object.keys(people.get(id)?.groups || {}));
+  const scopes = new Set(subjects.map(id =>
     design.group_scopes[id] || design.category_scopes[groups.get(id)?.category_id]).filter(Boolean));
   const mixed = scopes.delete('mixed');
   if (mixed) {
@@ -57,12 +59,15 @@ function filter(rows, filters, groups = [], members = [], categories = [], peopl
     .filter(m => [m.name, ...(m.aliases || [])].some(alias => norm(alias) === query))
     .map(m => m.id);
   const queried = family ? [] : personQuery(query, people);
-  const required = person ? [...new Set([person, ...queried])] : exact.length ? [] : queried;
+  const required = person ? [...new Set([person, ...queried])] : queried.length > 1 ? queried : [];
+  const keywordMatch = a => queried.length !== 1 || a.person_ids?.includes(queried[0]) ||
+    a.member_ids?.includes(queried[0]) || Boolean(exact.length && a.group_ids.some(id => exact.includes(id)));
   return rows.filter(a =>
     (!exact.length || a.group_ids.some(id => exact.includes(id)) ||
       (legacy.length && a.member_ids?.some(id => legacy.includes(id))) ||
       (queried.length && queried.every(id => a.person_ids?.includes(id)))) &&
     (family ? a.category_ids.includes(family.id) : queried.length > 0 || terms.every(term => a.search.includes(term))) &&
+    keywordMatch(a) &&
     required.every(id => a.person_ids?.includes(id)) &&
     (!category || a.category_ids.includes(category)) &&
     (!group || a.group_ids.includes(group)) &&

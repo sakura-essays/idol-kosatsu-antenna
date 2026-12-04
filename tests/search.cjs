@@ -74,11 +74,12 @@ const personRows = [
   {id: 'solo', group_ids: [], category_ids: ['culture'], person_ids: ['maeda'], search: '演技の観察'},
   {id: 'compare', group_ids: [], category_ids: ['culture'], person_ids: ['maeda', 'karin'], search: 'ドラマ評'},
   {id: 'mention', group_ids: [], category_ids: ['culture'], person_ids: [], search: '前田敦子'},
+  {id: 'older', group_ids: ['akb48'], category_ids: ['48'], member_ids: ['maeda'], search: '公演の記録'},
 ];
 assert.deepEqual(C.personQuery('あっちゃん', peopleIndex), []);
 assert.deepEqual(C.personQuery('前田 敦子', peopleIndex), ['maeda']);
 assert.deepEqual(C.filter(personRows, {q: 'まえだあつこ'}, [], [], [], peopleIndex).map(row => row.id),
-  ['solo', 'compare']);
+  ['solo', 'compare', 'older']);
 assert.deepEqual(C.filter(personRows, {q: '前田敦子、Karin Fujiyoshi'}, [], [], [], peopleIndex).map(row => row.id),
   ['compare']);
 assert.deepEqual(C.filter(personRows, {person: 'karin'}, [], [], [], peopleIndex).map(row => row.id),
