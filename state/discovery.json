@@ -1580,7 +1580,7 @@
     },
     "https://note.com/tag/K-POP?mode=new": {
       "url": "https://note.com/tag/K-POP?mode=new",
-      "family": "starto",
+      "family": "kpop",
       "channel": "note-related-tag",
       "term": "K-POP"
     },
@@ -1844,7 +1844,7 @@
     },
     "https://note.com/tag/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3?mode=new": {
       "url": "https://note.com/tag/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3?mode=new",
-      "family": "tobe",
+      "family": "starto",
       "channel": "note-related-tag",
       "term": "ミュージシャン"
     },
@@ -2393,6 +2393,12 @@
       "family": "sakamichi",
       "channel": "note-related-tag",
       "term": "sakurazaka46_tiktok"
+    },
+    "https://note.com/tag/%E3%83%9E%E3%82%A4%E3%82%AF?mode=new": {
+      "url": "https://note.com/tag/%E3%83%9E%E3%82%A4%E3%82%AF?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "マイク"
     }
   }
 }
