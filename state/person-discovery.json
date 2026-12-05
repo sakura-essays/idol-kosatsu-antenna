@@ -55919,10 +55919,10 @@
       "success": "2026-11-30T08:11:57.936338+00:00"
     },
     "official:nogizaka46": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
       "error": "ValueError",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "official:sakurazaka46": {
       "attempted": "2026-11-30T08:11:57.936338+00:00",
@@ -56501,10 +56501,10 @@
       "success": "2026-11-30T08:19:11.382713+00:00"
     },
     "roster:https://48pedia.org/SKE48%E5%85%83%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "roster:https://48pedia.org/NMB48%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
       "attempted": "2026-11-30T08:19:11.382713+00:00",
@@ -56513,10 +56513,10 @@
       "success": "2026-11-30T08:19:11.382713+00:00"
     },
     "roster:https://48pedia.org/NMB48%E5%85%83%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "roster:https://48pedia.org/HKT48%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
       "attempted": "2026-11-30T08:19:11.382713+00:00",
@@ -56525,10 +56525,10 @@
       "success": "2026-11-30T08:19:11.382713+00:00"
     },
     "roster:https://48pedia.org/HKT48%E5%85%83%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "roster:https://48pedia.org/NGT48%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
       "attempted": "2026-11-30T08:19:11.382713+00:00",
@@ -56537,10 +56537,10 @@
       "success": "2026-11-30T08:19:11.382713+00:00"
     },
     "roster:https://48pedia.org/NGT48%E5%85%83%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "roster:https://48pedia.org/STU48%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
       "attempted": "2026-11-30T08:19:11.382713+00:00",
@@ -56549,10 +56549,10 @@
       "success": "2026-11-30T08:19:11.382713+00:00"
     },
     "roster:https://48pedia.org/STU48%E5%85%83%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "encyclopedia:akb48": {
       "attempts": 1,
@@ -56764,10 +56764,10 @@
       "success": "2026-11-30T08:29:33.535964+00:00"
     },
     "roster:https://48pedia.org/SDN48%E5%85%83%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "roster:https://48pedia.org/%E4%B9%83%E6%9C%A8%E5%9D%8246%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
       "attempted": "2026-11-30T08:29:33.535964+00:00",
@@ -56794,10 +56794,10 @@
       "success": "2026-11-30T08:29:33.535964+00:00"
     },
     "roster:https://48pedia.org/%E3%81%91%E3%82%84%E3%81%8D%E5%9D%8246%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
-      "attempted": "2026-12-03T03:25:58.839038+00:00",
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
       "count": 0,
-      "error": "HTTP 404",
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "error": "TimeoutError",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     },
     "roster:https://48pedia.org/JKT48%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC%E4%B8%80%E8%A6%A7": {
       "attempted": "2026-11-30T08:29:33.535964+00:00",
@@ -57647,6 +57647,13 @@
       "count": 0,
       "error": "",
       "success": "2026-12-04T03:07:08.849443+00:00"
+    },
+    "encyclopedia:newjeans": {
+      "attempts": 1,
+      "attempted": "2026-12-05T02:22:38.061046+00:00",
+      "count": 0,
+      "error": "Deferred",
+      "next": "2026-12-06T02:22:38.061046+00:00"
     }
   },
   "articles": {
@@ -60077,7 +60084,10 @@
         "feed": "https://note.com/mamaco1234/rss"
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "unrelated_topic",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://note.com/3737373737373737/n/n0b86aa5487f6": {
       "url": "https://note.com/3737373737373737/n/n0b86aa5487f6",
@@ -60093,7 +60103,11 @@
         "feed": "https://note.com/3737373737373737/rss"
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "unverified_subject_or_observation",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/hakutoumomo/n/n3962e7adcae1": {
       "url": "https://note.com/hakutoumomo/n/n3962e7adcae1",
@@ -60109,7 +60123,11 @@
         "feed": "https://note.com/hakutoumomo/rss"
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/nogihinasakura-21731/entry-12986031190.html": {
       "url": "https://ameblo.jp/nogihinasakura-21731/entry-12986031190.html",
@@ -64851,8 +64869,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T22:00:40+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T22:00:40+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2598318.html": {
       "url": "https://realsound.jp/2026/11/post-2598318.html",
@@ -64866,8 +64887,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T20:00:53+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T20:00:53+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2598539.html": {
       "url": "https://realsound.jp/2026/11/post-2598539.html",
@@ -64881,8 +64905,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T18:11:42+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T18:11:42+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2598532.html": {
       "url": "https://realsound.jp/2026/11/post-2598532.html",
@@ -64896,8 +64923,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T18:05:55+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T18:05:55+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2598389.html": {
       "url": "https://realsound.jp/2026/11/post-2598389.html",
@@ -64911,8 +64941,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T18:00:40+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T18:00:40+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2596733.html": {
       "url": "https://realsound.jp/2026/11/post-2596733.html",
@@ -64926,8 +64959,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T17:00:23+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T17:00:23+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2598498.html": {
       "url": "https://realsound.jp/2026/11/post-2598498.html",
@@ -64941,8 +64977,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-29T15:40:10+00:00"
+      "status": "excluded",
+      "published_at": "2026-11-29T15:40:10+00:00",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/music": {
       "url": "https://realsound.jp/music",
@@ -64956,7 +64995,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://realsound.jp/movie": {
       "url": "https://realsound.jp/movie",
@@ -64970,7 +65013,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://realsound.jp/tech": {
       "url": "https://realsound.jp/tech",
@@ -64984,7 +65031,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://realsound.jp/book": {
       "url": "https://realsound.jp/book",
@@ -64998,7 +65049,11 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://realsound.jp/2026/11/post-2574462.html": {
       "url": "https://realsound.jp/2026/11/post-2574462.html",
@@ -65012,7 +65067,10 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/movie/2026/11/post-2589783.html": {
       "url": "https://realsound.jp/movie/2026/11/post-2589783.html",
@@ -65026,7 +65084,10 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/tech/2026/11/post-2591796.html": {
       "url": "https://realsound.jp/tech/2026/11/post-2591796.html",
@@ -65040,7 +65101,10 @@
         "feed": null
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://realsound.jp/book/2026/11/post-2591953.html": {
       "url": "https://realsound.jp/book/2026/11/post-2591953.html",
@@ -65867,8 +65931,9 @@
         "feed": "https://note.com/sonkami/rss"
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-20T22:02:52+00:00"
+      "status": "duplicate",
+      "published_at": "2026-11-20T22:02:52+00:00",
+      "reason": "catalog_entry"
     },
     "https://note.com/sonkami/n/n4f21d3bfb633": {
       "url": "https://note.com/sonkami/n/n4f21d3bfb633",
@@ -65946,8 +66011,9 @@
         "feed": "https://note.com/sonkami/rss"
       },
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "status": "pending",
-      "published_at": "2026-11-03T20:12:46+00:00"
+      "status": "duplicate",
+      "published_at": "2026-11-03T20:12:46+00:00",
+      "reason": "catalog_entry"
     },
     "https://note.com/sonkami/n/n0fc5b57a55a8": {
       "url": "https://note.com/sonkami/n/n0fc5b57a55a8",
@@ -66576,7 +66642,11 @@
         "feed": "https://note.com/note_cdiem/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "unverified_subject_or_observation",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/lush_lily4220/n/n4adc7bbf1a13": {
       "url": "https://note.com/lush_lily4220/n/n4adc7bbf1a13",
@@ -66592,7 +66662,11 @@
         "feed": "https://note.com/lush_lily4220/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "unverified_subject_or_observation",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/chaimilk/n/n9a4c4ff004f6": {
       "url": "https://note.com/chaimilk/n/n9a4c4ff004f6",
@@ -66608,7 +66682,11 @@
         "feed": "https://note.com/chaimilk/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/rokuchan59/n/n8877cf2f9a16": {
       "url": "https://note.com/rokuchan59/n/n8877cf2f9a16",
@@ -66624,7 +66702,11 @@
         "feed": "https://note.com/rokuchan59/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/kidokorocco/n/n4baeca476e26": {
       "url": "https://note.com/kidokorocco/n/n4baeca476e26",
@@ -66640,7 +66722,11 @@
         "feed": "https://note.com/kidokorocco/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/kidokorocco/n/n431e1a5305d6": {
       "url": "https://note.com/kidokorocco/n/n431e1a5305d6",
@@ -66656,7 +66742,11 @@
         "feed": "https://note.com/kidokorocco/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/tone1note/n/nbf045090b62a": {
       "url": "https://note.com/tone1note/n/nbf045090b62a",
@@ -66672,7 +66762,11 @@
         "feed": "https://note.com/tone1note/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "unverified_subject_or_observation",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/monomane_aki/n/ncc1b8922d73d": {
       "url": "https://note.com/monomane_aki/n/ncc1b8922d73d",
@@ -66688,7 +66782,11 @@
         "feed": "https://note.com/monomane_aki/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "unverified_subject_or_observation",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/heisei_music37/n/n90b206a13012": {
       "url": "https://note.com/heisei_music37/n/n90b206a13012",
@@ -66704,7 +66802,11 @@
         "feed": "https://note.com/heisei_music37/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/honest_swift9773/n/ne013632df360": {
       "url": "https://note.com/honest_swift9773/n/ne013632df360",
@@ -66720,7 +66822,11 @@
         "feed": "https://note.com/honest_swift9773/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ValueError",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/blue_sky0525/n/n64b63257de33": {
       "url": "https://note.com/blue_sky0525/n/n64b63257de33",
@@ -66736,7 +66842,11 @@
         "feed": "https://note.com/blue_sky0525/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ambiguous_fiction",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/blue_sky0525/n/naaf5298d5e92": {
       "url": "https://note.com/blue_sky0525/n/naaf5298d5e92",
@@ -66752,7 +66862,11 @@
         "feed": "https://note.com/blue_sky0525/rss"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "ambiguous_fiction",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://note.com/blue_sky0525/n/nca488961d186": {
       "url": "https://note.com/blue_sky0525/n/nca488961d186",
@@ -69226,7 +69340,10 @@
         "feed": "https://rssblog.ameba.jp/onsen1173/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "unrelated_topic",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/yasuyukimiyoshi/entry-12985316684.html": {
       "url": "https://ameblo.jp/yasuyukimiyoshi/entry-12985316684.html",
@@ -69242,7 +69359,10 @@
         "feed": "https://rssblog.ameba.jp/yasuyukimiyoshi/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "non_editorial_or_rumour",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/bobby-kay/entry-12986054628.html": {
       "url": "https://ameblo.jp/bobby-kay/entry-12986054628.html",
@@ -69258,7 +69378,11 @@
         "feed": "https://rssblog.ameba.jp/bobby-kay/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12823739359.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12823739359.html",
@@ -69274,7 +69398,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/yoshi-fuji2000/entry-12985557194.html": {
       "url": "https://ameblo.jp/yoshi-fuji2000/entry-12985557194.html",
@@ -69290,7 +69418,10 @@
         "feed": "https://rssblog.ameba.jp/yoshi-fuji2000/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "excluded",
+      "reason": "unrelated_topic",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/ulysess-0913/entry-12985331009.html": {
       "url": "https://ameblo.jp/ulysess-0913/entry-12985331009.html",
@@ -69306,7 +69437,11 @@
         "feed": "https://rssblog.ameba.jp/ulysess-0913/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/nogihinasakura-21731/entry-12985336041.html": {
       "url": "https://ameblo.jp/nogihinasakura-21731/entry-12985336041.html",
@@ -69339,7 +69474,11 @@
         "feed": "https://rssblog.ameba.jp/bobby-kay/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12433970920.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12433970920.html",
@@ -69355,7 +69494,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12427582222.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12427582222.html",
@@ -69371,7 +69514,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12415051460.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12415051460.html",
@@ -69387,7 +69534,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12416470491.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12416470491.html",
@@ -69403,7 +69554,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12416457532.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12416457532.html",
@@ -69419,7 +69574,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/g-i-7/entry-12765252694.html": {
       "url": "https://ameblo.jp/g-i-7/entry-12765252694.html",
@@ -69435,7 +69594,11 @@
         "feed": "https://rssblog.ameba.jp/g-i-7/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/candycreamy/entry-12964049862.html": {
       "url": "https://ameblo.jp/candycreamy/entry-12964049862.html",
@@ -69451,7 +69614,11 @@
         "feed": "https://rssblog.ameba.jp/candycreamy/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/yamaguche2008/entry-12964165717.html": {
       "url": "https://ameblo.jp/yamaguche2008/entry-12964165717.html",
@@ -69467,7 +69634,11 @@
         "feed": "https://rssblog.ameba.jp/yamaguche2008/rss20.xml"
       },
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "status": "pending"
+      "status": "pending",
+      "reason": "insufficient_context",
+      "attempts": 1,
+      "last": "2026-12-05T02:22:38.061046+00:00",
+      "next": "2026-12-12T02:22:38.061046+00:00"
     },
     "https://ameblo.jp/babahdkmr/entry-12897392205.html": {
       "url": "https://ameblo.jp/babahdkmr/entry-12897392205.html",
@@ -77193,6 +77364,130 @@
       "first_seen_at": "2026-12-04T03:07:08.849443+00:00",
       "status": "pending",
       "published_at": "2026-11-20T02:07:37+00:00"
+    },
+    "https://note.com/charm_knot4107/n/n1d7f081428ce": {
+      "url": "https://note.com/charm_knot4107/n/n1d7f081428ce",
+      "title": "第2回：【80年代の百花繚乱と「おニャン子」の革命】松田聖子・中森明菜の頂点と、秋元康が破壊した「完璧な偶像」の終焉──ソロの美学から素人集団への大転換",
+      "people": [
+        "akimoto-yasushi"
+      ],
+      "channel": "note-person",
+      "candidate": {
+        "id": "charm_knot4107",
+        "url": "https://note.com/charm_knot4107",
+        "platform": "note",
+        "feed": "https://note.com/charm_knot4107/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending"
+    },
+    "https://note.com/weilai88/n/nfb849cca9215": {
+      "url": "https://note.com/weilai88/n/nfb849cca9215",
+      "title": "秋元康さんの「根拠のない自信」。未来の自分のために、いい言葉を蓄えておく",
+      "people": [
+        "akimoto-yasushi"
+      ],
+      "channel": "note-person",
+      "candidate": {
+        "id": "weilai88",
+        "url": "https://note.com/weilai88",
+        "platform": "note",
+        "feed": "https://note.com/weilai88/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending"
+    },
+    "https://note.com/charm_knot4107/n/n08702a9f62e8": {
+      "url": "https://note.com/charm_knot4107/n/n08702a9f62e8",
+      "title": "第1回：2005年12月8日、観客7人の劇場から始まった実験──秋元康の「劇団構想」と初期運営の狂騒",
+      "people": [
+        "akimoto-yasushi"
+      ],
+      "channel": "note-person",
+      "candidate": {
+        "id": "charm_knot4107",
+        "url": "https://note.com/charm_knot4107",
+        "platform": "note",
+        "feed": "https://note.com/charm_knot4107/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending"
+    },
+    "https://ameblo.jp/2025summer/entry-12986446471.html": {
+      "url": "https://ameblo.jp/2025summer/entry-12986446471.html",
+      "title": "",
+      "people": [
+        "akimoto-yasushi"
+      ],
+      "channel": "ameba-person",
+      "candidate": {
+        "id": "auto-65bb408a6f5ab36f",
+        "url": "https://ameblo.jp/2025summer",
+        "platform": "ameba",
+        "feed": "https://rssblog.ameba.jp/2025summer/rss20.xml"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending"
+    },
+    "https://note.com/roxso_3jou/n/n72a19d2bc423": {
+      "url": "https://note.com/roxso_3jou/n/n72a19d2bc423",
+      "title": "つるべ話・こぼれ話 / 母のクリスマスツリー",
+      "people": [],
+      "channel": "writer-feed",
+      "candidate": {
+        "id": "roxso_3jou",
+        "url": "https://note.com/roxso_3jou",
+        "platform": "note",
+        "feed": "https://note.com/roxso_3jou/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending",
+      "published_at": "2026-12-03T11:37:42+00:00"
+    },
+    "https://note.com/roxso_3jou/n/n16ab144f8e97": {
+      "url": "https://note.com/roxso_3jou/n/n16ab144f8e97",
+      "title": "あとを引きずった映画  / つきせぬ想い(1993年  香港映画)",
+      "people": [],
+      "channel": "writer-feed",
+      "candidate": {
+        "id": "roxso_3jou",
+        "url": "https://note.com/roxso_3jou",
+        "platform": "note",
+        "feed": "https://note.com/roxso_3jou/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending",
+      "published_at": "2026-11-28T11:52:09+00:00"
+    },
+    "https://note.com/roxso_3jou/n/nab4d07f2b671": {
+      "url": "https://note.com/roxso_3jou/n/nab4d07f2b671",
+      "title": "トンイがソンヨンを助けたってこと？！韓国宮廷ドラマ『イ・サン』時代を越えた愛の指輪物語",
+      "people": [],
+      "channel": "writer-feed",
+      "candidate": {
+        "id": "roxso_3jou",
+        "url": "https://note.com/roxso_3jou",
+        "platform": "note",
+        "feed": "https://note.com/roxso_3jou/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending",
+      "published_at": "2026-10-25T10:30:20+00:00"
+    },
+    "https://note.com/roxso_3jou/n/n6075645d153a": {
+      "url": "https://note.com/roxso_3jou/n/n6075645d153a",
+      "title": "映画『タイム・リープ』のアニメ版を新海監督にお願いします！!",
+      "people": [],
+      "channel": "writer-feed",
+      "candidate": {
+        "id": "roxso_3jou",
+        "url": "https://note.com/roxso_3jou",
+        "platform": "note",
+        "feed": "https://note.com/roxso_3jou/rss"
+      },
+      "first_seen_at": "2026-12-05T02:22:38.061046+00:00",
+      "status": "pending",
+      "published_at": "2026-10-11T12:02:40+00:00"
     }
   },
   "writers": {
@@ -78852,7 +79147,8 @@
         "https://note.com/roxso_3jou/n/n88a04868ebdd"
       ],
       "next": "2026-11-30T08:19:11.382713+00:00",
-      "feed": "https://note.com/roxso_3jou/rss"
+      "feed": "https://note.com/roxso_3jou/rss",
+      "last": "2026-12-05T02:22:38.061046+00:00"
     },
     "note.com/nekomakuranote": {
       "candidate": {
@@ -83538,25 +83834,79 @@
           ""
         ]
       }
+    },
+    "akimoto-yasushi": {
+      "note-person": {
+        "last_attempt": "2026-12-05T02:22:38.061046+00:00",
+        "last_success": "2026-12-05T02:22:38.061046+00:00",
+        "round": 1,
+        "next": "2026-12-08T02:22:38.061046+00:00",
+        "terms": [
+          "秋元康",
+          ""
+        ]
+      },
+      "ameba-person": {
+        "last_attempt": "2026-12-05T02:22:38.061046+00:00",
+        "last_success": "2026-12-05T02:22:38.061046+00:00",
+        "round": 1,
+        "next": "2026-12-08T02:22:38.061046+00:00",
+        "terms": [
+          "秋元康",
+          ""
+        ]
+      },
+      "hatena-bookmark-person": {
+        "last_attempt": "2026-12-05T02:22:38.061046+00:00",
+        "last_success": "2026-12-05T02:22:38.061046+00:00",
+        "round": 1,
+        "next": "2026-12-08T02:22:38.061046+00:00",
+        "terms": [
+          "秋元康",
+          ""
+        ]
+      }
+    },
+    "akiyama-jun": {
+      "note-person": {
+        "last_attempt": "2026-12-05T02:22:38.061046+00:00",
+        "last_success": "2026-12-05T02:22:38.061046+00:00",
+        "round": 1,
+        "next": "2026-12-08T02:22:38.061046+00:00",
+        "terms": [
+          "秋山純",
+          ""
+        ]
+      },
+      "ameba-person": {
+        "last_attempt": "2026-12-05T02:22:38.061046+00:00",
+        "last_success": "2026-12-05T02:22:38.061046+00:00",
+        "round": 1,
+        "next": "2026-12-08T02:22:38.061046+00:00",
+        "terms": [
+          "秋山純",
+          ""
+        ]
+      }
     }
   },
   "channel_history": {
     "hatena-group": {
-      "next": "2026-12-04T03:25:58.839038+00:00"
+      "next": "2026-12-06T02:22:38.061046+00:00"
     }
   },
   "last_recheck": "2026-11-30T08:11:57.936338+00:00",
-  "last_success": "2026-12-04T03:07:08.849443+00:00",
-  "day": "2026-12-04",
+  "last_success": "2026-12-05T02:22:38.061046+00:00",
+  "day": "2026-12-05",
   "report": {
     "new_article_candidates": 8,
     "checked": 44,
-    "last_run": "2026-12-04T03:07:08.849443+00:00",
-    "people": 3068,
-    "searched_people": 40,
-    "unsearched_people": 3028,
+    "last_run": "2026-12-05T02:22:38.061046+00:00",
+    "people": 3076,
+    "searched_people": 42,
+    "unsearched_people": 3034,
     "groups_in_taxonomy": 319,
-    "groups_with_people": 152,
+    "groups_with_people": 157,
     "roster_coverage": {
       "akb48": 413,
       "sixtones": 6,
@@ -83640,6 +83990,8 @@
       "mnl48": 70,
       "yoshimotozaka": 5,
       "travis-japan": 11,
+      "7order": 7,
+      "love-tune": 7,
       "hey-say-jump": 10,
       "ae-group": 6,
       "west": 7,
@@ -83651,7 +84003,7 @@
       "kis-my-ft2": 8,
       "kat-tun": 6,
       "super-eight": 8,
-      "news": 6,
+      "news": 9,
       "ilife": 2,
       "yosugala": 4,
       "appare": 9,
@@ -83667,10 +84019,9 @@
       "hikaru-genji": 7,
       "otokogumi": 4,
       "tackey-tsubasa": 2,
+      "four-tops": 4,
       "abc-z": 5,
       "four-leaves": 4,
-      "7order": 7,
-      "love-tune": 7,
       "imp": 7,
       "bisyonen": 1,
       "issei": 1,
@@ -83707,15 +84058,19 @@
       "sakura-gakuin": 20,
       "owv": 4,
       "tvxq": 5,
+      "hiromi-go": 1,
+      "toma-ikuta": 1,
+      "shunsuke-kazama": 1,
+      "musical-academy": 4,
       "sweet-steady": 7,
       "candy-tune": 7,
       "cutie-street": 8
     },
     "statuses_cumulative": {
       "published": 80,
-      "excluded": 140,
-      "pending": 941,
-      "duplicate": 34
+      "excluded": 154,
+      "pending": 933,
+      "duplicate": 36
     },
     "archives_pending": 72,
     "articles_reconfirmed": 0,
@@ -84036,178 +84391,39 @@
         "continuous": false
       }
     ],
-    "person_articles_added": 3,
+    "person_articles_added": 0,
     "archive_articles_added": 0,
-    "article_examples": [
-      {
-        "url": "https://note.com/midori_ms0327/n/n58ef81b8e332",
-        "title": "【24】ギャップの宝庫！五期生・高井俐香（りかたん）の魅力と沼ポイントをデータ分析風に語りたい",
-        "published_at": "2026-07-31T15:18:59+00:00",
-        "origin": "person",
-        "page_evidence": {
-          "version": "eligibility-2.2",
-          "title_hash": "5262e3ada33369964b9a7520a300b7ab2154eeac1fe10dca4b115d7471e5ee5e",
-          "body_hash": "0bf6001d7e0739b2ceb06d2561e5ad390208310eeda549861a77dea948a2b447",
-          "body_length": 1980,
-          "classification": {
-            "group_ids": [
-              "hinatazaka46"
-            ],
-            "category_ids": [
-              "sakamichi"
-            ],
-            "member_ids": [],
-            "person_ids": [
-              "p-0d5bf184170967469e"
-            ],
-            "song_ids": []
-          },
-          "result": "published",
-          "reason": "original_person_commentary",
-          "origin": "page",
-          "truncated": false,
-          "person_subject_rule": 2,
-          "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-          "person_rule": 3
-        },
-        "group_ids": [
-          "hinatazaka46"
-        ],
-        "profile": "note.com/midori_ms0327",
-        "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-        "discovery_channel": "note-person",
-        "discovery_people": [
-          "p-0d5bf184170967469e"
-        ]
-      },
-      {
-        "url": "https://note.com/btsariang_news/n/n7ee3237a7968",
-        "title": "【2026最新】長谷川百々花がAKB48へ電撃復帰！22期研究生お披露目で会場どよめく＆「歴代センターに並ぶ」堂々のRe-debut宣言徹底解説",
-        "published_at": "2026-09-26T08:22:17+00:00",
-        "origin": "person",
-        "page_evidence": {
-          "version": "eligibility-2.2",
-          "title_hash": "a2c59f0e49392844deb2021256f2a31e295f803bf44a15692d78c81d6bd9cd8f",
-          "body_hash": "b8d19c57fdb5cbabd1732fe8d21d214bf57000a40b65cb19794a6f3ff9e2282c",
-          "body_length": 1118,
-          "classification": {
-            "group_ids": [
-              "akb48"
-            ],
-            "category_ids": [
-              "48"
-            ],
-            "member_ids": [],
-            "person_ids": [
-              "p-101a14ab6a49d14102"
-            ],
-            "song_ids": []
-          },
-          "result": "published",
-          "reason": "original_person_commentary",
-          "origin": "page",
-          "truncated": false,
-          "person_subject_rule": 2,
-          "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-          "person_rule": 3
-        },
-        "group_ids": [
-          "akb48"
-        ],
-        "profile": "note.com/btsariang_news",
-        "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-        "discovery_channel": "note-person",
-        "discovery_people": [
-          "p-101a14ab6a49d14102"
-        ]
-      },
-      {
-        "url": "https://note.com/otakusoukoe/n/nbbef3ce50d0d",
-        "title": "どうしても書き残しておきたい、こんなもんじゃない「長谷川百々花」の潜在能力",
-        "published_at": "2021-03-29T09:47:04+00:00",
-        "origin": "person",
-        "page_evidence": {
-          "version": "eligibility-2.2",
-          "title_hash": "f688c0256a2fb4b7372b23c1e032869cf44a406d53ba6eb6c16605d25a474dfb",
-          "body_hash": "7a14707b24953f75f7f22659f97ec0713c8ec596fa79d752a6fb4c8a13917da2",
-          "body_length": 1307,
-          "classification": {
-            "group_ids": [
-              "akb48"
-            ],
-            "category_ids": [
-              "48"
-            ],
-            "member_ids": [],
-            "person_ids": [
-              "p-101a14ab6a49d14102"
-            ],
-            "song_ids": []
-          },
-          "result": "published",
-          "reason": "original_person_commentary",
-          "origin": "page",
-          "truncated": false,
-          "person_subject_rule": 2,
-          "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-          "person_rule": 3
-        },
-        "group_ids": [
-          "akb48"
-        ],
-        "profile": "note.com/otakusoukoe",
-        "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-        "discovery_channel": "note-person",
-        "discovery_people": [
-          "p-101a14ab6a49d14102"
-        ]
-      }
-    ],
-    "new_writer_profiles": [
-      {
-        "name": "btsariangnews",
-        "url": "https://note.com/btsariang_news"
-      },
-      {
-        "name": "碧の月と太陽🪼🦒",
-        "url": "https://note.com/midori_ms0327"
-      },
-      {
-        "name": "otakusoukoe",
-        "url": "https://note.com/otakusoukoe"
-      }
-    ],
-    "new_writers": 3,
+    "article_examples": [],
+    "new_writer_profiles": [],
+    "new_writers": 0,
     "errors": {
-      "roster:HTTP 404": 1,
       "roster:ValueError": 1,
-      "article-link:ValueError": 4,
-      "article-link:RobotsDenied": 1,
-      "note-person:ValueError": 2
+      "roster:TimeoutError": 7,
+      "roster:Deferred": 1,
+      "note-person:ValueError": 3,
+      "writer-archive:ValueError": 4
     },
-    "error_count": 9,
+    "error_count": 16,
     "search_channels": {
       "note-person": {
         "requests": 2,
-        "links": 97
+        "links": 98
       },
       "ameba-person": {
         "requests": 2,
-        "links": 58
+        "links": 60
       },
       "hatena-bookmark-person": {
         "requests": 1,
-        "links": 30
+        "links": 40
+      },
+      "hatena-group": {
+        "requests": 1
       }
     },
-    "groups_found": {
-      "hinatazaka46": 1,
-      "akb48": 2
-    },
-    "media_found": {
-      "note": 3
-    },
-    "last_success": "2026-12-04T03:07:08.849443+00:00"
+    "groups_found": {},
+    "media_found": {},
+    "last_success": "2026-12-05T02:22:38.061046+00:00"
   },
   "rule_version": 3
 }

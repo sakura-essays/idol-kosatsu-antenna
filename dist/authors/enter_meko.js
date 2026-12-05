@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["523e4d503f9c15be9e76","https://note.com/enter_meko/n/n73fc5582db28","8人から7人へ。timelesz記者会見と猪俣周杜の契約解除に思う組織運営のややこしさ","enter_meko","2026-10-02T09:37:06+00:00",["timelesz"],["inomata-shuto"],[],["starto"],[]]];

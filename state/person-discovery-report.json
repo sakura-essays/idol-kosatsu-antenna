@@ -1,12 +1,12 @@
 {
   "new_article_candidates": 8,
   "checked": 44,
-  "last_run": "2026-12-04T03:07:08.849443+00:00",
-  "people": 3068,
-  "searched_people": 40,
-  "unsearched_people": 3028,
+  "last_run": "2026-12-05T02:22:38.061046+00:00",
+  "people": 3076,
+  "searched_people": 42,
+  "unsearched_people": 3034,
   "groups_in_taxonomy": 319,
-  "groups_with_people": 152,
+  "groups_with_people": 157,
   "roster_coverage": {
     "akb48": 413,
     "sixtones": 6,
@@ -90,6 +90,8 @@
     "mnl48": 70,
     "yoshimotozaka": 5,
     "travis-japan": 11,
+    "7order": 7,
+    "love-tune": 7,
     "hey-say-jump": 10,
     "ae-group": 6,
     "west": 7,
@@ -101,7 +103,7 @@
     "kis-my-ft2": 8,
     "kat-tun": 6,
     "super-eight": 8,
-    "news": 6,
+    "news": 9,
     "ilife": 2,
     "yosugala": 4,
     "appare": 9,
@@ -117,10 +119,9 @@
     "hikaru-genji": 7,
     "otokogumi": 4,
     "tackey-tsubasa": 2,
+    "four-tops": 4,
     "abc-z": 5,
     "four-leaves": 4,
-    "7order": 7,
-    "love-tune": 7,
     "imp": 7,
     "bisyonen": 1,
     "issei": 1,
@@ -157,15 +158,19 @@
     "sakura-gakuin": 20,
     "owv": 4,
     "tvxq": 5,
+    "hiromi-go": 1,
+    "toma-ikuta": 1,
+    "shunsuke-kazama": 1,
+    "musical-academy": 4,
     "sweet-steady": 7,
     "candy-tune": 7,
     "cutie-street": 8
   },
   "statuses_cumulative": {
     "published": 80,
-    "excluded": 140,
-    "pending": 941,
-    "duplicate": 34
+    "excluded": 154,
+    "pending": 933,
+    "duplicate": 36
   },
   "archives_pending": 72,
   "articles_reconfirmed": 0,
@@ -486,176 +491,37 @@
       "continuous": false
     }
   ],
-  "person_articles_added": 3,
+  "person_articles_added": 0,
   "archive_articles_added": 0,
-  "article_examples": [
-    {
-      "url": "https://note.com/midori_ms0327/n/n58ef81b8e332",
-      "title": "【24】ギャップの宝庫！五期生・高井俐香（りかたん）の魅力と沼ポイントをデータ分析風に語りたい",
-      "published_at": "2026-07-31T15:18:59+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "5262e3ada33369964b9a7520a300b7ab2154eeac1fe10dca4b115d7471e5ee5e",
-        "body_hash": "0bf6001d7e0739b2ceb06d2561e5ad390208310eeda549861a77dea948a2b447",
-        "body_length": 1980,
-        "classification": {
-          "group_ids": [
-            "hinatazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-0d5bf184170967469e"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_person_commentary",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "hinatazaka46"
-      ],
-      "profile": "note.com/midori_ms0327",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-0d5bf184170967469e"
-      ]
-    },
-    {
-      "url": "https://note.com/btsariang_news/n/n7ee3237a7968",
-      "title": "【2026最新】長谷川百々花がAKB48へ電撃復帰！22期研究生お披露目で会場どよめく＆「歴代センターに並ぶ」堂々のRe-debut宣言徹底解説",
-      "published_at": "2026-09-26T08:22:17+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "a2c59f0e49392844deb2021256f2a31e295f803bf44a15692d78c81d6bd9cd8f",
-        "body_hash": "b8d19c57fdb5cbabd1732fe8d21d214bf57000a40b65cb19794a6f3ff9e2282c",
-        "body_length": 1118,
-        "classification": {
-          "group_ids": [
-            "akb48"
-          ],
-          "category_ids": [
-            "48"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-101a14ab6a49d14102"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_person_commentary",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "akb48"
-      ],
-      "profile": "note.com/btsariang_news",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-101a14ab6a49d14102"
-      ]
-    },
-    {
-      "url": "https://note.com/otakusoukoe/n/nbbef3ce50d0d",
-      "title": "どうしても書き残しておきたい、こんなもんじゃない「長谷川百々花」の潜在能力",
-      "published_at": "2021-03-29T09:47:04+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "f688c0256a2fb4b7372b23c1e032869cf44a406d53ba6eb6c16605d25a474dfb",
-        "body_hash": "7a14707b24953f75f7f22659f97ec0713c8ec596fa79d752a6fb4c8a13917da2",
-        "body_length": 1307,
-        "classification": {
-          "group_ids": [
-            "akb48"
-          ],
-          "category_ids": [
-            "48"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-101a14ab6a49d14102"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_person_commentary",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "akb48"
-      ],
-      "profile": "note.com/otakusoukoe",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-101a14ab6a49d14102"
-      ]
-    }
-  ],
-  "new_writer_profiles": [
-    {
-      "name": "btsariangnews",
-      "url": "https://note.com/btsariang_news"
-    },
-    {
-      "name": "碧の月と太陽🪼🦒",
-      "url": "https://note.com/midori_ms0327"
-    },
-    {
-      "name": "otakusoukoe",
-      "url": "https://note.com/otakusoukoe"
-    }
-  ],
-  "new_writers": 3,
+  "article_examples": [],
+  "new_writer_profiles": [],
+  "new_writers": 0,
   "errors": {
-    "roster:HTTP 404": 1,
     "roster:ValueError": 1,
-    "article-link:ValueError": 4,
-    "article-link:RobotsDenied": 1,
-    "note-person:ValueError": 2
+    "roster:TimeoutError": 7,
+    "roster:Deferred": 1,
+    "note-person:ValueError": 3,
+    "writer-archive:ValueError": 4
   },
-  "error_count": 9,
+  "error_count": 16,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 97
+      "links": 98
     },
     "ameba-person": {
       "requests": 2,
-      "links": 58
+      "links": 60
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 30
+      "links": 40
+    },
+    "hatena-group": {
+      "requests": 1
     }
   },
-  "groups_found": {
-    "hinatazaka46": 1,
-    "akb48": 2
-  },
-  "media_found": {
-    "note": 3
-  },
-  "last_success": "2026-12-04T03:07:08.849443+00:00"
+  "groups_found": {},
+  "media_found": {},
+  "last_success": "2026-12-05T02:22:38.061046+00:00"
 }

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7295a5021f4ed8329717","https://note.com/indeliblefeeling/n/ndd2c264f683a","OCHA NORMAライブツアー2026 AUTUMN ～Original CHAractor～感想","indeliblefeeling","2026-11-22T09:38:04+00:00",["ocha-norma"],[],[],["hello"],[]]];
