@@ -1,5 +1,61 @@
 [
   {
+    "url": "https://note.com/mercury9/n/n261a1e5f53bd",
+    "title": "EBiDAN THE LIVE 2026",
+    "author_id": "sd-b99caf6abfd4cfd8",
+    "published_at": "2026-11-27T04:05:11+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T21:07:24.258253+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "5e8cce914296cba43d8f81d5b972b5b7f92bae376ac0e5ce5e189fb3e07dfa03",
+      "body_hash": "3d04052ab14cb2bdd664b3cc53c3511b773a8b767206182d9ed7b0e2d8523381",
+      "body_length": 315,
+      "classification": {
+        "group_ids": [
+          "ebidan"
+        ],
+        "category_ids": [
+          "jp-male"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "original_idol_commentary",
+      "origin": "rss",
+      "truncated": true,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "id": "74a802d01a203e7bf820",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "ebidan"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "ebidan",
+      "jp-male",
+      "stardust"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-12-03T21:07:24.258253+00:00",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-05T19:47:28.126149+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new",
+    "title_changed": true
+  },
+  {
     "url": "https://note.com/lively_fennel526/n/n819b547b3d3d",
     "title": "藤吉夏鈴の「恩返し」は誰に向けられたものなのか",
     "author_id": "lively_fennel526",

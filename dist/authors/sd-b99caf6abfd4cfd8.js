@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["74a802d01a203e7bf820","https://note.com/mercury9/n/n261a1e5f53bd","エビライ2026","sd-b99caf6abfd4cfd8","2026-11-27T04:05:11+00:00",["bullet-train","ebidan"],[],[],["ebidan","jp-male","stardust"],["live","media","music"]]];
