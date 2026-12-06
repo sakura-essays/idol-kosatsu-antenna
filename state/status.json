@@ -7956,51 +7956,46 @@
     }
   },
   "person_coverage": {
-    "people": 3076,
-    "represented": 411,
-    "tagged_articles": 908,
-    "without_group_term_in_title": 478,
-    "explicit_post_career_title": 2,
-    "spanning_decades": 41,
+    "people": 3075,
+    "represented": 277,
+    "tagged_articles": 552,
+    "without_group_term_in_title": 373,
+    "explicit_post_career_title": 1,
+    "spanning_decades": 24,
     "by_decade": {
-      "2000": 119,
-      "2010": 172,
-      "2020": 617
+      "2000": 26,
+      "2010": 109,
+      "2020": 417
     },
     "by_person_culture": {
-      "48": 92,
-      "jp-female": 134,
-      "starto": 160,
-      "sakamichi": 266,
-      "jp-male": 47,
-      "hello": 298,
-      "culture": 20
+      "jp-female": 58,
+      "48": 45,
+      "starto": 135,
+      "sakamichi": 192,
+      "jp-male": 35,
+      "hello": 110,
+      "culture": 22
     },
     "by_person_group_scope": {
-      "women": 708,
-      "men": 180,
-      "unknown": 20
+      "women": 380,
+      "men": 150,
+      "unknown": 22
     },
     "article_count_distribution": {
-      "0": 2665,
-      "1": 220,
-      "2": 95,
-      "3": 33,
-      "4": 23,
-      "5": 12,
-      "6": 8,
+      "0": 2798,
+      "1": 152,
+      "2": 74,
+      "3": 16,
+      "4": 14,
+      "5": 6,
+      "6": 3,
       "7": 3,
       "9": 3,
-      "11": 2,
-      "12": 3,
-      "13": 2,
-      "14": 1,
+      "11": 1,
+      "12": 2,
       "15": 1,
-      "16": 1,
-      "19": 1,
-      "20": 1,
-      "25": 1,
-      "62": 1
+      "18": 1,
+      "19": 1
     }
   }
 }

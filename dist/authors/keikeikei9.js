@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["0bf8aaeea67436873ce3","https://note.com/keikeikei9/n/n605c0d483830","2026.11.12 水島美結生誕祭","keikeikei9","2026-11-14T20:49:31.000+09:00",["akb48"],[],[],["48"],["live","fandom","member"],null,null,null,["p-1650e53f3af76bad75"]]];
+window.ANTENNA.authorArticles=[["0bf8aaeea67436873ce3","https://note.com/keikeikei9/n/n605c0d483830","2026.11.12 水島美結生誕祭","keikeikei9","2026-11-14T20:49:31.000+09:00",["akb48"],[],[],["48"],["live","fandom","member"]]];

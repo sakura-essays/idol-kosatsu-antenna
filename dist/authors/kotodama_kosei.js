@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["f27bd9c6b770c7ec1a00","https://note.com/kotodama_kosei/n/n07421d88f011","【陰陽月詠み】堂本光一×佐藤めぐみ──10年超の沈黙を支えた【危成】の真実。干渉しない自立が育んだ究極の絆🌿","kotodama_kosei","2026-10-03T15:46:55+00:00",["koichi-domoto"],["domoto-koichi"],[],["jp-male","starto"],[]]];
+window.ANTENNA.authorArticles=[["f27bd9c6b770c7ec1a00","https://note.com/kotodama_kosei/n/n07421d88f011","【陰陽月詠み】堂本光一×佐藤めぐみ──10年超の沈黙を支えた【危成】の真実。干渉しない自立が育んだ究極の絆🌿","kotodama_kosei","2026-10-03T15:46:55+00:00",["koichi-domoto"],["domoto-koichi"],[],["jp-male","starto"],[],null,null,null,["domoto-koichi"]]];

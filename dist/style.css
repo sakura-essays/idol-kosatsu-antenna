@@ -1667,3 +1667,5 @@ a.group-label:hover {
 #person-summary { margin-block: .75rem; overflow-wrap: anywhere; }
 #person-summary p { margin-block: .3rem; }
 .tags a { font-size: .875rem; text-underline-offset: .2em; }
+
+.person-card-links{display:flex;flex-wrap:wrap;gap:.35rem .75rem;font-size:.8rem}.person-card-links a,.person-cross-link{text-decoration:underline;text-underline-offset:.2em}

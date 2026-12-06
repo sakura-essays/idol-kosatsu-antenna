@@ -100,7 +100,8 @@ function platform(writer) {
   return publisherNames[writer?.platform] || writer?.platform || '';
 }
 function personLink(row, text = row.name) {
-  return `<a href="index.html?person=${encodeURIComponent(row.id)}">${escape(text)}</a>`;
+  const id = encodeURIComponent(row.id);
+  return `<a href="${row.page ? 'people/' + id + '/' : 'index.html?person=' + id}">${escape(text)}</a>`;
 }
 function groupSummary(row) {
   const labels = {current:'名簿掲載', listed_current:'名簿掲載', former:'元', no_longer_listed:'過去'};
@@ -141,7 +142,8 @@ function renderPersonSummary(found, ids) {
   }
   const links = [...related].sort((a, b) => b[1] - a[1]).slice(0, 6)
     .map(([id]) => personLink(people.get(id)));
-  box.innerHTML = `<p>${escape([row.reading, groupInfo, row.roles?.join('・'), eras.map(era => era + '年代').join('・')].filter(Boolean).join(' ／ '))}</p>`
+  box.innerHTML = (row.page ? '<p class="person-cross-link">' + personLink(row, row.name + 'の人物別ページ') + '</p>' : '')
+    + `<p>${escape([row.reading, groupInfo, row.roles?.join('・'), eras.map(era => era + '年代').join('・')].filter(Boolean).join(' ／ '))}</p>`
     + (links.length ? `<p>一緒に語られる人物 ${links.join(' ・ ')}</p>` : '');
 }
 function article(a) {
@@ -179,6 +181,10 @@ function peopleInCurrentSearch() {
 }
 function render(){
   const group = maps.groups.get($('group').value);
+  const groupLink = $('person-group-link');
+  const anchor = D.personGroups?.[group?.id];
+  groupLink.href = 'people/groups/' + (anchor ? '#' + anchor : '');
+  groupLink.textContent = anchor ? group.name + 'の人物一覧' : 'グループ別人物一覧';
   if (group) $('results-heading').style.setProperty('--section-ink', tone('groups', group.id));
   else $('results-heading').style.removeProperty('--section-ink');
   const subjects = peopleInCurrentSearch().map(id => people.get(id).name).join('・');
