@@ -8504,7 +8504,10 @@
     "reason": "no_qualifying_entry",
     "next": "2026-12-02T04:24:16.929772+00:00",
     "additional_articles": [
-      "https://ameblo.jp/angerme-new/entry-12986454293.html"
+      "https://ameblo.jp/angerme-new/entry-12986454293.html",
+      "https://ameblo.jp/angerme-new/entry-12986358377.html",
+      "https://ameblo.jp/angerme-new/entry-12986356379.html",
+      "https://ameblo.jp/angerme-new/entry-12985646677.html"
     ]
   },
   "ameblo.jp/ocha-norma": {
@@ -8775,7 +8778,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "duplicate",
     "additional_articles": [
-      "https://note.com/cule_akihirock/n/nc9d296b32795"
+      "https://note.com/cule_akihirock/n/nc9d296b32795",
+      "https://note.com/cule_akihirock/n/n5109c95c56b7"
     ]
   },
   "note.com/y_machine770022k": {
@@ -69114,7 +69118,8 @@
     "first": "2026-12-03T06:43:22.542508+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://tower.jp/article/news/2023/11/15/tg002"
+      "https://tower.jp/article/news/2023/11/15/tg002",
+      "http://tower.jp/article/series/series_category/IdleLife"
     ]
   },
   "nogizaka-journal.com": {
@@ -69981,7 +69986,11 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-03T11:55:47.074860+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://ameblo.jp/romi-world/entry-12986721652.html",
+      "https://ameblo.jp/romi-world/entry-12986670180.html"
+    ]
   },
   "ameblo.jp/zukatakara": {
     "id": "auto-6d003fb18aa50441",
@@ -75984,7 +75993,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://ameblo.jp/tsubaki-factory-new/entry-12975920704.html",
-      "https://ameblo.jp/tsubaki-factory-new/entry-12983610653.html?frm=theme"
+      "https://ameblo.jp/tsubaki-factory-new/entry-12983610653.html?frm=theme",
+      "https://ameblo.jp/tsubaki-factory-new/entry-12985631843.html"
     ]
   },
   "ssl4.eir-parts.net": {
@@ -84095,6 +84105,19 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "ameblo.jp/beyooooonds-chicatetsu": {
+    "id": "auto-fb795f835309c0cb",
+    "url": "https://ameblo.jp/beyooooonds-chicatetsu",
+    "feed": "https://rssblog.ameba.jp/beyooooonds-chicatetsu/rss20.xml",
+    "platform": "ameba",
+    "article": "https://ameblo.jp/beyooooonds-chicatetsu/entry-12965642345.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-06T20:56:28.817898+00:00",
     "status": "unverified"
   }
 }
