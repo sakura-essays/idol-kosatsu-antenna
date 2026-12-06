@@ -83,5 +83,6 @@
   {"id": "ueno-takahiro", "name": "上野隆博", "sources": ["https://takahiro-ueno.com/"], "aliases": ["TAKAHIRO"], "roles": ["振付家", "演出家"], "reading": "うえのたかひろ"},
   {"id": "yakushimaru-hiroko", "name": "薬師丸ひろ子", "sources": ["https://sp.universal-music.co.jp/yakushimaru-hiroko/40th/"], "roles": ["歌手", "俳優"], "reading": "やくしまるひろこ"},
   {"id": "yamaguchi-momoe", "name": "山口百恵", "sources": ["https://www.sonymusic.co.jp/artist/MomoeYamaguchi/profile/"], "roles": ["ソロアイドル", "歌手", "俳優"], "reading": "やまぐちももえ"},
-  {"id": "yamazaki-ten", "name": "山﨑天", "sources": ["https://sakurazaka46.com/s/s46/artist/51"], "group_ids": ["sakurazaka46"], "aliases": ["山崎天"], "reading": "やまさきてん", "strong": true}
+  {"id": "yamazaki-ten", "name": "山﨑天", "sources": ["https://sakurazaka46.com/s/s46/artist/51"], "group_ids": ["sakurazaka46"], "aliases": ["山崎天"], "reading": "やまさきてん", "strong": true},
+  {"id": "p-a0e971a93e521d2b54", "name": "長濱ねる", "reading": "ながはま ねる", "group_ids": ["sakurazaka46", "hinatazaka46"], "affiliations": [{"group_id": "sakurazaka46", "ended": "2019-07-30"}, {"group_id": "hinatazaka46", "ended": "2017-09-25"}]}
 ]

@@ -1,0 +1,46 @@
+.person-layout { background: var(--bg, var(--paper)); }
+.person-layout [hidden] { display: none !important; }
+.person-layout .person-skip { position: absolute; top: -100px; left: 1rem; }
+.person-layout .person-skip:focus { top: 1rem; z-index: 3; background: var(--surface, var(--paper)); }
+.person-header, .person-main { width: min(100%, 69rem); margin: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+.person-header { display: flex; flex-wrap: wrap; gap: 0.3rem 2rem; justify-content: space-between; align-items: center; padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.person-header nav { display: flex; flex-wrap: wrap; width: auto; gap: 0 1.25rem; margin: 0; }
+.person-brand { font-size: 1rem; font-weight: 700; }
+.person-main { padding-block: 0.8rem 4rem; overflow-wrap: anywhere; }
+.person-main a { text-decoration: underline; text-underline-offset: 0.22em; }
+.person-main h1, .person-main h2 { font-family: var(--serif, "Yu Mincho", serif); }
+.person-main h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); margin: 0.3em 0; }
+.person-main h2 { font-size: clamp(1.25rem, 3vw, 1.65rem); margin: 0.5em 0; }
+.person-breadcrumb { display: block; margin: 0 0 1.8rem; width: auto; font-size: 0.8rem; color: var(--muted); }
+.person-breadcrumb ol, .person-chips, .person-directory { list-style: none; padding: 0; margin: 0; }
+.person-breadcrumb ol, .person-chips { display: flex; flex-wrap: wrap; gap: 0.25rem 0.7rem; }
+.person-breadcrumb li + li::before { content: "›"; margin-right: 0.7rem; }
+.person-reading, .person-byline { font-size: 0.86rem; color: var(--muted); }
+.person-intro { padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.person-stats { display: grid; grid-template-columns: repeat(4, minmax(0, auto)); gap: 0.6rem 1.25rem; justify-content: start; }
+.person-stats dt { font-size: 0.8rem; color: var(--muted); }
+.person-stats dd { margin: 0; font-variant-numeric: tabular-nums; }
+.person-section-head { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; justify-content: space-between; }
+.person-filters { display: grid; grid-template-columns: 2fr 1fr 1.3fr 1.3fr; gap: 0.75rem; padding: 1rem; background: var(--soft); }
+.person-filters label, .person-directory-search { display: block; min-width: 0; font-size: 0.84rem; }
+.person-filters input, .person-filters select, .person-directory-search input { display: block; width: 100%; min-width: 0; min-height: 2.65rem; padding: 0.3rem 0.45rem; margin-top: 0.3rem; background: var(--surface, var(--paper)); color: var(--ink); border: 1px solid var(--ui-line, var(--muted)); border-radius: 0.2rem; font-size: 1rem; }
+.person-filters select { text-overflow: ellipsis; }
+.person-directory-search { max-width: 25rem; margin: 1rem 0; }
+.person-main .person-entry { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.person-entry h3 { margin: 0 0 0.3rem; font-size: clamp(1rem, 2vw, 1.2rem); }
+.person-byline { margin: 0 0 0.35rem; }
+.person-byline time { margin-right: 0.5rem; }
+.person-chips > li { background: var(--soft); border-radius: 0.15rem; font-size: 0.82rem; padding: 0.15rem 0.4rem; }
+.person-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 0.25rem 1rem; margin-block: 0.8rem 1.5rem; }
+.person-directory li { padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+.person-directory li span { display: block; color: var(--muted); font-size: 0.8rem; }
+.person-main > section { margin-bottom: 1.25rem; scroll-margin-top: 1rem; }
+.person-card-links { display: flex; gap: 0.35rem 0.75rem; flex-wrap: wrap; font-size: 0.8rem; }
+.person-card-links a, .person-cross-link { text-decoration: underline; text-underline-offset: 0.2em; }
+@media (max-width: 42rem) {
+  .person-stats { grid-template-columns: 1fr 1fr; }
+  .person-filters { grid-template-columns: 1fr 1fr; }
+  .person-filters label:first-child { grid-column: span 2; }
+}
+.person-layout #analytics-debug { max-width: min(calc(100% - 2rem), 65rem); margin: 1rem auto; }
+.person-layout #analytics-debug pre { overflow: auto; }

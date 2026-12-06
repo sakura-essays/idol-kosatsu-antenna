@@ -4,6 +4,7 @@ import re
 
 from catalog import norm
 from feed import read
+from person_pages import INCIDENTAL_NAME, NON_EDITORIAL, title_subjects
 
 SUBJECT_RULE = 2
 KANJI = r'[一-龯々㐀-䶿豈-﫿𠀀-𪛖]'
@@ -131,7 +132,7 @@ class PersonIndex:
         groups = set(groups)
         normalized = re.sub(r'(?<=[^\x00-\x7f\s])\s+(?=[^\x00-\x7f\s])', '', norm(text))
         for match in self.pattern.finditer(normalized):
-            if subject and CONTEXT_ONLY.match(normalized, match.end()):
+            if subject and (CONTEXT_ONLY.match(normalized, match.end()) or INCIDENTAL_NAME.match(normalized, match.end())):
                 continue
             options = self.terms[person_key(match[0])]
             contextual = [ident for ident in options if self.people[ident]['memberships'].keys() & groups]
@@ -152,11 +153,12 @@ class PersonIndex:
         if LISTING.search(title) or OFF_TOPIC.search(title):
             return set()
         contextual = self.hits(title, groups, subject=True)
-        explicit = {ident for ident in contextual if self.people[ident]['memberships'].keys() & set(groups)}
-        return contextual if EDITORIAL.search(title) else explicit
+        terms = {ident: [self.people[ident]['name'], *self.people[ident]['aliases'], *self.people[ident]['nicknames']]
+                 for ident in contextual}
+        return title_subjects(title, terms, person_key)
 
     def assess(self, title, sections, title_groups, *, truncated=False, identity_groups=(), section_groups=()):
-        if LISTING.search(title) or OFF_TOPIC.search(title):
+        if LISTING.search(title) or OFF_TOPIC.search(title) or NON_EDITORIAL.search(person_key(title)):
             return set()
         title_ids = self.hits(title, title_groups | identity_groups, subject=True)
         attributed = collections.Counter()

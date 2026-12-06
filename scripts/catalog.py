@@ -80,7 +80,8 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
     today=now.isoformat()
     from autopublication import auto_decision,timestamp,VERSION as AUTO_VERSION
     from person_articles import RULE_VERSION as PERSON_RULE
-    from people import PersonIndex
+    from people import PersonIndex, person_key
+    from person_pages import NON_EDITORIAL
     people = people if people is not None else PersonIndex(tax)
     rule_version=AUTO_VERSION if autonomous else VERSION
 
@@ -169,6 +170,8 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
                 matched = set(explicit)
             elif 'person_ids' in a:
                 matched = {people.identities.get(ident, ident) for ident in a['person_ids']} & people.people.keys()
+                if NON_EDITORIAL.search(person_key(a['title'])):
+                    matched.clear()
             else:
                 matched = people.from_title(a['title'], a['group_ids'])
             if matched:

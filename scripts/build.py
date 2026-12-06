@@ -1,7 +1,10 @@
 """Build public metadata and static, directly addressable author pages."""
 import collections,datetime as dt,html,json,shutil,re,hashlib
-from feed import ROOT,read,write
+from feed import ROOT,UA,read,safe_url,write
 from catalog import load_catalog, match
+from person_pages import digest, generate, group_anchor, publication_key, sitemap, topics
+from person_link_check import verify_links
+from sister_people import published_coverage
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
 OPTIONAL_FIELDS=('byline','edition','keywords','person_ids')
 
@@ -154,8 +157,31 @@ def build():
     eras = sorted({decade(a['published_at']) for a in articles}, reverse=True)
     directory = person_data(people.people, articles)
     design = visual_settings(tax)
+    person_state = ROOT / 'state/person-pages.json'
+    author_names = {a['id']: a['name'] for a in authors}
+    topic_names = {topic['id']: topic['name'] for topic in tax['topics']}
+    selected = [dict(article, people=article['person_ids'], groups=article['group_ids'],
+                     writer=article.get('byline') or author_names[article['author_id']],
+                     topics=topics(article['title'], [topic_names[label] for label in article['topic_ids']]))
+                for article in articles if article.get('person_ids')]
+    missing = verify_links(ROOT, selected, read, write, safe_url, UA)
+    selected = [a for a in selected if digest(publication_key(a['url'])) not in missing]
+    for person in directory:
+        for group, relation in person['groups'].items():
+            historical = design['historical'].get(group, {})
+            if relation.get('end') and historical.get('until') and relation['end'] <= historical['until']:
+                relation['display_name'] = historical['name']
+    profile_groups = {key: name + '・' + design['historical'][key]['name'] if key in design['historical']
+                      else name for key, name in groups.items()}
+    person_urls, page_state, active, in_groups = generate(
+        out, settings['base_url'], settings['title'], directory, selected, profile_groups, read(person_state, {}),
+        sister=published_coverage(ROOT, read, write), search_key=lambda row: '?person=' + row['id'])
+    write(person_state, page_state)
+    for person in directory:
+        if person['id'] in active:
+            person['page'] = True
     data=dict(articles=compact_articles(articles[:300]),authors=authors,taxonomy=tax,settings=settings,
-              people=directory,
+              people=directory,personGroups={group:group_anchor(group) for group in in_groups},
               pickups=picks[:6],visual=design,articleCount=len(articles),
               parts=parts,eras=eras,topicCounts=topic_counts,
               attachedGroups={key: sorted(value) for key, value in attached.items()})
@@ -171,7 +197,7 @@ def build():
     (out/'about.html').write_text(about)
     esc=html.escape;base=settings['base_url']
     def page(path,heading,rows,preset=''):
-        body=template.replace('{{CANONICAL}}',esc(base+'/'+path,quote=True)).replace('{{HEADING}}',esc(heading))
+        body=template.replace('{{CANONICAL}}',esc(base+'/'+('' if path=='index.html' else path),quote=True)).replace('{{HEADING}}',esc(heading))
         if path=='index.html':body=body.replace('<h1 id="page-heading">'+esc(heading)+'</h1>','<h1 id="page-heading"><span>'+esc(heading).replace('、','、</span><span>',1)+'</span></h1>')
         body=body.replace('{{FALLBACK}}','<ul>'+''.join('<li><a href="'+esc(a['url'],quote=True)+'">'+esc(a['title'])+'</a></li>' for a in rows[:40])+'</ul>')
         if path.startswith('authors/'):body=body.replace('<head>','<head><base href="../">')
@@ -186,8 +212,8 @@ def build():
     page('writers.html','書き手から、違う景色へ。',articles,'<script>window.VIEW="writers";</script>')
     for a in authors:page('authors/'+a['id']+'.html',a['name']+' の記事',by_author[a['id']],'<script>window.PRESET_AUTHOR='+json.dumps(a['id'])+';</script>')
     (out/'.nojekyll').touch()
-    paths=['index.html','writers.html','about.html']+['authors/'+a['id']+'.html' for a in authors]
-    (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+esc(base+'/'+p)+'</loc></url>' for p in paths)+'</urlset>')
+    paths=['','writers.html','about.html','people/','people/groups/']+['authors/'+a['id']+'.html' for a in authors]
+    sitemap(out,base,[(base+'/'+path,'') for path in paths]+person_urls)
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
     write(ROOT/'state/articles.json',records)
     settings=read(ROOT/'config/publication.json',{})
