@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a855de54fadd9eddb077","https://note.com/btsariang_news/n/n7ee3237a7968","【2026最新】長谷川百々花がAKB48へ電撃復帰！22期研究生お披露目で会場どよめく＆「歴代センターに並ぶ」堂々のRe-debut宣言徹底解説","btsariang_news","2026-09-26T08:22:17+00:00",["akb48"],[],[],["48"],["member"],null,null,null,["p-101a14ab6a49d14102"]]];

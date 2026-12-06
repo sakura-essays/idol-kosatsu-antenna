@@ -1864,7 +1864,10 @@
     "channel": "ameba-new",
     "index": "AKB48",
     "first": "2026-11-25T04:12:45.978093+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "よしBLOG～THE DIGISTULIAN"
   },
   "ameblo.jp/kyonyoumm386963": {
     "id": "auto-ac2c4f9290f03753",
@@ -3598,7 +3601,10 @@
     "channel": "note-new",
     "index": "BE:FIRST",
     "first": "2026-11-25T04:12:45.978093+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/pearl_besty/n/n7a0eaa883d5b"
+    ]
   },
   "note.com/large_ibis2967": {
     "id": "large_ibis2967",
@@ -3700,7 +3706,10 @@
     "channel": "note-new",
     "index": "BE:FIRST",
     "first": "2026-11-25T04:12:45.978093+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/uzu_kantei/n/n6bec5ae2f859"
+    ]
   },
   "note.com/sane_oxalis9161": {
     "id": "sane_oxalis9161",
@@ -5884,10 +5893,13 @@
     "channel": "note-new",
     "index": "7ORDER",
     "first": "2026-11-25T04:12:45.978093+00:00",
-    "status": "unverified",
+    "status": "registered",
     "additional_articles": [
       "https://note.com/kyoko_ina/n/ne51ef731be41"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "🌺 Kyoko.S   @インドネシア🌴"
   },
   "note.com/___i_y": {
     "id": "___i_y",
@@ -6847,7 +6859,11 @@
     "channel": "ameba-new",
     "index": "BTS",
     "first": "2026-11-25T04:12:45.978093+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "ameblo.jp/patapatamom": {
     "id": "auto-be495e3366ae8d1d",
@@ -10367,7 +10383,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "D",
     "additional_articles": [
-      "https://note.com/prime_fowl4706/n/ne6df758b494a"
+      "https://note.com/prime_fowl4706/n/ne6df758b494a",
+      "https://note.com/prime_fowl4706/n/n61230d7f7dae"
     ],
     "attempts": 1,
     "last": "2026-11-26T02:00:18.520764+00:00",
@@ -10611,7 +10628,10 @@
     "channel": "note-new",
     "index": "乃木坂46",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/natty_kudu8375/n/n5bb6e46ebb20"
+    ]
   },
   "note.com/junjun05": {
     "id": "junjun05",
@@ -11042,7 +11062,10 @@
     "attempts": 1,
     "last": "2026-11-28T01:58:39.754882+00:00",
     "reason": "no_qualifying_entry",
-    "next": "2026-12-28T01:58:39.754882+00:00"
+    "next": "2026-12-28T01:58:39.754882+00:00",
+    "additional_articles": [
+      "https://note.com/sutekinahito/n/ne13c2ab44379"
+    ]
   },
   "note.com/luckypanda_ai": {
     "id": "luckypanda_ai",
@@ -11095,7 +11118,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/wing_samo0510/n/n2d20f7657813"
+      "https://note.com/wing_samo0510/n/n2d20f7657813",
+      "https://note.com/wing_samo0510/n/n3de59548b65c"
     ]
   },
   "note.com/holy_avocet7972": {
@@ -11194,7 +11218,10 @@
     "channel": "note-tag",
     "index": "BMSG",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/yamahan_56/n/n5fec4b7a024d"
+    ]
   },
   "note.com/leoniehillrd": {
     "id": "leoniehillrd",
@@ -11426,7 +11453,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/rikumaro1004/n/n31fb45b338db"
+      "https://note.com/rikumaro1004/n/n31fb45b338db",
+      "https://note.com/rikumaro1004/n/n8909106defd3"
     ]
   },
   "note.com/lithe_allium7500": {
@@ -11462,7 +11490,10 @@
     "channel": "note-tag",
     "index": "乃木坂46",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/brave_zephyr1310/n/n618019932b91"
+    ]
   },
   "note.com/moral_yarrow9931": {
     "id": "moral_yarrow9931",
@@ -11606,7 +11637,8 @@
     "additional_articles": [
       "https://note.com/joyful_zephyr598/n/n7e805faf131b",
       "https://note.com/joyful_zephyr598/n/n9857760f4fad",
-      "https://note.com/joyful_zephyr598/n/n4b7bb12a9e6b"
+      "https://note.com/joyful_zephyr598/n/n4b7bb12a9e6b",
+      "https://note.com/joyful_zephyr598/n/n689c6fdf7407"
     ]
   },
   "note.com/kituneudon_oshi": {
@@ -11987,7 +12019,8 @@
     "additional_articles": [
       "https://note.com/babuchi/n/n4a0af74fe164",
       "https://note.com/babuchi/n/nbd2562d26c65",
-      "https://note.com/babuchi/n/n35730387d94b"
+      "https://note.com/babuchi/n/n35730387d94b",
+      "https://note.com/babuchi/n/n06a3705209ce"
     ]
   },
   "note.com/magao_kun": {
@@ -12097,7 +12130,10 @@
     "channel": "note-tag",
     "index": "Number_i",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "ハンナ"
   },
   "note.com/teo_lifelog": {
     "id": "teo_lifelog",
@@ -13708,7 +13744,8 @@
     "additional_articles": [
       "https://note.com/modern_clover966/n/ncd66cede00b7",
       "https://note.com/modern_clover966/n/nfc7a003ef00a",
-      "https://note.com/modern_clover966/n/n0b595ab5a932"
+      "https://note.com/modern_clover966/n/n0b595ab5a932",
+      "https://note.com/modern_clover966/n/nbab69217b2bf"
     ]
   },
   "note.com/katakuriko___": {
@@ -14384,7 +14421,9 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/punir/n/nf193196fc690",
-      "https://note.com/punir/n/n47ec87ddf7be"
+      "https://note.com/punir/n/n47ec87ddf7be",
+      "https://note.com/punir/n/n85e061b742ef",
+      "https://note.com/punir/n/n9b6f482a93d1"
     ]
   },
   "note.com/anf_cx": {
@@ -15193,7 +15232,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/x_ray_rentogen_/n/n252d95a695d9",
-      "https://note.com/x_ray_rentogen_/n/n46cfd0cea97c"
+      "https://note.com/x_ray_rentogen_/n/n46cfd0cea97c",
+      "https://note.com/x_ray_rentogen_/n/n6e5498187811"
     ]
   },
   "note.com/ripe_allium2733": {
@@ -15506,7 +15546,10 @@
     "channel": "note-tag",
     "index": "櫻坂46",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/kind_stilt143/n/nd486364a651e"
+    ]
   },
   "note.com/future_rainbow59": {
     "id": "future_rainbow59",
@@ -15562,7 +15605,10 @@
     "channel": "note-tag",
     "index": "櫻坂46",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/hiro_bb26/n/n77c4e30a445a"
+    ]
   },
   "note.com/echoyamabikosan": {
     "id": "echoyamabikosan",
@@ -16515,7 +16561,10 @@
     "channel": "note-new",
     "index": "アイドル考察",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/okuno_kousatsu/n/n060ff2273489"
+    ]
   },
   "note.com/masahigashiosaka": {
     "id": "masahigashiosaka",
@@ -21027,7 +21076,10 @@
     "channel": "note-tag",
     "index": "STARTO",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/tsumeyouko/n/ncbea2f9faaca"
+    ]
   },
   "note.com/deinko": {
     "id": "deinko",
@@ -21146,7 +21198,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/itsuta2009/n/n9fd6a8ee66f1"
+      "https://note.com/itsuta2009/n/n9fd6a8ee66f1",
+      "https://note.com/itsuta2009/n/n95f78e0f5966"
     ]
   },
   "note.com/nyanyan_7": {
@@ -23705,7 +23758,10 @@
     "channel": "note-new",
     "index": "KPOP",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/jolly_montblanc/n/n3163713f4551"
+    ]
   },
   "note.com/kpop_career": {
     "id": "kpop_career",
@@ -24116,7 +24172,10 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/thracia776/n/na387d529dc6c"
+      "https://note.com/thracia776/n/na387d529dc6c",
+      "https://note.com/thracia776/n/n85c11e4860e9",
+      "https://note.com/thracia776/n/n334d04ab4e44",
+      "https://note.com/thracia776/n/nebe19639c865"
     ]
   },
   "note.com/runruncheese": {
@@ -25164,7 +25223,11 @@
     "channel": "note-new",
     "index": "KPOPライブ",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "note.com/machi_mochi": {
     "id": "machi_mochi",
@@ -27284,7 +27347,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/ringo30love/n/n6313f6e1983f"
+      "https://note.com/ringo30love/n/n6313f6e1983f",
+      "https://note.com/ringo30love/n/ned08ba30a772"
     ]
   },
   "note.com/emika_ichijo": {
@@ -29231,7 +29295,10 @@
     "channel": "note-tag",
     "index": "KPOPライブ",
     "first": "2026-11-25T04:03:28.555680+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/as_skz811/n/n1d578d84d233"
+    ]
   },
   "note.com/kind_rail7798": {
     "id": "kind_rail7798",
@@ -31015,7 +31082,11 @@
     "channel": "ameba-new",
     "index": "BMSG",
     "first": "2026-11-25T04:13:20.572215+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "ameblo.jp/miin1407": {
     "id": "auto-9fa6297f819c999f",
@@ -31357,13 +31428,16 @@
     "channel": "ameba-new",
     "index": "地下アイドル",
     "first": "2026-11-25T04:13:20.572215+00:00",
-    "status": "unverified",
+    "status": "registered",
     "additional_articles": [
       "https://ameblo.jp/cozee-ayano/entry-12985493932.html",
       "https://ameblo.jp/cozee-ayano/entry-12985373829.html",
       "https://ameblo.jp/cozee-ayano/entry-12985967615.html",
       "https://ameblo.jp/cozee-ayano/entry-12985864948.html"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "グラドルランキング"
   },
   "ameblo.jp/49898893777": {
     "id": "auto-025cd591c0805699",
@@ -32910,7 +32984,11 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-25T04:29:46.282858+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "realsound.jp": {
     "id": "auto-7b893f89a9e540e4",
@@ -33052,13 +33130,16 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-25T13:58:03.684341+00:00",
-    "status": "unverified",
+    "status": "registered",
     "additional_articles": [
       "https://www.itomomo.com/2530/",
       "https://www.itomomo.com/2317/",
       "https://www.itomomo.com/3258/",
       "https://www.itomomo.com/5567/"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "itomomo"
   },
   "daily.co.jp": {
     "id": "auto-621311569b290aeb",
@@ -33717,13 +33798,17 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-25T19:38:16.091205+00:00",
-    "status": "unverified",
+    "status": "D",
     "additional_articles": [
       "https://ameblo.jp/e-street-sendai/entry-11803752396.html",
       "https://ameblo.jp/e-street-sendai/entry-11814721332.html",
       "https://ameblo.jp/e-street-sendai/entry-11815483107.html",
       "https://ameblo.jp/e-street-sendai/entry-12258533446.html"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "blog.stardust.co.jp": {
     "id": "auto-a12d9fb00f0d07f1",
@@ -33842,13 +33927,20 @@
     "url": "https://note.com/lighta_ampligh",
     "feed": "https://note.com/lighta_ampligh/rss",
     "platform": "note",
-    "article": "https://note.com/lighta_ampligh/n/n7a53028bf5c6",
-    "title": "",
-    "family": "",
+    "article": "https://note.com/lighta_ampligh/n/n93535f4fa4fb",
+    "title": "【2026年版】私が面白いと思う、おすすめYouTubeチャンネル50選【政治・経済・歴史・AI・趣味】",
+    "family": "culture",
     "channel": "article-link",
     "index": "",
     "first": "2026-11-25T19:38:16.091205+00:00",
-    "status": "unverified"
+    "status": "D",
+    "additional_articles": [
+      "https://note.com/lighta_ampligh/n/n93535f4fa4fb"
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "note.com/tmy_schaf": {
     "id": "tmy_schaf",
@@ -34027,7 +34119,8 @@
     "first": "2026-11-26T02:00:18.520764+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/suiho2608/n/n21f710f78720"
+      "https://note.com/suiho2608/n/n21f710f78720",
+      "https://note.com/suiho2608/n/nb0ef7d883550"
     ]
   },
   "note.com/rinamu_u": {
@@ -34890,7 +34983,8 @@
     "first": "2026-11-26T02:00:18.520764+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/music_tk/n/na8f0ecfbb55b"
+      "https://note.com/music_tk/n/na8f0ecfbb55b",
+      "https://note.com/music_tk/n/naf9c96346585"
     ]
   },
   "note.com/great_prawn6449": {
@@ -35159,7 +35253,8 @@
     "additional_articles": [
       "https://note.com/rich_lily394/n/n25bb090c831c",
       "https://note.com/rich_lily394/n/nfce65d2806c5",
-      "https://note.com/rich_lily394/n/n49fc51919500"
+      "https://note.com/rich_lily394/n/n49fc51919500",
+      "https://note.com/rich_lily394/n/n74809d06a5ab"
     ]
   },
   "note.com/corin_nu": {
@@ -35428,7 +35523,10 @@
     "channel": "note-related-tag",
     "index": "STARGLOW",
     "first": "2026-11-26T02:00:18.520764+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/h0ri__1/n/n04b1a0d7ef17"
+    ]
   },
   "note.com/happy_otter9442": {
     "id": "happy_otter9442",
@@ -35875,7 +35973,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/akih/n/n84b3f64962a3",
-      "https://note.com/akih/n/nccaabf08c1ea"
+      "https://note.com/akih/n/nccaabf08c1ea",
+      "https://note.com/akih/n/n85faadcce156"
     ]
   },
   "note.com/lively_oriole311": {
@@ -36087,7 +36186,10 @@
     "channel": "ameba-new",
     "index": "ハロプロ",
     "first": "2026-11-26T02:00:18.520764+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "ITTA Official Blog"
   },
   "ameblo.jp/morimoko": {
     "id": "auto-979d2b450c1820f8",
@@ -36210,7 +36312,10 @@
     "channel": "note-new",
     "index": "Berryz工房",
     "first": "2026-11-26T02:00:18.520764+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/naden_n/n/nd3ffb6625be8"
+    ]
   },
   "note.com/alikevlog": {
     "id": "alikevlog",
@@ -37405,7 +37510,8 @@
     "first": "2026-11-26T02:00:18.520764+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/nmksiori1616/n/nfaf665a8279f"
+      "https://note.com/nmksiori1616/n/nfaf665a8279f",
+      "https://note.com/nmksiori1616/n/n66fd307a5379"
     ]
   },
   "note.com/itz_gyanbur": {
@@ -39403,7 +39509,11 @@
     "channel": "note-related-tag",
     "index": "akb48",
     "first": "2026-11-27T02:02:27.255778+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/wise_deer1780/n/nde59ebe07cf2",
+      "https://note.com/wise_deer1780/n/nb3c14d6e97c6"
+    ]
   },
   "note.com/chabashira_bl": {
     "id": "chabashira_bl",
@@ -39690,7 +39800,10 @@
     "channel": "note-new",
     "index": "DXTEEN",
     "first": "2026-11-27T02:02:27.255778+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/deft_raven8236/n/nacd10a22a30c"
+    ]
   },
   "note.com/ruka61121013": {
     "id": "ruka61121013",
@@ -40073,7 +40186,10 @@
     "channel": "note-new",
     "index": "HANA",
     "first": "2026-11-27T02:02:27.255778+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "実在したうーたん"
   },
   "note.com/mireluna7284": {
     "id": "mireluna7284",
@@ -41356,11 +41472,14 @@
     "channel": "note-new",
     "index": "ニアジョイ",
     "first": "2026-11-27T02:02:27.255778+00:00",
-    "status": "unverified",
+    "status": "registered",
     "additional_articles": [
       "https://note.com/tojo_mutsumi/n/n25f26ecf61a9",
       "https://note.com/tojo_mutsumi/n/n23c3dc5714e9"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "遠城睦海"
   },
   "note.com/marurun_123": {
     "id": "marurun_123",
@@ -41702,7 +41821,10 @@
     "channel": "note-new",
     "index": "Da-iCE",
     "first": "2026-11-27T02:02:27.255778+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/sumahoto/n/nd07194a15d0a"
+    ]
   },
   "note.com/pe_6ice": {
     "id": "pe_6ice",
@@ -41954,7 +42076,8 @@
     "first": "2026-11-27T02:02:27.255778+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/emesh/n/ndcb16dfedbdc"
+      "https://note.com/emesh/n/ndcb16dfedbdc",
+      "https://note.com/emesh/n/n7f5010eae7fe"
     ]
   },
   "note.com/lively_oxalis3": {
@@ -42340,13 +42463,16 @@
     "url": "https://note.com/vast_daisy3427",
     "feed": "https://note.com/vast_daisy3427/rss",
     "platform": "note",
-    "article": "https://note.com/vast_daisy3427/n/n9ce815917535",
-    "title": "",
-    "family": "",
+    "article": "https://note.com/vast_daisy3427/n/n957aae78929c",
+    "title": "岡村梨央(STU48)活動再開に想う。",
+    "family": "48",
     "channel": "article-link",
     "index": "",
     "first": "2026-11-27T19:40:23.494106+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://note.com/vast_daisy3427/n/n957aae78929c"
+    ]
   },
   "iza.ne.jp": {
     "id": "auto-12b2e3ba3466e023",
@@ -42757,7 +42883,10 @@
     "channel": "note-new",
     "index": "HKT48",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/adotaga/n/n6c7ce1595f1c"
+    ]
   },
   "note.com/taizo_1128": {
     "id": "taizo_1128",
@@ -42924,7 +43053,10 @@
     "channel": "note-new",
     "index": "Girls Planet 999",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "田中ふる江_頬杖ついてnote 書く人"
   },
   "note.com/hsorcier": {
     "id": "hsorcier",
@@ -44618,7 +44750,10 @@
     "channel": "note-new",
     "index": "OCHA NORMA",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "あおい"
   },
   "note.com/jddxm1": {
     "id": "jddxm1",
@@ -44631,7 +44766,10 @@
     "channel": "note-new",
     "index": "OCHA NORMA",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/jddxm1/n/n4c8da8655916"
+    ]
   },
   "note.com/tacooctopus": {
     "id": "tacooctopus",
@@ -45331,7 +45469,10 @@
     "channel": "note-new",
     "index": "ノイミー",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/re_2026/n/n2dacbe459d2e"
+    ]
   },
   "note.com/honest_whale131": {
     "id": "honest_whale131",
@@ -46577,7 +46718,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/otaku2025/n/n891605e532bb",
-      "https://note.com/otaku2025/n/n10d0470fd5e5"
+      "https://note.com/otaku2025/n/n10d0470fd5e5",
+      "https://note.com/otaku2025/n/n0c97dff1291f"
     ]
   },
   "note.com/thecookiedang": {
@@ -46594,7 +46736,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/thecookiedang/n/ne33559a5372f",
-      "https://note.com/thecookiedang/n/n88ec9b728a8f"
+      "https://note.com/thecookiedang/n/n88ec9b728a8f",
+      "https://note.com/thecookiedang/n/n40a338d0d232"
     ]
   },
   "note.com/cute_koala164": {
@@ -46608,7 +46751,10 @@
     "channel": "note-new",
     "index": "ATEEZ",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/cute_koala164/n/n852428ec2a51"
+    ]
   },
   "note.com/ebichiri_umai": {
     "id": "ebichiri_umai",
@@ -46747,7 +46893,10 @@
     "channel": "note-related-tag",
     "index": "K-POP",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/kumi_arekore/n/nd4de037ba5de"
+    ]
   },
   "note.com/anb21811": {
     "id": "anb21811",
@@ -46903,7 +47052,10 @@
     "channel": "note-related-tag",
     "index": "K-POP",
     "first": "2026-11-28T01:58:39.754882+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/lofty_cosmos9538/n/ne69706d29f57"
+    ]
   },
   "note.com/fit_otoku": {
     "id": "fit_otoku",
@@ -48188,7 +48340,8 @@
     "first": "2026-11-29T01:55:57.002553+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/darkstalker09/n/nfeadda633e28"
+      "https://note.com/darkstalker09/n/nfeadda633e28",
+      "https://note.com/darkstalker09/n/nfbceef439af9"
     ]
   },
   "note.com/amatsuka65homare": {
@@ -49680,7 +49833,10 @@
     "channel": "note-related-tag",
     "index": "アーティスト",
     "first": "2026-11-29T01:55:57.002553+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/drogon_taro325/n/n9989fc3e4574"
+    ]
   },
   "note.com/actyplains": {
     "id": "actyplains",
@@ -50480,7 +50636,10 @@
     "channel": "note-new",
     "index": "BIGBANG",
     "first": "2026-11-29T01:55:57.002553+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/japansetlists/n/n21b62092eafb"
+    ]
   },
   "note.com/zise1059": {
     "id": "zise1059",
@@ -52229,7 +52388,10 @@
     "channel": "note-new",
     "index": "けやき坂46",
     "first": "2026-11-29T01:55:57.002553+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/hinatazaka3776/n/n8ea97d528d6c"
+    ]
   },
   "note.com/sashisuse_soumen": {
     "id": "sashisuse_soumen",
@@ -52509,7 +52671,10 @@
     "channel": "note-new",
     "index": "KLP48",
     "first": "2026-11-30T02:04:28.010237+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/kawamatsushin16/n/n6a51655f6e65"
+    ]
   },
   "note.com/manakataryo": {
     "id": "manakataryo",
@@ -52972,7 +53137,12 @@
     "channel": "note-new",
     "index": "JO1",
     "first": "2026-11-30T02:04:28.010237+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/mute_eel8727/n/n27cfcb265b4b",
+      "https://note.com/mute_eel8727/n/naf42ce18c433",
+      "https://note.com/mute_eel8727/n/n66662ca2e038"
+    ]
   },
   "note.com/lively_llama267": {
     "id": "lively_llama267",
@@ -53884,7 +54054,8 @@
     "status": "duplicate",
     "additional_articles": [
       "https://note.com/tomo_f666/n/n756cabc319ca",
-      "https://note.com/tomo_f666/n/n9dbe80a3a5f5"
+      "https://note.com/tomo_f666/n/n9dbe80a3a5f5",
+      "https://note.com/tomo_f666/n/n2a14dbfe57da"
     ]
   },
   "note.com/u_r_i": {
@@ -54166,7 +54337,10 @@
     "channel": "note-tag",
     "index": "TEAM SHACHI",
     "first": "2026-11-30T02:04:28.010237+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "田中十六茶"
   },
   "note.com/shigekazudesu": {
     "id": "shigekazudesu",
@@ -54347,7 +54521,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/kei_knk/n/n0319ab46185c",
-      "https://note.com/kei_knk/n/n3889b1f84918"
+      "https://note.com/kei_knk/n/n3889b1f84918",
+      "https://note.com/kei_knk/n/n41a15a1b397c"
     ]
   },
   "note.com/qq_cha": {
@@ -55169,7 +55344,11 @@
     "channel": "note-related-tag",
     "index": "おもしろ荘",
     "first": "2026-11-30T02:04:28.010237+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "note.com/kasato0": {
     "id": "kasato0",
@@ -56044,7 +56223,11 @@
     "channel": "note-related-tag",
     "index": "マリクラ",
     "first": "2026-11-30T02:04:28.010237+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "note.com/10saka_head": {
     "id": "10saka_head",
@@ -56421,7 +56604,8 @@
     "first": "2026-11-30T02:04:28.010237+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/vast_moose7910/n/n556572ef0766"
+      "https://note.com/vast_moose7910/n/n556572ef0766",
+      "https://note.com/vast_moose7910/n/n586696ec95eb"
     ]
   },
   "note.com/michinoxa": {
@@ -56792,11 +56976,15 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-11-30T08:31:39.081746+00:00",
-    "status": "unverified",
+    "status": "D",
     "additional_articles": [
       "https://sakuramai.hatenablog.com/entry/outfit-20261201-nogizaka-fukuoka-day1",
       "https://sakuramai.hatenablog.com/entry/outfit-20261202-nogizaka-fukuoka-day2"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "cross-publisher redirect",
+    "next": "2026-12-08T07:56:19.419743+00:00"
   },
   "waseda.jp": {
     "id": "auto-bb495bbbb9f55566",
@@ -57089,7 +57277,10 @@
     "channel": "note-tag",
     "index": "BOYS PLANET",
     "first": "2026-12-01T02:50:01.558254+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/sunrisehappylife/n/n26a39d468c73"
+    ]
   },
   "note.com/same0911": {
     "id": "same0911",
@@ -57624,7 +57815,10 @@
     "channel": "note-tag",
     "index": "アイドル卒業",
     "first": "2026-12-01T02:50:01.558254+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/karadai_kuni/n/nf5ba1ba97dfc"
+    ]
   },
   "note.com/mgn_okj": {
     "id": "mgn_okj",
@@ -57996,7 +58190,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/gg_tommy/n/nefb19c174636",
-      "https://note.com/gg_tommy/n/n34f5af4f618f"
+      "https://note.com/gg_tommy/n/n34f5af4f618f",
+      "https://note.com/gg_tommy/n/n52d9ba445087"
     ]
   },
   "note.com/jolly_stilt674": {
@@ -59363,7 +59558,10 @@
     "channel": "note-tag",
     "index": "KAWAII LAB.",
     "first": "2026-12-01T02:50:01.558254+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/commodvs/n/n3c84d327ce5a"
+    ]
   },
   "note.com/m_asa0317": {
     "id": "m_asa0317",
@@ -60498,7 +60696,8 @@
     "first": "2026-12-02T03:00:32.710254+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/oshikatsu_labo/n/nf311e64c2c8e"
+      "https://note.com/oshikatsu_labo/n/nf311e64c2c8e",
+      "https://note.com/oshikatsu_labo/n/n7b3b29355087"
     ]
   },
   "note.com/jmyon": {
@@ -63038,7 +63237,11 @@
     "channel": "note-new",
     "index": "吉本坂46",
     "first": "2026-12-02T03:00:32.710254+00:00",
-    "status": "unverified"
+    "status": "D",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "reason": "no_qualifying_entry",
+    "next": "2027-01-05T07:56:19.419743+00:00"
   },
   "note.com/shoot_zen104": {
     "id": "shoot_zen104",
@@ -64211,7 +64414,7 @@
     "platform": "note",
     "article": "https://note.com/korokke_da_yo/n/n1f6d30c6a182",
     "title": "",
-    "family": "",
+    "family": "sakamichi",
     "channel": "article-link",
     "index": "",
     "first": "2026-12-02T23:47:35.205777+00:00",
@@ -64611,7 +64814,8 @@
     "additional_articles": [
       "https://note.com/brave_newt824/n/nf47fed1bd9c6",
       "https://note.com/brave_newt824/n/n87745ebd1225",
-      "https://note.com/brave_newt824/n/ne28235fdccc8"
+      "https://note.com/brave_newt824/n/ne28235fdccc8",
+      "https://note.com/brave_newt824/n/ne8918fe587ad"
     ]
   },
   "note.com/ushiwaka_maru123": {
@@ -64651,10 +64855,13 @@
     "channel": "note-new",
     "index": "中国アイドル",
     "first": "2026-12-03T03:16:07.411276+00:00",
-    "status": "unverified",
+    "status": "registered",
     "additional_articles": [
       "https://note.com/yuyu372/n/n5264654b9190"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "yuyu"
   },
   "note.com/fgnso4894rubviw": {
     "id": "fgnso4894rubviw",
@@ -64754,7 +64961,10 @@
     "channel": "note-new",
     "index": "中国アイドル",
     "first": "2026-12-03T03:16:07.411276+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/ny0n_k0/n/naba2cfd6e044"
+    ]
   },
   "note.com/reiko_gpt": {
     "id": "reiko_gpt",
@@ -65547,7 +65757,10 @@
     "channel": "note-new",
     "index": "たこやきレインボー",
     "first": "2026-12-03T03:16:07.411276+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/myamyu_tamago/n/nbeffeb41a04b"
+    ]
   },
   "note.com/taikick_saku": {
     "id": "taikick_saku",
@@ -67331,7 +67544,10 @@
     "channel": "note-new",
     "index": "日向坂46",
     "first": "2026-12-03T03:16:07.411276+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/open_racoon3701/n/n919aaee0214c"
+    ]
   },
   "note.com/r1242": {
     "id": "r1242",
@@ -67438,7 +67654,10 @@
     "channel": "note-new",
     "index": "日向坂46",
     "first": "2026-12-03T03:16:07.411276+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/haruka_koyubi/n/n5133745a7f4a"
+    ]
   },
   "note.com/qyir_x": {
     "id": "qyir_x",
@@ -70347,7 +70566,7 @@
     "platform": "note",
     "article": "https://note.com/tak5843chan/n/n209eb8b7900f",
     "title": "",
-    "family": "",
+    "family": "stardust",
     "channel": "article-link",
     "index": "",
     "first": "2026-12-03T21:07:24.258253+00:00",
@@ -70865,15 +71084,17 @@
     "url": "https://note.com/soreil_",
     "feed": "https://note.com/soreil_/rss",
     "platform": "note",
-    "article": "https://note.com/soreil_/n/ne5620ed5c5b1",
-    "title": "",
-    "family": "",
+    "article": "https://note.com/soreil_/n/n3770f5fbe18e",
+    "title": "Livejack 2026 SMASH BEAT SP",
+    "family": "auditions",
     "channel": "article-link",
     "index": "",
     "first": "2026-12-03T21:07:24.258253+00:00",
     "status": "duplicate",
     "additional_articles": [
-      "https://note.com/soreil_/n/n8c2e2e50588a"
+      "https://note.com/soreil_/n/n8c2e2e50588a",
+      "https://note.com/soreil_/n/n3770f5fbe18e",
+      "https://note.com/soreil_/n/naf87f3e73fbb"
     ]
   },
   "nakano3127.hatenablog.com": {
@@ -72740,7 +72961,10 @@
     "channel": "note-new",
     "index": "昭和アイドル",
     "first": "2026-12-04T02:55:14.213050+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://note.com/famous_ibis2862/n/n01b6736bf1de"
+    ]
   },
   "note.com/kurashi_kiroku5": {
     "id": "kurashi_kiroku5",
@@ -73071,7 +73295,13 @@
     "channel": "note-tag",
     "index": "ばってん少女隊",
     "first": "2026-12-04T02:55:14.213050+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/mitz_clover/n/n06bb71db781d",
+      "https://note.com/mitz_clover/n/n33149f2a2716",
+      "https://note.com/mitz_clover/n/n63aa279f51df",
+      "https://note.com/mitz_clover/n/n74daec752959"
+    ]
   },
   "note.com/kojiharada1965": {
     "id": "kojiharada1965",
@@ -73305,7 +73535,10 @@
     "channel": "note-new",
     "index": "龍宮城",
     "first": "2026-12-04T02:55:14.213050+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/takikomi/n/n482cc7eb1674"
+    ]
   },
   "note.com/fx_trader9240": {
     "id": "fx_trader9240",
@@ -73791,7 +74024,12 @@
     "channel": "note-new",
     "index": "LinQ",
     "first": "2026-12-04T02:55:14.213050+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/megamisokuhou/n/nffe68d82727d",
+      "https://note.com/megamisokuhou/n/ned9b05d4f851",
+      "https://note.com/megamisokuhou/n/ne3acc1f43d96"
+    ]
   },
   "note.com/iq_press": {
     "id": "iq_press",
@@ -74837,7 +75075,9 @@
     "status": "unverified",
     "additional_articles": [
       "https://note.com/mlsun/n/nc51397e6f07b",
-      "https://note.com/mlsun/n/n296985b45e7e"
+      "https://note.com/mlsun/n/n296985b45e7e",
+      "https://note.com/mlsun/n/n560a365fe5a6",
+      "https://note.com/mlsun/n/n39137c736bf1"
     ]
   },
   "note.com/fair_dunlin195": {
@@ -75891,13 +76131,16 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-04T19:49:24.351743+00:00",
-    "status": "unverified",
+    "status": "registered",
     "additional_articles": [
       "https://suhaigenba.blog.fc2.com/blog-entry-2.html",
       "https://suhaigenba.blog.fc2.com/blog-entry-279.html",
       "https://suhaigenba.blog.fc2.com/blog-entry-86.html",
       "https://suhaigenba.blog.fc2.com/blog-entry-200.html"
-    ]
+    ],
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "ふくみみん"
   },
   "sparkfes.com": {
     "id": "auto-93a2906302a98770",
@@ -77512,7 +77755,10 @@
     "channel": "note-new",
     "index": "超ときめき宣伝部",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/anatorihigashi/n/n9036fa4566b9"
+    ]
   },
   "note.com/masissoyo_4": {
     "id": "masissoyo_4",
@@ -78159,7 +78405,13 @@
     "channel": "note-new",
     "index": "Negicco",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/fresh_raven3387/n/n1c6ec7d869dd",
+      "https://note.com/fresh_raven3387/n/nee40eb30623c",
+      "https://note.com/fresh_raven3387/n/n4bd5e7caec75",
+      "https://note.com/fresh_raven3387/n/n817508e2254b"
+    ]
   },
   "note.com/lucky_zinnia838": {
     "id": "lucky_zinnia838",
@@ -78242,7 +78494,8 @@
     "first": "2026-12-05T02:11:27.806585+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://note.com/stc4note/n/n45050effb7e3"
+      "https://note.com/stc4note/n/n45050effb7e3",
+      "https://note.com/stc4note/n/n69aae2e671f7"
     ]
   },
   "note.com/gikko_life": {
@@ -79090,7 +79343,10 @@
     "channel": "note-new",
     "index": "SDN48",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "registered",
+    "attempts": 1,
+    "last": "2026-12-06T07:56:19.419743+00:00",
+    "name": "おまい"
   },
   "note.com/hiro6050": {
     "id": "hiro6050",
@@ -79451,7 +79707,10 @@
     "channel": "note-new",
     "index": "BLACKPINK",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/shiny_bonobo1030/n/nef8ddcd1b254"
+    ]
   },
   "note.com/foruall": {
     "id": "foruall",
@@ -79555,7 +79814,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/itagakiblog": {
     "id": "itagakiblog",
@@ -79568,7 +79827,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/itagakiblog/n/n42c7bb360291",
       "https://note.com/itagakiblog/n/ncebeb6beda46",
@@ -79651,7 +79910,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/lovelikefoot/n/na157ef4e1c59",
       "https://note.com/lovelikefoot/n/ndbc647e24b88"
@@ -79668,7 +79927,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/naochan0918": {
     "id": "naochan0918",
@@ -79681,7 +79940,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/naochan0918/n/n34c7eb156c48",
       "https://note.com/naochan0918/n/n93e21b8cc12b"
@@ -79698,7 +79957,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/akirasatoru": {
     "id": "akirasatoru",
@@ -79711,7 +79970,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/akirasatoru/n/ndd5a205eb108",
       "https://note.com/akirasatoru/n/nb79d1cabe3db"
@@ -79741,7 +80000,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/macaronloving/n/n1f0713939342",
       "https://note.com/macaronloving/n/nb08a7c5a1c9d",
@@ -79760,7 +80019,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/komura3": {
     "id": "komura3",
@@ -79773,7 +80032,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/komura3/n/n3440edd07f70"
     ]
@@ -79789,7 +80048,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/korori_omusubi/n/ncb5869080537"
     ]
@@ -79805,7 +80064,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/yuuki_1001": {
     "id": "yuuki_1001",
@@ -79818,7 +80077,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "nonno.hpplus.jp": {
     "id": "auto-dd0c0e4b05442281",
@@ -79844,7 +80103,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/chamong": {
     "id": "chamong",
@@ -79857,7 +80116,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/fair_murre861": {
     "id": "fair_murre861",
@@ -79870,7 +80129,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/nostalgia_sound": {
     "id": "nostalgia_sound",
@@ -79883,7 +80142,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T02:11:27.806585+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/nostalgia_sound/n/na731377640a0"
     ]
@@ -79912,7 +80171,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T07:56:32.172246+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/vmstap/n/n32608df3b47f"
     ]
@@ -79928,7 +80187,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T07:56:32.172246+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/ykt_9096/n/n60aa6e80f2ee",
       "https://note.com/ykt_9096/n/n85fea7cf599e",
@@ -79947,7 +80206,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T07:56:32.172246+00:00",
-    "status": "unverified",
+    "status": "duplicate",
     "additional_articles": [
       "https://note.com/kilala/n/ne889aa58f50c",
       "https://note.com/kilala/n/n22483fc22595",
@@ -79965,7 +80224,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T07:56:32.172246+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "note.com/hato_c_c": {
     "id": "hato_c_c",
@@ -80004,7 +80263,7 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T07:56:32.172246+00:00",
-    "status": "unverified"
+    "status": "duplicate"
   },
   "ee.asahipress.com": {
     "id": "auto-febfa6190e13aad1",
@@ -80017,6 +80276,3825 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-05T07:56:32.172246+00:00",
+    "status": "unverified"
+  },
+  "note.com/joyful_laelia760": {
+    "id": "joyful_laelia760",
+    "url": "https://note.com/joyful_laelia760",
+    "feed": "https://note.com/joyful_laelia760/rss",
+    "platform": "note",
+    "article": "https://note.com/joyful_laelia760/n/n09dfc0c498ed",
+    "title": "【高藏ウイスキー3種飲み比べ】the First・ミズナラ・プラムワインを実飲レビュー！一番おいしかったのは？",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/love_first111": {
+    "id": "love_first111",
+    "url": "https://note.com/love_first111",
+    "feed": "https://note.com/love_first111/rss",
+    "platform": "note",
+    "article": "https://note.com/love_first111/n/ndb5bfa39a438",
+    "title": "初めまして✨💎PRIMO💎～オケダイを見た他界隈の感想～",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/simasan0": {
+    "id": "simasan0",
+    "url": "https://note.com/simasan0",
+    "feed": "https://note.com/simasan0/rss",
+    "platform": "note",
+    "article": "https://note.com/simasan0/n/n2b3223bd675c",
+    "title": "You Only Live Once――人生は一度きり",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/harukanatsu": {
+    "id": "harukanatsu",
+    "url": "https://note.com/harukanatsu",
+    "feed": "https://note.com/harukanatsu/rss",
+    "platform": "note",
+    "article": "https://note.com/harukanatsu/n/nab1997899ee2",
+    "title": "The First チームC - YOLO - You Only Live Once",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/chouchou_live": {
+    "id": "chouchou_live",
+    "url": "https://note.com/chouchou_live",
+    "feed": "https://note.com/chouchou_live/rss",
+    "platform": "note",
+    "article": "https://note.com/chouchou_live/n/n85efb49a24e4",
+    "title": "Chou chou LIVe「THE FIRST」募集",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/joyful_hyena2866": {
+    "id": "joyful_hyena2866",
+    "url": "https://note.com/joyful_hyena2866",
+    "feed": "https://note.com/joyful_hyena2866/rss",
+    "platform": "note",
+    "article": "https://note.com/joyful_hyena2866/n/nfc607656d62e",
+    "title": "ルパン三世　まとめ",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/lovecoastersxd": {
+    "id": "lovecoastersxd",
+    "url": "https://note.com/lovecoastersxd",
+    "feed": "https://note.com/lovecoastersxd/rss",
+    "platform": "note",
+    "article": "https://note.com/lovecoastersxd/n/ndfb51ee50ace",
+    "title": "実はSTARGLOW大好き、今ザスト見返してる話",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/rosy_rose4644": {
+    "id": "rosy_rose4644",
+    "url": "https://note.com/rosy_rose4644",
+    "feed": "https://note.com/rosy_rose4644/rss",
+    "platform": "note",
+    "article": "https://note.com/rosy_rose4644/n/n728a2629f5c3",
+    "title": "THE FIRST 7.5h 20260424／8.0h 20260701／20260717  add-on Version.",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/clear_quail981": {
+    "id": "clear_quail981",
+    "url": "https://note.com/clear_quail981",
+    "feed": "https://note.com/clear_quail981/rss",
+    "platform": "note",
+    "article": "https://note.com/clear_quail981/n/n143ab8eeb114",
+    "title": "SKY-HIの言葉と、否定しない子育て/コーチングの視点から見るTHE FIRST　その1",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/clear_quail981/n/n3a60be1ca32a"
+    ]
+  },
+  "note.com/mimico_37": {
+    "id": "mimico_37",
+    "url": "https://note.com/mimico_37",
+    "feed": "https://note.com/mimico_37/rss",
+    "platform": "note",
+    "article": "https://note.com/mimico_37/n/nae0454cddb83",
+    "title": "RYOKIについて。ファン目線で思うこと",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/andw": {
+    "id": "andw",
+    "url": "https://note.com/andw",
+    "feed": "https://note.com/andw/rss",
+    "platform": "note",
+    "article": "https://note.com/andw/n/nee2b86e02c11",
+    "title": "まだまだ人生初めてはある。(『STARGLOW 1st Fan Meeting -STAR CRUISE-』Fan Club・B-Town会員限定リハーサル観覧に行かせていただいた)",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ibasho_1616": {
+    "id": "ibasho_1616",
+    "url": "https://note.com/ibasho_1616",
+    "feed": "https://note.com/ibasho_1616/rss",
+    "platform": "note",
+    "article": "https://note.com/ibasho_1616/n/n2bd41e8b47bf",
+    "title": "THE FIRST #12 結果発表",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/ibasho_1616/n/n46bed019c6b1",
+      "https://note.com/ibasho_1616/n/na7fd3ec02227",
+      "https://note.com/ibasho_1616/n/ne3d9e1a94aa4",
+      "https://note.com/ibasho_1616/n/nd917a622f6d0"
+    ]
+  },
+  "note.com/k84034922_pan": {
+    "id": "k84034922_pan",
+    "url": "https://note.com/k84034922_pan",
+    "feed": "https://note.com/k84034922_pan/rss",
+    "platform": "note",
+    "article": "https://note.com/k84034922_pan/n/n515bbc9175d9",
+    "title": "履修してきた鯖番遍歴",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/alive_mango4490": {
+    "id": "alive_mango4490",
+    "url": "https://note.com/alive_mango4490",
+    "feed": "https://note.com/alive_mango4490/rss",
+    "platform": "note",
+    "article": "https://note.com/alive_mango4490/n/n0af63f1e003b",
+    "title": "なぜ日本人は「赤ジャケットのルパン」を思い浮かべるのか？",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/onigiripan_desu": {
+    "id": "onigiripan_desu",
+    "url": "https://note.com/onigiripan_desu",
+    "feed": "https://note.com/onigiripan_desu/rss",
+    "platform": "note",
+    "article": "https://note.com/onigiripan_desu/n/n9ba59eb30eff",
+    "title": "最近やる気がないから、推し活の話でもさせてくれ",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/masaki4649": {
+    "id": "masaki4649",
+    "url": "https://note.com/masaki4649",
+    "feed": "https://note.com/masaki4649/rss",
+    "platform": "note",
+    "article": "https://note.com/masaki4649/n/n172f6c65cf93",
+    "title": "ビジョンが生命を持つとき——「才能を殺さない」を掲げる会社、BMSGのこと",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/meikazu_1928": {
+    "id": "meikazu_1928",
+    "url": "https://note.com/meikazu_1928",
+    "feed": "https://note.com/meikazu_1928/rss",
+    "platform": "note",
+    "article": "https://note.com/meikazu_1928/n/n3373401808f5",
+    "title": "BE:FIRST JUNONへ",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/keen_allium6628": {
+    "id": "keen_allium6628",
+    "url": "https://note.com/keen_allium6628",
+    "feed": "https://note.com/keen_allium6628/rss",
+    "platform": "note",
+    "article": "https://note.com/keen_allium6628/n/ne6cdb4269e80",
+    "title": "BEFIRST新体制でさらに進化！世界を魅了する6人組の[、爆発的人気の秘訣とは？",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/keen_allium6628/n/n26af737b9412"
+    ]
+  },
+  "note.com/gomanote": {
+    "id": "gomanote",
+    "url": "https://note.com/gomanote",
+    "feed": "https://note.com/gomanote/rss",
+    "platform": "note",
+    "article": "https://note.com/gomanote/n/nb96e4daf6733",
+    "title": "優しさでは、人は救えない-BMSGという実験の限界について",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/utashima": {
+    "id": "utashima",
+    "url": "https://note.com/utashima",
+    "feed": "https://note.com/utashima/rss",
+    "platform": "note",
+    "article": "https://note.com/utashima/n/nf234806f7208",
+    "title": "BE:FIRSTは、なぜ「好き」を通り越して「泣ける」のか",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tayumar_27j": {
+    "id": "tayumar_27j",
+    "url": "https://note.com/tayumar_27j",
+    "feed": "https://note.com/tayumar_27j/rss",
+    "platform": "note",
+    "article": "https://note.com/tayumar_27j/n/n5c82a520bb0d",
+    "title": "BE:FIRST Stadium Live 2026 We are the \"BE:ST\"｜BESTY初心者🔰によるセトリごとの感想",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/bonyari_haha": {
+    "id": "bonyari_haha",
+    "url": "https://note.com/bonyari_haha",
+    "feed": "https://note.com/bonyari_haha/rss",
+    "platform": "note",
+    "article": "https://note.com/bonyari_haha/n/n78d1a2451ee8",
+    "title": "推しができると、人生に目標ができる2025年、突然やってきた「ハマる」という体験について",
+    "family": "auditions",
+    "channel": "note-new",
+    "index": "THE FIRST",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/happyotk": {
+    "id": "happyotk",
+    "url": "https://note.com/happyotk",
+    "feed": "https://note.com/happyotk/rss",
+    "platform": "note",
+    "article": "https://note.com/happyotk/n/n01bd086e166c",
+    "title": "遅ればせながら、K-POPに沼りました。大人の推し活、始めます。～3年目",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/yurio29": {
+    "id": "yurio29",
+    "url": "https://note.com/yurio29",
+    "feed": "https://note.com/yurio29/rss",
+    "platform": "note",
+    "article": "https://note.com/yurio29/n/n417a5c6ef2dc",
+    "title": "はじめまして",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/rosehrose": {
+    "id": "rosehrose",
+    "url": "https://note.com/rosehrose",
+    "feed": "https://note.com/rosehrose/rss",
+    "platform": "note",
+    "article": "https://note.com/rosehrose/n/n9e0964a7f2be",
+    "title": "【SUIATSUで勝とう】StrayKids | NEXZ | WithLIVE | 即時シリアル | 勝率38%超えた話 〜投げ方のコツ〜",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/gou_withu": {
+    "id": "gou_withu",
+    "url": "https://note.com/gou_withu",
+    "feed": "https://note.com/gou_withu/rss",
+    "platform": "note",
+    "article": "https://note.com/gou_withu/n/nf053c23a2b1a",
+    "title": "NiziUは日本で成功したから、日本にいるのか？――NEXZとKickFlipから考えるJYPの戦略",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ys2868": {
+    "id": "ys2868",
+    "url": "https://note.com/ys2868",
+    "feed": "https://note.com/ys2868/rss",
+    "platform": "note",
+    "article": "https://note.com/ys2868/n/nb213adb349e0",
+    "title": "【なぜ買わないのか #43】インテリア・セラピューティクス（NTLA）— 一度で治る薬は、一度しか売れない",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/find_knowledge": {
+    "id": "find_knowledge",
+    "url": "https://note.com/find_knowledge",
+    "feed": "https://note.com/find_knowledge/rss",
+    "platform": "note",
+    "article": "https://note.com/find_knowledge/n/nd5a190e6110a",
+    "title": "NEX2Y会費改定｜11月23日までの旧価格決済と12月1日の手続き停止",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mei_nex2y": {
+    "id": "mei_nex2y",
+    "url": "https://note.com/mei_nex2y",
+    "feed": "https://note.com/mei_nex2y/rss",
+    "platform": "note",
+    "article": "https://note.com/mei_nex2y/n/n9970cf557943",
+    "title": "NEXZアジアツアーで初渡韓！",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fast_daisy9918": {
+    "id": "fast_daisy9918",
+    "url": "https://note.com/fast_daisy9918",
+    "feed": "https://note.com/fast_daisy9918/rss",
+    "platform": "note",
+    "article": "https://note.com/fast_daisy9918/n/nfa398112e27a",
+    "title": "♯320 うまくいかないことがあってもすべての人は特別であることに変わりはない 2026.10.4",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/airship_korea": {
+    "id": "airship_korea",
+    "url": "https://note.com/airship_korea",
+    "feed": "https://note.com/airship_korea/rss",
+    "platform": "note",
+    "article": "https://note.com/airship_korea/n/nbcdaba9ed6e8",
+    "title": "NEXZのグッズ、韓国のフリマでどう探す？｜メンバー名の韓国語と「포카」「특전」の検索ワード",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mayu1832": {
+    "id": "mayu1832",
+    "url": "https://note.com/mayu1832",
+    "feed": "https://note.com/mayu1832/rss",
+    "platform": "note",
+    "article": "https://note.com/mayu1832/n/necc88d36032c",
+    "title": "なぜか「応援したくなる人」は、何が違うのだろう",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/miyohibi": {
+    "id": "miyohibi",
+    "url": "https://note.com/miyohibi",
+    "feed": "https://note.com/miyohibi/rss",
+    "platform": "note",
+    "article": "https://note.com/miyohibi/n/n8ea6c438772c",
+    "title": "【NEXZ】推しに困惑顔をさせてしまったハイタッチ会",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/milky0210": {
+    "id": "milky0210",
+    "url": "https://note.com/milky0210",
+    "feed": "https://note.com/milky0210/rss",
+    "platform": "note",
+    "article": "https://note.com/milky0210/n/n37670b6a4558",
+    "title": "【NEXZ現場】26.10.3　a nation",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ryny_922": {
+    "id": "ryny_922",
+    "url": "https://note.com/ryny_922",
+    "feed": "https://note.com/ryny_922/rss",
+    "platform": "note",
+    "article": "https://note.com/ryny_922/n/n8c8923f4b6ea",
+    "title": "【KｰPOP向け】即時シリアル当選を目指す方へ ｜straykids NEXZ 体験談",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/miru_520": {
+    "id": "miru_520",
+    "url": "https://note.com/miru_520",
+    "feed": "https://note.com/miru_520/rss",
+    "platform": "note",
+    "article": "https://note.com/miru_520/n/nc0f9ed57f882",
+    "title": "【なにわ男子出演決定】AAA2026 台湾高雄公演チケット完全攻略ガイド！tixCraft登録・購入ルール・キャンセル規定など事前準備を整えよう",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/loyal_tucan8686": {
+    "id": "loyal_tucan8686",
+    "url": "https://note.com/loyal_tucan8686",
+    "feed": "https://note.com/loyal_tucan8686/rss",
+    "platform": "note",
+    "article": "https://note.com/loyal_tucan8686/n/nf84bdc4c3a82",
+    "title": "チケットサイト「NOL World」の本人認証に失敗して入れなかった話（解決方法あり）",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/chiharu1000": {
+    "id": "chiharu1000",
+    "url": "https://note.com/chiharu1000",
+    "feed": "https://note.com/chiharu1000/rss",
+    "platform": "note",
+    "article": "https://note.com/chiharu1000/n/n7a02dd039869",
+    "title": "君の優しさに恋をした〜その子になりたいと思った、あの一瞬〜NEXZセイタ⭐️",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/vivid_drake3535": {
+    "id": "vivid_drake3535",
+    "url": "https://note.com/vivid_drake3535",
+    "feed": "https://note.com/vivid_drake3535/rss",
+    "platform": "note",
+    "article": "https://note.com/vivid_drake3535/n/n3712c501200e",
+    "title": "【A、B、C、E獲得中】ZEROBASEONE 回帰LOVE ゼベワン 波乗り コツ",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/nexz_nex2y_star": {
+    "id": "nexz_nex2y_star",
+    "url": "https://note.com/nexz_nex2y_star",
+    "feed": "https://note.com/nexz_nex2y_star/rss",
+    "platform": "note",
+    "article": "https://note.com/nexz_nex2y_star/n/ne24fef201045",
+    "title": "【SAUCIN'】踊れないのに思わず踊りたくなる！NEXZの等身大の魅力と、トモヤのコロコロ変わる表情にノックアウト",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/comeko_essei": {
+    "id": "comeko_essei",
+    "url": "https://note.com/comeko_essei",
+    "feed": "https://note.com/comeko_essei/rss",
+    "platform": "note",
+    "article": "https://note.com/comeko_essei/n/nedc57aedf7bd",
+    "title": "NEXZについて語りたい〜LOCO 〜",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ahaxt": {
+    "id": "ahaxt",
+    "url": "https://note.com/ahaxt",
+    "feed": "https://note.com/ahaxt/rss",
+    "platform": "note",
+    "article": "https://note.com/ahaxt/n/n60b69aefb6d7",
+    "title": "音楽談義",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/syumi_iroiro": {
+    "id": "syumi_iroiro",
+    "url": "https://note.com/syumi_iroiro",
+    "feed": "https://note.com/syumi_iroiro/rss",
+    "platform": "note",
+    "article": "https://note.com/syumi_iroiro/n/nd826217d7452",
+    "title": "NEXZ ソゴンはあり得ない",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/cute_eider9811": {
+    "id": "cute_eider9811",
+    "url": "https://note.com/cute_eider9811",
+    "feed": "https://note.com/cute_eider9811/rss",
+    "platform": "note",
+    "article": "https://note.com/cute_eider9811/n/ne4d285e6f15a",
+    "title": "몰아보기とは？「推しのステージをまとめて一気見」の韓国語｜CHUNG HA",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kurashi117_": {
+    "id": "kurashi117_",
+    "url": "https://note.com/kurashi117_",
+    "feed": "https://note.com/kurashi117_/rss",
+    "platform": "note",
+    "article": "https://note.com/kurashi117_/n/nd7e898f5d9fd",
+    "title": "39歳、推しが多くて何が悪い？",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/like_daphne8404": {
+    "id": "like_daphne8404",
+    "url": "https://note.com/like_daphne8404",
+    "feed": "https://note.com/like_daphne8404/rss",
+    "platform": "note",
+    "article": "https://note.com/like_daphne8404/n/nf335495628ab",
+    "title": "【JYP凋落論❷】——虹プロ含むオーディションは、成功だと言えるのか？",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/nizi_to_mangetsu": {
+    "id": "nizi_to_mangetsu",
+    "url": "https://note.com/nizi_to_mangetsu",
+    "feed": "https://note.com/nizi_to_mangetsu/rss",
+    "platform": "note",
+    "article": "https://note.com/nizi_to_mangetsu/n/ndcf07b57b54d",
+    "title": "TikTokトレンドレポート vol.50",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/yote_co": {
+    "id": "yote_co",
+    "url": "https://note.com/yote_co",
+    "feed": "https://note.com/yote_co/rss",
+    "platform": "note",
+    "article": "https://note.com/yote_co/n/n6eb0e67845ff",
+    "title": "婚活では、イケメンを好きになってはいけないと思い込んでいました",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/hanco0000": {
+    "id": "hanco0000",
+    "url": "https://note.com/hanco0000",
+    "feed": "https://note.com/hanco0000/rss",
+    "platform": "note",
+    "article": "https://note.com/hanco0000/n/naf58df58a2a8",
+    "title": "NEXZ ヒュイの声を語りたい",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/cyanmeme": {
+    "id": "cyanmeme",
+    "url": "https://note.com/cyanmeme",
+    "feed": "https://note.com/cyanmeme/rss",
+    "platform": "note",
+    "article": "https://note.com/cyanmeme/n/n9ad9c97968f0",
+    "title": "他グループ目当てでJYPの『出張十五夜』を見たら、DAY6に沼落ちした話",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/lefaufau": {
+    "id": "lefaufau",
+    "url": "https://note.com/lefaufau",
+    "feed": "https://note.com/lefaufau/rss",
+    "platform": "note",
+    "article": "https://note.com/lefaufau/n/nefea3d6254ea",
+    "title": "【NEXZ】バズリズム収録の観覧に行ったよ！",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mikaduki_yozora": {
+    "id": "mikaduki_yozora",
+    "url": "https://note.com/mikaduki_yozora",
+    "feed": "https://note.com/mikaduki_yozora/rss",
+    "platform": "note",
+    "article": "https://note.com/mikaduki_yozora/n/n3bf30196e7d9",
+    "title": "初めてのnote 自己紹介してみる",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/momo450": {
+    "id": "momo450",
+    "url": "https://note.com/momo450",
+    "feed": "https://note.com/momo450/rss",
+    "platform": "note",
+    "article": "https://note.com/momo450/n/ndde18f35954a",
+    "title": "Music bank global festival in JAPAN 2025",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/yume_meme": {
+    "id": "yume_meme",
+    "url": "https://note.com/yume_meme",
+    "feed": "https://note.com/yume_meme/rss",
+    "platform": "note",
+    "article": "https://note.com/yume_meme/n/ne0c7b8f4486b",
+    "title": "見えているのに届かない",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/nons1025": {
+    "id": "nons1025",
+    "url": "https://note.com/nons1025",
+    "feed": "https://note.com/nons1025/rss",
+    "platform": "note",
+    "article": "https://note.com/nons1025/n/n508ab9bb9789",
+    "title": "NEXZイベントシリアル初日で当選した私の「波」の見方",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/shortshort_chan2": {
+    "id": "shortshort_chan2",
+    "url": "https://note.com/shortshort_chan2",
+    "feed": "https://note.com/shortshort_chan2/rss",
+    "platform": "note",
+    "article": "https://note.com/shortshort_chan2/n/n0388189332f8",
+    "title": "只の音楽好きが選ぶ！2025上半期アイドル曲BEST30［1年遅れてお届けします］",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/willyeastender": {
+    "id": "willyeastender",
+    "url": "https://note.com/willyeastender",
+    "feed": "https://note.com/willyeastender/rss",
+    "platform": "note",
+    "article": "https://note.com/willyeastender/n/n424813cdd7ce",
+    "title": "NEXZ 初のアリーナツアー 東京・代々木公演を見た感想②-パフォ編（前編）",
+    "family": "auditions",
+    "channel": "note-tag",
+    "index": "NEXZ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/suduke_umeboshi": {
+    "id": "suduke_umeboshi",
+    "url": "https://note.com/suduke_umeboshi",
+    "feed": "https://note.com/suduke_umeboshi/rss",
+    "platform": "note",
+    "article": "https://note.com/suduke_umeboshi/n/nf448cfab0ce8",
+    "title": "秋元康・つんく♂・指原莉乃――アイドルプロデューサー色々",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/00714_sin": {
+    "id": "00714_sin",
+    "url": "https://note.com/00714_sin",
+    "feed": "https://note.com/00714_sin/rss",
+    "platform": "note",
+    "article": "https://note.com/00714_sin/n/ndaffdcd6810a",
+    "title": "秋元康に選ばれなかった私達",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/pirashiki_note": {
+    "id": "pirashiki_note",
+    "url": "https://note.com/pirashiki_note",
+    "feed": "https://note.com/pirashiki_note/rss",
+    "platform": "note",
+    "article": "https://note.com/pirashiki_note/n/nf97f9a1334ac",
+    "title": "Again／工藤静香",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sugasugarheaven": {
+    "id": "sugasugarheaven",
+    "url": "https://note.com/sugasugarheaven",
+    "feed": "https://note.com/sugasugarheaven/rss",
+    "platform": "note",
+    "article": "https://note.com/sugasugarheaven/n/nfa85811995e5",
+    "title": "My Favorite Best Album〜原田知世『2000 BEST 原田知世 ベスト』",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/osushi_ha252": {
+    "id": "osushi_ha252",
+    "url": "https://note.com/osushi_ha252",
+    "feed": "https://note.com/osushi_ha252/rss",
+    "platform": "note",
+    "article": "https://note.com/osushi_ha252/n/n0f0a8c461a8d",
+    "title": "オタクからオタクへ",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/weilai88": {
+    "id": "weilai88",
+    "url": "https://note.com/weilai88",
+    "feed": "https://note.com/weilai88/rss",
+    "platform": "note",
+    "article": "https://note.com/weilai88/n/nfb849cca9215",
+    "title": "秋元康さんの「根拠のない自信」。未来の自分のために、いい言葉を蓄えておく",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/takamaru_star": {
+    "id": "takamaru_star",
+    "url": "https://note.com/takamaru_star",
+    "feed": "https://note.com/takamaru_star/rss",
+    "platform": "note",
+    "article": "https://note.com/takamaru_star/n/ncb16c8f98867",
+    "title": "ラフ×ラフにとって佐久間宣行という‘’劇薬‘’の使い所。",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/safe_eel9214": {
+    "id": "safe_eel9214",
+    "url": "https://note.com/safe_eel9214",
+    "feed": "https://note.com/safe_eel9214/rss",
+    "platform": "note",
+    "article": "https://note.com/safe_eel9214/n/n70bf8ab2b33e",
+    "title": "【乃木坂46】君ロス収録曲個人的評価",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sane_fairy3453": {
+    "id": "sane_fairy3453",
+    "url": "https://note.com/sane_fairy3453",
+    "feed": "https://note.com/sane_fairy3453/rss",
+    "platform": "note",
+    "article": "https://note.com/sane_fairy3453/n/n3b6ad93f2769",
+    "title": "使わせていただいた女性たち（65歳ゲイ）",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/better5115": {
+    "id": "better5115",
+    "url": "https://note.com/better5115",
+    "feed": "https://note.com/better5115/rss",
+    "platform": "note",
+    "article": "https://note.com/better5115/n/n8b2f165fe881",
+    "title": "姉ちゃんが同じ声優を9年間推している。素直に尊敬する。",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/happy_toucan3465": {
+    "id": "happy_toucan3465",
+    "url": "https://note.com/happy_toucan3465",
+    "feed": "https://note.com/happy_toucan3465/rss",
+    "platform": "note",
+    "article": "https://note.com/happy_toucan3465/n/n3d1b0b315431",
+    "title": "”あのお笑いトリオが歌うバラード曲”イッショウケンメイ。",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/glossy_fennel637": {
+    "id": "glossy_fennel637",
+    "url": "https://note.com/glossy_fennel637",
+    "feed": "https://note.com/glossy_fennel637/rss",
+    "platform": "note",
+    "article": "https://note.com/glossy_fennel637/n/n6e6f8707effa",
+    "title": "秋元康工房",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/teyede1972": {
+    "id": "teyede1972",
+    "url": "https://note.com/teyede1972",
+    "feed": "https://note.com/teyede1972/rss",
+    "platform": "note",
+    "article": "https://note.com/teyede1972/n/n8e2173507ea1",
+    "title": "🌏【渡々是世間】ベンツは、ドイツでは国産車です",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/suspect_z": {
+    "id": "suspect_z",
+    "url": "https://note.com/suspect_z",
+    "feed": "https://note.com/suspect_z/rss",
+    "platform": "note",
+    "article": "https://note.com/suspect_z/n/na3e63f895051",
+    "title": "随筆：憧れという名の道標",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/rubyruby1975": {
+    "id": "rubyruby1975",
+    "url": "https://note.com/rubyruby1975",
+    "feed": "https://note.com/rubyruby1975/rss",
+    "platform": "note",
+    "article": "https://note.com/rubyruby1975/n/nbe62fa953472",
+    "title": "**アイドルの次に来るもの、そしてその裏で笑う人たち**",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/lovely_baobe1y": {
+    "id": "lovely_baobe1y",
+    "url": "https://note.com/lovely_baobe1y",
+    "feed": "https://note.com/lovely_baobe1y/rss",
+    "platform": "note",
+    "article": "https://note.com/lovely_baobe1y/n/nd67d22aee94f",
+    "title": "「カッコ悪いI Iove you! 」フレンチ・キス",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mai_psychology": {
+    "id": "mai_psychology",
+    "url": "https://note.com/mai_psychology",
+    "feed": "https://note.com/mai_psychology/rss",
+    "platform": "note",
+    "article": "https://note.com/mai_psychology/n/n273911fa85d6",
+    "title": "西山琳久ーー『おんじい』とは令和の心",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/world_ear": {
+    "id": "world_ear",
+    "url": "https://note.com/world_ear",
+    "feed": "https://note.com/world_ear/rss",
+    "platform": "note",
+    "article": "https://note.com/world_ear/n/n029bffa67c46",
+    "title": "「買われた」のではなく「資金が尽きて手放された」――アイドルM&Aの美談と、WHITE SCORPION譲渡の現実",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/_nyamoteru": {
+    "id": "_nyamoteru",
+    "url": "https://note.com/_nyamoteru",
+    "feed": "https://note.com/_nyamoteru/rss",
+    "platform": "note",
+    "article": "https://note.com/_nyamoteru/n/nbd15219aabe8",
+    "title": "歌詞厨",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/koichihirata": {
+    "id": "koichihirata",
+    "url": "https://note.com/koichihirata",
+    "feed": "https://note.com/koichihirata/rss",
+    "platform": "note",
+    "article": "https://note.com/koichihirata/n/n146fe5eef4f0",
+    "title": "◎11/20新【今日の名言・格言】朗読音声付…№07-B007",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/royal_swift3631": {
+    "id": "royal_swift3631",
+    "url": "https://note.com/royal_swift3631",
+    "feed": "https://note.com/royal_swift3631/rss",
+    "platform": "note",
+    "article": "https://note.com/royal_swift3631/n/na8a3e87e73b7",
+    "title": "デジタル時代に思うこと",
+    "family": "culture",
+    "channel": "note-new",
+    "index": "秋元康",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/okonomiyaki_811": {
+    "id": "okonomiyaki_811",
+    "url": "https://note.com/okonomiyaki_811",
+    "feed": "https://note.com/okonomiyaki_811/rss",
+    "platform": "note",
+    "article": "https://note.com/okonomiyaki_811/n/n543b4f2d419e",
+    "title": "初心者によるp:クロスワード評",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/bright_swan797": {
+    "id": "bright_swan797",
+    "url": "https://note.com/bright_swan797",
+    "feed": "https://note.com/bright_swan797/rss",
+    "platform": "note",
+    "article": "https://note.com/bright_swan797/n/nd8e4d11254dc",
+    "title": "心に火を灯す～【前編】   なぜ？営業が上手になったのに売れなくなった。",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/seances_tokyo": {
+    "id": "seances_tokyo",
+    "url": "https://note.com/seances_tokyo",
+    "feed": "https://note.com/seances_tokyo/rss",
+    "platform": "note",
+    "article": "https://note.com/seances_tokyo/n/n7a12ab515531",
+    "title": "霊界から見た日本の役割｜２０２６年１１月２８日",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/herme_gassales": {
+    "id": "herme_gassales",
+    "url": "https://note.com/herme_gassales",
+    "feed": "https://note.com/herme_gassales/rss",
+    "platform": "note",
+    "article": "https://note.com/herme_gassales/n/n769dae6a3e82",
+    "title": "【商談でそのまま使える】無形商材営業のヒアリング質問集｜アイスブレイクから次回アポまで、6つの場面別に解説",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/juicy_racoon1332": {
+    "id": "juicy_racoon1332",
+    "url": "https://note.com/juicy_racoon1332",
+    "feed": "https://note.com/juicy_racoon1332/rss",
+    "platform": "note",
+    "article": "https://note.com/juicy_racoon1332/n/n3ad5f48b28aa",
+    "title": "年末年始の「休み」確認ガイド｜ゴミ出し・役所・病院・銀行",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/globalnet_saiyo": {
+    "id": "globalnet_saiyo",
+    "url": "https://note.com/globalnet_saiyo",
+    "feed": "https://note.com/globalnet_saiyo/rss",
+    "platform": "note",
+    "article": "https://note.com/globalnet_saiyo/n/n360eede56fae",
+    "title": "就活で疲れたときの、5つのリフレッシュ方法",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/globalnet_saiyo/n/nc1a17d7153d5",
+      "https://note.com/globalnet_saiyo/n/n95c773ad80ee",
+      "https://note.com/globalnet_saiyo/n/nb273266aec14",
+      "https://note.com/globalnet_saiyo/n/nc0878717b565"
+    ]
+  },
+  "note.com/mikumayutan32": {
+    "id": "mikumayutan32",
+    "url": "https://note.com/mikumayutan32",
+    "feed": "https://note.com/mikumayutan32/rss",
+    "platform": "note",
+    "article": "https://note.com/mikumayutan32/n/n1ebea070a2d2",
+    "title": "「いい話を聞けた～！」とアドバイスを聞いて満足する病を撲滅せよ！カード型AI「Notta Memo Pro」が私の「どうしよう」を「行動」につなげるために、一瞬でタスク化してくれた",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "duplicate"
+  },
+  "note.com/brave_hippo9410": {
+    "id": "brave_hippo9410",
+    "url": "https://note.com/brave_hippo9410",
+    "feed": "https://note.com/brave_hippo9410/rss",
+    "platform": "note",
+    "article": "https://note.com/brave_hippo9410/n/n36dcdc18d297",
+    "title": "【AI活用 第1回】パーソナルAIエージェント「Muse」とは？ 始め方までを解説",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/236600": {
+    "id": "236600",
+    "url": "https://note.com/236600",
+    "feed": "https://note.com/236600/rss",
+    "platform": "note",
+    "article": "https://note.com/236600/n/n3e91da8497dc",
+    "title": "🍎【写真日記】生きていると、やる事がいっぱいあってさ。#66週ライラン31",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/huge_sorrel3372": {
+    "id": "huge_sorrel3372",
+    "url": "https://note.com/huge_sorrel3372",
+    "feed": "https://note.com/huge_sorrel3372/rss",
+    "platform": "note",
+    "article": "https://note.com/huge_sorrel3372/n/n8116774e0182",
+    "title": "ハッピーライティングマラソンお題#77あなたの「好き」が、誰かの役に立ったことはありますか？",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/quirky_zebra6027": {
+    "id": "quirky_zebra6027",
+    "url": "https://note.com/quirky_zebra6027",
+    "feed": "https://note.com/quirky_zebra6027/rss",
+    "platform": "note",
+    "article": "https://note.com/quirky_zebra6027/n/nc97de58cf740",
+    "title": "職場の嫌いな人に心を消耗させない方法｜苦手な人との距離の取り方と、自分を守る心理学",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/nagi_always": {
+    "id": "nagi_always",
+    "url": "https://note.com/nagi_always",
+    "feed": "https://note.com/nagi_always/rss",
+    "platform": "note",
+    "article": "https://note.com/nagi_always/n/n319ed89a5a2c",
+    "title": "ゴミみたいなAIイラストをかろうじて見れるAIイラストにする方法",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/li20_note": {
+    "id": "li20_note",
+    "url": "https://note.com/li20_note",
+    "feed": "https://note.com/li20_note/rss",
+    "platform": "note",
+    "article": "https://note.com/li20_note/n/n35e7e44e7771",
+    "title": "お役立ち:Snow Man 遠征",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/csnsjp": {
+    "id": "csnsjp",
+    "url": "https://note.com/csnsjp",
+    "feed": "https://note.com/csnsjp/rss",
+    "platform": "note",
+    "article": "https://note.com/csnsjp/n/n550d7630fb68",
+    "title": "【お役立ち】noteってこうやって稼いでいたのか…",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/csnsjp/n/n76bf215595ff"
+    ]
+  },
+  "note.com/inochijugyou": {
+    "id": "inochijugyou",
+    "url": "https://note.com/inochijugyou",
+    "feed": "https://note.com/inochijugyou/rss",
+    "platform": "note",
+    "article": "https://note.com/inochijugyou/n/n43be96671573",
+    "title": "お役立ち人生を、一途に",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/cpp_kensyu_usagi": {
+    "id": "cpp_kensyu_usagi",
+    "url": "https://note.com/cpp_kensyu_usagi",
+    "feed": "https://note.com/cpp_kensyu_usagi/rss",
+    "platform": "note",
+    "article": "https://note.com/cpp_kensyu_usagi/n/naea072e6f494",
+    "title": "【大公開】公益財団法人 日本臨床心理士資格認定協会                                                          ワークショップ（短期型研修会）承認申請書【一太郎】",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tomiy510": {
+    "id": "tomiy510",
+    "url": "https://note.com/tomiy510",
+    "feed": "https://note.com/tomiy510/rss",
+    "platform": "note",
+    "article": "https://note.com/tomiy510/n/n5474130bf0ac",
+    "title": "俳句。「秋の灯や赤々と夜を照らしたり」",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/unique_lily3631": {
+    "id": "unique_lily3631",
+    "url": "https://note.com/unique_lily3631",
+    "feed": "https://note.com/unique_lily3631/rss",
+    "platform": "note",
+    "article": "https://note.com/unique_lily3631/n/nba69c66ea10f",
+    "title": "うちの子的、これは効いたあれこれ",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kiusagi": {
+    "id": "kiusagi",
+    "url": "https://note.com/kiusagi",
+    "feed": "https://note.com/kiusagi/rss",
+    "platform": "note",
+    "article": "https://note.com/kiusagi/n/n283df1922aeb",
+    "title": "これもあればさらに！よかった！飛鳥Ⅱ２泊３日秋の高知旅｜乗船レポート",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/legit_egret7960": {
+    "id": "legit_egret7960",
+    "url": "https://note.com/legit_egret7960",
+    "feed": "https://note.com/legit_egret7960/rss",
+    "platform": "note",
+    "article": "https://note.com/legit_egret7960/n/n375463c5c42c",
+    "title": "はじめたきっかけ",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/isseki_note": {
+    "id": "isseki_note",
+    "url": "https://note.com/isseki_note",
+    "feed": "https://note.com/isseki_note/rss",
+    "platform": "note",
+    "article": "https://note.com/isseki_note/n/nc4533c478271",
+    "title": "ランカウイ＆ペナン旅行。実際に行って気づいた事、これから行く人へお役立ち情報",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/bothersome_note": {
+    "id": "bothersome_note",
+    "url": "https://note.com/bothersome_note",
+    "feed": "https://note.com/bothersome_note/rss",
+    "platform": "note",
+    "article": "https://note.com/bothersome_note/n/n0b69d9310a6b",
+    "title": "はじめに　～人生はめんどくさい～",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/imoco_05": {
+    "id": "imoco_05",
+    "url": "https://note.com/imoco_05",
+    "feed": "https://note.com/imoco_05/rss",
+    "platform": "note",
+    "article": "https://note.com/imoco_05/n/ncd66715c21c2",
+    "title": "【寺】お供えの袋の表書きは「お礼」でいいの？",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/regal_jacana1672": {
+    "id": "regal_jacana1672",
+    "url": "https://note.com/regal_jacana1672",
+    "feed": "https://note.com/regal_jacana1672/rss",
+    "platform": "note",
+    "article": "https://note.com/regal_jacana1672/n/n9f9b25b2b28c",
+    "title": "52：あら塩のマッサージで治す。。。ニキビの後のボコボコ",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/regal_jacana1672/n/n64f0cc4bace3",
+      "https://note.com/regal_jacana1672/n/n654d5b7f2380",
+      "https://note.com/regal_jacana1672/n/n87ebcebe2690"
+    ]
+  },
+  "note.com/good_sio": {
+    "id": "good_sio",
+    "url": "https://note.com/good_sio",
+    "feed": "https://note.com/good_sio/rss",
+    "platform": "note",
+    "article": "https://note.com/good_sio/n/n357ab430bc19",
+    "title": "パラソル付きベビーチェア・流せるおしりふき・使い捨て哺乳瓶｜楽天ROOMで人気だった3つ",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/housebrain": {
+    "id": "housebrain",
+    "url": "https://note.com/housebrain",
+    "feed": "https://note.com/housebrain/rss",
+    "platform": "note",
+    "article": "https://note.com/housebrain/n/ne9fac49c9e06",
+    "title": "どんなことを相談できるのか",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/loyal_guppy4629": {
+    "id": "loyal_guppy4629",
+    "url": "https://note.com/loyal_guppy4629",
+    "feed": "https://note.com/loyal_guppy4629/rss",
+    "platform": "note",
+    "article": "https://note.com/loyal_guppy4629/n/n14c84976175d",
+    "title": "苦しい時は「解決」より「やり過ごす」",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/brave_hare6896": {
+    "id": "brave_hare6896",
+    "url": "https://note.com/brave_hare6896",
+    "feed": "https://note.com/brave_hare6896/rss",
+    "platform": "note",
+    "article": "https://note.com/brave_hare6896/n/nb8f49c0f8e5a",
+    "title": "掃除がめんどい問題、私は「やり方」より「考え方」で解決した",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ganka_nurse_20": {
+    "id": "ganka_nurse_20",
+    "url": "https://note.com/ganka_nurse_20",
+    "feed": "https://note.com/ganka_nurse_20/rss",
+    "platform": "note",
+    "article": "https://note.com/ganka_nurse_20/n/n4dc85ffe219c",
+    "title": "「飛蚊症くらい」と放置しないで。眼科20年で忘れられない、ある患者さんの話",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/ganka_nurse_20/n/n02482e6bc126",
+      "https://note.com/ganka_nurse_20/n/nfa73c041d1ab",
+      "https://note.com/ganka_nurse_20/n/ncaf01ce0e2ee"
+    ]
+  },
+  "note.com/bold_avocet2990": {
+    "id": "bold_avocet2990",
+    "url": "https://note.com/bold_avocet2990",
+    "feed": "https://note.com/bold_avocet2990/rss",
+    "platform": "note",
+    "article": "https://note.com/bold_avocet2990/n/n1b829c4297d6",
+    "title": "結婚生活1年生へ🔰",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ishtar": {
+    "id": "ishtar",
+    "url": "https://note.com/ishtar",
+    "feed": "https://note.com/ishtar/rss",
+    "platform": "note",
+    "article": "https://note.com/ishtar/n/nc6e98b183e2c",
+    "title": "スナイデルが定価の1/3以下で”無限に”着られる、メルカリ活用ライフハック",
+    "family": "culture",
+    "channel": "note-related-tag",
+    "index": "お役立ち",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/moyamoyamic": {
+    "id": "moyamoyamic",
+    "url": "https://note.com/moyamoyamic",
+    "feed": "https://note.com/moyamoyamic/rss",
+    "platform": "note",
+    "article": "https://note.com/moyamoyamic/n/ne323fb7df388",
+    "title": "反戦デモ界隈本気出せのnoteを読んで。",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kanadorama": {
+    "id": "kanadorama",
+    "url": "https://note.com/kanadorama",
+    "feed": "https://note.com/kanadorama/rss",
+    "platform": "note",
+    "article": "https://note.com/kanadorama/n/nbc1e08ec61f1",
+    "title": "SnowMan2026-2027ツアーのセットリスト変更に寄せて",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/himitsu___note": {
+    "id": "himitsu___note",
+    "url": "https://note.com/himitsu___note",
+    "feed": "https://note.com/himitsu___note/rss",
+    "platform": "note",
+    "article": "https://note.com/himitsu___note/n/n492758214459",
+    "title": "推しの推しになった",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/modern_ferret371": {
+    "id": "modern_ferret371",
+    "url": "https://note.com/modern_ferret371",
+    "feed": "https://note.com/modern_ferret371/rss",
+    "platform": "note",
+    "article": "https://note.com/modern_ferret371/n/n0ca361cb5953",
+    "title": "『イン・ザ・メガチャーチ』by 朝井リョウ",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/finalvent": {
+    "id": "finalvent",
+    "url": "https://note.com/finalvent",
+    "feed": "https://note.com/finalvent/rss",
+    "platform": "note",
+    "article": "https://note.com/finalvent/n/na287f02b2aaa",
+    "title": "「異文化消費」の終焉と映像市場の構造転換――『氷の城壁』から『君に届け』まで、「Netflix現象」が解体する日本アニメ受容",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sato0911": {
+    "id": "sato0911",
+    "url": "https://note.com/sato0911",
+    "feed": "https://note.com/sato0911/rss",
+    "platform": "note",
+    "article": "https://note.com/sato0911/n/n371ac29249fe",
+    "title": "狂っていて欲しかった",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/truthpenguin": {
+    "id": "truthpenguin",
+    "url": "https://note.com/truthpenguin",
+    "feed": "https://note.com/truthpenguin/rss",
+    "platform": "note",
+    "article": "https://note.com/truthpenguin/n/n1c3a00305b50",
+    "title": "【非公開記録1032】「哲学者」と「教祖」のあいだにある決定的な矛盾 なぜ知識人は問いを止め免罪符を売り始めるのか",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ousama777tabata": {
+    "id": "ousama777tabata",
+    "url": "https://note.com/ousama777tabata",
+    "feed": "https://note.com/ousama777tabata/rss",
+    "platform": "note",
+    "article": "https://note.com/ousama777tabata/n/n04ec31257c48",
+    "title": "京成杯ＡＨ、紫苑Ｓ、セントウルＳなど４重賞の展望",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fast_prawn7317": {
+    "id": "fast_prawn7317",
+    "url": "https://note.com/fast_prawn7317",
+    "feed": "https://note.com/fast_prawn7317/rss",
+    "platform": "note",
+    "article": "https://note.com/fast_prawn7317/n/n51aa191273c5",
+    "title": "【読書感想】人生の最後に「推し活してて幸せだった」と言って死ねるのか？『イン・ザ・メガチャーチ』読了感想",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/galatea_note": {
+    "id": "galatea_note",
+    "url": "https://note.com/galatea_note",
+    "feed": "https://note.com/galatea_note/rss",
+    "platform": "note",
+    "article": "https://note.com/galatea_note/n/n67aefb7e7d1e",
+    "title": "父さん文チューバーで食っていこうと思うんだ",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kawasemao4193": {
+    "id": "kawasemao4193",
+    "url": "https://note.com/kawasemao4193",
+    "feed": "https://note.com/kawasemao4193/rss",
+    "platform": "note",
+    "article": "https://note.com/kawasemao4193/n/n38a734a9e8c8",
+    "title": "数百年後、古文の教科書に載ってる気がする。｜朝井リョウ『イン・ザ・メガチャーチ』",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fuuke": {
+    "id": "fuuke",
+    "url": "https://note.com/fuuke",
+    "feed": "https://note.com/fuuke/rss",
+    "platform": "note",
+    "article": "https://note.com/fuuke/n/n0643b58d1cf8",
+    "title": "ハッピー・レーティング",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fair_slug1831": {
+    "id": "fair_slug1831",
+    "url": "https://note.com/fair_slug1831",
+    "feed": "https://note.com/fair_slug1831/rss",
+    "platform": "note",
+    "article": "https://note.com/fair_slug1831/n/n394bf67a1764",
+    "title": "「イン・ザ・メガチャーチ」 朝井リョウ 著  #読書感想文",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/han_pen_ya": {
+    "id": "han_pen_ya",
+    "url": "https://note.com/han_pen_ya",
+    "feed": "https://note.com/han_pen_ya/rss",
+    "platform": "note",
+    "article": "https://note.com/han_pen_ya/n/n96c61c504764",
+    "title": "反戦noteでわかる日本でデモが少ない理由",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/niemand_sehen": {
+    "id": "niemand_sehen",
+    "url": "https://note.com/niemand_sehen",
+    "feed": "https://note.com/niemand_sehen/rss",
+    "platform": "note",
+    "article": "https://note.com/niemand_sehen/n/n27eefacb210d",
+    "title": "デモで推しのペンライトを掲げる前に、考えてみたいこと",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tukigakiri_ren": {
+    "id": "tukigakiri_ren",
+    "url": "https://note.com/tukigakiri_ren",
+    "feed": "https://note.com/tukigakiri_ren/rss",
+    "platform": "note",
+    "article": "https://note.com/tukigakiri_ren/n/n7f52c85a0789",
+    "title": "読了📙イン・ザ・メガチャーチ",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/safe_rail5043": {
+    "id": "safe_rail5043",
+    "url": "https://note.com/safe_rail5043",
+    "feed": "https://note.com/safe_rail5043/rss",
+    "platform": "note",
+    "article": "https://note.com/safe_rail5043/n/n61e25d086d86",
+    "title": "推し活からの撤退",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kisha_koku": {
+    "id": "kisha_koku",
+    "url": "https://note.com/kisha_koku",
+    "feed": "https://note.com/kisha_koku/rss",
+    "platform": "note",
+    "article": "https://note.com/kisha_koku/n/n0397459969e3",
+    "title": "「推し活」が苦しいのは、好きすぎるからではない｜三宅香帆『推したちとどう生きるか』",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mafactory": {
+    "id": "mafactory",
+    "url": "https://note.com/mafactory",
+    "feed": "https://note.com/mafactory/rss",
+    "platform": "note",
+    "article": "https://note.com/mafactory/n/n8c04d902fc8b",
+    "title": "キダルト消費が証明したのは、ファンダムに時効がないということ",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/j3202033": {
+    "id": "j3202033",
+    "url": "https://note.com/j3202033",
+    "feed": "https://note.com/j3202033/rss",
+    "platform": "note",
+    "article": "https://note.com/j3202033/n/n67623e5e9df2",
+    "title": "鏡餅姫",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/hidarin": {
+    "id": "hidarin",
+    "url": "https://note.com/hidarin",
+    "feed": "https://note.com/hidarin/rss",
+    "platform": "note",
+    "article": "https://note.com/hidarin/n/n7f70c2868f48",
+    "title": "ポジティブでいるために、自身のネガティブを研究する",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/arisatokei": {
+    "id": "arisatokei",
+    "url": "https://note.com/arisatokei",
+    "feed": "https://note.com/arisatokei/rss",
+    "platform": "note",
+    "article": "https://note.com/arisatokei/n/nafa6499a6a25",
+    "title": "「推し」ではなく「沼」",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/jiraygyo": {
+    "id": "jiraygyo",
+    "url": "https://note.com/jiraygyo",
+    "feed": "https://note.com/jiraygyo/rss",
+    "platform": "note",
+    "article": "https://note.com/jiraygyo/n/nc47b022f3aba",
+    "title": "娯楽は気軽にやめていいし、見送る側も気軽に見送ればいい、エンタメとはその程度のものでかまわないのだ",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tosyosankoukan": {
+    "id": "tosyosankoukan",
+    "url": "https://note.com/tosyosankoukan",
+    "feed": "https://note.com/tosyosankoukan/rss",
+    "platform": "note",
+    "article": "https://note.com/tosyosankoukan/n/n14e3cf0a2381",
+    "title": "第121冊『イン・ザ・メガチャーチ』朝井リョウ｜誰かを応援する熱は、どこから生まれるのか。",
+    "family": "culture",
+    "channel": "note-tag",
+    "index": "ファンダム",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/super_weasel2543": {
+    "id": "super_weasel2543",
+    "url": "https://note.com/super_weasel2543",
+    "feed": "https://note.com/super_weasel2543/rss",
+    "platform": "note",
+    "article": "https://note.com/super_weasel2543/n/nbf0f68d002ff",
+    "title": "🎪 なぜ彼女たちは「普通のアイドル」で終わらなかったのか――ももいろクローバーZという「現象」の正体",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/real_flax3408": {
+    "id": "real_flax3408",
+    "url": "https://note.com/real_flax3408",
+    "feed": "https://note.com/real_flax3408/rss",
+    "platform": "note",
+    "article": "https://note.com/real_flax3408/n/ne45e30a077f4",
+    "title": "超ときめき♡宣伝部｜12月02日といえば〜",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fun_english": {
+    "id": "fun_english",
+    "url": "https://note.com/fun_english",
+    "feed": "https://note.com/fun_english/rss",
+    "platform": "note",
+    "article": "https://note.com/fun_english/n/ncf6ee20063a3",
+    "title": "Momoclo is having a concert in Shibata…",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kaoru_yukinari": {
+    "id": "kaoru_yukinari",
+    "url": "https://note.com/kaoru_yukinari",
+    "feed": "https://note.com/kaoru_yukinari/rss",
+    "platform": "note",
+    "article": "https://note.com/kaoru_yukinari/n/n55ab8289f160",
+    "title": "【PP】ももいろクローバーZ 7thアルバム『イドラ』のストーリーを予想する",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/momountainz": {
+    "id": "momountainz",
+    "url": "https://note.com/momountainz",
+    "feed": "https://note.com/momountainz/rss",
+    "platform": "note",
+    "article": "https://note.com/momountainz/n/n4310dc10b002",
+    "title": "ももクロ15周年ツアー名古屋(7/17)感想",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/cummclcu": {
+    "id": "cummclcu",
+    "url": "https://note.com/cummclcu",
+    "feed": "https://note.com/cummclcu/rss",
+    "platform": "note",
+    "article": "https://note.com/cummclcu/n/ncf088990734a",
+    "title": "玉井詩織3月ソロ曲「日常」の感想",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/cummclcu/n/na2e2493c8502"
+    ]
+  },
+  "note.com/persimomoclon": {
+    "id": "persimomoclon",
+    "url": "https://note.com/persimomoclon",
+    "feed": "https://note.com/persimomoclon/rss",
+    "platform": "note",
+    "article": "https://note.com/persimomoclon/n/nb4b4c7791414",
+    "title": "理想と思想と備忘録【ももいろクリスマス2021】",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/logirl": {
+    "id": "logirl",
+    "url": "https://note.com/logirl",
+    "feed": "https://note.com/logirl/rss",
+    "platform": "note",
+    "article": "https://note.com/logirl/n/n2d72185f4ffe",
+    "title": "「何もせず、ぼんやりと考えを巡らせる時間も大事」ファッションデザイナー・森永邦彦のサボり方",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/11she18": {
+    "id": "11she18",
+    "url": "https://note.com/11she18",
+    "feed": "https://note.com/11she18/rss",
+    "platform": "note",
+    "article": "https://note.com/11she18/n/n199adcaaf941",
+    "title": "90",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kannsouki": {
+    "id": "kannsouki",
+    "url": "https://note.com/kannsouki",
+    "feed": "https://note.com/kannsouki/rss",
+    "platform": "note",
+    "article": "https://note.com/kannsouki/n/nf9193f29204a",
+    "title": "れにちゃんWORLDのトレイラー",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/haramuni": {
+    "id": "haramuni",
+    "url": "https://note.com/haramuni",
+    "feed": "https://note.com/haramuni/rss",
+    "platform": "note",
+    "article": "https://note.com/haramuni/n/nc5d54c681dc3",
+    "title": "人に求めすぎるな",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/moyo_nasugasuki": {
+    "id": "moyo_nasugasuki",
+    "url": "https://note.com/moyo_nasugasuki",
+    "feed": "https://note.com/moyo_nasugasuki/rss",
+    "platform": "note",
+    "article": "https://note.com/moyo_nasugasuki/n/n68158c76e4a1",
+    "title": "【厳選】背中を押してもらえる、ももクロちゃんの歌5選",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/xflynkitty": {
+    "id": "xflynkitty",
+    "url": "https://note.com/xflynkitty",
+    "feed": "https://note.com/xflynkitty/rss",
+    "platform": "note",
+    "article": "https://note.com/xflynkitty/n/n09814eb03217",
+    "title": "【ももたかぎ】百田夏菜子&高城れに 距離感ゼロラブラブ♡♡カップルコンビ【随時更新中】",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tsyoooo02mk": {
+    "id": "tsyoooo02mk",
+    "url": "https://note.com/tsyoooo02mk",
+    "feed": "https://note.com/tsyoooo02mk/rss",
+    "platform": "note",
+    "article": "https://note.com/tsyoooo02mk/n/n4798f6440e7c",
+    "title": "ももクロが参加したフェスのセトリと、歌われた楽曲回数トップ10まとめてみた。",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/tsyoooo02mk/n/n4d8fcc6e5000"
+    ]
+  },
+  "note.com/mamedaifukusan": {
+    "id": "mamedaifukusan",
+    "url": "https://note.com/mamedaifukusan",
+    "feed": "https://note.com/mamedaifukusan/rss",
+    "platform": "note",
+    "article": "https://note.com/mamedaifukusan/n/nb1964594f876",
+    "title": "新しい挑戦",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/mamedaifukusan/n/n14faa06be23a",
+      "https://note.com/mamedaifukusan/n/n2269b387611b",
+      "https://note.com/mamedaifukusan/n/n6c63802e43ea"
+    ]
+  },
+  "note.com/slave_of_lab": {
+    "id": "slave_of_lab",
+    "url": "https://note.com/slave_of_lab",
+    "feed": "https://note.com/slave_of_lab/rss",
+    "platform": "note",
+    "article": "https://note.com/slave_of_lab/n/n2c68133bdf52",
+    "title": "備忘録",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/katie_mczll": {
+    "id": "katie_mczll",
+    "url": "https://note.com/katie_mczll",
+    "feed": "https://note.com/katie_mczll/rss",
+    "platform": "note",
+    "article": "https://note.com/katie_mczll/n/nba53245d9cba",
+    "title": "まるごとれにちゃん2019①",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/dotson": {
+    "id": "dotson",
+    "url": "https://note.com/dotson",
+    "feed": "https://note.com/dotson/rss",
+    "platform": "note",
+    "article": "https://note.com/dotson/n/nf5ff8a343e70",
+    "title": "[live] MUSiCフェス ～私立恵比寿中学開校10周年記念 in 赤レンガ倉庫～",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/suna_co": {
+    "id": "suna_co",
+    "url": "https://note.com/suna_co",
+    "feed": "https://note.com/suna_co/rss",
+    "platform": "note",
+    "article": "https://note.com/suna_co/n/n24191651483d",
+    "title": "5th ALBUM「MOMOIRO CLOVER Z」",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tecchanxxx": {
+    "id": "tecchanxxx",
+    "url": "https://note.com/tecchanxxx",
+    "feed": "https://note.com/tecchanxxx/rss",
+    "platform": "note",
+    "article": "https://note.com/tecchanxxx/n/n69912685b01c",
+    "title": "明日はいよいよももクロライブ✨ 明日は早朝に出て車で4時間ちょいかけて現地に…",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/tecchanxxx/n/n40e99fb77795"
+    ]
+  },
+  "note.com/kmotohiro": {
+    "id": "kmotohiro",
+    "url": "https://note.com/kmotohiro",
+    "feed": "https://note.com/kmotohiro/rss",
+    "platform": "note",
+    "article": "https://note.com/kmotohiro/n/nab174fecde6d",
+    "title": "ももクロchan DYWD?裏側特集",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ikkik0306": {
+    "id": "ikkik0306",
+    "url": "https://note.com/ikkik0306",
+    "feed": "https://note.com/ikkik0306/rss",
+    "platform": "note",
+    "article": "https://note.com/ikkik0306/n/n74b6a2ee3fae",
+    "title": "ニッポンの夏",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/jtfb": {
+    "id": "jtfb",
+    "url": "https://note.com/jtfb",
+    "feed": "https://note.com/jtfb/rss",
+    "platform": "note",
+    "article": "https://note.com/jtfb/n/n301994679e06",
+    "title": "【日々是好日】ももいろクローバーＺ＠東京ドームを見てきました。",
+    "family": "stardust",
+    "channel": "note-related-tag",
+    "index": "momoclo",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/jtfb/n/n73880fba66b4"
+    ]
+  },
+  "note.com/hkn_jkn": {
+    "id": "hkn_jkn",
+    "url": "https://note.com/hkn_jkn",
+    "feed": "https://note.com/hkn_jkn/rss",
+    "platform": "note",
+    "article": "https://note.com/hkn_jkn/n/nc9f859f178ea",
+    "title": "能ある楽は爪を隠す",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/olcor_": {
+    "id": "olcor_",
+    "url": "https://note.com/olcor_",
+    "feed": "https://note.com/olcor_/rss",
+    "platform": "note",
+    "article": "https://note.com/olcor_/n/n81acad10fe05",
+    "title": "ネグローニの甘い棘",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ninni08": {
+    "id": "ninni08",
+    "url": "https://note.com/ninni08",
+    "feed": "https://note.com/ninni08/rss",
+    "platform": "note",
+    "article": "https://note.com/ninni08/n/n04d361075f5e",
+    "title": "最近の音",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tky_3n9": {
+    "id": "tky_3n9",
+    "url": "https://note.com/tky_3n9",
+    "feed": "https://note.com/tky_3n9/rss",
+    "platform": "note",
+    "article": "https://note.com/tky_3n9/n/n145b1d33fb6f",
+    "title": "EBiDANにハマった話。",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/oniku_horohoro": {
+    "id": "oniku_horohoro",
+    "url": "https://note.com/oniku_horohoro",
+    "feed": "https://note.com/oniku_horohoro/rss",
+    "platform": "note",
+    "article": "https://note.com/oniku_horohoro/n/n3fd16bad37ea",
+    "title": "眠れな草",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kimama_woven": {
+    "id": "kimama_woven",
+    "url": "https://note.com/kimama_woven",
+    "feed": "https://note.com/kimama_woven/rss",
+    "platform": "note",
+    "article": "https://note.com/kimama_woven/n/n1bfd4804d0c2",
+    "title": "音楽と、　　　：２",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/hydrangeas__": {
+    "id": "hydrangeas__",
+    "url": "https://note.com/hydrangeas__",
+    "feed": "https://note.com/hydrangeas__/rss",
+    "platform": "note",
+    "article": "https://note.com/hydrangeas__/n/n981c4a52c1c0",
+    "title": "「席替えしたらどうやら後ろの男が俺のこと好きらしい」主題歌、NPCについて🫧",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/good_avocet6918": {
+    "id": "good_avocet6918",
+    "url": "https://note.com/good_avocet6918",
+    "feed": "https://note.com/good_avocet6918/rss",
+    "platform": "note",
+    "article": "https://note.com/good_avocet6918/n/nf13088ad264a",
+    "title": "いつか『笑い話』になれる日まで",
+    "family": "jp-male",
+    "channel": "note-tag",
+    "index": "SUPER★DRAGON",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/1640taro": {
+    "id": "1640taro",
+    "url": "https://note.com/1640taro",
+    "feed": "https://note.com/1640taro/rss",
+    "platform": "note",
+    "article": "https://note.com/1640taro/n/n559965247c63",
+    "title": "AIとの戯れ 【超】  #040 やあ、サンタ。一緒にゲームでもどうだい？ YouTubeで、サンタと戯れてみる。 このEffect、どう使う？",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/hot_gecko8270": {
+    "id": "hot_gecko8270",
+    "url": "https://note.com/hot_gecko8270",
+    "feed": "https://note.com/hot_gecko8270/rss",
+    "platform": "note",
+    "article": "https://note.com/hot_gecko8270/n/nc55f946d2bc7",
+    "title": "Amazonブラックフライデーで買いたい生成AI本4冊、目的別に選ぶならこれ【2026年版】",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tomomi246_": {
+    "id": "tomomi246_",
+    "url": "https://note.com/tomomi246_",
+    "feed": "https://note.com/tomomi246_/rss",
+    "platform": "note",
+    "article": "https://note.com/tomomi246_/n/nc91d0055ba35",
+    "title": "【ええっ？PC不要・iPhone完結？】1日5分のコピペ作業でOK！AIキャラクターが勝手に喋る「10秒ショート動画」を作成して稼ぐ！",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/canvaman": {
+    "id": "canvaman",
+    "url": "https://note.com/canvaman",
+    "feed": "https://note.com/canvaman/rss",
+    "platform": "note",
+    "article": "https://note.com/canvaman/n/n7e89bf5a07ab",
+    "title": "【#5Canva×デザイン活用術】色の組み合わせはフュージョンだっ！！",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/janglish_studio": {
+    "id": "janglish_studio",
+    "url": "https://note.com/janglish_studio",
+    "feed": "https://note.com/janglish_studio/rss",
+    "platform": "note",
+    "article": "https://note.com/janglish_studio/n/nc2e50e4ac62e",
+    "title": "【SNS英語】ネイティブが連発する最新スラング8選――「Brain rot」になっていませんか？",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/velnex": {
+    "id": "velnex",
+    "url": "https://note.com/velnex",
+    "feed": "https://note.com/velnex/rss",
+    "platform": "note",
+    "article": "https://note.com/velnex/n/n7db783dbce6c",
+    "title": "ChatGPT初心者が最初に知っておきたい5つの使い方",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/atsuko_singer": {
+    "id": "atsuko_singer",
+    "url": "https://note.com/atsuko_singer",
+    "feed": "https://note.com/atsuko_singer/rss",
+    "platform": "note",
+    "article": "https://note.com/atsuko_singer/n/n05a87c972b98",
+    "title": "自己肯定感爆上げしてこ？？🫶",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/atsuko_singer/n/nf513c0dbe41d"
+    ]
+  },
+  "note.com/kanato_yohei": {
+    "id": "kanato_yohei",
+    "url": "https://note.com/kanato_yohei",
+    "feed": "https://note.com/kanato_yohei/rss",
+    "platform": "note",
+    "article": "https://note.com/kanato_yohei/n/n1ccd58d8d46b",
+    "title": "独創的な文章を書くには、どうすればよいのだろうか。",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/s07_plyglt": {
+    "id": "s07_plyglt",
+    "url": "https://note.com/s07_plyglt",
+    "feed": "https://note.com/s07_plyglt/rss",
+    "platform": "note",
+    "article": "https://note.com/s07_plyglt/n/n2f98313a05c4",
+    "title": "【もう一度行きたい】21ヶ国を旅する中で見つけたオススメ旅行先　📍Singapore",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/s07_plyglt/n/n1b1c0d46e994",
+      "https://note.com/s07_plyglt/n/nde63a5ed57ce"
+    ]
+  },
+  "note.com/877890443": {
+    "id": "877890443",
+    "url": "https://note.com/877890443",
+    "feed": "https://note.com/877890443/rss",
+    "platform": "note",
+    "article": "https://note.com/877890443/n/nd583edb55ddf",
+    "title": "大きな扇子🪭",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/noted_moose6147": {
+    "id": "noted_moose6147",
+    "url": "https://note.com/noted_moose6147",
+    "feed": "https://note.com/noted_moose6147/rss",
+    "platform": "note",
+    "article": "https://note.com/noted_moose6147/n/nde760a612b7e",
+    "title": "流山FCのイベント",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/great_dysam0211": {
+    "id": "great_dysam0211",
+    "url": "https://note.com/great_dysam0211",
+    "feed": "https://note.com/great_dysam0211/rss",
+    "platform": "note",
+    "article": "https://note.com/great_dysam0211/n/n330cb50fb740",
+    "title": "無題",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/great_dysam0211/n/n1c31f71382d9"
+    ]
+  },
+  "note.com/kaigotaro": {
+    "id": "kaigotaro",
+    "url": "https://note.com/kaigotaro",
+    "feed": "https://note.com/kaigotaro/rss",
+    "platform": "note",
+    "article": "https://note.com/kaigotaro/n/nec6dea3464c2",
+    "title": "「仲良くやって」で片付けるな。介護現場の“事実に基づいた愚痴”を悪口と切り捨てる上層部への警鐘",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mai57mind": {
+    "id": "mai57mind",
+    "url": "https://note.com/mai57mind",
+    "feed": "https://note.com/mai57mind/rss",
+    "platform": "note",
+    "article": "https://note.com/mai57mind/n/n93305af526cf",
+    "title": "10月です、神無月ですね。今月も何卒宜しくお願いいたします( ^)o(^ )",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/utsunomiya2050": {
+    "id": "utsunomiya2050",
+    "url": "https://note.com/utsunomiya2050",
+    "feed": "https://note.com/utsunomiya2050/rss",
+    "platform": "note",
+    "article": "https://note.com/utsunomiya2050/n/n389055d96a66",
+    "title": "LINEスタンプを作りました。",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/bear0501": {
+    "id": "bear0501",
+    "url": "https://note.com/bear0501",
+    "feed": "https://note.com/bear0501/rss",
+    "platform": "note",
+    "article": "https://note.com/bear0501/n/ne631765c4c6f",
+    "title": "韓国フォトウェディング、実際どうだった？🇰🇷📸チョンダムスタジオで撮影してきたリアルな体験談",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/bear0501/n/n0a217f3fb7d4"
+    ]
+  },
+  "note.com/awajioo": {
+    "id": "awajioo",
+    "url": "https://note.com/awajioo",
+    "feed": "https://note.com/awajioo/rss",
+    "platform": "note",
+    "article": "https://note.com/awajioo/n/n842ca6c3cab1",
+    "title": "淡路島西海岸淡路島旅行おすすめ大人の遊び場2026",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/awajioo/n/ne875455614e2",
+      "https://note.com/awajioo/n/n985435113557",
+      "https://note.com/awajioo/n/n55010471bebf",
+      "https://note.com/awajioo/n/nfbaf021450ab"
+    ]
+  },
+  "note.com/weiden_haus_lab": {
+    "id": "weiden_haus_lab",
+    "url": "https://note.com/weiden_haus_lab",
+    "feed": "https://note.com/weiden_haus_lab/rss",
+    "platform": "note",
+    "article": "https://note.com/weiden_haus_lab/n/naed52f2876db",
+    "title": "#1 世界最大級の奇祭：バーニングマンで寿司を配った話",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/aaashitano964": {
+    "id": "aaashitano964",
+    "url": "https://note.com/aaashitano964",
+    "feed": "https://note.com/aaashitano964/rss",
+    "platform": "note",
+    "article": "https://note.com/aaashitano964/n/n2db5e008279b",
+    "title": "スカーフの賢い活用法❓",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/regal_stoat6839": {
+    "id": "regal_stoat6839",
+    "url": "https://note.com/regal_stoat6839",
+    "feed": "https://note.com/regal_stoat6839/rss",
+    "platform": "note",
+    "article": "https://note.com/regal_stoat6839/n/n8f5c373ff19c",
+    "title": "スターウォーズ　オビワン＝ケノービ",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/toshi00358": {
+    "id": "toshi00358",
+    "url": "https://note.com/toshi00358",
+    "feed": "https://note.com/toshi00358/rss",
+    "platform": "note",
+    "article": "https://note.com/toshi00358/n/n7930cfaf5091",
+    "title": "不都合な真実（クスリはリスク）",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/honest_camel7057": {
+    "id": "honest_camel7057",
+    "url": "https://note.com/honest_camel7057",
+    "feed": "https://note.com/honest_camel7057/rss",
+    "platform": "note",
+    "article": "https://note.com/honest_camel7057/n/n6e3530086a5e",
+    "title": "🚗 AI × 中古車選び完全実践マニュアルもう「なんとなく」で中古車を選ばない。",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/a2ma4ge": {
+    "id": "a2ma4ge",
+    "url": "https://note.com/a2ma4ge",
+    "feed": "https://note.com/a2ma4ge/rss",
+    "platform": "note",
+    "article": "https://note.com/a2ma4ge/n/n67d9d2dc04cc",
+    "title": "まちに恋した。第9話― きんたくんを、みんなで育てた。―",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/dreamy_quail9288": {
+    "id": "dreamy_quail9288",
+    "url": "https://note.com/dreamy_quail9288",
+    "feed": "https://note.com/dreamy_quail9288/rss",
+    "platform": "note",
+    "article": "https://note.com/dreamy_quail9288/n/n261cc2f4da43",
+    "title": "YouTubeチャンネルが消えて、ピンクナースは「今日のオガワ」になった",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/keitarocomp": {
+    "id": "keitarocomp",
+    "url": "https://note.com/keitarocomp",
+    "feed": "https://note.com/keitarocomp/rss",
+    "platform": "note",
+    "article": "https://note.com/keitarocomp/n/nffd22017db76",
+    "title": "【君が眩しいから僕は星が見えない / SIX LOUNGE】Hitの理由分析レポート 〜TikTok今週の1曲[No.49 - 26/08-01]",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fypmlab": {
+    "id": "fypmlab",
+    "url": "https://note.com/fypmlab",
+    "feed": "https://note.com/fypmlab/rss",
+    "platform": "note",
+    "article": "https://note.com/fypmlab/n/n1102e02e5846",
+    "title": "はじめまして、大学生のMLABです！",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/zero2one_": {
+    "id": "zero2one_",
+    "url": "https://note.com/zero2one_",
+    "feed": "https://note.com/zero2one_/rss",
+    "platform": "note",
+    "article": "https://note.com/zero2one_/n/n6b84ed058c86",
+    "title": "【言葉の枠を超え、魂を育てる教育：当校が実践する1週間の完全人間力育成カリキュラム】",
+    "family": "kawaii-lab",
+    "channel": "note-related-tag",
+    "index": "fyp",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/nobuyosicom": {
+    "id": "nobuyosicom",
+    "url": "https://note.com/nobuyosicom",
+    "feed": "https://note.com/nobuyosicom/rss",
+    "platform": "note",
+    "article": "https://note.com/nobuyosicom/n/n193e3a7857f5",
+    "title": "新潟の風、音楽の未来図：RYUTist 13年間の軌跡を辿るエッセイ",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/nobuyosicom/n/ncf26d5126211",
+      "https://note.com/nobuyosicom/n/n74a08cd2ab5f"
+    ]
+  },
+  "note.com/penguin_paisen": {
+    "id": "penguin_paisen",
+    "url": "https://note.com/penguin_paisen",
+    "feed": "https://note.com/penguin_paisen/rss",
+    "platform": "note",
+    "article": "https://note.com/penguin_paisen/n/n0772a5fa3255",
+    "title": "RYUTist×柴田聡子の調和",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "duplicate"
+  },
+  "note.com/aonorie": {
+    "id": "aonorie",
+    "url": "https://note.com/aonorie",
+    "feed": "https://note.com/aonorie/rss",
+    "platform": "note",
+    "article": "https://note.com/aonorie/n/n3448cd16fac6",
+    "title": "ようこそ夢街名曲堂へ！「ガールズ・ブラボー」2026/2/28 O.A.",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/firoce_feroce": {
+    "id": "firoce_feroce",
+    "url": "https://note.com/firoce_feroce",
+    "feed": "https://note.com/firoce_feroce/rss",
+    "platform": "note",
+    "article": "https://note.com/firoce_feroce/n/n4355bf1dc772",
+    "title": "3/6に聴いた音楽 RYUTist & パソコン音楽クラブ『春にゆびきり』",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/seri_rabbit_0810": {
+    "id": "seri_rabbit_0810",
+    "url": "https://note.com/seri_rabbit_0810",
+    "feed": "https://note.com/seri_rabbit_0810/rss",
+    "platform": "note",
+    "article": "https://note.com/seri_rabbit_0810/n/nae8f764e75b6",
+    "title": "Playlist #4 | 可愛くて歌いやすいアイドルソング | でもほぼカラオケにない",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/vsgg": {
+    "id": "vsgg",
+    "url": "https://note.com/vsgg",
+    "feed": "https://note.com/vsgg/rss",
+    "platform": "note",
+    "article": "https://note.com/vsgg/n/n626135877f43",
+    "title": "極私的【2025年アイドルソング】ベスト100【楽曲大賞】",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/humble_heron6227": {
+    "id": "humble_heron6227",
+    "url": "https://note.com/humble_heron6227",
+    "feed": "https://note.com/humble_heron6227/rss",
+    "platform": "note",
+    "article": "https://note.com/humble_heron6227/n/n54b1ab0b0fab",
+    "title": "『コーテシー』のリアルイベントへ出向いて",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/461u": {
+    "id": "461u",
+    "url": "https://note.com/461u",
+    "feed": "https://note.com/461u/rss",
+    "platform": "note",
+    "article": "https://note.com/461u/n/n5ff302e8903c",
+    "title": "Unknown us / RYUTist について",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/padograph": {
+    "id": "padograph",
+    "url": "https://note.com/padograph",
+    "feed": "https://note.com/padograph/rss",
+    "platform": "note",
+    "article": "https://note.com/padograph/n/nbce3b523cc6d",
+    "title": "1900項目で振り返る、2025年の現代美術そのほか文化・社会のできごと年表",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/house_neko": {
+    "id": "house_neko",
+    "url": "https://note.com/house_neko",
+    "feed": "https://note.com/house_neko/rss",
+    "platform": "note",
+    "article": "https://note.com/house_neko/n/nce6ffda24dc4",
+    "title": "極私的2025年よく聴いた音楽ベスト5(アーティスト編・アルバム編)",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/house_neko/n/n4fbb0c63ba28"
+    ]
+  },
+  "note.com/kiriyama127": {
+    "id": "kiriyama127",
+    "url": "https://note.com/kiriyama127",
+    "feed": "https://note.com/kiriyama127/rss",
+    "platform": "note",
+    "article": "https://note.com/kiriyama127/n/n63482f832551",
+    "title": "How My Weekend Was pt.1 ― 2025.11.29(sat)-30(sun)の日記",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/kiriyama127/n/ncbcff86fd088",
+      "https://note.com/kiriyama127/n/n20858bb7e71f"
+    ]
+  },
+  "note.com/koustyle22": {
+    "id": "koustyle22",
+    "url": "https://note.com/koustyle22",
+    "feed": "https://note.com/koustyle22/rss",
+    "platform": "note",
+    "article": "https://note.com/koustyle22/n/n03833c20335c",
+    "title": "【古町冬のイルミネーション】",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/darasa": {
+    "id": "darasa",
+    "url": "https://note.com/darasa",
+    "feed": "https://note.com/darasa/rss",
+    "platform": "note",
+    "article": "https://note.com/darasa/n/n8bfdc215b8eb",
+    "title": "長尺の曲がめっちゃくちゃ好き！その１",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/korori142": {
+    "id": "korori142",
+    "url": "https://note.com/korori142",
+    "feed": "https://note.com/korori142/rss",
+    "platform": "note",
+    "article": "https://note.com/korori142/n/n5c601e7dab92",
+    "title": "2024-2025振り返り",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kan6": {
+    "id": "kan6",
+    "url": "https://note.com/kan6",
+    "feed": "https://note.com/kan6/rss",
+    "platform": "note",
+    "article": "https://note.com/kan6/n/nd2c5c66ba670",
+    "title": "ようやく2025年の音楽を聴く〈邦楽編〉",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sukune_naka1982": {
+    "id": "sukune_naka1982",
+    "url": "https://note.com/sukune_naka1982",
+    "feed": "https://note.com/sukune_naka1982/rss",
+    "platform": "note",
+    "article": "https://note.com/sukune_naka1982/n/n1cf507ae9c12",
+    "title": "遠征は楽し、財布は軽し",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mn640730": {
+    "id": "mn640730",
+    "url": "https://note.com/mn640730",
+    "feed": "https://note.com/mn640730/rss",
+    "platform": "note",
+    "article": "https://note.com/mn640730/n/na9e2b28165d9",
+    "title": "ハロプロファンにおすすめしたい楽曲10選 vol.1",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/chuan5150": {
+    "id": "chuan5150",
+    "url": "https://note.com/chuan5150",
+    "feed": "https://note.com/chuan5150/rss",
+    "platform": "note",
+    "article": "https://note.com/chuan5150/n/nc893086c7ce0",
+    "title": "【新潟発】実はスゴい！？注目したい新潟の楽曲派アイドルユニットについて",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/cat69rock": {
+    "id": "cat69rock",
+    "url": "https://note.com/cat69rock",
+    "feed": "https://note.com/cat69rock/rss",
+    "platform": "note",
+    "article": "https://note.com/cat69rock/n/na3ddb566a81e",
+    "title": "2020年代上半期とても良かったアルバム50枚。",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/superfakedude": {
+    "id": "superfakedude",
+    "url": "https://note.com/superfakedude",
+    "feed": "https://note.com/superfakedude/rss",
+    "platform": "note",
+    "article": "https://note.com/superfakedude/n/n964c917dc9ff",
+    "title": "2025上期 最近聴いてる曲や感想など",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/chidorian": {
+    "id": "chidorian",
+    "url": "https://note.com/chidorian",
+    "feed": "https://note.com/chidorian/rss",
+    "platform": "note",
+    "article": "https://note.com/chidorian/n/neceba17b6eb9",
+    "title": "Radio Chidorian #27",
+    "family": "live-local",
+    "channel": "note-new",
+    "index": "RYUTist",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sugokutyuyoiego": {
+    "id": "sugokutyuyoiego",
+    "url": "https://note.com/sugokutyuyoiego",
+    "feed": "https://note.com/sugokutyuyoiego/rss",
+    "platform": "note",
+    "article": "https://note.com/sugokutyuyoiego/n/n9e3f65fc400a",
+    "title": "【論考】伊藤麻希から学ぶカリスマ論",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/maru56": {
+    "id": "maru56",
+    "url": "https://note.com/maru56",
+    "feed": "https://note.com/maru56/rss",
+    "platform": "note",
+    "article": "https://note.com/maru56/n/nf5321ea598dc",
+    "title": "Prometheusが120億ドル調達ほか｜今週の日米スタートアップ資金調達まとめ（2026年6月13日週）",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tomokusaba": {
+    "id": "tomokusaba",
+    "url": "https://note.com/tomokusaba",
+    "feed": "https://note.com/tomokusaba/rss",
+    "platform": "note",
+    "article": "https://note.com/tomokusaba/n/ne7345319814e",
+    "title": "2026年6月11日分：.NET 11 Preview 5 と GitHub Copilot の重要更新",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/_alt__f4_": {
+    "id": "_alt__f4_",
+    "url": "https://note.com/_alt__f4_",
+    "feed": "https://note.com/_alt__f4_/rss",
+    "platform": "note",
+    "article": "https://note.com/_alt__f4_/n/n1b98475fe437",
+    "title": "C#の「拡張メソッド」に対する違和感の原因が分かった",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/coding1794": {
+    "id": "coding1794",
+    "url": "https://note.com/coding1794",
+    "feed": "https://note.com/coding1794/rss",
+    "platform": "note",
+    "article": "https://note.com/coding1794/n/n61783aeae014",
+    "title": "C# で Excel の重複行を削除する方法",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/rtfreak": {
+    "id": "rtfreak",
+    "url": "https://note.com/rtfreak",
+    "feed": "https://note.com/rtfreak/rss",
+    "platform": "note",
+    "article": "https://note.com/rtfreak/n/n3abdca812cd5",
+    "title": "LinQ 15周年などなど ご報告",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/loyal_koala8607": {
+    "id": "loyal_koala8607",
+    "url": "https://note.com/loyal_koala8607",
+    "feed": "https://note.com/loyal_koala8607/rss",
+    "platform": "note",
+    "article": "https://note.com/loyal_koala8607/n/nb93e905d0719",
+    "title": "WPFで遊ぶ「WPFで使うReactivePropertyの便利さ」",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ni4c": {
+    "id": "ni4c",
+    "url": "https://note.com/ni4c",
+    "feed": "https://note.com/ni4c/rss",
+    "platform": "note",
+    "article": "https://note.com/ni4c/n/ne5093553bb04",
+    "title": "20260517 サッポロ一番しおラーメン",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/lalalucky": {
+    "id": "lalalucky",
+    "url": "https://note.com/lalalucky",
+    "feed": "https://note.com/lalalucky/rss",
+    "platform": "note",
+    "article": "https://note.com/lalalucky/n/n495e196a1dcd",
+    "title": "つけ麺探しの旅｜歩く歩く｜久しぶりに歩きまくった",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/clean_koala9957": {
+    "id": "clean_koala9957",
+    "url": "https://note.com/clean_koala9957",
+    "feed": "https://note.com/clean_koala9957/rss",
+    "platform": "note",
+    "article": "https://note.com/clean_koala9957/n/n7c56622f7922",
+    "title": "2026/05/16日記",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/genial_snipe3018": {
+    "id": "genial_snipe3018",
+    "url": "https://note.com/genial_snipe3018",
+    "feed": "https://note.com/genial_snipe3018/rss",
+    "platform": "note",
+    "article": "https://note.com/genial_snipe3018/n/n333b09319128",
+    "title": "古い人間なので...（C#編)",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/gifted_jacana359": {
+    "id": "gifted_jacana359",
+    "url": "https://note.com/gifted_jacana359",
+    "feed": "https://note.com/gifted_jacana359/rss",
+    "platform": "note",
+    "article": "https://note.com/gifted_jacana359/n/nab06fdfbb575",
+    "title": "JavaエンジニアがC#を学んで気づいた「思想の違い」——20年の歩みを振り返る",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kixking": {
+    "id": "kixking",
+    "url": "https://note.com/kixking",
+    "feed": "https://note.com/kixking/rss",
+    "platform": "note",
+    "article": "https://note.com/kixking/n/ne1c36c84bfb9",
+    "title": "LINQ に日本語変数を使ったら、コードが仕様書の続きみたいになった",
+    "family": "live-local",
+    "channel": "note-tag",
+    "index": "LinQ",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/eieio_02": {
+    "id": "eieio_02",
+    "url": "https://note.com/eieio_02",
+    "feed": "https://note.com/eieio_02/rss",
+    "platform": "note",
+    "article": "https://note.com/eieio_02/n/n30c5b2e19661",
+    "title": "≠ME 特別公演2026の話",
+    "family": "ikonoijoy",
+    "channel": "note-tag",
+    "index": "ノイミー",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/holy_beetle8718": {
+    "id": "holy_beetle8718",
+    "url": "https://note.com/holy_beetle8718",
+    "feed": "https://note.com/holy_beetle8718/rss",
+    "platform": "note",
+    "article": "https://note.com/holy_beetle8718/n/n3de06d33649a",
+    "title": "習性が終わってる",
+    "family": "ikonoijoy",
+    "channel": "note-tag",
+    "index": "ノイミー",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kobaton_com": {
+    "id": "kobaton_com",
+    "url": "https://note.com/kobaton_com",
+    "feed": "https://note.com/kobaton_com/rss",
+    "platform": "note",
+    "article": "https://note.com/kobaton_com/n/n7eaec83864e9",
+    "title": "みるてんと付き合う方法。",
+    "family": "ikonoijoy",
+    "channel": "note-tag",
+    "index": "ノイミー",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kokugakuyamato": {
+    "id": "kokugakuyamato",
+    "url": "https://note.com/kokugakuyamato",
+    "feed": "https://note.com/kokugakuyamato/rss",
+    "platform": "note",
+    "article": "https://note.com/kokugakuyamato/n/n958a04a1abcc",
+    "title": "ショパン、アイドルになり帰ってくる！≠ME『愛くださいませ』",
+    "family": "ikonoijoy",
+    "channel": "note-tag",
+    "index": "ノイミー",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/yunchan37144": {
+    "id": "yunchan37144",
+    "url": "https://note.com/yunchan37144",
+    "feed": "https://note.com/yunchan37144/rss",
+    "platform": "note",
+    "article": "https://note.com/yunchan37144/n/nc83992b366c2",
+    "title": "9月19日-9月23日",
+    "family": "ikonoijoy",
+    "channel": "note-tag",
+    "index": "ノイミー",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/poms_u_ke": {
+    "id": "poms_u_ke",
+    "url": "https://note.com/poms_u_ke",
+    "feed": "https://note.com/poms_u_ke/rss",
+    "platform": "note",
+    "article": "https://note.com/poms_u_ke/n/na1c37bafba32",
+    "title": "≠ME特別公演2026",
+    "family": "ikonoijoy",
+    "channel": "note-tag",
+    "index": "ノイミー",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/momokichian": {
+    "id": "momokichian",
+    "url": "https://note.com/momokichian",
+    "feed": "https://note.com/momokichian/rss",
+    "platform": "note",
+    "article": "https://note.com/momokichian/n/nd5ccf4b751a1",
+    "title": "読書家で知られる元・日向坂46の宮田愛萌さんが、新刊『京都一条戻橋　晴子のブックカフェ』をお求め下さり、大感激！！",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/jrkyushu": {
+    "id": "jrkyushu",
+    "url": "https://note.com/jrkyushu",
+    "feed": "https://note.com/jrkyushu/rss",
+    "platform": "note",
+    "article": "https://note.com/jrkyushu/n/n1343c4754282",
+    "title": "日向坂46「ひなたフェス2026」は台風で中止でも、この「熱」は宮崎で続いていく。",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/hinatasaku0836": {
+    "id": "hinatasaku0836",
+    "url": "https://note.com/hinatasaku0836",
+    "feed": "https://note.com/hinatasaku0836/rss",
+    "platform": "note",
+    "article": "https://note.com/hinatasaku0836/n/nd6129d0c0581",
+    "title": "幼なじみアイドルとの食事には後日談がある〜小坂菜緒",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/soratobujelly": {
+    "id": "soratobujelly",
+    "url": "https://note.com/soratobujelly",
+    "feed": "https://note.com/soratobujelly/rss",
+    "platform": "note",
+    "article": "https://note.com/soratobujelly/n/n6cd9bb5da577",
+    "title": "第96回「黒猫が毎週楽しみにしてるコンテンツ全部聞いてみた」",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/satomitsuharu": {
+    "id": "satomitsuharu",
+    "url": "https://note.com/satomitsuharu",
+    "feed": "https://note.com/satomitsuharu/rss",
+    "platform": "note",
+    "article": "https://note.com/satomitsuharu/n/n057e00dea4d7",
+    "title": "誰かが卒業するたびに毎回思う",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "duplicate"
+  },
+  "note.com/aohiroo_oon": {
+    "id": "aohiroo_oon",
+    "url": "https://note.com/aohiroo_oon",
+    "feed": "https://note.com/aohiroo_oon/rss",
+    "platform": "note",
+    "article": "https://note.com/aohiroo_oon/n/ncde3135fedf0",
+    "title": "彼女が俺に振られる夢を見てしまったらしい",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/maromarock": {
+    "id": "maromarock",
+    "url": "https://note.com/maromarock",
+    "feed": "https://note.com/maromarock/rss",
+    "platform": "note",
+    "article": "https://note.com/maromarock/n/n498b2b2c2121",
+    "title": "はじめてのnote",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/akebono_luna": {
+    "id": "akebono_luna",
+    "url": "https://note.com/akebono_luna",
+    "feed": "https://note.com/akebono_luna/rss",
+    "platform": "note",
+    "article": "https://note.com/akebono_luna/n/n701f4eda5379",
+    "title": "クリスマスまであと250万秒",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kotomifujisaki": {
+    "id": "kotomifujisaki",
+    "url": "https://note.com/kotomifujisaki",
+    "feed": "https://note.com/kotomifujisaki/rss",
+    "platform": "note",
+    "article": "https://note.com/kotomifujisaki/n/n77aa8b62df1a",
+    "title": "氣志團万博に初めて行った私が幸せにしかならなかった話。",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kb_bwlg_qz": {
+    "id": "kb_bwlg_qz",
+    "url": "https://note.com/kb_bwlg_qz",
+    "feed": "https://note.com/kb_bwlg_qz/rss",
+    "platform": "note",
+    "article": "https://note.com/kb_bwlg_qz/n/n932c53da57d3",
+    "title": "袖の振り合いが多すぎて嬉しい縁",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/fair_camel61": {
+    "id": "fair_camel61",
+    "url": "https://note.com/fair_camel61",
+    "feed": "https://note.com/fair_camel61/rss",
+    "platform": "note",
+    "article": "https://note.com/fair_camel61/n/nfa23aa350dee",
+    "title": "日向坂46 19th Single「アーカイブ」選抜を見て――大野愛実センター、松尾桜フロント、そして感じた保守性",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/machitoshiten": {
+    "id": "machitoshiten",
+    "url": "https://note.com/machitoshiten",
+    "feed": "https://note.com/machitoshiten/rss",
+    "platform": "note",
+    "article": "https://note.com/machitoshiten/n/n561992352d7b",
+    "title": "【地域のしてん｜宮崎市#3】「推し活」は地域を変えるのか。ひなたフェスから考える関係人口の作り方",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sutero": {
+    "id": "sutero",
+    "url": "https://note.com/sutero",
+    "feed": "https://note.com/sutero/rss",
+    "platform": "note",
+    "article": "https://note.com/sutero/n/ncc8dd546669a",
+    "title": "ラジオから流れてきた魅力的な文具紹介「ボールサインiD シングル」と「スパイラルノートベーシック ブラック」",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sophian_hack26": {
+    "id": "sophian_hack26",
+    "url": "https://note.com/sophian_hack26",
+    "feed": "https://note.com/sophian_hack26/rss",
+    "platform": "note",
+    "article": "https://note.com/sophian_hack26/n/n6551618e540a",
+    "title": "【ひとり名古屋旅】〜アートと聖地巡礼🎨🍂〜",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/rio_marines_1": {
+    "id": "rio_marines_1",
+    "url": "https://note.com/rio_marines_1",
+    "feed": "https://note.com/rio_marines_1/rss",
+    "platform": "note",
+    "article": "https://note.com/rio_marines_1/n/n1597ef619c63",
+    "title": "卒業への向き合い方",
+    "family": "sakamichi",
+    "channel": "note-tag",
+    "index": "日向坂46",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kon_nyaku_5289": {
+    "id": "kon_nyaku_5289",
+    "url": "https://note.com/kon_nyaku_5289",
+    "feed": "https://note.com/kon_nyaku_5289/rss",
+    "platform": "note",
+    "article": "https://note.com/kon_nyaku_5289/n/nc4b01b8e5353",
+    "title": "[第042話]兎角この世は千紅万紫",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ura_chiri": {
+    "id": "ura_chiri",
+    "url": "https://note.com/ura_chiri",
+    "feed": "https://note.com/ura_chiri/rss",
+    "platform": "note",
+    "article": "https://note.com/ura_chiri/n/nb92f925be0b2",
+    "title": "【うらちりパ！】“冬服に～”…怖っ！",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/ura_chiri/n/n03b70ba348d9",
+      "https://note.com/ura_chiri/n/n72187b00c818",
+      "https://note.com/ura_chiri/n/nf5e69b2b1c28"
+    ]
+  },
+  "note.com/dear_mole3793": {
+    "id": "dear_mole3793",
+    "url": "https://note.com/dear_mole3793",
+    "feed": "https://note.com/dear_mole3793/rss",
+    "platform": "note",
+    "article": "https://note.com/dear_mole3793/n/nc798b9d3e2cf",
+    "title": "きっかけ",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mofp": {
+    "id": "mofp",
+    "url": "https://note.com/mofp",
+    "feed": "https://note.com/mofp/rss",
+    "platform": "note",
+    "article": "https://note.com/mofp/n/ndc8f224e9e7f",
+    "title": "え?「見放題」じゃなかったの？ニコ生の悪夢の三重課金システム=ぼったくり感にモヤモヤした話",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/mofp/n/n7aafe89a4365"
+    ]
+  },
+  "note.com/matchjpn_0303": {
+    "id": "matchjpn_0303",
+    "url": "https://note.com/matchjpn_0303",
+    "feed": "https://note.com/matchjpn_0303/rss",
+    "platform": "note",
+    "article": "https://note.com/matchjpn_0303/n/n02dad38e911a",
+    "title": "推し活としあわせを考える（番外編）～アイドル文化を、社会とともに育てる。～【しあわせ文化研究所10】",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/novel_chives6020": {
+    "id": "novel_chives6020",
+    "url": "https://note.com/novel_chives6020",
+    "feed": "https://note.com/novel_chives6020/rss",
+    "platform": "note",
+    "article": "https://note.com/novel_chives6020/n/n65189b7a70a8",
+    "title": "カープ再生への道　いちカープファンの妄想（第三部）８",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/novel_chives6020/n/ndc90f56cfae8",
+      "https://note.com/novel_chives6020/n/ncae55e3afb0d",
+      "https://note.com/novel_chives6020/n/nf58e9df7c179",
+      "https://note.com/novel_chives6020/n/n3c28e4e8a6ab"
+    ]
+  },
+  "note.com/mentle89aahh": {
+    "id": "mentle89aahh",
+    "url": "https://note.com/mentle89aahh",
+    "feed": "https://note.com/mentle89aahh/rss",
+    "platform": "note",
+    "article": "https://note.com/mentle89aahh/n/n60dd0475ae82",
+    "title": "『舞風』レビューⅡ‐③‐ⅱ",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/mentle89aahh/n/n0fd6f391916a"
+    ]
+  },
+  "note.com/ready_allium7594": {
+    "id": "ready_allium7594",
+    "url": "https://note.com/ready_allium7594",
+    "feed": "https://note.com/ready_allium7594/rss",
+    "platform": "note",
+    "article": "https://note.com/ready_allium7594/n/nce7539a4d811",
+    "title": "STU48 2.5期諸葛望愛生誕祭スピーチ文字起こし",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/ready_allium7594/n/n411e0ee9472c",
+      "https://note.com/ready_allium7594/n/n1583c93983f0"
+    ]
+  },
+  "note.com/joyful_otter1998": {
+    "id": "joyful_otter1998",
+    "url": "https://note.com/joyful_otter1998",
+    "feed": "https://note.com/joyful_otter1998/rss",
+    "platform": "note",
+    "article": "https://note.com/joyful_otter1998/n/n2a0735c4bc3f",
+    "title": "新旧ＳＧガールズグッズ？",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ejapan18258456": {
+    "id": "ejapan18258456",
+    "url": "https://note.com/ejapan18258456",
+    "feed": "https://note.com/ejapan18258456/rss",
+    "platform": "note",
+    "article": "https://note.com/ejapan18258456/n/naf2de62983ce",
+    "title": "金曜日の雑記帳【32】",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/theruleofoceans": {
+    "id": "theruleofoceans",
+    "url": "https://note.com/theruleofoceans",
+    "feed": "https://note.com/theruleofoceans/rss",
+    "platform": "note",
+    "article": "https://note.com/theruleofoceans/n/n0cc37482ede4",
+    "title": "【海のイドバタNEWS】　2026.11.9",
+    "family": "48",
+    "channel": "note-new",
+    "index": "STU48",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/theruleofoceans/n/n9bf5e5b77233"
+    ]
+  },
+  "note.com/sunset_on_mars1": {
+    "id": "sunset_on_mars1",
+    "url": "https://note.com/sunset_on_mars1",
+    "feed": "https://note.com/sunset_on_mars1/rss",
+    "platform": "note",
+    "article": "https://note.com/sunset_on_mars1/n/n877a4697a0f8",
+    "title": "Love Myself",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/sunset_on_mars1/n/n782964d4cb64"
+    ]
+  },
+  "note.com/ripe_owl9023": {
+    "id": "ripe_owl9023",
+    "url": "https://note.com/ripe_owl9023",
+    "feed": "https://note.com/ripe_owl9023/rss",
+    "platform": "note",
+    "article": "https://note.com/ripe_owl9023/n/n0f0911e2e2a4",
+    "title": "BTS ARIRANGの違いは？CD3形態の中身を買った私が比較",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/ripe_owl9023/n/n57598ccc9f9f"
+    ]
+  },
+  "note.com/shiny_murre1927": {
+    "id": "shiny_murre1927",
+    "url": "https://note.com/shiny_murre1927",
+    "feed": "https://note.com/shiny_murre1927/rss",
+    "platform": "note",
+    "article": "https://note.com/shiny_murre1927/n/na31746888da4",
+    "title": "イケメンというだけでは魅力は出ない～はまるシリーズ～",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/rich_ixia279": {
+    "id": "rich_ixia279",
+    "url": "https://note.com/rich_ixia279",
+    "feed": "https://note.com/rich_ixia279/rss",
+    "platform": "note",
+    "article": "https://note.com/rich_ixia279/n/n657866975715",
+    "title": "【Rhythm Hive】新商品の無限HPカードを買って検証したら想像以上にぶっ壊れだった件【パッシブカード】【2026/11/26アップデート情報】",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/suga_0613_gloss": {
+    "id": "suga_0613_gloss",
+    "url": "https://note.com/suga_0613_gloss",
+    "feed": "https://note.com/suga_0613_gloss/rss",
+    "platform": "note",
+    "article": "https://note.com/suga_0613_gloss/n/n368931371b26",
+    "title": "BTSと一緒に、ワルツしてみた｜ヨーロッパ準備篇② ヨーロッパのフライトとホテル、どう確保した？",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/gyugyu_news365": {
+    "id": "gyugyu_news365",
+    "url": "https://note.com/gyugyu_news365",
+    "feed": "https://note.com/gyugyu_news365/rss",
+    "platform": "note",
+    "article": "https://note.com/gyugyu_news365/n/n9c6d7adeda4e",
+    "title": "《2026.12.4》今日のぎゅぎゅっと",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/hina51": {
+    "id": "hina51",
+    "url": "https://note.com/hina51",
+    "feed": "https://note.com/hina51/rss",
+    "platform": "note",
+    "article": "https://note.com/hina51/n/nc0dfdb9ecfa8",
+    "title": "要介護３のARMY。",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tender_dove4211": {
+    "id": "tender_dove4211",
+    "url": "https://note.com/tender_dove4211",
+    "feed": "https://note.com/tender_dove4211/rss",
+    "platform": "note",
+    "article": "https://note.com/tender_dove4211/n/n68bd3d9dbfb1",
+    "title": "ひとりで過ごすクリスマス。私には楽しみがある",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/kei_book_mania": {
+    "id": "kei_book_mania",
+    "url": "https://note.com/kei_book_mania",
+    "feed": "https://note.com/kei_book_mania/rss",
+    "platform": "note",
+    "article": "https://note.com/kei_book_mania/n/n7af7ca5a64e6",
+    "title": "『十六夜膳房』（毛無著/泉京鹿訳/ポプラ社刊行）",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/tenten9967": {
+    "id": "tenten9967",
+    "url": "https://note.com/tenten9967",
+    "feed": "https://note.com/tenten9967/rss",
+    "platform": "note",
+    "article": "https://note.com/tenten9967/n/n003cd617b88e",
+    "title": "【Spotify】♪♪My Music 2026♪♪",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sane_badger9618": {
+    "id": "sane_badger9618",
+    "url": "https://note.com/sane_badger9618",
+    "feed": "https://note.com/sane_badger9618/rss",
+    "platform": "note",
+    "article": "https://note.com/sane_badger9618/n/na987c602e419",
+    "title": "私のTOPIK受験の裏話【韓国語勉強 vs 推し活】",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/mikehachiware": {
+    "id": "mikehachiware",
+    "url": "https://note.com/mikehachiware",
+    "feed": "https://note.com/mikehachiware/rss",
+    "platform": "note",
+    "article": "https://note.com/mikehachiware/n/nb062841e7cff",
+    "title": "傘",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/army___613": {
+    "id": "army___613",
+    "url": "https://note.com/army___613",
+    "feed": "https://note.com/army___613/rss",
+    "platform": "note",
+    "article": "https://note.com/army___613/n/n8ed745ce52b0",
+    "title": "2026（12月1日〜4日）🐰🐻",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/army___613/n/na8825dcf7fc0"
+    ]
+  },
+  "note.com/pitakko": {
+    "id": "pitakko",
+    "url": "https://note.com/pitakko",
+    "feed": "https://note.com/pitakko/rss",
+    "platform": "note",
+    "article": "https://note.com/pitakko/n/n3a0384be6803",
+    "title": "喜びも悲しみも君がいてこそ【2026JINDAY備忘録】",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sakur_arch_6243": {
+    "id": "sakur_arch_6243",
+    "url": "https://note.com/sakur_arch_6243",
+    "feed": "https://note.com/sakur_arch_6243/rss",
+    "platform": "note",
+    "article": "https://note.com/sakur_arch_6243/n/nbf2523a44bd8",
+    "title": "20歳ARMY、JINについて語る。",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/sora4d": {
+    "id": "sora4d",
+    "url": "https://note.com/sora4d",
+    "feed": "https://note.com/sora4d/rss",
+    "platform": "note",
+    "article": "https://note.com/sora4d/n/n940e07060a36",
+    "title": "おし録　ジンくんと涙",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/noriko_nanya": {
+    "id": "noriko_nanya",
+    "url": "https://note.com/noriko_nanya",
+    "feed": "https://note.com/noriko_nanya/rss",
+    "platform": "note",
+    "article": "https://note.com/noriko_nanya/n/n8e498f263707",
+    "title": "Jin君のセンイルと外出した日",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/_oshilabnote_": {
+    "id": "_oshilabnote_",
+    "url": "https://note.com/_oshilabnote_",
+    "feed": "https://note.com/_oshilabnote_/rss",
+    "platform": "note",
+    "article": "https://note.com/_oshilabnote_/n/nb4d86b07d69c",
+    "title": "気づけばずっとオタク。AKB48から始まった私の推し活遍歴",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/_oshilabnote_/n/nd8c3bd2eb962"
+    ]
+  },
+  "note.com/mute_quokka7516": {
+    "id": "mute_quokka7516",
+    "url": "https://note.com/mute_quokka7516",
+    "feed": "https://note.com/mute_quokka7516/rss",
+    "platform": "note",
+    "article": "https://note.com/mute_quokka7516/n/n3c71a1eb834b",
+    "title": "当たることを気にしてない人に当たる",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/bocchi_mariko": {
+    "id": "bocchi_mariko",
+    "url": "https://note.com/bocchi_mariko",
+    "feed": "https://note.com/bocchi_mariko/rss",
+    "platform": "note",
+    "article": "https://note.com/bocchi_mariko/n/ned290507a6c1",
+    "title": "BTSでも、音量は下げてほしい。",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/chie120405": {
+    "id": "chie120405",
+    "url": "https://note.com/chie120405",
+    "feed": "https://note.com/chie120405/rss",
+    "platform": "note",
+    "article": "https://note.com/chie120405/n/n4a02aa0f6aa1",
+    "title": "好きが高じて踊り始めてしまった57才",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/lucid_quail4300": {
+    "id": "lucid_quail4300",
+    "url": "https://note.com/lucid_quail4300",
+    "feed": "https://note.com/lucid_quail4300/rss",
+    "platform": "note",
+    "article": "https://note.com/lucid_quail4300/n/nc91a578d5f04",
+    "title": "8/6,7ボストン",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/modern_abelia300": {
+    "id": "modern_abelia300",
+    "url": "https://note.com/modern_abelia300",
+    "feed": "https://note.com/modern_abelia300/rss",
+    "platform": "note",
+    "article": "https://note.com/modern_abelia300/n/n357ad1515e72",
+    "title": "バンコクの電車賃、BTSは上限65バーツ｜教育移住の生活費",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ioremu": {
+    "id": "ioremu",
+    "url": "https://note.com/ioremu",
+    "feed": "https://note.com/ioremu/rss",
+    "platform": "note",
+    "article": "https://note.com/ioremu/n/nace7d34b8e93",
+    "title": "冬になると思い出す夢小説",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/witty_yeti9762": {
+    "id": "witty_yeti9762",
+    "url": "https://note.com/witty_yeti9762",
+    "feed": "https://note.com/witty_yeti9762/rss",
+    "platform": "note",
+    "article": "https://note.com/witty_yeti9762/n/n7e2362c3ef89",
+    "title": "目が離せない",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/ushida_mou": {
+    "id": "ushida_mou",
+    "url": "https://note.com/ushida_mou",
+    "feed": "https://note.com/ushida_mou/rss",
+    "platform": "note",
+    "article": "https://note.com/ushida_mou/n/n75bede47e039",
+    "title": "推し活というウェルネスが、私のウェルビーイング",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "note.com/vayu555": {
+    "id": "vayu555",
+    "url": "https://note.com/vayu555",
+    "feed": "https://note.com/vayu555/rss",
+    "platform": "note",
+    "article": "https://note.com/vayu555/n/n2ba850c75448",
+    "title": "テテの話と、「恥ずかしくなかった」という言葉",
+    "family": "kpop",
+    "channel": "note-new",
+    "index": "BTS",
+    "first": "2026-12-06T07:56:19.419743+00:00",
+    "status": "unverified"
+  },
+  "yabukota-love.hatenablog.jp": {
+    "id": "auto-9f42dd1102a8b607",
+    "url": "https://yabukota-love.hatenablog.jp",
+    "feed": "https://yabukota-love.hatenablog.jp/feed",
+    "platform": "hatena",
+    "article": "http://yabukota-love.hatenablog.jp/entry/2017/11/14/210726",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-06T07:56:19.419743+00:00",
     "status": "unverified"
   }
 }

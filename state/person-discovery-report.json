@@ -1,12 +1,12 @@
 {
   "new_article_candidates": 8,
   "checked": 44,
-  "last_run": "2026-12-05T02:22:38.061046+00:00",
-  "people": 3076,
-  "searched_people": 42,
-  "unsearched_people": 3034,
+  "last_run": "2026-12-06T08:09:04.619399+00:00",
+  "people": 3143,
+  "searched_people": 44,
+  "unsearched_people": 3099,
   "groups_in_taxonomy": 319,
-  "groups_with_people": 157,
+  "groups_with_people": 158,
   "roster_coverage": {
     "akb48": 413,
     "sixtones": 6,
@@ -52,7 +52,7 @@
     "mline": 10,
     "shugo-chara-egg": 6,
     "kobushi": 8,
-    "country-girls": 4,
+    "country-girls": 7,
     "inaba-manaka": 1,
     "hello-project": 10,
     "snowman": 9,
@@ -112,11 +112,11 @@
     "ringwanderung": 7,
     "title-mitei": 8,
     "new-map": 3,
-    "tokio": 5,
+    "tokio": 6,
     "shonentai": 3,
     "tanokin": 3,
     "shibugakitai": 3,
-    "hikaru-genji": 7,
+    "hikaru-genji": 8,
     "otokogumi": 4,
     "tackey-tsubasa": 2,
     "four-tops": 4,
@@ -158,6 +158,7 @@
     "sakura-gakuin": 20,
     "owv": 4,
     "tvxq": 5,
+    "kansai-junior": 63,
     "hiromi-go": 1,
     "toma-ikuta": 1,
     "shunsuke-kazama": 1,
@@ -167,12 +168,12 @@
     "cutie-street": 8
   },
   "statuses_cumulative": {
-    "published": 80,
-    "excluded": 154,
-    "pending": 933,
+    "published": 81,
+    "excluded": 173,
+    "pending": 921,
     "duplicate": 36
   },
-  "archives_pending": 72,
+  "archives_pending": 73,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -489,25 +490,77 @@
       "name": "otakusoukoe",
       "url": "https://note.com/otakusoukoe",
       "continuous": false
+    },
+    {
+      "name": "ニシヘヒガシヘ -IDOL Remix-",
+      "url": "https://note.com/nisihe_higasihe",
+      "continuous": false
     }
   ],
-  "person_articles_added": 0,
+  "person_articles_added": 1,
   "archive_articles_added": 0,
-  "article_examples": [],
-  "new_writer_profiles": [],
-  "new_writers": 0,
+  "article_examples": [
+    {
+      "url": "https://note.com/nisihe_higasihe/n/n0dd5c57ca35c",
+      "title": "日向坂46 金村美玖 2nd写真集「機微」 | 憧れのオーストリアで紡ぐ繊細な表情と大人の魅力",
+      "published_at": "2026-11-19T13:06:46+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "d92272eace956c24d3e2f8c1cde9ee983293f3c2fab30df5dcfdedb54e7b3d66",
+        "body_hash": "66347be328e3f3d278533c767b5b74f8b9dfe001e875d64753d3be87e4f1f9fb",
+        "body_length": 2378,
+        "classification": {
+          "group_ids": [
+            "hinatazaka46"
+          ],
+          "category_ids": [
+            "sakamichi"
+          ],
+          "member_ids": [
+            "kanemura-miku"
+          ],
+          "person_ids": [
+            "kanemura-miku"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_person_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "hinatazaka46"
+      ],
+      "profile": "note.com/nisihe_higasihe",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "p-a1c364506de3947e28"
+      ]
+    }
+  ],
+  "new_writer_profiles": [
+    {
+      "name": "ニシヘヒガシヘ -IDOL Remix-",
+      "url": "https://note.com/nisihe_higasihe"
+    }
+  ],
+  "new_writers": 1,
   "errors": {
     "roster:ValueError": 1,
-    "roster:TimeoutError": 7,
-    "roster:Deferred": 1,
-    "note-person:ValueError": 3,
-    "writer-archive:ValueError": 4
+    "roster:HTTP 404": 8,
+    "note-person:ValueError": 1
   },
-  "error_count": 16,
+  "error_count": 10,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 98
+      "links": 95
     },
     "ameba-person": {
       "requests": 2,
@@ -515,13 +568,17 @@
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 40
+      "links": 0
     },
     "hatena-group": {
       "requests": 1
     }
   },
-  "groups_found": {},
-  "media_found": {},
-  "last_success": "2026-12-05T02:22:38.061046+00:00"
+  "groups_found": {
+    "hinatazaka46": 1
+  },
+  "media_found": {
+    "note": 1
+  },
+  "last_success": "2026-12-06T08:09:04.619399+00:00"
 }
