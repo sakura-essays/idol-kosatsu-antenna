@@ -34,7 +34,7 @@ def archive_batches(root, records, sources, manual, moderation):
                     or (previous_status == 'published' and previous_method != 'human')):
                 continue
             author = by_id.get(row['author_id'])
-            if (not author or not owned(url, author) or not valid_date(row['published_at'])
+            if (not author or not owned(url, author, reviewed=True) or not valid_date(row['published_at'])
                     or not row.get('verified_at') or not row.get('verification')):
                 raise ValueError(f'Invalid archive article in {path}: {url}')
             if previous and previous['author_id'] != author['id']:

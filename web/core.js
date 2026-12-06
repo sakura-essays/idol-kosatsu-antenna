@@ -49,7 +49,7 @@ function personQuery(query, index) {
   return ids.length > 1 && ids.every(Boolean) ? [...new Set(ids)] : [];
 }
 function filter(rows, filters, groups = [], members = [], categories = [], people = new Map()) {
-  const { q, category, group, topic, era, author, scope, person } = filters;
+  const { q, category, group, topic, era, author, scope, person, source_kind } = filters;
   const query = norm(q);
   const terms = query.split(' ').filter(Boolean);
   const matches = item => [item.name, ...(item.aliases || [])].some(alias => norm(alias) === query);
@@ -72,6 +72,7 @@ function filter(rows, filters, groups = [], members = [], categories = [], peopl
     (!category || a.category_ids.includes(category)) &&
     (!group || a.group_ids.includes(group)) &&
     (!topic || a.topic_ids.includes(topic)) &&
+    (!source_kind || (a.source_kind || 'personal') === source_kind) &&
     (!era || (a.era ?? Math.floor(Number(day(a.published_at).slice(0, 4)) / 10) * 10) === Number(era)) &&
     (!author || a.author_id === author) &&
     (!scope || a.scopes?.has(scope)));

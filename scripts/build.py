@@ -6,7 +6,7 @@ from person_pages import digest, generate, group_anchor, publication_key, sitema
 from person_link_check import verify_links
 from sister_people import published_coverage
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
-OPTIONAL_FIELDS=('byline','edition','keywords','person_ids')
+OPTIONAL_FIELDS=('byline','edition','keywords','person_ids','publisher','source_kind','access','editorial_kind')
 
 def visual_settings(taxonomy):
     design = read(ROOT/'config/group-colors.json', {})

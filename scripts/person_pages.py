@@ -206,6 +206,8 @@ def date_tag(value):
 
 def article_row(root, article, groups, labels):
     byline = esc(article['writer'])
+    publication = ''.join(f' <span>{esc(article[key])}</span>'
+                          for key in ('publisher', 'editorial_kind', 'access') if article.get(key))
     date_value = date_label(article['published_at'])
     group_names = [groups[group] for group in article['groups'] if group in groups]
     group_links = [link(root + group_search(group), groups[group], data_person_nav='group_search', data_group_id=group)
@@ -217,7 +219,7 @@ def article_row(root, article, groups, labels):
     date_sort = article['published_at'] or ''
     return (f'<article class="article person-entry" data-writer="{esc(article["author_id"])}"'
             f' data-topics="{esc(json.dumps(labels, ensure_ascii=False))}" data-date="{esc(date_sort)}">'
-            f'<h3>{source}</h3><p class="person-byline">{date_tag(date_value)} <span>{byline}</span></p>'
+            f'<h3>{source}</h3><p class="person-byline">{date_tag(date_value)} <span>{byline}</span>{publication}</p>'
             + (chips([*group_links, *(esc(label) for label in labels)]) if has_tags else '') + '</article>')
 
 

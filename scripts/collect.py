@@ -87,6 +87,11 @@ def legacy_run():
     return 2 if failures else 0
 def run():
     settings=read(ROOT/'config/publication.json',{})
+    from publisher_feeds import collect_publisher_candidates
+    from archive_records import batch_paths, batch_rows
+    approved = (canonical(row['url']) for path in batch_paths(ROOT/'config/archive')
+                if path.name.startswith('publisher-') for row in batch_rows(path))
+    collect_publisher_candidates(ROOT, approved)
     if settings.get('autonomous'):
         from autonomous import run as autonomous_run
         return autonomous_run(ROOT, settings)

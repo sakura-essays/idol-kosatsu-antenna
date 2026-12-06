@@ -38,8 +38,10 @@ def suggest(title, tax):
     return dict(group_ids=[group['id'] for group in matched], member_ids=members, song_ids=songs,
                 category_ids=sorted({group['category_id'] for group in matched}))
 
-def owned(url,source):
+def owned(url,source,*,reviewed=False):
     p,h=urlsplit(url),urlsplit(source['url'])
+    if reviewed and p.scheme == 'https' and p.hostname in source.get('publisher_hosts', ()):
+        return True
     if p.hostname!=h.hostname:
         return False
     if h.hostname=='note.com':
@@ -61,7 +63,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
     stopped={s['id'] for s in sources if not s.get('enabled') or excluded_source(s,moderation)}
     for item in manual:
         u=canonical(item['url'])
-        if item['author_id'] not in src or not owned(u,src[item['author_id']]):raise ValueError('Manual author mismatch')
+        if item['author_id'] not in src or not owned(u,src[item['author_id']],reviewed=True):raise ValueError('Manual author mismatch')
         if not item.get('verified_at') or not item.get('verification'):raise ValueError('Manual verification missing')
         # Manual verification never automatically approves changed RSS metadata.
         if u not in records:records[u]={**item,'url':u,'origin':'manual','status':'pending'}
