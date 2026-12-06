@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["70fc86d7c315c71efc6b","https://toyokeizai.net/articles/-/559826","AKB48はオワコンか 世代交代が迫る転機 アイドルの旬は短い 話題作りを仕掛けるが…","writer-81d95ef57134c511","2016-01-23",["akb48"],[],[],["48"],["history","industry","member"],null,null,null,["p-6019c0640c4b3c7e03"],"東洋経済オンライン","publisher",null,"インタビュー"]];

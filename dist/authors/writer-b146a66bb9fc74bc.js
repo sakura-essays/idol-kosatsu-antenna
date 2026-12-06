@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["378c9183ceab516e5326","https://www.jstage.jst.go.jp/article/globeuniversefuture/3/1/3_115/_article/-char/ja","アイドル文化研究に携わって社会を見つめること","writer-b146a66bb9fc74bc","2026-07-08",[],[],[],["culture"],["fandom","media","history"],null,null,null,null,"地球・宇宙・未来","research",null,"研究紹介"]];

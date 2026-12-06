@@ -29,7 +29,7 @@ function prepareRows(articles) {
     ...a,
     era: Math.floor(Number(C.day(a.published_at).slice(0, 4)) / 10) * 10,
     scopes: C.articleScopes(a, maps.groups, design, people),
-    search: C.norm([a.title, a.byline, writers.get(a.author_id)?.name, writers.get(a.author_id)?.blog_name,
+    search: C.norm([a.title, a.byline, a.publisher, a.editorial_kind, writers.get(a.author_id)?.name, writers.get(a.author_id)?.blog_name,
       ...termsByField.flatMap(([field, lookup]) => (a[field] || []).map(id => lookup.get(id))),
       ...(a.keywords || []),
     ].join(' ')),
@@ -150,6 +150,8 @@ function article(a) {
   const writer = writers.get(a.author_id);
   const topics = names(a.topic_ids,'topics');
   if (a.edition) topics.push(a.edition);
+  if (a.editorial_kind) topics.push(a.editorial_kind);
+  if (a.access) topics.push(a.access);
   const tags = topics.map(t=>`<span class="tag">${escape(t)}</span>`).join('');
   const peopleLinks = (a.person_ids || []).map(id => people.get(id)).filter(Boolean).map(row => personLink(row));
   return `<article class="article">
@@ -157,7 +159,7 @@ function article(a) {
     <h3><a href="${escape(a.url)}" rel="external">${escape(a.title)}</a></h3>
     <div class="article-bottom">
       <div class="meta"><a href="authors/${escape(a.author_id)}.html">${escape(a.byline || writer?.name || a.author_id)}</a>
-      <span class="article-platform">${escape(platform(writer))}</span>
+      <span class="article-platform">${escape(a.publisher || platform(writer))}</span>
       <time datetime="${escape(a.published_at)}">${escape(C.day(a.published_at).replace(/-/g,'.'))}</time></div>
       ${tags || peopleLinks.length ? `<div class="tags">${tags}${peopleLinks.join('')}</div>` : ''}
     </div>
@@ -165,13 +167,13 @@ function article(a) {
 }
 function options(id,list,first){const prev=$(id).value;$(id).replaceChildren(new Option(first,''),...list.map(x=>new Option(x.name,x.id)));if(list.some(x=>x.id===prev))$(id).value=prev}
 function groupOptions(){const cat=$('category').value,q=C.norm($('group-query').value);const attached=new Set(D.attachedGroups[cat] || []);options('group',D.taxonomy.groups.filter(g=>(!cat||g.category_id===cat||attached.has(g.id))&&(!q||[g.name,...g.aliases].some(n=>C.norm(n).includes(q)))),'すべてのグループ・ソロ')}
-function current(){return {q:$('query').value,person:selectedPerson,category:$('category').value,group:$('group').value,topic:$('topic').value,era:$('era').value,author,scope}}
+function current(){return {q:$('query').value,person:selectedPerson,category:$('category').value,group:$('group').value,topic:$('topic').value,era:$('era').value,source_kind:$('source_kind').value,author,scope}}
 function renderArticles(){const f=current();const sort=$('sort').value;const found=search(sort==='random'?(randomOrder ||= C.shuffle(rows)):rows,f);if(sort==='old')found.sort((a,b)=>a.published_at.localeCompare(b.published_at));selected=$('sort').value==='balanced'?C.balanced(found):found;
 $('count').textContent=`${found.length.toLocaleString()} 件`;$('articles').innerHTML=selected.length?selected.slice(0,shown).map(article).join(''):'<div class="empty"><strong>この条件では、まだ見つかりません。</strong><p>検索語を短くするか、分類・年代をひとつ外して探してみてください。</p></div>';$('more').hidden=shown>=selected.length;$('active-author').textContent=author?`${writers.get(author)?.name||author} の記事`:'';
-const picks=D.pickups.filter(p=>found.some(a=>a.url===p.url));$('pickups').hidden=!picks.length||Boolean(f.q||f.person||author||f.topic||f.era);$('pickup-list').innerHTML=picks.map(p=>`<div class="pickup-entry">${article(found.find(a=>a.url===p.url))}<p class="pickup-note">${escape(p.note)}</p></div>`).join('');
+const picks=D.pickups.filter(p=>found.some(a=>a.url===p.url));$('pickups').hidden=!picks.length||Boolean(f.q||f.person||author||f.topic||f.era||f.source_kind);$('pickup-list').innerHTML=picks.map(p=>`<div class="pickup-entry">${article(found.find(a=>a.url===p.url))}<p class="pickup-note">${escape(p.note)}</p></div>`).join('');
 renderPersonSummary(found, peopleInCurrentSearch());
 const params=new URLSearchParams();for(const [k,v] of Object.entries(f))if(v)params.set(k,v);if($('sort').value!=='balanced')params.set('sort',$('sort').value);history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));}
-function renderWriters(){const f=current();const ids=new Set(search(rows,{...f,author:''}).map(a=>a.author_id));const list=writerOrder.filter(w=>ids.has(w.id));$('count').textContent=`${list.length} 人`;$('articles').innerHTML=list.length?'<div class="writer-grid">'+list.slice(0,shown).map(w=>`<article class="writer"><p class="writer-platform">${escape(w.platform)}</p><h2><a href="authors/${escape(w.id)}.html">${escape(w.name)} <span aria-hidden="true">→</span></a></h2><p>${w.count} 記事を収録</p><p>${escape(w.groups.join(' / '))}</p><a class="writer-source" href="${escape(w.url)}" rel="external">${escape(w.blog_name || '元のブログ・noteへ')} ↗</a></article>`).join('')+'</div>':'<div class="empty"><strong>この条件の書き手は見つかりません。</strong><p>検索語や絞り込み条件を変えてみてください。</p></div>';$('more').hidden=shown>=list.length;
+function renderWriters(){const f=current();const ids=new Set(search(rows,{...f,author:''}).map(a=>a.author_id));const list=writerOrder.filter(w=>ids.has(w.id));$('count').textContent=`${list.length} 人`;$('articles').innerHTML=list.length?'<div class="writer-grid">'+list.slice(0,shown).map(w=>`<article class="writer"><p class="writer-platform">${escape(w.platform)}</p><h2><a href="authors/${escape(w.id)}.html">${escape(w.name)} <span aria-hidden="true">→</span></a></h2><p>${w.count} 記事を収録</p><p>${escape(w.groups.join(' / '))}</p><a class="writer-source" href="${escape(w.url)}" rel="external">${escape(w.blog_name || '書き手のプロフィール・サイトへ')} ↗</a></article>`).join('')+'</div>':'<div class="empty"><strong>この条件の書き手は見つかりません。</strong><p>検索語や絞り込み条件を変えてみてください。</p></div>';$('more').hidden=shown>=list.length;
 const params=new URLSearchParams();for(const [k,v] of Object.entries(f))if(v)params.set(k,v);history.replaceState(null,'',location.pathname+(params.size?'?'+params:''));}
 const isWriters=window.VIEW==='writers';
 function clearDraw(){ $('draw-result').replaceChildren();$('draw-panel').hidden=true; }
@@ -193,9 +195,9 @@ function render(){
   for (const button of $('scope-controls').children) button.setAttribute('aria-pressed', String(button.dataset.scope === scope));
   isWriters?renderWriters():renderArticles();renderConditions();if(!archiveReady)return;window.AntennaAnalytics?.update({...current(),sort:$('sort').value},parseInt($('count').textContent.replace(/,/g,''),10)||0)
 }
-function renderConditions(){const f=current(),labels={category:'categories',group:'groups',topic:'topics'};const chips=[];for(const key of ['q','person','category','group','topic','era']){if(!f[key])continue;const label=key==='q'?`検索：${f[key]}`:key==='person'?people.get(f[key]).name:key==='era'?f[key]+'年代':maps[labels[key]].get(f[key])?.name||f[key];chips.push(`<button type="button" data-clear="${key}" aria-label="${escape(label)}の条件を解除">${escape(label)} <span aria-hidden="true">×</span></button>`)}$('active-filters').innerHTML=chips.join('');const n=['category','group','topic','era'].filter(k=>f[k]).length;$('filter-status').textContent=n?`${n}条件 選択中`:'';for(const link of document.querySelectorAll('[data-theme]'))link.setAttribute('aria-current',String(link.dataset.theme===f.topic));}
+function renderConditions(){const f=current(),labels={category:'categories',group:'groups',topic:'topics'};const chips=[];for(const key of ['q','person','category','group','topic','era','source_kind']){if(!f[key])continue;const label=key==='q'?`検索：${f[key]}`:key==='person'?people.get(f[key]).name:key==='era'?f[key]+'年代':key==='source_kind'?$('source_kind').selectedOptions[0].textContent:maps[labels[key]].get(f[key])?.name||f[key];chips.push(`<button type="button" data-clear="${key}" aria-label="${escape(label)}の条件を解除">${escape(label)} <span aria-hidden="true">×</span></button>`)}$('active-filters').innerHTML=chips.join('');const n=['category','group','topic','era','source_kind'].filter(k=>f[k]).length;$('filter-status').textContent=n?`${n}条件 選択中`:'';for(const link of document.querySelectorAll('[data-theme]'))link.setAttribute('aria-current',String(link.dataset.theme===f.topic));}
 options('category',D.taxonomy.categories,'すべての大分類');options('topic',D.taxonomy.topics,'すべてのテーマ');groupOptions();options('era',D.eras.map(n=>({id:String(n),name:n+'年代'})),'すべての年代');
-for(const [key,id] of [['q','query'],['category','category'],['topic','topic'],['era','era'],['sort','sort']])if(params.has(key))$(id).value=params.get(key);groupOptions();if(params.has('group'))$('group').value=params.get('group');if(params.get('author')&&writers.has(params.get('author')))author=params.get('author');
+for(const [key,id] of [['q','query'],['category','category'],['topic','topic'],['era','era'],['source_kind','source_kind'],['sort','sort']])if(params.has(key))$(id).value=params.get(key);groupOptions();if(params.has('group'))$('group').value=params.get('group');if(params.get('author')&&writers.has(params.get('author')))author=params.get('author');
 if (scopeLabels.has(params.get('scope'))) scope = params.get('scope');
 $('scope-controls').innerHTML = [...scopeLabels].map(([id,name]) =>
   `<button type="button" data-scope="${id}" aria-controls="results" aria-pressed="false">${name}</button>`).join('');
@@ -239,10 +241,10 @@ $('theme-links').addEventListener('click',e=>{const link=e.target.closest('[data
 $('active-filters').addEventListener('click',e=>{const button=e.target.closest('[data-clear]');if(!button)return;const key=button.dataset.clear;if(key==='person')selectedPerson='';else $(key==='q'?'query':key).value='';if(key==='category')groupOptions();shown=30;clearDraw();render();$('reset').focus({preventScroll:true});});
 $('search-form').addEventListener('submit',e=>{e.preventDefault();clearTimeout(timer);shown=30;clearDraw();render();window.AntennaAnalytics?.flushSearch();$('results').scrollIntoView({block:'start'});$('results').focus({preventScroll:true});});
 $('close-draw').onclick=()=>{clearDraw();$('random').focus({preventScroll:true});};
-for(const id of ['category','group','topic','era','sort'])$(id).addEventListener('change',()=>{if(id==='category')groupOptions();if(id==='sort')randomOrder=undefined;shown=30;clearDraw();render()});
+for(const id of ['category','group','topic','era','source_kind','sort'])$(id).addEventListener('change',()=>{if(id==='category')groupOptions();if(id==='sort')randomOrder=undefined;shown=30;clearDraw();render()});
 let timer;for(const id of ['query','group-query'])$(id).addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(()=>{if(id==='group-query')groupOptions();shown=30;clearDraw();render()},100)});
 $('person-query').addEventListener('input', renderPeople);
-$('reset').onclick=()=>{for(const id of ['query','category','group','group-query','topic','era','person-query'])$(id).value='';selectedPerson='';renderPeople();groupOptions();$('sort').value='balanced';author=window.PRESET_AUTHOR||'';scope='';shown=30;clearDraw();render()};
+$('reset').onclick=()=>{for(const id of ['query','category','group','group-query','topic','era','source_kind','person-query'])$(id).value='';selectedPerson='';renderPeople();groupOptions();$('sort').value='balanced';author=window.PRESET_AUTHOR||'';scope='';shown=30;clearDraw();render()};
 $('more').onclick=()=>{shown+=30;render();window.AntennaAnalytics?.track('more_results',{shown_count:shown})};
 for(const old of [false,true])$(old?'old-random':'random').onclick=()=>{if(!archiveReady)return;const cutoff=new Date(Date.now()-30*86400000).toISOString();const pool=search(rows,current()).filter(a=>!old||a.published_at<cutoff);const a=C.draw(pool);$('draw-panel').hidden=false;$('draw-result').innerHTML=a?article(a):'<p class="empty">この条件で抽選できる記事はありません。</p>';$('draw-heading').textContent=old?'時を越えて、めぐり合った一篇':'めぐり合った一篇';$('draw-panel').setAttribute('tabindex','-1');$('draw-panel').scrollIntoView({block:'start'});$('draw-panel').focus({preventScroll:true});window.AntennaAnalytics?.track('random_draw',{draw_type:old?'past':'all',has_result:String(Boolean(a)),article_id:a?.id||''});window.AntennaAnalytics?.observe()};
 if(isWriters){$('discovery').hidden=true;$('sort').parentElement.hidden=true;$('more').textContent='さらに30人を見る';const b=document.createElement('button');b.className='quiet';b.textContent='書き手を並べ直す';b.onclick=()=>{writerOrder=C.shuffle(D.authors);render();window.AntennaAnalytics?.track('writer_shuffle')};$('active-author').append(b)}

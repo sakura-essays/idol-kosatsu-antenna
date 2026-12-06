@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["51edcad3772cdad4da06","https://mikiki.tokyo.jp/articles/-/41954","FRUITS ZIPPERらKAWAII LAB.系アイドルの〈カワイイ〉はなぜ新しい? 自己肯定と制約、両面を考察","writer-20d79ba54510fee0","2025-07-09",["fruits-zipper","candy-tune","cutie-street"],[],[],["jp-female"],["fandom","music"],null,null,null,null,"Mikiki","publisher"]];

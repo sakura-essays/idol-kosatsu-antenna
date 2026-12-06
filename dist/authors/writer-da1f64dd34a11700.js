@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6a4c352f2bb2f8330c39","https://realsound.jp/movie/2021/03/post-717962.html","松村北斗、たゆまぬ情熱で“演技派”の座へ 朝ドラ出演も決定で今年はターニングポイントに？","writer-da1f64dd34a11700","2021-03-06",["sixtones"],[],[],["starto"],["media","member"],null,null,null,["matsumura-hokuto"],"Real Sound","publisher"]];

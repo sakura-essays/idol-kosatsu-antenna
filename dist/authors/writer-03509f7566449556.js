@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0d28eab607566b15e3ec","https://niewmedia.com/series/whatsniewmusic/2511_006_edski_wrski/","BABYMETALから考える、「ロッキズム」とジャンルのオーセンティシティ","writer-03509f7566449556","2025-11-21",[],[],[],["culture"],["performance","fandom"],null,null,null,null,"NiEW","publisher"]];

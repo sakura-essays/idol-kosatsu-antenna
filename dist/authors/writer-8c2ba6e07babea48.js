@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["32ebd94841549168cbae","https://mikiki.tokyo.jp/articles/-/21895","ももいろクローバーZ 『MOMOIRO CLOVER Z』 抑えめの歌唱や小気味良いラップにも個性を刻む4人の存在感が強い印象を残す","writer-8c2ba6e07babea48","2019-06-18",["momoclo"],[],[],["jp-female","stapla","stardust"],["music","performance"],null,null,null,null,"Mikiki","publisher"]];

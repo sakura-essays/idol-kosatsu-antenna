@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a73f8c39954b2a46a2e7","https://www.cinra.net/article/review-20150428-maedaatsuko","前田敦子の映画評は、ちょっと稚拙だからこその中毒性がある","writer-75cdd672beadcfac","2015-04-28",["akb48"],[],[],["48"],["media","member"],null,null,null,["maeda-atsuko"],"CINRA","publisher"]];

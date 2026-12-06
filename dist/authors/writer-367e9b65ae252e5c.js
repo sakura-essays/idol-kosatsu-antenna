@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["70afa1503da2a30be4f2","https://mikiki.tokyo.jp/articles/-/37689","田家秀樹「80年代音楽ノート」沢田研二、松田聖子、YMO、中森明菜……当時日本で何が起こっていた?","writer-367e9b65ae252e5c","2024-05-22",[],[],[],["culture"],["history","media","member"],null,null,null,["matsuda-seiko","nakamori-akina"],"Mikiki","publisher",null,"書評"]];

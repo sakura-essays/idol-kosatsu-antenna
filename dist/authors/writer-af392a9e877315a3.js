@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a26912df4153596d6b4b","https://press.moviewalker.jp/news/article/1249910/","アイドルとの二刀流でさらなる進化を遂げる久保史緒里『ネムルバカ』でますます光った演技力","writer-af392a9e877315a3","2025-03-20",["nogizaka46"],[],[],["sakamichi"],["media","member"],null,null,null,["p-6beba68accae7e8e73"],"MOVIE WALKER PRESS","publisher"]];

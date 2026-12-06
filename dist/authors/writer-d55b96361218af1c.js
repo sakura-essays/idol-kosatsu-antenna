@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bdb52ca9e90afba5ceff","https://mikiki.tokyo.jp/articles/-/44524","欅坂46“サイレントマジョリティー”は10年前、何を歌っていたのか? 平手友梨奈という器を生んだ蜂起の歌を批評する","writer-d55b96361218af1c","2026-04-06",["sakurazaka46"],[],[],["sakamichi"],["member","music","performance"],null,null,null,["p-0899a351f2b801b63e"],"Mikiki","publisher"]];

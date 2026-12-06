@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5a181dbca1f4891da58a","https://president.jp/articles/-/115435","爽やかな歌で80年代の頂点に立った松田聖子と対照的…弱冠20歳で女性の息苦しさを歌った\"無二のライバル\"","writer-a9004c3e4d3e9e8d","2026-07-07",[],[],[],["culture"],["history","member","music"],null,null,null,["matsuda-seiko","nakamori-akina"],"PRESIDENT Online","publisher"]];

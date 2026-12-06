@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1f03df1b2d8c2788fd11","https://realsound.jp/2018/06/post-201539.html","ももいろクローバーZはアイドル界の“王道”になったーー10年のキャリア凝縮したベスト盤から考察","writer-a60419020e4e659e","2018-06-03",["momoclo"],[],[],["jp-female","stapla","stardust"],["music","history"],null,null,null,null,"Real Sound","publisher"]];

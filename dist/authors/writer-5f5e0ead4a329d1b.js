@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["172ff8168ae73906aa26","https://www.idol-culture.jp/geinou/104477/","スタプラの逆襲SP 挑戦の先にたどり着いたNewStyle“エビ中の音楽で勝つ”","writer-5f5e0ead4a329d1b","2024-02-01",["ebichu"],[],[],["jp-female","stapla","stardust"],["performance","live"],null,null,null,null,"BUBKA Web","publisher",null,"インタビュー"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7dd9384f41578756c680","https://bunshun.jp/articles/-/11819","前田敦子「AKBのことは嫌いにならないでください」が映す平成アイドルの“危ういグループ観”","writer-7f50b9a4f7c0fcf8","2019-05-04",["akb48","morning"],[],[],["48","culture","hello"],["history","industry","member"],null,null,null,["maeda-atsuko"],"文春オンライン","publisher"]];

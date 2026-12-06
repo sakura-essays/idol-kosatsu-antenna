@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5a8dfe4d5b262a4c4773","https://realsound.jp/2017/07/post-95925.html","欅坂46とミュージカルの親近性 エンターテインメント集団としての表現を1stアルバムから考察","writer-67ea8f60f9f019b8","2017-07-30",["sakurazaka46"],[],[],["sakamichi"],["member","music","performance"],null,null,null,["p-0899a351f2b801b63e"],"Real Sound","publisher"]];

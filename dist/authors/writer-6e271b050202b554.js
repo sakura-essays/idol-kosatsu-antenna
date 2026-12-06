@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3e64055c713a22138895","https://bunshun.jp/articles/-/48312","《80年アイドル時代》なぜ天才・筒美京平は松田聖子と中森明菜に楽曲提供しなかったのか「聖子ちゃんが歌ったら、相性が合ったんじゃない」","writer-6e271b050202b554","2021-09-06",[],[],[],["culture"],["creators","history","member","music"],null,null,null,["matsuda-seiko","nakamori-akina"],"文春オンライン","publisher",null,"対談"]];

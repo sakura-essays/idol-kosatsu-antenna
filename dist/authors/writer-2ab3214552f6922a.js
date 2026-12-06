@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3ecc73c6e2ce88255575","https://realsound.jp/2024/12/post-1863906.html","FRUITS ZIPPER、CUTIE STREET……KAWAII LAB.が若者に刺さる理由は「とか」にあり？","writer-2ab3214552f6922a","2024-12-07",["fruits-zipper","cutie-street","candy-tune","sweet-steady"],[],[],["jp-female"],["music","fandom"],null,null,null,null,"Real Sound","publisher"]];

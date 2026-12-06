@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fcfd6f29776039f36bb7","https://www.nippon.com/ja/articles/-/4153","SMAPが日本の「国民的グループ」であった理由","writer-b02143d5b6c67b87","2016-09-12",["smap"],[],[],["starto"],["media","history"],null,null,null,null,"nippon.com","publisher"]];

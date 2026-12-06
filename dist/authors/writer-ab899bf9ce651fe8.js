@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["636862f3c784d718fde8","https://realsound.jp/movie/2025/04/post-1990105.html","前田敦子、国民的トップアイドルから“実力派女優”に 『人事の人見』で示す確かな積み上げ","writer-ab899bf9ce651fe8","2025-04-15",["akb48"],[],[],["48"],["media","member"],null,null,null,["maeda-atsuko"],"Real Sound","publisher"]];

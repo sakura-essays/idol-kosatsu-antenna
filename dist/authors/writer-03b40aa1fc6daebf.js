@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dccee9f4e3e70dd96ebb","https://realsound.jp/2020/06/post-576212.html","SixTONES 松村北斗、努力を惜しまない俳優としての魅力 『ライアー×ライアー』映画初主演決定を機に探る","writer-03b40aa1fc6daebf","2020-06-27",["sixtones"],["matsumura-hokuto"],[],["starto"],["media","member"],null,null,null,["matsumura-hokuto"],"Real Sound","publisher"]];

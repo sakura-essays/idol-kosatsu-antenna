@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["11ace369d52dd1cd1f8a","https://qjweb.jp/journal/41470/","欅坂46から櫻坂46へ。解散じゃないけど淋しい。『推し、燃ゆ』の卓越した文章、推すことの「救いと絶望」を推す","writer-1982c461ed5747c3","2020-10-06",["sakurazaka46"],[],[],["sakamichi"],["fandom","media"],null,null,null,null,"QJWeb","publisher"]];

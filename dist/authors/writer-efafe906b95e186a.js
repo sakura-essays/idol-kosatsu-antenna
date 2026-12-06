@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4a77b29deccfe81b09fe","https://www.jstage.jst.go.jp/article/commons/2023/2/2023_153/_article/-char/ja","男性ジャニーズファンによる「非男性性」の承認実践について 支配/従属からの脱構築","writer-efafe906b95e186a","2023-04-06",[],[],[],["culture"],["fandom","media"],null,null,null,null,"コモンズ","research",null,"研究論文"]];

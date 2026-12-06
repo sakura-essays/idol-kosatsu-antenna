@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5c2003a9f4e2f7e5b0ac","https://mikiki.tokyo.jp/articles/-/21605","ももいろクローバーZ『MOMOIRO CLOVER Z』真価を磨き上げた〈The Diamond Four〉が送る初のセルフ・タイトル作","writer-1b13cdb076f9077a","2019-05-15",["momoclo"],[],[],["jp-female","stapla","stardust"],["music","history"],null,null,null,null,"Mikiki","publisher"]];

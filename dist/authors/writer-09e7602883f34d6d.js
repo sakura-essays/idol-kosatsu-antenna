@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ee7b451e2ba800643851","https://ototoy.jp/feature/2015081105","もう止まらないネギ!!ーーNegicco、レキシ、MEG、長谷泰宏が参加した2015年初シングルをハイレゾ配信!!","writer-09e7602883f34d6d","2015-08-11",["negicco"],[],[],["jp-female"],["music","performance"],null,null,null,null,"OTOTOY","publisher",null,"インタビュー"]];

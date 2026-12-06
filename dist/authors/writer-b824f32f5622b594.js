@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a901a3b48f8c46775877","https://www.jstage.jst.go.jp/article/marketing/43/1/43_2023.034/_html/-char/ja","アイドルに対するファンの心理的所有感とその影響について ― 他のファンへの意識とウェルビーイングへの効果 ―","writer-b824f32f5622b594","2023-06-30",[],[],[],["culture"],["fandom"],"井上淳子・上田泰",null,null,null,"マーケティングジャーナル","research",null,"研究論文"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4863ab0701665e0dc54f","https://mikiki.tokyo.jp/articles/-/41951","【LIFE MUSIC. ～音は世につれ～】第72回 B面の感覚をA面レベルにまで持ってゆく、神秘のヴェールに包まれた伝説の歌姫 by カワムラユキ","writer-092680d297976207","2025-07-10",[],[],[],["culture"],["member","music","performance"],null,null,null,["nakamori-akina"],"Mikiki","publisher"]];

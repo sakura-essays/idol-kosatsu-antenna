@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7e2e817c9600d3a7a1b4","https://mikiki.tokyo.jp/articles/-/37643","なぜ中森明菜のセルフカバー動画はこんなにも魅力的なのか? 秀逸なジャズアレンジで蘇る名曲を徹底レビュー","writer-7e035649d0299fb9","2024-05-08",[],[],[],["culture"],["member","music","performance"],null,null,null,["nakamori-akina"],"Mikiki","publisher"]];
