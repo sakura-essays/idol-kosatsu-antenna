@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a87ffabb18548e2d567c","https://ameblo.jp/misakikazz/entry-12986564562.html","AKB48新センター、わずか2秒の映像が大バズり  伊藤百花","auto-ca05aeba00465d86","2026-12-04T21:55:40+00:00",["akb48"],["maeda-atsuko"],[],["48"],["member"],null,null,null,["p-e155bc076a2fecfaaa"]]];

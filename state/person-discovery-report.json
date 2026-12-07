@@ -1,20 +1,20 @@
 {
   "new_article_candidates": 8,
   "checked": 44,
-  "last_run": "2026-12-06T08:09:04.619399+00:00",
-  "people": 3143,
-  "searched_people": 44,
-  "unsearched_people": 3099,
+  "last_run": "2026-12-07T09:09:02.739096+00:00",
+  "people": 3473,
+  "searched_people": 46,
+  "unsearched_people": 3427,
   "groups_in_taxonomy": 319,
-  "groups_with_people": 158,
+  "groups_with_people": 169,
   "roster_coverage": {
-    "akb48": 413,
+    "akb48": 418,
     "sixtones": 6,
-    "angerme": 24,
+    "angerme": 26,
     "me-i": 1,
-    "hkt48": 120,
+    "hkt48": 121,
     "matsuura-aya": 1,
-    "nogizaka46": 100,
+    "nogizaka46": 101,
     "hinatazaka46": 47,
     "sakurazaka46": 58,
     "equal-love": 12,
@@ -29,8 +29,8 @@
     "biyons-seasoning": 3,
     "ocha-norma": 12,
     "rosy-chronicle": 11,
-    "stu48": 95,
-    "ske48": 235,
+    "stu48": 97,
+    "ske48": 236,
     "nmb48": 215,
     "fruits-zipper": 7,
     "ngt48": 90,
@@ -123,7 +123,7 @@
     "abc-z": 5,
     "four-leaves": 4,
     "imp": 7,
-    "bisyonen": 1,
+    "bisyonen": 6,
     "issei": 1,
     "abe-natsumi": 1,
     "sato-masaki": 1,
@@ -159,6 +159,17 @@
     "owv": 4,
     "tvxq": 5,
     "kansai-junior": 63,
+    "hihi-jets": 9,
+    "7-men-samurai": 8,
+    "shonen-ninja": 25,
+    "ambitious-jr": 63,
+    "boys-be": 63,
+    "acees": 63,
+    "key-to-lit": 5,
+    "bzai": 63,
+    "foryou": 4,
+    "the-good-bye": 3,
+    "class-seven": 7,
     "hiromi-go": 1,
     "toma-ikuta": 1,
     "shunsuke-kazama": 1,
@@ -168,9 +179,9 @@
     "cutie-street": 8
   },
   "statuses_cumulative": {
-    "published": 81,
-    "excluded": 173,
-    "pending": 921,
+    "published": 82,
+    "excluded": 190,
+    "pending": 911,
     "duplicate": 36
   },
   "archives_pending": 73,
@@ -495,21 +506,26 @@
       "name": "ニシヘヒガシヘ -IDOL Remix-",
       "url": "https://note.com/nisihe_higasihe",
       "continuous": false
+    },
+    {
+      "name": "日向燕",
+      "url": "https://note.com/fair_camel61",
+      "continuous": false
     }
   ],
   "person_articles_added": 1,
   "archive_articles_added": 0,
   "article_examples": [
     {
-      "url": "https://note.com/nisihe_higasihe/n/n0dd5c57ca35c",
-      "title": "日向坂46 金村美玖 2nd写真集「機微」 | 憧れのオーストリアで紡ぐ繊細な表情と大人の魅力",
-      "published_at": "2026-11-19T13:06:46+00:00",
+      "url": "https://note.com/fair_camel61/n/n237f9dd0fe72",
+      "title": "日向坂46 19th Single選抜予想｜小坂菜緒単独センター、そして「なおみく」の卒業を考える",
+      "published_at": "2026-11-23T14:58:50+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "d92272eace956c24d3e2f8c1cde9ee983293f3c2fab30df5dcfdedb54e7b3d66",
-        "body_hash": "66347be328e3f3d278533c767b5b74f8b9dfe001e875d64753d3be87e4f1f9fb",
-        "body_length": 2378,
+        "title_hash": "65c66c8769274da38bc67535b0417ca4e4a6de3b6ee05b6d118606ebb18e7710",
+        "body_hash": "7635ff887c03847546b08b9cf40d01080cafeaa8d726d51b0face8e093aa7874",
+        "body_length": 6345,
         "classification": {
           "group_ids": [
             "hinatazaka46"
@@ -518,10 +534,11 @@
             "sakamichi"
           ],
           "member_ids": [
-            "kanemura-miku"
+            "kanemura-miku",
+            "kosaka-nao"
           ],
           "person_ids": [
-            "kanemura-miku"
+            "kosaka-nao"
           ],
           "song_ids": []
         },
@@ -536,31 +553,33 @@
       "group_ids": [
         "hinatazaka46"
       ],
-      "profile": "note.com/nisihe_higasihe",
+      "profile": "note.com/fair_camel61",
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "p-a1c364506de3947e28"
+        "p-c928da21436e0bd98c"
       ]
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "ニシヘヒガシヘ -IDOL Remix-",
-      "url": "https://note.com/nisihe_higasihe"
+      "name": "日向燕",
+      "url": "https://note.com/fair_camel61"
     }
   ],
   "new_writers": 1,
   "errors": {
     "roster:ValueError": 1,
-    "roster:HTTP 404": 8,
-    "note-person:ValueError": 1
+    "roster:HTTP 404": 1,
+    "hatena-bookmark-person:URLError": 4,
+    "note-person:ValueError": 3,
+    "article-link:ValueError": 2
   },
-  "error_count": 10,
+  "error_count": 11,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 95
+      "links": 98
     },
     "ameba-person": {
       "requests": 2,
@@ -568,7 +587,7 @@
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 0
+      "links": 23
     },
     "hatena-group": {
       "requests": 1
@@ -580,5 +599,5 @@
   "media_found": {
     "note": 1
   },
-  "last_success": "2026-12-06T08:09:04.619399+00:00"
+  "last_success": "2026-12-07T09:09:02.739096+00:00"
 }
