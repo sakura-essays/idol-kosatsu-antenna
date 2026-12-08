@@ -2,7 +2,7 @@
   "kanemura-miku": {
     "identity": "金村美玖",
     "eligible": true,
-    "count": 13,
+    "count": 14,
     "articles": [
       "0ec083dcf6d6d87325f5c50d",
       "87abc4e860c39a34f6d11a1a",
@@ -11,6 +11,7 @@
       "3b0cb6e940bcac484446f0fa",
       "59422acd7a1d68e3abc08e2a",
       "3e39b97d9cc5e48826c1d8d5",
+      "7378c56e1a0ebe81ba773610",
       "a30bad1e0c8772ca503789af",
       "5673ef7ca9e9091a97dfb984",
       "f92dd154baf3b9a2d4a0a866",
@@ -22,10 +23,11 @@
   "kosaka-nao": {
     "identity": "小坂菜緒",
     "eligible": true,
-    "count": 14,
+    "count": 16,
     "articles": [
       "67185e7b7521980d1e73f18e",
       "c7fff570c2c7980408aa6cb2",
+      "8fe81027dc3ba3cc581a257f",
       "ad828fb12ddc556bb572e833",
       "a39aaa0f8ea9c363c4f59225",
       "2b5e7086c348a73b4260f22e",
@@ -36,6 +38,7 @@
       "b42fc787ee6b35d925a5e6bf",
       "cee2567459911747dbc2f360",
       "fd004c2baf664776fc825eef",
+      "f629515c33fe3d42fb445c28",
       "f92dd154baf3b9a2d4a0a866",
       "dc817716a45f4263631cb662"
     ]
@@ -43,7 +46,7 @@
   "nishino-nanase": {
     "identity": "西野七瀬",
     "eligible": true,
-    "count": 20,
+    "count": 21,
     "articles": [
       "e08a90c02a34fb60123c5abc",
       "ae892171023fa88a8dc8adb0",
@@ -60,6 +63,7 @@
       "7d66bab04a9f6951537ab68d",
       "f2e6eeba2e209315e2394fb5",
       "37aa53ddacc931947a6f70bf",
+      "9d5c0bba843d2c5ef788730c",
       "e6fd540a0663c547907018e1",
       "a157d83b313019ad2375183d",
       "320ef5059d5ee6c1a8fb1d82",
@@ -70,7 +74,7 @@
   "p-02cf4089bba005c697": {
     "identity": "齊藤京子",
     "eligible": true,
-    "count": 19,
+    "count": 20,
     "articles": [
       "9e932ef8f97e498d3344f6d6",
       "e35cf8a1144bb79bfc31fac8",
@@ -85,6 +89,7 @@
       "e58a1ace98872271eaa1e3f6",
       "196271f7e8cd36afcddac210",
       "c591bbc7dd16947a52d95bdd",
+      "41a6bc5c63331fbe15bf69ec",
       "39d19564894681c446b6dbb9",
       "992656ba007ee2cf3476f490",
       "e19dfbd758538239a718b2ad",
@@ -96,8 +101,9 @@
   "p-03130b47a411542d9e": {
     "identity": "生田絵梨花",
     "eligible": true,
-    "count": 15,
+    "count": 18,
     "articles": [
+      "cd6ab2a820d8bc497e5cdccf",
       "a16ae73588e08af149b428d9",
       "327138fd5bde6f59cfbaccaf",
       "8a35f9e808aaebacd22643c2",
@@ -110,8 +116,10 @@
       "8a25d70f39255988bcf6bd11",
       "a5ba5ae65c2159ab947075f3",
       "92a561a6cbad3ac12bb26f01",
+      "fbab5fb3fc779ecc44168c76",
       "0c2115987e9180d195efac45",
       "55891eaa561809f8678ab9d8",
+      "872f6d8229d5c11a1c98f758",
       "928e30c2ada3dd7bf264ad56"
     ]
   },
@@ -141,7 +149,7 @@
   "p-03a79a09adf51d1f80": {
     "identity": "高山一実",
     "eligible": true,
-    "count": 21,
+    "count": 24,
     "articles": [
       "e038b60231d27f8dcaf935c5",
       "3eede1043a06c8a60f576a92",
@@ -150,10 +158,12 @@
       "2b4c18c140cfad91ab772e21",
       "899213328268ff2fd8f57b91",
       "92e7a3463c37571b91d8989e",
+      "90e43e536ba6d4605b7d1cfc",
       "a9ecd7c6f4847bda765e6145",
       "1644a52d92981b83c64ccfb6",
       "0e127ca226e5a431b49224b8",
       "0bbf8b9779827329732a90fb",
+      "70b06314ce682f64cca158cf",
       "457a5a1b960e43299dede043",
       "237bf8715a68219cca30118f",
       "2f11b9800b925fc345020aa8",
@@ -161,10 +171,28 @@
       "c6665f743c5568a2767ad106",
       "76550721930b71b9e1799a72",
       "276b4e3a34a00ae87c2233e2",
+      "1eb97c7b547ebac8a8b49798",
       "bbb9022a79fc7e311b0e1051",
       "c4f8e0865d7e4bbac47f249e",
       "3d8c53b8155881af28979902"
     ]
+  },
+  "p-0573b947ba18cf93d6": {
+    "identity": "川村真洋",
+    "eligible": false,
+    "count": 4,
+    "articles": [
+      "6d1839014a37f6a90556c7e1",
+      "47cc345978fe2fb2470ba928",
+      "d203de4ef57b55746388c7c4",
+      "f0968cdf7144f5aa03a98388"
+    ]
+  },
+  "p-0579cc5c206fc6f608": {
+    "identity": "岩瀬佑美子",
+    "eligible": false,
+    "count": 0,
+    "articles": []
   },
   "p-05878e5d2166c83255": {
     "identity": "田村真佑",
@@ -191,14 +219,15 @@
   "p-0704729e1fc7b31cf5": {
     "identity": "新内眞衣",
     "eligible": true,
-    "count": 6,
+    "count": 7,
     "articles": [
       "38d4423cb5df4b7c95c14454",
       "e761f9030dd3dc87352446b1",
       "bc12e7f8833a866c7708e1c0",
       "ede1b47dbdd951125e72854d",
       "3c3080a86d2b07d04f9be2c5",
-      "51dd9a42862198ef5fdccec4"
+      "51dd9a42862198ef5fdccec4",
+      "63016ad1b004445055265e15"
     ]
   },
   "p-074d7679d22628ac6a": {
@@ -232,11 +261,12 @@
   "p-0899a351f2b801b63e": {
     "identity": "平手友梨奈",
     "eligible": true,
-    "count": 54,
+    "count": 61,
     "articles": [
       "b4350f3597331d670fbb0834",
       "f1e108746d57954e82d12034",
       "b40c47afa09eb6a4935bd360",
+      "773b72f75ddc4213732266ea",
       "ffad9bd1c5d86e25385a2c69",
       "1c06747926ad59b96bf97128",
       "1a0fad1e380711d858648707",
@@ -248,6 +278,7 @@
       "70cff894ee9ef64477a7f870",
       "3f2128ebb502b18c87208f64",
       "bdb52ca9e90afba5ceff9c4e",
+      "69b6304c1194b58ceee6a387",
       "dc6886ee4b935eacdddcfb5c",
       "31d51db5fe40af64f095a6e1",
       "3510295ab88d2fe8e50d876b",
@@ -256,6 +287,7 @@
       "102776067265ebb7acb02336",
       "4854f913757765e186b3d2f4",
       "31badba9eb69c8486e729cbf",
+      "949be8a02e4800b4951fd907",
       "d8210fc66bbaf161e9586c4c",
       "9d442bc25641de54e0e75820",
       "9881a7de144fc59c01cf0efe",
@@ -263,6 +295,8 @@
       "97c8c60b2f38d48a0afdec76",
       "1ad4c9ce2f10c51910cc0f2b",
       "9fd0be6c8474d3c9efde9a9c",
+      "1060e1c8eb06241ef68ec206",
+      "e53292df74653f643f9bec7f",
       "3b855916ee6c3ae93d547316",
       "ddd7596c85d35f82a2904f5b",
       "21424b7dc11a334ba70fdd04",
@@ -277,11 +311,13 @@
       "a0b9d5163774bbc320ac4501",
       "cf4b8e232fabe17c49326247",
       "eb7d2c1bd081316e3098c95e",
+      "7d3c871e1cf7989568525934",
       "5a043ac247c38de3c97c1228",
       "cf90a384967398494dff97c5",
       "753bfdef180e20bfec08ff9b",
       "5a8dfe4d5b262a4c4773d7c9",
       "37f28fbba4b637d701250b8f",
+      "3b5b61e9fe42f51bded3f359",
       "3e9c22ad7a5a8df144319def",
       "c41d675c22bcf33b045920a0",
       "0650eba350d4dce2015f4337",
@@ -321,7 +357,7 @@
   "p-0a74d33649fd0d32c6": {
     "identity": "秋元真夏",
     "eligible": true,
-    "count": 9,
+    "count": 10,
     "articles": [
       "f8471fa94825e4ce5885ec79",
       "c5e409e368b286c5921be009",
@@ -329,6 +365,7 @@
       "9f748b39930ceeb8f8846184",
       "ae9927fd283facdb1aabb53d",
       "de4086e73044577905b17e9a",
+      "9de3f4ee35301c84b4d38545",
       "a3dbd7467fe3cd8ddc746577",
       "27276a16e5ed83371d759472",
       "d2e4fd7a4da1644911d35a80"
@@ -467,6 +504,15 @@
       "127c2f65fd65f51c5d626da4"
     ]
   },
+  "p-165d1955aaa7a4ebe6": {
+    "identity": "柏幸奈",
+    "eligible": false,
+    "count": 2,
+    "articles": [
+      "29b1f60ef030a9b70cce492a",
+      "2b93678bfa972243273ada57"
+    ]
+  },
   "p-179ce3661024fc6a66": {
     "identity": "中川智尋",
     "eligible": true,
@@ -499,7 +545,7 @@
   "p-1bef5dda4caf118571": {
     "identity": "齋藤飛鳥",
     "eligible": true,
-    "count": 16,
+    "count": 18,
     "articles": [
       "c3ce1e3e65fcbefcc27ed29d",
       "839505c2a1b4cd01567337b7",
@@ -516,7 +562,9 @@
       "0c2e3eb8ddb809cc03d8f41e",
       "ae9927fd283facdb1aabb53d",
       "54bb4070cd443aaf981f3062",
-      "c59b22ae1661ec1cc47465b2"
+      "3c2a26866582d483204cb7f1",
+      "c59b22ae1661ec1cc47465b2",
+      "b0e6eea03ad72a9585d5e332"
     ]
   },
   "p-1c1c4451d428778cf8": {
@@ -566,11 +614,12 @@
   "p-1dcf036d37c2d038d5": {
     "identity": "井上小百合",
     "eligible": true,
-    "count": 5,
+    "count": 6,
     "articles": [
       "c56dca3bdc48a8b47986ce8a",
       "c1fb697c947e64256217747b",
       "c099f6588aabe16464b9f8c7",
+      "36f6fa9a8ffdf4fbef7d1e86",
       "befe0f1bec8dd23d7e0e25f4",
       "9d694daf5a1c99eee5d0d836"
     ]
@@ -578,7 +627,7 @@
   "p-210c5d6ea2aa5b72fb": {
     "identity": "松田里奈",
     "eligible": true,
-    "count": 22,
+    "count": 24,
     "articles": [
       "1ad16d8ae1281dedada9d6f6",
       "be220f627ee05bc50ba799dc",
@@ -590,8 +639,10 @@
       "8c0417984d2b89c103fc37ef",
       "c9a38693b1e566296627f140",
       "2c678debd87e479b365c1eda",
+      "631033e2fe5cb74f515026db",
       "d885ce34faa9dc344e92227a",
       "a7c93de41e7d8c8d887e05b7",
+      "1991b1142967b548df5d7243",
       "129dc89ab0f180cf0931b5ab",
       "33707a07be965ee3ebdc9a3c",
       "e891e65de7fb0cb2cb67b5af",
@@ -611,6 +662,14 @@
     "articles": [
       "f9fa09e871ec101a6f70c9bb",
       "59422acd7a1d68e3abc08e2a"
+    ]
+  },
+  "p-22dfcc6d040acb3cb7": {
+    "identity": "大和里菜",
+    "eligible": false,
+    "count": 1,
+    "articles": [
+      "33c0a0660e38f0d97d3fd030"
     ]
   },
   "p-2366a43328d7adf85e": {
@@ -646,11 +705,12 @@
   "p-2773af9c4aa34a6f55": {
     "identity": "堀未央奈",
     "eligible": true,
-    "count": 6,
+    "count": 7,
     "articles": [
       "d116e394da7ed7c02df8d8a1",
       "814181df654a1354d1e81c37",
       "3b997a23cb31ba236226f07c",
+      "1bdb385692aa7b2ce7b6a93d",
       "1596a06d5eff3efddc89acda",
       "59aac0ec79007fa6741200ed",
       "d569db59103cc3064da35f68"
@@ -702,12 +762,13 @@
   },
   "p-2dbf1adafb316ac346": {
     "identity": "東村芽依",
-    "eligible": false,
-    "count": 4,
+    "eligible": true,
+    "count": 5,
     "articles": [
       "9e71360ae879d7cd196dc1b5",
       "c6066e13c8f76e6461a778b4",
       "28a381768913cda9d7b2b7d0",
+      "81cb277d69bb076662e2e084",
       "f92dd154baf3b9a2d4a0a866"
     ]
   },
@@ -722,6 +783,20 @@
       "b89c9413380a70285bb706d0",
       "49d15da87ce7982b05a2bcf5",
       "1137796e3321643af44a9ebe"
+    ]
+  },
+  "p-31d461e948f627b23f": {
+    "identity": "衛藤美彩",
+    "eligible": true,
+    "count": 7,
+    "articles": [
+      "0f33495e80a3f38d9486fa88",
+      "dc45ae7ed947776380b8d8e9",
+      "77444e90f229ec51981d5e49",
+      "efcc94b0596155266eed6ab2",
+      "27276a16e5ed83371d759472",
+      "c5a9c0ed397f664b5e0d6cb3",
+      "4d0f488f01c7d0687c5f96df"
     ]
   },
   "p-31e6740e956c508f7b": {
@@ -752,7 +827,7 @@
   "p-32a947cfe751b33c02": {
     "identity": "富田鈴花",
     "eligible": true,
-    "count": 12,
+    "count": 13,
     "articles": [
       "c3bfdc7f0dcaba5e3c047c94",
       "11383fc3ef9d8760d8632336",
@@ -762,6 +837,7 @@
       "f05266d996e9274b68edb844",
       "967b5079c1b2c60b356321ad",
       "14abcb5e7100b69b7d3611ba",
+      "f65d4f78f1a717f6c1997d16",
       "eaedacda68040b4610d22c80",
       "cf0dfed763039565e6260b5d",
       "f92dd154baf3b9a2d4a0a866",
@@ -783,12 +859,25 @@
       "6326ec28fc67e848c6df6ab0"
     ]
   },
+  "p-35cc1d581f021c1569": {
+    "identity": "永島聖羅",
+    "eligible": true,
+    "count": 5,
+    "articles": [
+      "76562e2d2321c50ccc3e8786",
+      "13ea41b635a719860f5a360e",
+      "873c70e6759511d306784cad",
+      "0eba8d727de1bd367230a0fe",
+      "fad6e34accfa3c8b69194939"
+    ]
+  },
   "p-3abac146dd8f5a09a8": {
     "identity": "正源司陽子",
     "eligible": true,
-    "count": 8,
+    "count": 9,
     "articles": [
       "e462a19b58b7383e42d25414",
+      "5bb959ea16a60c18e9bd3aad",
       "642d04368ff3e54da666c911",
       "d1b03289f28babe8724279ab",
       "5f69add4ae1e345bf4d7a2f2",
@@ -801,9 +890,10 @@
   "p-3b6e4391033e400359": {
     "identity": "田村保乃",
     "eligible": true,
-    "count": 19,
+    "count": 20,
     "articles": [
       "d401c11099aba0518fd6aae0",
+      "453f54fe0cf01dfb431c36f0",
       "ec10c94ab35188d807b61640",
       "70cf5df3aceab3ee15ae8932",
       "26dd906e63127ad3c57f7494",
@@ -827,8 +917,9 @@
   "p-3c03374924cd0758f7": {
     "identity": "賀喜遥香",
     "eligible": true,
-    "count": 14,
+    "count": 16,
     "articles": [
+      "6290dea4e7ed907b6adad970",
       "b2d06fb1a50acdd10352e764",
       "95353570dbacdb71fae60993",
       "65535feacad99f55e7c61a13",
@@ -842,7 +933,8 @@
       "cdd0502af8ccf0efabe30350",
       "6aa5f45549ed39429262b419",
       "3371a74183076ca780777306",
-      "17367adc9efa6f995ed221be"
+      "17367adc9efa6f995ed221be",
+      "05659866f8d1d530594d6dab"
     ]
   },
   "p-3c04d6427c448256de": {
@@ -867,9 +959,10 @@
   "p-3f7596ea161625a694": {
     "identity": "奥田いろは",
     "eligible": false,
-    "count": 3,
+    "count": 4,
     "articles": [
       "50677c84316a510420e7b805",
+      "51f1fccc6037fdd32a157c76",
       "0a8372e4af5b346d5f88d202",
       "94bb49df1e4c40ef99f29af4"
     ]
@@ -979,6 +1072,19 @@
       "86aaa567ed25ef97e544c366",
       "a18c06f48b0dfdd9febcaaed",
       "c348aaad33dade42bc46e728"
+    ]
+  },
+  "p-4f79d41a7bbe452e05": {
+    "identity": "中元日芽香",
+    "eligible": true,
+    "count": 6,
+    "articles": [
+      "1dfe067cf8240493384a4be2",
+      "233e3ca8fbdb9501567f8e56",
+      "1235d61e208dba2ae4d769c5",
+      "5783697952335b6271d20b71",
+      "d203de4ef57b55746388c7c4",
+      "1ebc6acfc7f2bf6c97ea40a0"
     ]
   },
   "p-4ffb4c31c3d5e72e1a": {
@@ -1116,11 +1222,14 @@
   "p-5609799f8176195fd6": {
     "identity": "渡邉美穂",
     "eligible": true,
-    "count": 8,
+    "count": 11,
     "articles": [
       "d77734ec600af09233a712d6",
       "55f36a19ce8d6cc3672f34bc",
       "28a381768913cda9d7b2b7d0",
+      "64e05e3678588380cffa254e",
+      "f509703f6b120478f4be86fe",
+      "b92a04cd93fab659b70c5ad5",
       "bc52a57d9b49fdef8ae30216",
       "8498c90c45c904a5c951f6b6",
       "a520287f4ab57cb6f0dc721c",
@@ -1207,6 +1316,14 @@
       "b77c82b30d2ce3e6022fb677"
     ]
   },
+  "p-60ca5ba97ac3d39a37": {
+    "identity": "鶴崎仁香",
+    "eligible": false,
+    "count": 1,
+    "articles": [
+      "e5c743d24b8cd3b4c6f4b2fb"
+    ]
+  },
   "p-632d09f1f32865b698": {
     "identity": "浅井恋乃未",
     "eligible": true,
@@ -1251,9 +1368,10 @@
   "p-6beba68accae7e8e73": {
     "identity": "久保史緒里",
     "eligible": true,
-    "count": 39,
+    "count": 40,
     "articles": [
       "a552308958c9a59dd78a4ad1",
+      "2592b96f1e72b9cbf99cb8b3",
       "be1248da7245f3c9f3d2ace3",
       "5298846d45e5a4270204f56d",
       "7779b21bda26140eacc94f29",
@@ -1340,9 +1458,10 @@
   "p-6de1822115271bc305": {
     "identity": "石塚瑶季",
     "eligible": false,
-    "count": 1,
+    "count": 2,
     "articles": [
-      "50745ae672a1a573742592a8"
+      "50745ae672a1a573742592a8",
+      "e085fd60e6b304bc0f1c2895"
     ]
   },
   "p-6e1075247988c083fe": {
@@ -1552,9 +1671,10 @@
   "p-794cfa3fb02c47201c": {
     "identity": "白石麻衣",
     "eligible": true,
-    "count": 29,
+    "count": 31,
     "articles": [
       "4987eb9e888ca4fb253a931f",
+      "2cbb420eb4b139428dcbea94",
       "a0c4bf0c64c5514201ec7bed",
       "799ed1bb5427d9332ddd0789",
       "c1fb697c947e64256217747b",
@@ -1568,6 +1688,7 @@
       "1eaab1c96ab459f99c2531e1",
       "cee0f6cd7dc6678ec7cedfb4",
       "7d66bab04a9f6951537ab68d",
+      "6e690ce7e7d9458a668ebdd0",
       "4f7b11767e083d21584b449b",
       "f0d1637b95de808282fe22da",
       "872d2509c5c730afacca4d22",
@@ -1661,7 +1782,7 @@
   "p-7b1bdd24b6c5aa6e14": {
     "identity": "遠藤さくら",
     "eligible": true,
-    "count": 29,
+    "count": 30,
     "articles": [
       "572ea9c7b53a1dc26b4bee50",
       "21946d88bc7aca86397305cc",
@@ -1685,6 +1806,7 @@
       "b525cc1b74c54217f4199876",
       "393c33ea01c7b5e724f78b77",
       "d6e2e7a574da7c45c34dbcc2",
+      "40600f447ad48de4398dbc5c",
       "15580247ec7d9445467bcba7",
       "6aa5f45549ed39429262b419",
       "92c01a52769ee1d30bf95f98",
@@ -1744,8 +1866,10 @@
   "p-8538a2b21dff87650d": {
     "identity": "金川紗耶",
     "eligible": false,
-    "count": 2,
+    "count": 4,
     "articles": [
+      "b6c6caeb81445237ae054c9a",
+      "5f8064db2bfc06084a340fcc",
       "391c434b877d3faaa3f826cc",
       "566c9ac4a867e80a7278a193"
     ]
@@ -1941,8 +2065,9 @@
   "p-9fcf1e7ac926455337": {
     "identity": "森本茉莉",
     "eligible": true,
-    "count": 18,
+    "count": 19,
     "articles": [
+      "63d40810860466c2b5c6d228",
       "c8f3d4f959905b7ec3a5c7ff",
       "9a6318e6689544b0e10c0b2c",
       "b4f784cbca999cab4da53ddc",
@@ -1966,13 +2091,14 @@
   "p-a0e971a93e521d2b54": {
     "identity": "長濱ねる",
     "eligible": true,
-    "count": 10,
+    "count": 11,
     "articles": [
       "bab5217def342a2521b80a80",
       "43e91cff883e1b6b07bec75f",
       "30935a4c93cda0227fb74aea",
       "102776067265ebb7acb02336",
       "ca10ce20ab18c7819c3a8ad1",
+      "ea032581bf1ed295f1e66468",
       "975770d2da50c3db69ee2583",
       "dfaba3447b8f2fb74f1d05e4",
       "7fb77297c638d8f6601d5219",
@@ -2020,8 +2146,9 @@
   "p-a8e3867f96bae32c4d": {
     "identity": "村山美羽",
     "eligible": true,
-    "count": 9,
+    "count": 10,
     "articles": [
+      "d0815f976b38a05095e37577",
       "e02980874700b60756080f9f",
       "579e2af1f4ccb4a1b0718a72",
       "7dddde8557af27d7d60c5501",
@@ -2073,6 +2200,14 @@
       "bf81ac84c5ccc99a89c526ae",
       "f7dabcc35014ce04f6347efc",
       "a0123c8843e65b39cf8106aa"
+    ]
+  },
+  "p-af01e3b6116dae80a9": {
+    "identity": "市來玲奈",
+    "eligible": false,
+    "count": 1,
+    "articles": [
+      "7d7d003aceba45a8c17328cc"
     ]
   },
   "p-b3b4dda583b26066c6": {
@@ -2152,6 +2287,15 @@
       "ff39e235e941ef61f9b6a22f"
     ]
   },
+  "p-b5c04d4e42221c7efa": {
+    "identity": "川後陽菜",
+    "eligible": false,
+    "count": 2,
+    "articles": [
+      "8b61aba835c19c41039d6a6f",
+      "8508279ef7fba5a195c7aff2"
+    ]
+  },
   "p-b9ab650d5ed56ee70a": {
     "identity": "一ノ瀬美空",
     "eligible": false,
@@ -2166,11 +2310,13 @@
   "p-b9addf761b86baf144": {
     "identity": "丹生明里",
     "eligible": true,
-    "count": 5,
+    "count": 7,
     "articles": [
       "c6066e13c8f76e6461a778b4",
       "28a381768913cda9d7b2b7d0",
       "59422acd7a1d68e3abc08e2a",
+      "8a36415f35bcd4894f5db4d4",
+      "33bbc3672d6208b3d8427149",
       "29b335d3244aa86b458a2849",
       "f92dd154baf3b9a2d4a0a866"
     ]
@@ -2178,8 +2324,9 @@
   "p-ba1c0c1468f33b96a5": {
     "identity": "山口陽世",
     "eligible": true,
-    "count": 7,
+    "count": 8,
     "articles": [
+      "e99093ede2e0db116953f0d4",
       "90ff19f003114e81380a6666",
       "d7fcabf030caa5b99d3ff9e6",
       "150291e6cb6d8cf1984ad4d6",
@@ -2200,15 +2347,24 @@
   "p-bc5b7e93ea47be2f12": {
     "identity": "勝又春",
     "eligible": true,
-    "count": 7,
+    "count": 8,
     "articles": [
       "01311f041588788f7b1ea135",
       "800209836d578179a2d2aca1",
       "841953c01662207091f9abe3",
       "cd10dbb2710952ea73b88f89",
       "cff1f5359ad790850f31f00a",
+      "0f747581ab3dfaef9821f23c",
       "2268ae83539eaee7c904b6f7",
       "a96626111f9aa26a725328c4"
+    ]
+  },
+  "p-bd521df88d50a19ca7": {
+    "identity": "和田まあや",
+    "eligible": false,
+    "count": 1,
+    "articles": [
+      "6d1839014a37f6a90556c7e1"
     ]
   },
   "p-be221527903669955e": {
@@ -2227,11 +2383,13 @@
   "p-bee5ead3e17d5ea646": {
     "identity": "大野愛実",
     "eligible": true,
-    "count": 9,
+    "count": 11,
     "articles": [
+      "5fcb191dde71d6bf5318a0ed",
       "3dc6c8128199220439884207",
       "f4631c38599516c95ba4799f",
       "776791572f03abb1aead8e7a",
+      "3a92121be00c42d6c4305064",
       "bd3d3c6bb9504f71ea847897",
       "758f2b06c6eec65e499d99ed",
       "43ecd514109653be17bde87b",
@@ -2250,13 +2408,14 @@
   },
   "p-c17de05ee6d984ce12": {
     "identity": "佐々木琴子",
-    "eligible": false,
-    "count": 4,
+    "eligible": true,
+    "count": 5,
     "articles": [
       "0b1fa23890b7c4c80a138ada",
       "7d66bab04a9f6951537ab68d",
       "b4570510e00b10c45583d6e5",
-      "0deb6d9103c00b1174591ebf"
+      "0deb6d9103c00b1174591ebf",
+      "ad71f365ef42dbe1d8d052fd"
     ]
   },
   "p-c2b82a59720ff69477": {
@@ -2398,13 +2557,23 @@
       "46efde7190d436342cfdbeb8"
     ]
   },
+  "p-d70dbf4abd32d04cbf": {
+    "identity": "畠中清羅",
+    "eligible": false,
+    "count": 2,
+    "articles": [
+      "a4a404b21833c2a403857594",
+      "47f8289d1b247b476ea033bf"
+    ]
+  },
   "p-de6d400665db2de4e9": {
     "identity": "村井優",
     "eligible": true,
-    "count": 16,
+    "count": 17,
     "articles": [
       "152e4507813e8814a1bae1c0",
       "d0882fe9a03e6702f303bae3",
+      "af0063132e984e1da3bc105a",
       "1a8bfc8b811fc8bee5572446",
       "5fc9022e5ee7f8275f3fdd10",
       "145a8c3e766af347a37d98d0",
@@ -2451,7 +2620,7 @@
   "p-e155924ede958a67a1": {
     "identity": "与田祐希",
     "eligible": true,
-    "count": 9,
+    "count": 13,
     "articles": [
       "631f2f823433c345a087cef4",
       "18184bf9636fff366611d528",
@@ -2460,7 +2629,11 @@
       "43548a5eea91d711e1aa7282",
       "1a84c63cfd6a65866d871c18",
       "fdc5fa4d48969cf0e1e41f7e",
+      "76504daee163bd9c38f9976b",
       "ae892171023fa88a8dc8adb0",
+      "cb21cb3e18eb6621eaed7c24",
+      "e97dcada8aa5505b6737d42a",
+      "e49d8d04b3e65b0021f83ae0",
       "663d29a3d2d6208eec9e563e"
     ]
   },
@@ -2480,7 +2653,7 @@
   "p-e3f332f0fbe4390a5a": {
     "identity": "生駒里奈",
     "eligible": true,
-    "count": 25,
+    "count": 26,
     "articles": [
       "86ace86f9239bda8cd8568cf",
       "23cccb3d514baec45dee6227",
@@ -2500,6 +2673,7 @@
       "ef91cb9097554feea26fd308",
       "d8fa22f4f017e8edf619bfb5",
       "5ccffff5d5af3e26286a4e3f",
+      "13cf35bc5d1deebb7ff39930",
       "afb0056f400f2391781faad7",
       "905efe4d1f46280fb3e4e6cd",
       "15d99f0eba6b97d6e08d9324",
@@ -2587,14 +2761,23 @@
   "p-f31f787074e962b1c5": {
     "identity": "伊藤万理華",
     "eligible": true,
-    "count": 6,
+    "count": 7,
     "articles": [
       "07317ae956fab2c165b4c72b",
       "d580387ac33793ec8da289e8",
+      "36f6fa9a8ffdf4fbef7d1e86",
       "0befdcee54644b1ec18ad8c0",
       "4094f8bb7180e8cb59c4d407",
       "8cb34e06ba9f10126a4c26be",
       "f3bfded27d068d27a0b1ae76"
+    ]
+  },
+  "p-f4a101f44573023844": {
+    "identity": "伊藤かりん",
+    "eligible": false,
+    "count": 1,
+    "articles": [
+      "cd57a2d0f7756fb08e48c579"
     ]
   },
   "p-f9fff354edff548770": {
@@ -2606,17 +2789,28 @@
       "95353570dbacdb71fae60993"
     ]
   },
+  "p-fb208aa8f448211237": {
+    "identity": "伊藤寧々",
+    "eligible": false,
+    "count": 2,
+    "articles": [
+      "eeb01c5991c28f52951121fe",
+      "99896ec8f93ca629d7c2ec11"
+    ]
+  },
   "p-fb6a81c18c2d807ed0": {
     "identity": "中西アルノ",
     "eligible": true,
-    "count": 17,
+    "count": 19,
     "articles": [
       "5a78607f84e0b8fe5b4e644e",
       "82505de517a6f4ba5cd53817",
       "d4a5bd50a7e8fcb26d76e673",
+      "060f05a44fc0be3bc28e21ab",
       "631f2f823433c345a087cef4",
       "52acd3d93ebb4490147e9e39",
       "502f7eb36b451ec9dbeb25a1",
+      "236feab6b9c6228bfada2cc8",
       "e33777a6097f1a911002f3e2",
       "a19dbdb20a18bc6d5478f699",
       "c7aaab92ee95c12660409ecb",
@@ -2686,7 +2880,7 @@
   "yamazaki-ten": {
     "identity": "山﨑天",
     "eligible": true,
-    "count": 17,
+    "count": 18,
     "articles": [
       "05d2a0ff91ff63d2374690e8",
       "5729dd87927a8b2e547863da",
@@ -2696,6 +2890,7 @@
       "cd493eb04f14e0bd4865f3af",
       "d6a4377543040c3fc08b6065",
       "fc779a866c2f7975bd882652",
+      "fa6f9dbe1593dd7bcd5f36b9",
       "81590d53968f88e3b7600401",
       "77df6bbbf3063dd61f38547b",
       "797d64848a7673f8f858288d",

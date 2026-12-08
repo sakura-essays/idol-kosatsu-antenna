@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1c6e31c6c7de63506342","https://ameblo.jp/alxd0622/entry-12986660732.html","Travis Japan・松田元太演じる鯖崎、人妻・響子とついに一線を越え…！髙木雄也演じる石羽","auto-e76fd35a1f1a4e85","2026-12-05T21:08:00+00:00",["travis-japan"],["yoshizawa-shizuya","matsuda-genta"],[],["starto"],[]]];

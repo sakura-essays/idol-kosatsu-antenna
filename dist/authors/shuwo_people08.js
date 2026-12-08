@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["c376306891b30d3434d0","https://note.com/shuwo_people08/n/naea037df47cc","日向坂46 19thシングル「アーカイブ」選抜発表について　&個人blog01 限界受験生こと『だとーしゅ』な僕。","shuwo_people08","2026-12-06T13:04:42+00:00",["hinatazaka46"],[],[],["sakamichi"],[]]];
+window.ANTENNA.authorArticles=[["c376306891b30d3434d0","https://note.com/shuwo_people08/n/naea037df47cc","2026.12.06(日)日向坂46 19thシングル「アーカイブ」選抜発表について　&個人blog01 限界受験生こと『だとーしゅ』な僕。","shuwo_people08","2026-12-06T13:04:42+00:00",["hinatazaka46"],[],[],["sakamichi"],[]]];

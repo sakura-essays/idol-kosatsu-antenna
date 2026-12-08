@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["deac75482974da983b15","https://note.com/mataro_dp/n/ndcfd04d67290","【定点観測】『Yes! 東京』はなぜ4週目に再び1位になったのか―EBiDANの「箱」が生み出す新規接触とONE N’ ONLY","mataro_dp","2026-09-15T00:50:14+00:00",["ebidan","one-n-only"],[],[],["ebidan","jp-male","stardust"],[]]];
