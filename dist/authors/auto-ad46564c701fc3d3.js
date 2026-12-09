@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2327d5e60a40bf57ffca","https://ameblo.jp/news-yama/entry-12987012930.html","BTS Official Instagram","auto-ad46564c701fc3d3","2026-12-09T10:46:52+00:00",["bts"],[],[],["kpop"],[]]];

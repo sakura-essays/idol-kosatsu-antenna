@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dc2fa7c9348eec482fba","https://note.com/matchjpn_0303/n/n02dad38e911a","推し活としあわせを考える（番外編）～アイドル文化を、社会とともに育てる。～【しあわせ文化研究所10】","matchjpn_0303","2026-12-02T21:46:54+00:00",[],[],[],["culture"],[]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["343f16ccbd33791fec7e","https://note.com/sun_desyo/n/n35751d440e5d","社畜なおれに禁断の有休とらせたNumber_iツアー円盤の神作ぶりが本当にヤバい件","sun_desyo","2026-08-23T04:16:59+00:00",["number-i"],["hirano-sho"],[],["jp-male"],[]]];

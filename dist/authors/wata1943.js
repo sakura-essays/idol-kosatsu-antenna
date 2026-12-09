@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9fb6d978836de8fb109d","https://note.com/wata1943/n/n6bf7e1aef981","SnowManの好きなシングル曲を3曲選んでみたよ。｜ワタ | 読書と勉強とその他諸々","wata1943","2026-11-10T14:07:51+00:00",["snowman"],["raul","meguro-ren"],[],["starto"],[]]];
