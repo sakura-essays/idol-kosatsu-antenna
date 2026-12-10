@@ -54,6 +54,64 @@
     "title_changed": true
   },
   {
+    "url": "https://note.com/tikokuda/n/n2130aa8fbb68",
+    "title": "⑦横尾渉 (Kis-My-Ft2)【推し語りアドベント2026】",
+    "author_id": "tikokuda",
+    "published_at": "2026-12-02T01:15:36+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-03T11:55:47.074860+00:00",
+    "auto_evidence": {
+      "version": "eligibility-2.2",
+      "title_hash": "9a07f794819da7e3134afdd45b9da393c7e22a05f1f10ea37e2fb44f100f10db",
+      "body_hash": "2d0271ed8255eaeb81a51d954bbeb49a7336e1b04e768b8efa98901b3064a2be",
+      "body_length": 16,
+      "classification": {
+        "group_ids": [
+          "kis-my-ft2"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "yokoo-wataru"
+        ],
+        "person_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "insufficient_context",
+      "origin": "rss",
+      "truncated": true,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "id": "756c7c19c7efbd26f0a2",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "kis-my-ft2"
+    ],
+    "member_ids": [
+      "yokoo-wataru"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-03T11:55:47.074860+00:00",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-10T03:48:16.118086+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new",
+    "title_changed": true
+  },
+  {
     "url": "https://me-me-koyagi.hatenablog.com/entry/2026/12/01/015602",
     "title": "【見どころ】Hello! Project 研修生発表会 2026 12月 ～光星～＋（暫定）大阪セットリスト",
     "author_id": "hello-8fae3d8393ddf7f2",

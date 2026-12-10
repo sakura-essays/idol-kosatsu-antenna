@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["d7186974a9a67389f953","https://note.com/da_ko0226/n/n1a246c7dff9b","K-POPアイドルと「寄付」の話","da_ko0226","2026-09-13T14:57:41+00:00",["txt"],[],[],["kpop"],[]]];
+window.ANTENNA.authorArticles=[["d7186974a9a67389f953","https://note.com/da_ko0226/n/n1a246c7dff9b","K-POPアイドルと「寄付」の話","da_ko0226","2026-09-13T14:57:41+00:00",["txt"],[],[],["kpop"],[]],["ddbe5922c1627994c4e0","https://note.com/da_ko0226/n/na7834dc2e2e5","Stray Kids 国立公演へ。アプグレE4から見た「RUN IT JAPAN」が最高だった","da_ko0226","2026-09-13T05:11:06+00:00",["stray-kids"],[],[],["kpop"],[]]];

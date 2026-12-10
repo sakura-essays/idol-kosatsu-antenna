@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6d3f98975101fd438b35","https://note.com/mimosa49/n/n45aace098e06","【IS:SUE レポ】IS:SUE 2nd TOUR 東京ガーデンシアター公演｜進化し続ける4人が魅せた特別な時間","mimosa49","2026-07-30T13:39:36+00:00",["issue"],[],[],["jp-female"],[]]];

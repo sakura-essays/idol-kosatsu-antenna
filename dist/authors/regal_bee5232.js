@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["12dea46f581db276b7f4","https://note.com/regal_bee5232/n/n5a3b508aaddb","BIGBANG甦れ！地球を越えて宇宙へ🌌MAMAのステージに再び興奮〜2026.12.21〜","regal_bee5232","2026-11-23T21:01:00+00:00",["bigbang"],[],[],["kpop"],[]]];
