@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e6d0e28f2609dd0135cd","https://ameblo.jp/company-03/entry-12986849541.html","ベストアーティスト2026を見返してMAZZEL最強だなと思ったのです","auto-473c3f914091df5d","2026-12-09T08:23:57+00:00",["mazzel"],[],[],["jp-male"],[]]];

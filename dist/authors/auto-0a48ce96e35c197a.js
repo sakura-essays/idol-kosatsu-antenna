@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["17bb49d0a2ba7c12ed52","https://ameblo.jp/141489rika/entry-12452556074.html","48 & 46 個人写真集ﾗﾝｷﾝｸﾞpart Ⅱ(推定3万部未満)★'26-12/03更新","auto-0a48ce96e35c197a","2026-12-10T10:25:47+00:00",["akb48","candy-tune","hinatazaka46","hkt48","ngt48","nmb48","nogizaka46","sakurazaka46","ske48","stu48"],["maeda-atsuko"],[],["48","jp-female","sakamichi"],[]]];

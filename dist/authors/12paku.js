@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["521315766dd278d1cb4a","https://note.com/12paku/n/n44f287f98366","【激辛採点】映画『ワンダンス』●●点┊︎狂アニメに引き続き、実写化、お前もか、、┊︎JO(＆TEAM)×池端杏慈RAN(MAZZEL)×山口綺羅(Girls²)【ネタバレなし感想レビュー】","12paku","2026-11-27T05:17:41+00:00",["andteam","mazzel"],[],[],["jp-male"],[]]];

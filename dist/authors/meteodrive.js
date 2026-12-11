@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["8fb10ad1669468408428","https://note.com/meteodrive/n/n692f5016c4c4","僕は学生時代SKE48が好きだった","meteodrive","2026-10-14T12:20:47+00:00",["ske48"],[],[],["48"],[]]];
+window.ANTENNA.authorArticles=[["8fb10ad1669468408428","https://note.com/meteodrive/n/n692f5016c4c4","僕は学生時代SKE48が好きだった","meteodrive","2026-10-14T12:20:47+00:00",["ske48"],[],[],["48"],[]],["0beda732bf066126e42e","https://note.com/meteodrive/n/ned9d27df3602","今年の夏もアイドルと過ごすことになりそうです！【超NATSUZOME2日目レポ】","meteodrive","2026-07-06T08:47:25+00:00",[],[],[],["culture"],[]]];

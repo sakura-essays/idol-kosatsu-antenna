@@ -1,16 +1,18 @@
 {
   "new_article_candidates": 8,
-  "checked": 44,
-  "last_run": "2026-12-10T03:52:29.695891+00:00",
-  "people": 3636,
-  "searched_people": 52,
-  "unsearched_people": 3584,
-  "groups_in_taxonomy": 319,
-  "groups_with_people": 178,
+  "checked": 40,
+  "new_continuous_writers": 1,
+  "last_run": "2026-12-11T16:00:04.201741+00:00",
+  "people": 3777,
+  "searched_people": 53,
+  "unsearched_people": 3724,
+  "groups_in_taxonomy": 348,
+  "groups_with_people": 187,
   "roster_coverage": {
     "akb48": 418,
     "sixtones": 6,
     "angerme": 26,
+    "hello-project": 10,
     "me-i": 1,
     "hkt48": 121,
     "matsuura-aya": 1,
@@ -54,7 +56,6 @@
     "kobushi": 8,
     "country-girls": 7,
     "inaba-manaka": 1,
-    "hello-project": 10,
     "snowman": 9,
     "naniwa": 7,
     "arashi": 5,
@@ -74,7 +75,7 @@
     "chula": 35,
     "jo1": 11,
     "ini": 10,
-    "ryutist": 3,
+    "ryutist": 4,
     "snh48": 162,
     "super-dragon": 9,
     "tenkuon-parade": 25,
@@ -148,14 +149,15 @@
     "dish": 5,
     "sakurashimeji": 2,
     "one-n-only": 6,
-    "buddiis": 3,
-    "icex": 2,
+    "buddiis": 11,
+    "icex": 8,
     "lienel": 4,
     "prizmax": 5,
-    "magic-boyz": 4,
+    "magic-boyz": 10,
     "tiptoe": 13,
     "kasumisou-stella": 21,
-    "sakura-gakuin": 20,
+    "sakura-gakuin": 22,
+    "babymetal": 21,
     "owv": 4,
     "tvxq": 5,
     "kansai-junior": 63,
@@ -179,21 +181,29 @@
     "awww": 5,
     "lumiunion": 13,
     "stapla-trainees": 12,
+    "leaf-citron": 2,
+    "stapla": 26,
+    "ebu": 3,
+    "satori-boys-club": 3,
     "hiromi-go": 1,
     "toma-ikuta": 1,
     "shunsuke-kazama": 1,
     "musical-academy": 4,
     "sweet-steady": 7,
     "candy-tune": 7,
-    "cutie-street": 8
+    "cutie-street": 8,
+    "bis-idol": 2,
+    "ringo-musume": 1,
+    "onyanko-club": 1,
+    "negicco": 3
   },
   "statuses_cumulative": {
-    "published": 88,
-    "excluded": 221,
-    "pending": 879,
+    "published": 91,
+    "excluded": 231,
+    "pending": 874,
     "duplicate": 55
   },
-  "archives_pending": 76,
+  "archives_pending": 77,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -534,32 +544,40 @@
     {
       "name": "southcat47",
       "url": "https://ameblo.jp/southcat47",
+      "continuous": true
+    },
+    {
+      "name": "怜悧のみあだよ",
+      "url": "https://note.com/sexy_palalize190",
       "continuous": false
     }
   ],
-  "person_articles_added": 1,
+  "person_articles_added": 2,
   "archive_articles_added": 1,
   "article_examples": [
     {
-      "url": "https://note.com/miiiyu___222/n/nda7c122385fb",
-      "title": "SKE48青木詩織ちゃんはスーパーヒーローなアイドル",
-      "published_at": "2025-04-22T13:18:49+00:00",
+      "url": "https://note.com/sexy_palalize190/n/n9cc6cdf32c37",
+      "title": "【NMB48】池田典愛（てんな）卒業発表に思うこと。",
+      "published_at": "2026-09-14T03:24:38+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "efb6c4886e559fae1bca193cd415a4cc5bb36fab25e98b094cb85edbeee1cac3",
-        "body_hash": "77841b1536fb55fa6aba2ca191a9cd51b6a999b78bfe3e2c2654c85923919306",
-        "body_length": 2068,
+        "title_hash": "64e9c1ee0d0dc24a0211653931155aec7c86ede5ebbd3d791be41f7cb3f904ba",
+        "body_hash": "35631d53e528bc0fc899dbafa3457652fd9adda28fd9a796d826fe4cf71bcbca",
+        "body_length": 2040,
         "classification": {
           "group_ids": [
-            "ske48"
+            "akb48",
+            "hello-project",
+            "nmb48"
           ],
           "category_ids": [
-            "48"
+            "48",
+            "hello"
           ],
           "member_ids": [],
           "person_ids": [
-            "p-006f6d91bb7ad58e0a"
+            "p-00944a795853070c5e"
           ],
           "song_ids": []
         },
@@ -572,44 +590,100 @@
         "person_rule": 3
       },
       "group_ids": [
-        "ske48"
+        "akb48",
+        "hello-project",
+        "nmb48"
       ],
-      "profile": "note.com/miiiyu___222",
+      "profile": "note.com/sexy_palalize190",
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "p-006f6d91bb7ad58e0a"
+        "p-00944a795853070c5e"
       ]
     },
     {
-      "url": "https://ameblo.jp/southcat47/entry-12985855097.html",
-      "title": "Juice=Juiceがベストアーティスト2026に出演！16時台の出演時間は？",
-      "published_at": "2026-11-28T01:44:42+00:00",
+      "url": "https://note.com/idol_information/n/nea58fb3d8f8a",
+      "title": "【NMB48】池田 典愛｜完全網羅プロフィール＆経歴・最新情報まとめ",
+      "published_at": "2026-05-07T14:14:22+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "3bb157d37b66242523ff10d4a45c02eacd0ef7f6cb1be6f89a708f7cc5a2bfce",
-        "body_hash": "df5b51dcf7e56c9f5ed772da4da76c707b924fb645361fd1287cffa1332d0b1e",
-        "body_length": 4326,
+        "title_hash": "bb558b60f0116de414264b1bd8fee4b799b1fcd404a02f68025b6fb69f317ad4",
+        "body_hash": "69495e1c92ee69ddda8fa2da92aa1fd7086de1352aed9b08ab42e520fa3ad8bd",
+        "body_length": 4088,
         "classification": {
           "group_ids": [
-            "hello-project",
-            "juice",
-            "mazzel",
-            "nexz",
-            "not-equal-me",
-            "travis-japan",
-            "xg"
+            "nmb48"
           ],
           "category_ids": [
+            "48"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "p-00944a795853070c5e"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_person_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "nmb48"
+      ],
+      "profile": "note.com/idol_information",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "p-00944a795853070c5e"
+      ]
+    },
+    {
+      "url": "https://ameblo.jp/southcat47/entry-12984812376.html",
+      "title": "Juice=Juiceの紅白落選はなぜ？盛れ！ミ・アモーレ大ヒットでも初出場ならずの理由は？",
+      "published_at": "2026-11-18T05:25:26+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "c4aa7b7d55cb29827b1ebd9e7cacba93fdba887d7298bc9d2dcbc900993d688b",
+        "body_hash": "0e4e768d3dcaf63916d9fe0171422c7b8c8aad1630a1c5daa855517b9794dfa9",
+        "body_length": 4492,
+        "classification": {
+          "group_ids": [
+            "akb48",
+            "andteam",
+            "angerme",
+            "cutie-street",
+            "ebidan",
+            "equal-love",
+            "fruits-zipper",
+            "hana",
+            "hello-project",
+            "juice",
+            "nogizaka46"
+          ],
+          "category_ids": [
+            "48",
             "hello",
             "jp-female",
             "jp-male",
-            "starto"
+            "sakamichi"
           ],
           "member_ids": [
-            "uemura-akari",
-            "danbara-ruru"
+            "danbara-ruru",
+            "inoue-rei",
+            "kudo-yume",
+            "matsunaga-riai",
+            "arisawa-ichika",
+            "irie-risa",
+            "ebata-kisaki",
+            "ishiyama-sakura",
+            "endo-akari",
+            "kawashima-mifu"
           ],
           "person_ids": [],
           "song_ids": []
@@ -623,66 +697,75 @@
         "person_rule": 3
       },
       "group_ids": [
+        "akb48",
+        "andteam",
+        "angerme",
+        "cutie-street",
+        "ebidan",
+        "equal-love",
+        "fruits-zipper",
+        "hana",
         "hello-project",
         "juice",
-        "mazzel",
-        "nexz",
-        "not-equal-me",
-        "travis-japan",
-        "xg"
+        "nogizaka46"
       ],
       "profile": "ameblo.jp/southcat47",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
+      "discovery_channel": "writer-archive",
       "discovery_people": []
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "southcat47",
-      "url": "https://ameblo.jp/southcat47"
-    },
-    {
-      "name": "みゆ",
-      "url": "https://note.com/miiiyu___222"
+      "name": "怜悧のみあだよ",
+      "url": "https://note.com/sexy_palalize190"
     }
   ],
-  "new_writers": 2,
+  "new_writers": 1,
   "errors": {
-    "roster:HTTP 404": 5,
-    "article-link:RobotsDenied": 4,
-    "article-link:ValueError": 8,
-    "article-link:HTTP 404": 1,
-    "article-link:HTTP 403": 1
+    "roster:ValueError": 1,
+    "roster:HTTP 404": 16,
+    "article-link:ValueError": 3,
+    "writer-archive:ValueError": 11,
+    "note-person:ValueError": 5,
+    "note-person:HTTP 503": 1,
+    "note-person:Deferred": 4
   },
-  "error_count": 19,
+  "error_count": 41,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 94
+      "links": 76
     },
     "ameba-person": {
       "requests": 2,
-      "links": 60
+      "links": 57
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 27
+      "links": 0
+    },
+    "hatena-group": {
+      "requests": 1
     }
   },
   "groups_found": {
-    "ske48": 1,
-    "hello-project": 1,
+    "akb48": 2,
+    "hello-project": 2,
+    "nmb48": 2,
+    "andteam": 1,
+    "angerme": 1,
+    "cutie-street": 1,
+    "ebidan": 1,
+    "equal-love": 1,
+    "fruits-zipper": 1,
+    "hana": 1,
     "juice": 1,
-    "mazzel": 1,
-    "nexz": 1,
-    "not-equal-me": 1,
-    "travis-japan": 1,
-    "xg": 1
+    "nogizaka46": 1
   },
   "media_found": {
-    "note": 1,
+    "note": 2,
     "ameba": 1
   },
-  "last_success": "2026-12-10T03:52:29.695891+00:00"
+  "last_success": "2026-12-11T16:00:04.201741+00:00"
 }

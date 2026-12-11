@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8467854e76025eeacefd","https://note.com/shinker_shizuoka/n/n3bd14008f90e","ファンマーケティングとは？アイドルの推し活から学ぶ自発的な口コミが生まれる理由","shinker_shizuoka","2026-11-27T01:40:09+00:00",["ini"],[],[],["jp-male"],[]]];

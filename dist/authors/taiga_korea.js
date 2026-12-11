@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["173c9a4371b05ca496cd","https://note.com/taiga_korea/n/nbde4c2bd40ef","K-POPを好きになると、推しの幸せを願うようになる。","taiga_korea","2026-07-10T13:21:31+00:00",[],[],[],["culture"],[]]];
