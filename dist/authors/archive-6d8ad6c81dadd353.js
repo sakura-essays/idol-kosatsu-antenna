@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["41fae2d9d29499fcf6cc","https://pomihei.hatenablog.com/entry/20140108/1389168495","「諦められたアイドル：新生アイドル研究会BiSの場合」","archive-6d8ad6c81dadd353","2014-01-08",["bis-idol"],[],[],["jp-female"],["creators","fandom","history","industry","member"],null,null,null,["watanabe-junnosuke"]]];

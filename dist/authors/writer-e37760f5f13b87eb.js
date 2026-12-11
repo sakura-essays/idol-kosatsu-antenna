@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["27db2e95df4b168f7799","https://www.cinra.net/article/review-20140619-bis","アイドル現象の臨界点へ、BiSが横浜アリーナで最後の時を迎える","writer-e37760f5f13b87eb","2014-06-19",["bis-idol","dempagumi-inc"],[],[],["jp-female"],["live","history","industry"],"清家竜介",null,null,null,"CINRA","publisher"]];

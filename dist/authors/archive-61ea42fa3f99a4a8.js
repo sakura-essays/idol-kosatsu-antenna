@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["87e6772abfd3507d2a50","https://mirokristel.hatenablog.com/entry/2012/11/17/001225","アーバンギャルド/0.8秒と衝撃。/でんぱ組.inc/BiS/SILLYTHING他@恵比寿リキッドルーム 2012.11.15 (thu)","archive-61ea42fa3f99a4a8","2012-11-17",["dempagumi-inc","bis-idol"],[],[],["jp-female"],["live","performance"]]];

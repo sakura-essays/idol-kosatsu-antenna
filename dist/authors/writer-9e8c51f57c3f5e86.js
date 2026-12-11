@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["46b2e4933ab17061efd3","https://www.jstage.jst.go.jp/article/jasmin/2015f/0/2015f_140/_article/-char/ja","事務所経営に好影響を及ぼすアイドルとファンの理想的な関係 ジャニーズ事務所のケーススタディに基づく考察","writer-9e8c51f57c3f5e86","2016-01-29",[],[],[],["culture","starto"],["fandom","industry"],"野谷 あやめ・森本 祥一",null,null,null,"J-STAGE","research",null,"学会発表要旨"]];

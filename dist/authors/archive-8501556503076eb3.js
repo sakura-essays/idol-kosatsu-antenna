@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1f90872a5a7d0cd8cde4","https://katoyuu.hateblo.jp/entry/20080423/perfume","僕の見たPerfume","archive-8501556503076eb3","2008-04-23",["perfume"],[],[],["jp-female"],["history","fandom","media"]]];

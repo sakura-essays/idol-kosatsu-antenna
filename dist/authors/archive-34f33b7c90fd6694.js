@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c77ee9bb714997c3aeb6","https://ukpara.hatenadiary.org/entry/20080501","ぱふゅめも 「Perfumeと後期近代」","archive-34f33b7c90fd6694","2008-05-01",["perfume"],[],[],["jp-female"],["music","industry","history"]]];

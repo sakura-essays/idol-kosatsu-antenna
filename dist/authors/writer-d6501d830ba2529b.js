@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d540eafed386297128cb","https://realsound.jp/2015/05/post-3147.html","市川哲史が読み解く、東方神起とK-POPの10年間","writer-d6501d830ba2529b","2015-05-03",["tvxq"],[],[],["kpop"],["history","industry","music"],"市川哲史",null,null,null,"Real Sound","publisher"]];

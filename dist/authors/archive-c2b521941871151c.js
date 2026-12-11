@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4e1db32d660f842a4ec5","https://kindmoon-diary.hatenablog.com/entry/20111130/1322601200","第10回ハロプロ楽曲大賞2011","archive-c2b521941871151c","2011-11-30",["hello-project","c-ute"],[],[],["hello"],["music","performance"]]];

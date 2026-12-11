@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["834b45d990c85337fd26","https://www.cinra.net/article/review-20111227_music_bis-php","アイドルの緩慢な死 〜 猛スピードで駆け抜けた一年の先にBiSが見たもの","writer-d9a141aaa788e153","2011-12-27",["bis-idol"],[],[],["jp-female"],["industry","history","live"],"濱田智",null,null,null,"CINRA","publisher"]];

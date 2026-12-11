@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f03333db7a5d9529c87b","https://reminder.top/792426439/","井森美幸に網浜直子！ショートカットのアイドルに僕はゾッコン【80年代アイドル総選挙】","writer-fb316f1ab0715600","2022-12-11",[],[],[],["jp-female"],["history","member"],"DJ BLUE",null,["1970年代","70年代","1980年代","80年代"],["amihama-naoko","imori-miyuki"],"Re:minder","publisher"]];

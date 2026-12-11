@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2cf723f0c4e3fd27817d","https://qjweb.jp/column/78560/","「松浦亜弥、13年ぶり新曲発表」という衝撃的な朗報。平成アイドルの伝説“あやや”はなぜ、時代を超えて愛されるのか","writer-7e88ffcc0ffaeccf","2022-11-25",["matsuura-aya"],["matsuura-aya"],[],["hello"],["history","member","performance"],"菅原史稀",null,null,["matsuura-aya"],"QJWeb","publisher"]];

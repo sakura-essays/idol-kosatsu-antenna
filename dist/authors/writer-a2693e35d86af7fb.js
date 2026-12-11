@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["67812501462f021a1653","https://www.jstage.jst.go.jp/article/jasca/2025/0/2025_H04/_article/-char/ja","Kpopアイドルと日本人ファンの想像的関係に関する研究","writer-a2693e35d86af7fb","2026-03-15",[],[],[],["culture","kpop"],["fandom","media"],"鈴木 萌々子",null,null,null,"J-STAGE","research",null,"学会発表要旨"]];

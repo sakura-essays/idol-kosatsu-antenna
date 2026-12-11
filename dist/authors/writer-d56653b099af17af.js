@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["00ad3eec85545d9d6093","https://reminder.top/294809867/","河合奈保子【80年代アイドルの90年代サバイバル】知られていないソングライターの活動","writer-d56653b099af17af","2024-04-26",[],[],[],["jp-female"],["creators","history","member","music"],"綾小路ししゃも",null,["1980年代","80年代","1990年代","90年代"],["kawai-naoko"],"Re:minder","publisher"]];

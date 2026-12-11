@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2bb1344a0b7dfa14a7ed","https://realsound.jp/2021/07/post-803158.html","K-POP、日本での受け入れられ方の変化 J-POPシーンに刺激を与えてきた韓国アーティストたち","writer-20cd43a951b20c79","2021-07-03",[],[],[],["culture","kpop"],["history","industry","music"],"西門香央里",null,null,null,"Real Sound","publisher"]];

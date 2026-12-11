@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["18aa69a75880459ba016","https://sakana38.hatenablog.com/entry/2014/01/03/001617","【特集】2013年電波ソング注目ヘッドライン10個","archive-ed3497e52f38e3d7","2014-01-03",["dempagumi-inc"],[],[],["jp-female"],["music","history"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["731b12605cbd60d15289","https://www.cinra.net/article/interview-201605-djtekinasomething","ベビメタで評価されても飽き足りない。ゆよゆっぺの核心を突く","writer-53badcf2b539f9c5","2016-05-27",["babymetal"],[],[],["jp-female"],["creators","history","member","music"],"柴那典",null,null,["yuyoyuppe"],"CINRA","publisher",null,"インタビュー"]];

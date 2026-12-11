@@ -106912,7 +106912,10 @@
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
     },
     "archive_released_on": "2026-11-28",
-    "site_added_at": "2026-11-28T01:58:39.754882+00:00"
+    "site_added_at": "2026-11-28T01:58:39.754882+00:00",
+    "person_ids": [
+      "takeuchi-mariya"
+    ]
   },
   {
     "url": "https://note.com/tom_story/n/nf6e0115e08c5",
@@ -785907,44 +785910,29 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "9b95c68bcda295958515",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "akb48",
-      "angerme",
-      "berryz",
-      "buono",
-      "c-ute",
-      "goto-maki",
-      "hello-project",
-      "mano-erina",
-      "momoclo",
-      "sakura-gakuin",
-      "ske48",
-      "tokyo-girls-style"
+      "hello-project"
     ],
-    "member_ids": [
-      "goto-maki",
-      "yajima-maimi"
-    ],
+    "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "48",
-      "hello",
-      "jp-female",
-      "stapla",
-      "stardust"
+      "hello"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "music"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T13:02:13.089420+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:01.176606+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00"
   },
   {
     "url": "https://note.com/lofty_hyena7409/n/n2e427500d12a",
@@ -1858720,6 +1858708,3514 @@
       "method": "automatic",
       "reason": "insufficient_context",
       "decided_at": "2026-12-10T23:42:34.262036+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/seint/n/nc6c30222d658",
+    "title": "さくら学院2016年度卒業式に向けて2016年度（グループ全体）を考察する",
+    "author_id": "archive-807f9e74fc462784",
+    "published_at": "2017-03-14",
+    "verified_at": "2026-12-11",
+    "verification": "年度単位でステージとメンバー構成の変化を検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "938badf228ae1548c308",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.869793+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://motoski2007.hatenablog.com/entry/20111227/p2",
+    "title": "2011年を振り返る：楽曲篇",
+    "author_id": "sd-597569b1d23dd7da",
+    "published_at": "2011-12-27",
+    "verified_at": "2026-12-11",
+    "verification": "2011年の国内外のアイドル曲を、繰り返し聴いた曲の共通点から比較する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "66645666af821892c554",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "snsd",
+      "kara"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "kpop"
+    ],
+    "topic_ids": [
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.870205+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bmparadise.blog.fc2.com/blog-entry-19.html",
+    "title": "BABYMETALのデビューから現在に至るまでのライブ衣装の変遷史",
+    "author_id": "archive-2fc834b25e2d6874",
+    "published_at": "2014-07-24",
+    "verified_at": "2026-12-11",
+    "verification": "初期の公演・MVごとに衣装の型と使われた時期を照合したファンの共同記録。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "3578fb68eafce5af1b77",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.870668+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://su.hatenadiary.com/entry/2016/05/17/023629",
+    "title": "460 さくら学院メンバー考察 ベストメンバー説",
+    "author_id": "archive-f679a9371a1afc5e",
+    "published_at": "2016-05-17",
+    "verified_at": "2026-12-11",
+    "verification": "三吉彩花と松井愛莉の起用を、既存活動と部活動というグループの企画から読む。",
+    "origin": "manual",
+    "status": "published",
+    "id": "91f46c0cf50434195a7e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsui-airi",
+      "miyoshi-ayaka"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.871100+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bmparadise.blog.fc2.com/blog-entry-7.html",
+    "title": "BABYMETALの歴史－2012年",
+    "author_id": "archive-2fc834b25e2d6874",
+    "published_at": "2014-11-02",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の公演、初披露曲、音楽雑誌への登場を当時の記録に沿って整理した年表。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "f07169c1781f38a93ddd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "live"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.871507+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kindmoon-diary.hatenablog.com/entry/20111130/1322601200",
+    "title": "第10回ハロプロ楽曲大賞2011",
+    "author_id": "archive-c2b521941871151c",
+    "published_at": "2011-11-30",
+    "verified_at": "2026-12-11",
+    "verification": "2011年のアイドル楽曲とMVを投票理由付きで比較し、支持した曲の特徴を言葉にする。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4e1db32d660f842a4ec5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project",
+      "c-ute"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.871910+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://yuribossa.hatenablog.com/entry/20100825/p1",
+    "title": "TOKYO IDOL FESTIVAL 2010(2010/08/07,08)",
+    "author_id": "yuribossa",
+    "published_at": "2010-08-25",
+    "verified_at": "2026-12-11",
+    "verification": "初開催のTIFを回遊した記録。物販やファンと出演者の距離が、通常の単独公演とどう異なっていたかを伝える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "9856a9de3a166c10c7a5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "momoclo",
+      "ebichu"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "stapla",
+      "stardust"
+    ],
+    "topic_ids": [
+      "live",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.872348+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://skicco.hateblo.jp/entry/20101227/p1",
+    "title": "東京女子流 LIVE*018『東京女子流 2010年ありがとうごじゃいました』 渋谷O-WEST(18:30-)",
+    "author_id": "skicco",
+    "published_at": "2010-12-27",
+    "verified_at": "2026-12-11",
+    "verification": "東京女子流がSPEEDやFolder5をカバーした初期公演を、歌唱と選曲の継承の両面から捉える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f8c9eab3acc6096bd573",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.872868+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kairaiongaku.hateblo.jp/entry/20140315/imdg",
+    "title": "「アイドル楽曲ディスクガイド」出版記念トークイベントに行ってきた",
+    "author_id": "kairaiongaku",
+    "published_at": "2014-03-15",
+    "verified_at": "2026-12-11",
+    "verification": "1970年代から2010年代までを見渡した楽曲ディスクガイド刊行時の公開討論を、参加者の視点で記録する。",
+    "editorial_kind": "記録",
+    "keywords": [
+      "1970年代",
+      "70年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "683baa4cebd0c064f822",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.873323+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://seikousisan.hatenablog.com/entry/2015/07/07/002411",
+    "title": "BABYMETALとももいろクローバーZについて",
+    "author_id": "sd-d7fca51726ed1aa1",
+    "published_at": "2015-07-07",
+    "verified_at": "2026-12-11",
+    "verification": "両グループのファンが、それぞれの公演と国内外の広がり方を比較する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "e001839f882f981562a8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal",
+      "momoclo"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "stapla",
+      "stardust"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.873758+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://robelog.hatenablog.com/entry/2014/11/12/142600",
+    "title": "BiSに出会うのが遅すぎた話",
+    "author_id": "archive-3abcdbdfbdd47df6",
+    "published_at": "2014-11-12",
+    "verified_at": "2026-12-11",
+    "verification": "解散間際に作品を追い始めた筆者が、ファン間の口コミとカバーを通じた接点を振り返る。",
+    "origin": "manual",
+    "status": "published",
+    "id": "56176eff7d5952a6e3c6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bis-idol"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.874150+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://me-me-koyagi.hatenablog.com/entry/20111225/1324820742",
+    "title": "2011年12月20日 BiS 「IDOL is DEAD」参戦",
+    "author_id": "hello-8fae3d8393ddf7f2",
+    "published_at": "2011-12-25",
+    "verified_at": "2026-12-11",
+    "verification": "2011年の公演でロックの客席文化に出会った時の観察と、初期メンバーが持ち込んだ表現を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "28a1f8df215f26095d17",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bis-idol"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakayama-yukiko",
+      "pour-lui"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.874597+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pomihei.hatenablog.com/entry/20140108/1389168495",
+    "title": "「諦められたアイドル：新生アイドル研究会BiSの場合」",
+    "author_id": "archive-6d8ad6c81dadd353",
+    "published_at": "2014-01-08",
+    "verified_at": "2026-12-11",
+    "verification": "マネージャーの発言を起点に、初期BiSの脱退、接触イベント、楽曲志向の関係を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "41fae2d9d29499fcf6cc",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bis-idol"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "fandom",
+      "history",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "watanabe-junnosuke"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.875035+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sakana38.hatenablog.com/entry/2014/01/03/001617",
+    "title": "【特集】2013年電波ソング注目ヘッドライン10個",
+    "author_id": "archive-ed3497e52f38e3d7",
+    "published_at": "2014-01-03",
+    "verified_at": "2026-12-11",
+    "verification": "2013年の電波ソングを追い、でんぱ組.incがシーン内でどう受け取られていたかを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "18aa69a75880459ba016",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "dempagumi-inc"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.875465+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mirokristel.hatenablog.com/entry/2012/11/17/001225",
+    "title": "アーバンギャルド/0.8秒と衝撃。/でんぱ組.inc/BiS/SILLYTHING他@恵比寿リキッドルーム 2012.11.15 (thu)",
+    "author_id": "archive-61ea42fa3f99a4a8",
+    "published_at": "2012-11-17",
+    "verified_at": "2026-12-11",
+    "verification": "異なる観客層が混じる2012年の対バンで、各組のライブの見え方を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "87e6772abfd3507d2a50",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "dempagumi-inc",
+      "bis-idol"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.876026+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://idol-consideration.hatenablog.com/entry/2019/08/12/%E3%83%95%E3%82%A3%E3%83%AD%E3%82%BD%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B9%E3%81%AF%E3%82%AD%E3%83%A3%E3%82%BA%E3%83%A0%E3%82%92%E8%B6%8A%E3%81%88%E3%82%89%E3%82%8C",
+    "title": "フィロソフィーのダンスはキャズムを越えられるか（前編）",
+    "author_id": "sd-98748dc72e4775e5",
+    "published_at": "2019-08-12",
+    "verified_at": "2026-12-11",
+    "verification": "ファンクを掲げるグループが、既存の支持者の外に届く条件をキャズムの枠組みで考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d41d84d06f9e37604e1e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "philosophy-dance"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "industry",
+      "music",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.876473+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kabuthomme.hatenablog.com/entry/2013/01/29/203000",
+    "title": "未来は彼女たちの手の中に宿るか――でんぱ組.inc「W.W.D」に寄せて",
+    "author_id": "archive-99771184763a407c",
+    "published_at": "2013-01-29",
+    "verified_at": "2026-12-11",
+    "verification": "自伝的な「W.W.D」が、過去の語りを現在のパフォーマンスへどう持ち込んだかを発売当時に論じる。",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f7b355561441cd817f33",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "dempagumi-inc"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.876929+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nakano-laboratory.hatenablog.com/entry/2014/06/25/110851",
+    "title": "でんぱ組.incの魅力について（ヲタクアイドル、秋葉原にあるディアステージという場所で結成）。",
+    "author_id": "archive-03b97332ddbc6028",
+    "published_at": "2014-06-25",
+    "verified_at": "2026-12-11",
+    "verification": "秋葉原のディアステージとオタクであることを前景化した魅力を、2014年時点で論じる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "462d886e9fcffda2e07d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "dempagumi-inc"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.877446+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pikko.hatenablog.com/entry/2026/01/05/183030",
+    "title": "宇宙を救うのは、きっとお寿司…ではなく、でんぱ組.incだった。",
+    "author_id": "archive-764c24071a4d3f7f",
+    "published_at": "2026-01-05",
+    "verified_at": "2026-12-11",
+    "verification": "メンバーが暗い過去を歌に持ち込むことの意味を、2013年頃の他グループの表現と見比べる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "107ec5dd46cc8386b48f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "dempagumi-inc"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "fandom",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.877907+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/regal_hare1762/n/n84071b63f1a1",
+    "title": "RINGO MUSIC FES．2025②",
+    "author_id": "archive-558771638bf1581c",
+    "published_at": "2025-10-06",
+    "verified_at": "2026-12-11",
+    "verification": "青森のフェスで息づかいや長めのMCに注目し、Negiccoの現場での印象が変わった経緯を記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f6c6984e5f00ab611979",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "negicco",
+      "ringo-musume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.878309+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://entertainment2025.hatenablog.com/entry/2026/04/16/084633",
+    "title": "アイドルの歴史で70年代、80年代を考える～山口百恵、ピンクレディ、松田聖子、花の82年組",
+    "author_id": "archive-7f021ee17880c4cc",
+    "published_at": "2026-04-16",
+    "verified_at": "2026-12-11",
+    "verification": "70年代と80年代を番組、ソロ歌手、グループの並びから整理する。",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "dd191e290c3c82152ee8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "pink-lady",
+      "candies"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsuda-seiko",
+      "yamaguchi-momoe"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.878808+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://akitachibanya.hatenadiary.jp/entry/2014/05/10/134158",
+    "title": "BiS 5.6 ~渋谷WWW / BiS階段LAST GIG~",
+    "author_id": "archive-5bdbea84b8baae78",
+    "published_at": "2014-05-10",
+    "verified_at": "2026-12-11",
+    "verification": "BiS階段の最終公演を、ステージ上の音と客席の応答の面から記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b519389fb442d38f84bd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bis-idol"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.879250+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nhokuto.hatenadiary.org/entry/20101101/1288600201",
+    "title": "オトメ☆コーポレーション/距離感が地下くてもアイドル",
+    "author_id": "nhokuto",
+    "published_at": "2010-11-01",
+    "verified_at": "2026-12-11",
+    "verification": "長野の現場に通った筆者が、身近な会話とライブの距離感を大手の現場と比較する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8cf1aa6e964c7e35cbe5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "otome-corporation"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "live",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.879680+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/tswdwtf/entry-10695423384.html",
+    "title": "ハロプロ楽曲大賞2010 - アイドル楽曲部門",
+    "author_id": "hello-acda0a5d99c21d5a",
+    "published_at": "2010-11-29",
+    "verified_at": "2026-12-11",
+    "verification": "初年度のアイドル楽曲部門への投票に、90年代のダンスグループと東京女子流をつなぐ聴き方が残る。",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "272f00dc24a04b0e62ff",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.880099+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://katoyuu.hateblo.jp/entry/20080423/perfume",
+    "title": "僕の見たPerfume",
+    "author_id": "archive-8501556503076eb3",
+    "published_at": "2008-04-23",
+    "verified_at": "2026-12-11",
+    "verification": "2008年までの初期活動と受け手の反応を、当時の掲示板、報道、他のブログをたどって整理する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "1f90872a5a7d0cd8cde4",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.880488+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kind.hatenadiary.org/entry/20080424/p1",
+    "title": "Perfumeはロックである",
+    "author_id": "kind",
+    "published_at": "2008-04-24",
+    "verified_at": "2026-12-11",
+    "verification": "ブレイク時のリスナーへの広がり方を、ロックバンドが登場するときの動きになぞらえた同時代評。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f8cb88c521a305c6ced5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.880876+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ukpara.hatenadiary.org/entry/20080501",
+    "title": "ぱふゅめも 「Perfumeと後期近代」",
+    "author_id": "archive-34f33b7c90fd6694",
+    "published_at": "2008-05-01",
+    "verified_at": "2026-12-11",
+    "verification": "テクノをまとったPerfumeが2000年代後半の聴取文化と交差した理由を、対話形式で考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "c77ee9bb714997c3aeb6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.881294+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://qjweb.jp/column/78560/",
+    "title": "「松浦亜弥、13年ぶり新曲発表」という衝撃的な朗報。平成アイドルの伝説“あやや”はなぜ、時代を超えて愛されるのか",
+    "author_id": "writer-7e88ffcc0ffaeccf",
+    "published_at": "2022-11-25",
+    "verified_at": "2026-12-11",
+    "verification": "アイドル期から久々の歌手活動まで、時代をまたいで受容された理由を検討する。",
+    "source_kind": "publisher",
+    "publisher": "QJWeb",
+    "byline": "菅原史稀",
+    "origin": "manual",
+    "status": "published",
+    "id": "2cf723f0c4e3fd27817d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "matsuura-aya"
+    ],
+    "member_ids": [
+      "matsuura-aya"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsuura-aya"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.881823+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/371782595/",
+    "title": "フジテレビ “乙女塾” 出身！CoCo と ribbon が歌った【らんま1/2】テーマソング",
+    "author_id": "writer-1d5c7cedbc1c01e4",
+    "published_at": "2023-10-20",
+    "verified_at": "2026-12-11",
+    "verification": "同じ乙女塾の出身でも、アニメ主題歌に表れた二組の音楽性はどう違ったかをたどる。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "鈴木啓之",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "0dab67bb7cd55fd633ae",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "coco-otome",
+      "ribbon-otome"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.882336+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.oricon.co.jp/special/200/",
+    "title": "LinQ『福岡からいざ全国へ！うわさの“地方アイドル” LinQって知ってる？』",
+    "author_id": "writer-5df0d106235eaecb",
+    "published_at": "2012-09-11",
+    "verified_at": "2026-12-11",
+    "verification": "福岡の現場で積み上げた運営とファンの接点を、全国進出時のメンバーらの証言からたどる。",
+    "source_kind": "publisher",
+    "publisher": "ORICON NEWS",
+    "byline": "オリコンニュース編集部",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "ad61f727df0f709d8f34",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "linq"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "industry",
+      "history",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.882812+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.oricon.co.jp/special/53647/",
+    "title": "メジャーを捨てた21歳地方アイドル・王林「私の居場所は青森」",
+    "author_id": "writer-5df0d106235eaecb",
+    "published_at": "2019-09-27",
+    "verified_at": "2026-12-11",
+    "verification": "全国で顔が知られた時期にも青森を拠点にした理由を聞くキャリア資料。",
+    "source_kind": "publisher",
+    "publisher": "ORICON NEWS",
+    "byline": "オリコンニュース編集部",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "189061048791c91fd0ee",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "ringo-musume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "orin-ringo"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.883269+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/211365306/",
+    "title": "松田聖子、中森明菜、小泉今日子… 昭和の女性アイドルは「失恋ソング」をどう歌ったのか？",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2026-09-17",
+    "verified_at": "2026-12-11",
+    "verification": "三人が歌った別れを、声量の変化と編曲がつくる距離から比較する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "26de2ede3e7ffcbe17d0",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "koizumi-kyoko",
+      "matsuda-seiko",
+      "nakamori-akina"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.883766+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/588608833/",
+    "title": "３人の現役女性アイドルが語る松田聖子「青い珊瑚礁」まだまだ気づいてないたくさんの魅力",
+    "author_id": "writer-8dabf5b0c7c6e451",
+    "published_at": "2025-07-01",
+    "verified_at": "2026-12-11",
+    "verification": "異なる世代の現役アイドルが「青い珊瑚礁」の歌と詞の読み方を持ち寄る。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "チャッピー加藤",
+    "editorial_kind": "座談会",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "4f53d52783eca2000015",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsuda-seiko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.884255+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/255615746/",
+    "title": "音楽のDNA：草野浩二と酒井政利、伝説のヒットメーカーが仕掛けた６つのブーム",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2019-05-03",
+    "verified_at": "2026-12-11",
+    "verification": "レコード会社のディレクターとプロデューサーが、南沙織や郷ひろみを含む時代の企画をどう立ち上げたかを追う。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "origin": "manual",
+    "status": "published",
+    "id": "c661551b016187dac77a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kusano-koji",
+      "sakai-masatoshi"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.884718+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/173819579/",
+    "title": "郷ひろみ・西城秀樹・野口五郎「新御三家」がくぐり抜けたそれぞれの80年代",
+    "author_id": "writer-c83b352a88c1acf9",
+    "published_at": "2019-11-10",
+    "verified_at": "2026-12-11",
+    "verification": "新御三家が次世代の台頭後に取った三つのキャリアを比べる。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "goo_chan",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "ea1dcf03cfb367a28e30",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hiromi-go"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "go-hiromi",
+      "noguchi-goro",
+      "saijo-hideki"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.885180+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/783194430/",
+    "title": "【追悼：中山美穂】80年代アイドルの90年代サバイバル！歌手と女優の両立を成し遂げた奇跡",
+    "author_id": "writer-c58058f150b1c83f",
+    "published_at": "2024-12-07",
+    "verified_at": "2026-12-11",
+    "verification": "中山美穂が歌手と俳優を並行し、90年代にも主演とヒット曲を維持した過程を追う。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "馬飼野元宏",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "76e2aeaddba9de02ea70",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakayama-miho"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.885680+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/715434790/",
+    "title": "川原伸司インタビュー ④ ゴールデンボイスの松田聖子と絶望を歌える中森明菜",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2022-09-05",
+    "verified_at": "2026-12-11",
+    "verification": "両者と仕事をした制作者が、声と楽曲の組み合わせの違いを回想する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "030fc5f80b59f2a4770d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kawahara-shinji",
+      "matsuda-seiko",
+      "nakamori-akina"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.886152+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/792426439/",
+    "title": "井森美幸に網浜直子！ショートカットのアイドルに僕はゾッコン【80年代アイドル総選挙】",
+    "author_id": "writer-fb316f1ab0715600",
+    "published_at": "2022-12-11",
+    "verified_at": "2026-12-11",
+    "verification": "歌手デビュー時の衣装や後のタレント像から、似た髪型でも異なる二人の売り出し方を振り返る。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "DJ BLUE",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f03333db7a5d9529c87b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "amihama-naoko",
+      "imori-miyuki"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.886644+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/348536821/",
+    "title": "天下無双のキャラ確立！小泉今日子のアルバム「Betty」と1984年という時代",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2022-02-25",
+    "verified_at": "2026-12-11",
+    "verification": "アルバム『Betty』の収録構成を同時代の盤と比べ、小泉の歌手像を読む。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "3b7991732fe9281f0439",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "koizumi-kyoko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.887114+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/532310891/",
+    "title": "せつなさも魅力の早見優「夏色のナンシー」に至るまでの哀愁路線♪",
+    "author_id": "writer-1d5c7cedbc1c01e4",
+    "published_at": "2019-09-02",
+    "verified_at": "2026-12-11",
+    "verification": "初期の哀愁を帯びた曲から「夏色のナンシー」への転換を、シングルを並べて聴く。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "鈴木啓之",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "097727e4bb01db9bcb12",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "hayami-yu"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.887564+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/355296277/",
+    "title": "貴重すぎる岡田有希子コンサート！事務所の倉庫でライブ音源を記録したカセットテープ発見",
+    "author_id": "writer-1d5c7cedbc1c01e4",
+    "published_at": "2024-12-23",
+    "verified_at": "2026-12-11",
+    "verification": "残っていたコンサート音源について、歌唱とリハーサルの証言を含む資料。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "鈴木啓之",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "43e7f59aa526d9bb1837",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "okada-yukiko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.888046+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/302010832/",
+    "title": "最大の功績者は松田聖子？ アイドルの歌う “冬ソング” が80年代に急増した理由",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2024-12-18",
+    "verified_at": "2026-12-11",
+    "verification": "1980年代に冬のアイドル曲が増えた背景を、制作人脈と曲の季節から読み直す。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "db3027e592dd10a8cfad",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "hamada-juri",
+      "iwasaki-yoshimi",
+      "matsuda-seiko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.888534+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/172384337/",
+    "title": "Winkは最初から特別だった、デビューシングル「SUGAR BABY LOVE」",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2020-12-26",
+    "verified_at": "2026-12-11",
+    "verification": "ユーロビート期のイメージからさかのぼり、デビュー盤の選曲と歌い方に注目する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "980025d1fc4706d35013",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "wink"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.888998+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/759189398/",
+    "title": "安室奈美恵だけじゃない！ジャネット・ジャクソンが【90年代 J-POP】に与えた多大なる影響",
+    "author_id": "writer-c58058f150b1c83f",
+    "published_at": "2024-03-20",
+    "verified_at": "2026-12-11",
+    "verification": "ジャネット・ジャクソンを入口に、90年代日本の歌とダンスが取り入れた表現を追う。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "馬飼野元宏",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "2b34a3184f3ac9527b9b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "speed"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "amuro-namie",
+      "janet-jackson"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.889501+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/307929093/",
+    "title": "無理、どっちか一人を選ぶなんて無理。Wink の登場と愛が止まらない",
+    "author_id": "writer-0c2f12aa3e2f67b1",
+    "published_at": "2018-06-23",
+    "verified_at": "2026-12-11",
+    "verification": "片方を選べなかった記憶から、Winkの二人一組の見せ方と振付を語る。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "時の旅人",
+    "origin": "manual",
+    "status": "published",
+    "id": "006c767fc1c6f8f74a6f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "wink"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.889953+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/294809867/",
+    "title": "河合奈保子【80年代アイドルの90年代サバイバル】知られていないソングライターの活動",
+    "author_id": "writer-d56653b099af17af",
+    "published_at": "2024-04-26",
+    "verified_at": "2026-12-11",
+    "verification": "1990年代の自作曲をたどり、河合奈保子のソングライターとしての活動を検討する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "綾小路ししゃも",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "00ad3eec85545d9d6093",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kawai-naoko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.890443+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/review-20120912_book_akb-php",
+    "title": "絶対的エースの次を探る絶対的論争",
+    "author_id": "writer-75cdd672beadcfac",
+    "published_at": "2012-09-12",
+    "verified_at": "2026-12-11",
+    "verification": "前田敦子を軸に、AKB48とモーニング娘。が舞台裏を見せる方法の違いを論じる。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "武田砂鉄",
+    "origin": "manual",
+    "status": "published",
+    "id": "546cb948a5d8281f2f93",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48",
+      "morning"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "hello"
+    ],
+    "topic_ids": [
+      "industry",
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "maeda-atsuko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.890853+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.oricon.co.jp/news/2047895/full/",
+    "title": "NGT48発足で“地方アイドル”の勢力図は変化するのか？",
+    "author_id": "writer-5df0d106235eaecb",
+    "published_at": "2015-01-30",
+    "verified_at": "2026-12-11",
+    "verification": "NGT48発足前後の地方展開を、新潟と福岡の既存グループと照らして考える。",
+    "source_kind": "publisher",
+    "publisher": "ORICON NEWS",
+    "byline": "オリコンニュース編集部",
+    "origin": "manual",
+    "status": "published",
+    "id": "1c6d81b9b4761f212864",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "ngt48",
+      "negicco",
+      "linq"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female"
+    ],
+    "topic_ids": [
+      "industry",
+      "history",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.891307+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/187277936/",
+    "title": "80年代アイドルソングを創った仕掛け人は？ CBS・ソニーとビクターのディレクターたち",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2026-12-03",
+    "verified_at": "2026-12-11",
+    "verification": "レーベルの制作担当者に焦点を当て、ソニーとビクターの80年代アイドル制作を比較する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "d0e06ed266c94b2985d2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "sakai-masatoshi"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.891791+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/524646702/",
+    "title": "田原俊彦「恋＝Do！」インパクト満点のハンドアクションが復活！",
+    "author_id": "writer-c83b352a88c1acf9",
+    "published_at": "2021-08-14",
+    "verified_at": "2026-12-11",
+    "verification": "「恋＝Do！」の手振りを、同時期の歌番組と田原俊彦の歌唱像の中に位置づける。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "goo_chan",
+    "origin": "manual",
+    "status": "published",
+    "id": "3823dcdb4b21252d8628",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "toshihiko-tahara"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "tahara-toshihiko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.892250+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/493588812/",
+    "title": "表現者 浅香唯の魅力【80年代アイドルの90年代サバイバル】歌い続けていくための試行錯誤",
+    "author_id": "writer-faa2044b4e0c3a41",
+    "published_at": "2024-04-16",
+    "verified_at": "2026-12-11",
+    "verification": "アイドル期から後年の音源へ進み、歌い続けるための選曲と制作の試行錯誤を追う。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "本田隆",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "40f32c241b6d290f7b96",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "asaka-yui"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.892739+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://qjweb.jp/regular/144430/",
+    "title": "報酬の未払い、不平等な関係…「アイドル業界の労働問題」を和田彩花が考える",
+    "author_id": "writer-903f70473229246a",
+    "published_at": "2025-08-30",
+    "verified_at": "2026-12-11",
+    "verification": "元メンバー自身が契約、報酬、休日を経験から問い直したエッセイ。",
+    "source_kind": "publisher",
+    "publisher": "QJWeb",
+    "byline": "和田彩花",
+    "editorial_kind": "エッセイ",
+    "origin": "manual",
+    "status": "published",
+    "id": "b7b0d56f44d3833808cd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "wada-ayaka"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.893209+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/review-20140619-bis",
+    "title": "アイドル現象の臨界点へ、BiSが横浜アリーナで最後の時を迎える",
+    "author_id": "writer-e37760f5f13b87eb",
+    "published_at": "2014-06-19",
+    "verified_at": "2026-12-11",
+    "verification": "解散前のBiSを、目標にした武道館とでんぱ組.incによる楽曲カバーの関係から論じる。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "清家竜介",
+    "origin": "manual",
+    "status": "published",
+    "id": "27db2e95df4b168f7799",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bis-idol",
+      "dempagumi-inc"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "history",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.893668+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_1I4GS4a01/_article/-char/ja",
+    "title": "ファンダムはどのように情報を拡散したのか？—ジャニーズ騒動期におけるTwitter分析—",
+    "author_id": "writer-181ffe700b2b2c31",
+    "published_at": "2026-07-17",
+    "verified_at": "2026-12-11",
+    "verification": "ジャニーズ事務所をめぐる報道の前後で、ファンが利用した媒体と発言動向の変化を分析する。",
+    "source_kind": "research",
+    "publisher": "J-STAGE",
+    "byline": "村田 英理奈・中条 雅貴・鳥海 不二夫",
+    "editorial_kind": "学会発表要旨",
+    "origin": "manual",
+    "status": "published",
+    "id": "5dcbed16fe5cf778051c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.894154+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.jstage.jst.go.jp/article/jasca/2025/0/2025_H04/_article/-char/ja",
+    "title": "Kpopアイドルと日本人ファンの想像的関係に関する研究",
+    "author_id": "writer-a2693e35d86af7fb",
+    "published_at": "2026-03-15",
+    "verified_at": "2026-12-11",
+    "verification": "韓国語の理解度によって日本人ファンと韓国の男性アイドルの関係づくりがどう変わるかを分析する。",
+    "source_kind": "research",
+    "publisher": "J-STAGE",
+    "byline": "鈴木 萌々子",
+    "editorial_kind": "学会発表要旨",
+    "origin": "manual",
+    "status": "published",
+    "id": "67812501462f021a1653",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "kpop"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.894592+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/08/post-4361.html",
+    "title": "光GENJI、SMAP、V6、嵐、Kis-My-Ft2……今と昔でどう違う？ 時代別にジャニーズ楽曲を聴く",
+    "author_id": "writer-da1f64dd34a11700",
+    "published_at": "2015-08-27",
+    "verified_at": "2026-12-11",
+    "verification": "80年代から2010年代までの男性アイドル曲を、音楽性と曲の届け方から並べて聴く。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "高橋梓",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f895acec7bd333e79852",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hikaru-genji",
+      "smap",
+      "v6",
+      "arashi",
+      "kis-my-ft2"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.895155+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2017/07/post-89809.html",
+    "title": "須藤凛々花の結婚発表を機に、“アイドルの恋愛禁止”を改めて考える",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2017-07-08",
+    "verified_at": "2026-12-11",
+    "verification": "結婚発表を受けて、恋愛禁止が本人とファンに求めてきた約束の非対称性を検討する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "fe2d6a964ba86d4db17f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "nmb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.895611+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2021/07/post-803158.html",
+    "title": "K-POP、日本での受け入れられ方の変化 J-POPシーンに刺激を与えてきた韓国アーティストたち",
+    "author_id": "writer-20cd43a951b20c79",
+    "published_at": "2021-07-03",
+    "verified_at": "2026-12-11",
+    "verification": "K-POPを受け取る日本市場が、時期によって何を評価してきたかを整理する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "西門香央里",
+    "origin": "manual",
+    "status": "published",
+    "id": "2bb1344a0b7dfa14a7ed",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "kpop"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.896096+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/06/post-3615.html",
+    "title": "アイドルの「恋愛禁止」は守り続けるべきものなのか？ 香月孝史が歴史的経緯を踏まえて提言",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2015-06-22",
+    "verified_at": "2026-12-11",
+    "verification": "アイドルの恋愛禁止を、業界慣行とファン側が抱いてきた前提の経緯から検討する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "b6bc5c3cd3255cd52aa3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.896580+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/10/post-5006.html",
+    "title": "アイドルは「未成熟」を越えられるか？ SDN48、恵比寿マスカッツの試みを振り返る",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2015-10-25",
+    "verified_at": "2026-12-11",
+    "verification": "SDN48と恵比寿マスカッツを比べ、「未成熟」を前提にしない企画がどう成立したかを論じる。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "a0179a81ecf5e5d64f46",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sdn48",
+      "ebisu-muscats"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.897054+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/movie/2016/08/post-2572.html",
+    "title": "ジャニーズ、なぜ演技上手が増えている？ 中居正広が語った“芝居とダンスの共通点”",
+    "author_id": "writer-da1f64dd34a11700",
+    "published_at": "2016-08-26",
+    "verified_at": "2026-12-11",
+    "verification": "中居正広の発言を起点に、踊りの訓練と芝居の身体的表現との関係を考える。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "高橋梓",
+    "origin": "manual",
+    "status": "published",
+    "id": "f950039fbeca10998055",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakai-masahiro"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.897532+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/05/post-3147.html",
+    "title": "市川哲史が読み解く、東方神起とK-POPの10年間",
+    "author_id": "writer-d6501d830ba2529b",
+    "published_at": "2015-05-03",
+    "verified_at": "2026-12-11",
+    "verification": "東方神起の日本デビューから10年を、兵役や市場の条件と日本での受容を合わせて読む。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "市川哲史",
+    "origin": "manual",
+    "status": "published",
+    "id": "d540eafed386297128cb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tvxq"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "kpop"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.897955+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.jstage.jst.go.jp/article/jasmin/2015f/0/2015f_140/_article/-char/ja",
+    "title": "事務所経営に好影響を及ぼすアイドルとファンの理想的な関係 ジャニーズ事務所のケーススタディに基づく考察",
+    "author_id": "writer-9e8c51f57c3f5e86",
+    "published_at": "2016-01-29",
+    "verified_at": "2026-12-11",
+    "verification": "ジャニーズ事務所の事例を対象に、ファン関係の維持をコミュニケーション手段ごとに検討する。",
+    "source_kind": "research",
+    "publisher": "J-STAGE",
+    "byline": "野谷 あやめ・森本 祥一",
+    "editorial_kind": "学会発表要旨",
+    "origin": "manual",
+    "status": "published",
+    "id": "46b2e4933ab17061efd3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.898464+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/column-201706-kpop",
+    "title": "TWICEとBLACKPINK、韓流ブーム再燃を担うK-POP大型新人とは",
+    "author_id": "writer-58eb4a591e095df3",
+    "published_at": "2017-06-02",
+    "verified_at": "2026-12-11",
+    "verification": "TWICEとBLACKPINKを比較し、日本での受容が再び広がる時期の特徴を整理する。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "後藤美波",
+    "origin": "manual",
+    "status": "published",
+    "id": "b473a8dfe5d6d48bd4d6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "twice",
+      "blackpink"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "kpop"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.898925+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://qjweb.jp/column/149227/",
+    "title": "アイドルの恋愛報道を「プロ意識が低い」と断じる前に考えたいこと。和田彩花が疑問視する“評価基準”とは",
+    "author_id": "writer-903f70473229246a",
+    "published_at": "2025-11-19",
+    "verified_at": "2026-12-11",
+    "verification": "恋愛報道を受けた評価基準を、活動経験と職業上の期待から問い直す。",
+    "source_kind": "publisher",
+    "publisher": "QJWeb",
+    "byline": "和田彩花",
+    "editorial_kind": "エッセイ",
+    "origin": "manual",
+    "status": "published",
+    "id": "6c3c597979ca53f546c6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "wada-ayaka"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.899425+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/review-20111227_music_bis-php",
+    "title": "アイドルの緩慢な死 〜 猛スピードで駆け抜けた一年の先にBiSが見たもの",
+    "author_id": "writer-d9a141aaa788e153",
+    "published_at": "2011-12-27",
+    "verified_at": "2026-12-11",
+    "verification": "2011年のBiSの活動を振り返り、1年の加速がライブとアイドル像に及ぼした変化を論じる。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "濱田智",
+    "origin": "manual",
+    "status": "published",
+    "id": "834b45d990c85337fd26",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "bis-idol"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "industry",
+      "history",
+      "live"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.899879+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/interview-201605-djtekinasomething",
+    "title": "ベビメタで評価されても飽き足りない。ゆよゆっぺの核心を突く",
+    "author_id": "writer-53badcf2b539f9c5",
+    "published_at": "2016-05-27",
+    "verified_at": "2026-12-11",
+    "verification": "メタルとEDMを行き来する制作者に、BABYMETAL提供曲と自身の制作歴のつながりを聞く。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "柴那典",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "731b12605cbd60d15289",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "yuyoyuppe"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.900324+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/07/post-3985.html",
+    "title": "アイドルと性をめぐる３つの論点とは？ 香月孝史がタブーに切り込む",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2015-07-27",
+    "verified_at": "2026-12-11",
+    "verification": "アイドルと性にまつわるメディアの語りと受け手の反応を三つの論点で検討する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "90bd7fe7d957cc88ef3a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.900768+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/08/post-4261.html",
+    "title": "アイドルは今「完全なプライベート」を持てるか？ SNS以降のパーソナリティを考察",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2015-08-18",
+    "verified_at": "2026-12-11",
+    "verification": "SNS時代に仕事で見せる人格と私生活の境界がどう変わったかを論じる。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "878e53b7069e05ea7507",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.901231+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2016/05/post-7653.html",
+    "title": "小金井市の女性シンガー襲撃事件で考えるべき論点 香月孝史が各メディアの報道を整理する",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2016-05-26",
+    "verified_at": "2026-12-11",
+    "verification": "事件報道の語彙を点検し、女性シンガーへの呼称とアイドル現場の距離がどう語られたかを比較する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "1d584db8ef12e5e11e76",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.901705+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/5312",
+    "title": "ZOKKON Topics '14 （後編） 忘れられないあれやこれや……歴史は日々作られてきた!",
+    "author_id": "writer-6301c1bdc0b03c80",
+    "published_at": "2015-02-09",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の複数のアイドル現場を、同時代の連載筆者たちが振り返る。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "bounce編集部",
+    "editorial_kind": "座談会",
+    "origin": "manual",
+    "status": "published",
+    "id": "547d77b594e6b6ee78c8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "live"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.902205+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://qjweb.jp/column/145828/",
+    "title": "和田彩花が“友達”に言えなかった本音とは？アイドルグループ卒業後に見つけた「人間関係の在り方」",
+    "author_id": "writer-903f70473229246a",
+    "published_at": "2025-09-21",
+    "verified_at": "2026-12-11",
+    "verification": "グループ時代の人間関係と卒業後に見つけた距離を、和田本人が具体的な経験から語る。",
+    "source_kind": "publisher",
+    "publisher": "QJWeb",
+    "byline": "和田彩花",
+    "editorial_kind": "エッセイ",
+    "origin": "manual",
+    "status": "published",
+    "id": "a26c5729ea339ae874dd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "angerme"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "hello"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "wada-ayaka"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.902709+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://qjweb.jp/regular/131967/",
+    "title": "和田彩花「パートナーが私を変えた」アイドル活動で“家族”がわからなくなっても",
+    "author_id": "writer-903f70473229246a",
+    "published_at": "2025-02-21",
+    "verified_at": "2026-12-11",
+    "verification": "アイドル活動を通じた家族観の揺れと、その後の関係を本人が振り返る。",
+    "source_kind": "publisher",
+    "publisher": "QJWeb",
+    "byline": "和田彩花",
+    "editorial_kind": "エッセイ",
+    "origin": "manual",
+    "status": "published",
+    "id": "c34ec84ef7aa0a9e2bfd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "angerme"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "hello"
+    ],
+    "topic_ids": [
+      "history",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "wada-ayaka"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.903172+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/interview-201611-pierrenakano",
+    "title": "ピエール中野が愛を込めて語る、アイドル論。なぜハマったのか？",
+    "author_id": "writer-68315dd80b822107",
+    "published_at": "2016-11-10",
+    "verified_at": "2026-12-11",
+    "verification": "ロックバンドの制作者の側から、アイドルの公演やファン文化に惹かれた経緯を語る。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "黒田隆憲",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "8ceea458b8ea9d466df5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "fandom",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "pierre-nakano"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.903624+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.jstage.jst.go.jp/article/jshuppan/46/0/46_41/_article/-char/en",
+    "title": "『明星』60余年の歩み ―雑誌メディアの細分化",
+    "author_id": "writer-b146a66bb9fc74bc",
+    "published_at": "2019-03-31",
+    "verified_at": "2026-12-11",
+    "verification": "雑誌『明星』を長期に追い、読者層とスター報道の区分が変わる過程を検討する。",
+    "source_kind": "research",
+    "publisher": "出版研究",
+    "byline": "田島 悠来",
+    "editorial_kind": "研究論文",
+    "origin": "manual",
+    "status": "published",
+    "id": "00d636eb211f2ba69743",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "history",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.904044+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2016/01/post-6103.html",
+    "title": "「アイドル好きアイドル」がシーンを変える？ 指原莉乃、大部彩夏らの活動から考える",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2016-01-27",
+    "verified_at": "2026-12-11",
+    "verification": "アイドルを好む側の視点を持つ二人が、ファンとの接点や活動をどうつくるかを比較する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "57afdb3e4a4be3c2d6a0",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "obu-ayaka",
+      "p-511b1a9d3fcda005de"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.904526+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/12/post-5670.html",
+    "title": "AKB48は「アイドル」をどう変えてきたのか？ 10年の劇場運営がシーンに与えたものを検証",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2015-12-21",
+    "verified_at": "2026-12-11",
+    "verification": "劇場の回遊とリピーターを軸に、10年の運営がアイドルの現場に持ち込んだ変化を論じる。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "71ad6dc8ee3552df1ca5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "industry",
+      "history",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.905016+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/10511",
+    "title": "La PomPon、LinQ、Negiccoの2016年第1弾シングルが揃い踏み! FantaRhymeやX21など、おすすめ最旬アイドル盤も紹介",
+    "author_id": "writer-1b13cdb076f9077a",
+    "published_at": "2016-03-29",
+    "verified_at": "2026-12-11",
+    "verification": "2016年の地方拠点のグループの音源を、作家陣や歌唱から比較する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "出嶌 孝次",
+    "origin": "manual",
+    "status": "published",
+    "id": "ca78817aff3f9b8a0858",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "linq",
+      "negicco"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.905588+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2017/05/post-12375.html",
+    "title": "アイドルの「現場重視」と「メジャー回帰」のバランスに新潮流？ NGT48の挑戦を読む",
+    "author_id": "writer-4cf1452ec75ae6f2",
+    "published_at": "2017-05-16",
+    "verified_at": "2026-12-11",
+    "verification": "NGT48の試みから、現場重視の活動と広い市場への展開がどう両立するかを考える。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "香月孝史",
+    "origin": "manual",
+    "status": "published",
+    "id": "f88db7e27b73afd62e67",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "ngt48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "industry",
+      "history",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.906067+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/437780986/",
+    "title": "80年代最大の問題作！おニャン子クラブ「セーラー服を脱がさないで」",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2019-12-12",
+    "verified_at": "2026-12-11",
+    "verification": "おニャン子クラブのデビュー曲が、テレビと歌詞の題材を通じて生んだ反応を追う。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "ede571829250455dd2e8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "onyanko-club"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "industry",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.906531+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/517793536/",
+    "title": "飛ぶ鳥を落とす勢い！中森明菜「赤い鳥逃げた」12インチンシングルでも初の１位！",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2021-05-12",
+    "verified_at": "2026-12-11",
+    "verification": "「赤い鳥逃げた」の12インチ盤を、アレンジとシングル形態の違いから聴き比べる。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f7b3cf4d0bc61891fea2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakamori-akina"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.907005+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/388753662/",
+    "title": "中森明菜の生涯を代表する作品「DESIRE」２年連続レコード大賞受賞！",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2023-02-03",
+    "verified_at": "2026-12-11",
+    "verification": "「DESIRE」の楽曲、衣装、歌い方が一体となって与えた印象をたどる。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "8d83da11d7914e0163ca",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakamori-akina"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.907467+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/702935932/",
+    "title": "新井薫子はいつだって一生懸命、かわいく弾ける「イニシャルは夏」",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2018-08-31",
+    "verified_at": "2026-12-11",
+    "verification": "「イニシャルは夏」の声の表情と、その時期の新井薫子の位置を考察する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "origin": "manual",
+    "status": "published",
+    "id": "55ad5ee34dafcb40de4f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "arai-kaoruko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.907911+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/546907756/",
+    "title": "小泉今日子「迷宮のアンドローラ」新たな80年代女性アイドルのトップ奪取宣言！",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2022-02-24",
+    "verified_at": "2026-12-11",
+    "verification": "「迷宮のアンドローラ」を、曲調の変化と歌手像の更新から読む。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "1a03742bc3467fff58d7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "koizumi-kyoko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.908389+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/613507119/",
+    "title": "1980年にデビューした浜田朱里、山口百恵の引退と大いなる時代の変化",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2020-06-02",
+    "verified_at": "2026-12-11",
+    "verification": "引退を迎えた山口百恵とデビューした浜田朱里の位置をレコード制作の文脈から比較する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "922f818ad0ef9d07864f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "hamada-juri",
+      "yamaguchi-momoe"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.908848+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/120491099/",
+    "title": "オン・ジ・エッジのハラハラ感、松本伊代「センチメンタル・ジャーニー」",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2018-08-09",
+    "verified_at": "2026-12-11",
+    "verification": "「センチメンタル・ジャーニー」の危うい音程感と曲のキャラクターを聴き取る。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "83a82c782bd3c4379604",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "matsumoto-iyo"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.909315+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/726764906/",
+    "title": "三浦徳子の確信犯っぷり、河合奈保子のデビュー曲「大きな森の小さなお家」",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2019-01-06",
+    "verified_at": "2026-12-11",
+    "verification": "河合奈保子のデビュー曲の語り口を、三浦徳子の作詞から検討する。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "a4b45cbc5818188b469d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "kawai-naoko",
+      "miura-yoshiko"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.909782+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/481469790/",
+    "title": "岡田有希子と竹内まりや、80年代の革新が普遍化した「ファースト・デイト」",
+    "author_id": "writer-5e10aea7bec22ab4",
+    "published_at": "2019-10-28",
+    "verified_at": "2026-12-11",
+    "verification": "「ファースト・デイト」における竹内まりやの作曲と岡田有希子の歌の組み合わせを読む。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "KARL南澤",
+    "keywords": [
+      "1980年代",
+      "80年代",
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "6152fd706ceec58a1e62",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "okada-yukiko",
+      "takeuchi-mariya"
+    ],
+    "site_added_at": "2026-12-11T05:45:54.932359+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T05:46:12.910257+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b473a8dfe5d6d48bd4d6","https://www.cinra.net/article/column-201706-kpop","TWICEとBLACKPINK、韓流ブーム再燃を担うK-POP大型新人とは","writer-58eb4a591e095df3","2017-06-02",["twice","blackpink"],[],[],["kpop"],["history","music","industry"],"後藤美波",null,null,null,"CINRA","publisher"]];

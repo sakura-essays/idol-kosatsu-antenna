@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f6c6984e5f00ab611979","https://note.com/regal_hare1762/n/n84071b63f1a1","RINGO MUSIC FES．2025②","archive-558771638bf1581c","2025-10-06",["negicco","ringo-musume"],[],[],["jp-female"],["live","performance"]]];

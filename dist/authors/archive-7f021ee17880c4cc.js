@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dd191e290c3c82152ee8","https://entertainment2025.hatenablog.com/entry/2026/04/16/084633","アイドルの歴史で70年代、80年代を考える～山口百恵、ピンクレディ、松田聖子、花の82年組","archive-7f021ee17880c4cc","2026-04-16",["pink-lady","candies"],[],[],["jp-female"],["history","media","member"],null,null,["1970年代","70年代","1980年代","80年代"],["matsuda-seiko","yamaguchi-momoe"]]];

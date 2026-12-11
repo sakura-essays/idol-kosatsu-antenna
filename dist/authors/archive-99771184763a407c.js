@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f7b355561441cd817f33","https://kabuthomme.hatenablog.com/entry/2013/01/29/203000","未来は彼女たちの手の中に宿るか――でんぱ組.inc「W.W.D」に寄せて","archive-99771184763a407c","2013-01-29",["dempagumi-inc"],[],[],["jp-female"],["music","industry"],null,null,["1990年代","90年代"]]];

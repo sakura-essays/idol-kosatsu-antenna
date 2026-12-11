@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b519389fb442d38f84bd","https://akitachibanya.hatenadiary.jp/entry/2014/05/10/134158","BiS 5.6 ~渋谷WWW / BiS階段LAST GIG~","archive-5bdbea84b8baae78","2014-05-10",["bis-idol"],[],[],["jp-female"],["live","performance"]]];

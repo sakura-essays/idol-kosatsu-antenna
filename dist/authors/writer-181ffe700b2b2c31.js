@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5dcbed16fe5cf778051c","https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_1I4GS4a01/_article/-char/ja","ファンダムはどのように情報を拡散したのか？—ジャニーズ騒動期におけるTwitter分析—","writer-181ffe700b2b2c31","2026-07-17",[],[],[],["culture","starto"],["fandom","industry","media"],"村田 英理奈・中条 雅貴・鳥海 不二夫",null,null,null,"J-STAGE","research",null,"学会発表要旨"]];

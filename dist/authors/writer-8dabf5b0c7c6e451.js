@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4f53d52783eca2000015","https://reminder.top/588608833/","３人の現役女性アイドルが語る松田聖子「青い珊瑚礁」まだまだ気づいてないたくさんの魅力","writer-8dabf5b0c7c6e451","2025-07-01",[],[],[],["jp-female"],["member","music","performance"],"チャッピー加藤",null,["1980年代","80年代"],["matsuda-seiko"],"Re:minder","publisher",null,"座談会"]];

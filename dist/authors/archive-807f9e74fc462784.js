@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["938badf228ae1548c308","https://note.com/seint/n/nc6c30222d658","さくら学院2016年度卒業式に向けて2016年度（グループ全体）を考察する","archive-807f9e74fc462784","2017-03-14",["sakura-gakuin"],[],[],["jp-female"],["history","performance"]]];
