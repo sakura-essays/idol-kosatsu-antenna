@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ad6dd2f3d43c161c7e51","https://jceiger.hatenadiary.org/entry/20141209/1418093461","Negicco｢光のシュプール」ウイークリー5位速報値2万枚、2万枚、2万枚。Tパレのイタダキへ","archive-3fa4f36362eb704f","2014-12-09",["negicco"],[],[],["jp-female"],["industry","history","music"]]];

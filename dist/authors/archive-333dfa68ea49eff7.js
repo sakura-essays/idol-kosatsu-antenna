@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["693169dac9e4c5792433","https://xxaffettoxx.hatenablog.com/entry/2015/09/20/142336","Endless SHOCKでライバル役を演じてほしいジャニーズ5選","archive-333dfa68ea49eff7","2015-09-20",["koichi-domoto"],[],[],["jp-male"],["media","performance","fandom"]]];

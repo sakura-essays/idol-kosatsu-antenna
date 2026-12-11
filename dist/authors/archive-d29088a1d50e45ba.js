@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2cc7bac3ea8cfc8ef52e","https://risacchi.hatenablog.com/entry/20120430/1335795114","【PV感想】AKB48 26thシングル「真夏のSounds good!」&NMB48 4thシングル「ナギイチ」","archive-d29088a1d50e45ba","2012-04-30",["akb48","nmb48"],[],[],["48"],["music","media","performance"]]];

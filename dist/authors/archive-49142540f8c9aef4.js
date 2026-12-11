@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2e84a5c4fca70fc5ce5f","https://chimadinho.hatenablog.com/entry/20121205/p1","ハロプロ楽曲大賞2012の話。","archive-49142540f8c9aef4","2012-12-05",["hello-project"],[],[],["hello"],["music","performance"]]];

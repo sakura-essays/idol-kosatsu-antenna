@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2a23d4c1b5676b8ab3b1","https://philluminati.hatenadiary.org/entry/20130611/p1","SUPER☆GiRLS 生誕3周年記念SP アイドルストリートカーニバル 日本武道館 〜超絶少女たちの挑戦2013〜","archive-437081f7c95990ec","2013-06-11",["supagirl"],[],[],["jp-female"],["live","performance","history"]]];

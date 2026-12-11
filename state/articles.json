@@ -1092680,28 +1092680,31 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "66580e9c40cd3f86d2cd",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "taiyo-to-ciscomoon",
       "tokyo-girls-style"
     ],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "performance",
+      "media"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T13:02:16.143682+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:23.347632+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00"
   },
   {
     "url": "https://aerodynamik.hatenablog.com/entry/20150304/p1",
@@ -1092736,28 +1092739,31 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "0c207eced8d4d8d38847",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "angerme",
       "tokyo-girls-style"
     ],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "hello",
       "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T13:02:16.144260+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:23.348417+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00"
   },
   {
     "url": "https://aerodynamik.hatenablog.com/entry/20150303/p1",
@@ -1093100,32 +1093106,30 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "8ba251938a725d90044c",
-    "status": "archive",
-    "reason": "historical_release_budget",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [
-      "akb48",
-      "momoclo",
-      "negicco",
       "perfume"
     ],
     "member_ids": [],
     "song_ids": [],
     "category_ids": [
-      "48",
-      "jp-female",
-      "stapla",
-      "stardust"
+      "jp-female"
     ],
-    "topic_ids": [],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
     "auto_candidate": "published",
     "decision": {
-      "result": "archive",
-      "method": "automatic",
-      "reason": "historical_release_budget",
-      "decided_at": "2026-12-03T13:02:16.148589+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:23.355205+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00"
   },
   {
     "url": "https://aerodynamik.hatenablog.com/entry/20150202/p1",
@@ -1869156,9 +1869160,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "tahara-toshihiko"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869167,7 +1869168,10 @@
       "decided_at": "2026-12-11T06:05:13.261579+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "tahara-toshihiko"
+    ]
   },
   {
     "url": "https://note.com/9451380790/n/n532c62784daf",
@@ -1869197,9 +1869201,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "komuro-tetsuya"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869208,7 +1869209,10 @@
       "decided_at": "2026-12-11T06:05:13.262218+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "komuro-tetsuya"
+    ]
   },
   {
     "url": "https://note.com/mi_sya313/n/n349d67df7838",
@@ -1869237,9 +1869241,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "komuro-tetsuya"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869248,7 +1869249,10 @@
       "decided_at": "2026-12-11T06:05:13.263015+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "komuro-tetsuya"
+    ]
   },
   {
     "url": "https://sotoboriumetarou.hatenablog.com/entry/2015/12/02/002817",
@@ -1869409,9 +1869413,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "mitsushima-hikari"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869420,7 +1869421,10 @@
       "decided_at": "2026-12-11T06:05:13.266443+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "mitsushima-hikari"
+    ]
   },
   {
     "url": "https://taku6100.hatenablog.com/entry/2013/11/17/232417",
@@ -1869445,9 +1869449,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "mitsushima-hikari"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869456,7 +1869457,10 @@
       "decided_at": "2026-12-11T06:05:13.267222+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "mitsushima-hikari"
+    ]
   },
   {
     "url": "https://tearofmermaid.hatenablog.com/entry/2017/03/18/022516",
@@ -1869482,9 +1869486,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "mitsushima-hikari"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869493,7 +1869494,10 @@
       "decided_at": "2026-12-11T06:05:13.267929+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "mitsushima-hikari"
+    ]
   },
   {
     "url": "https://hiko1985.hatenablog.com/entry/2016/05/21/032639",
@@ -1869518,9 +1869522,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "mitsushima-hikari"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869529,7 +1869530,10 @@
       "decided_at": "2026-12-11T06:05:13.268627+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "mitsushima-hikari"
+    ]
   },
   {
     "url": "https://ami-go40.hatenablog.com/entry/2016/05/13/233420",
@@ -1869554,9 +1869558,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "mitsushima-hikari"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869565,7 +1869566,10 @@
       "decided_at": "2026-12-11T06:05:13.269304+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "mitsushima-hikari"
+    ]
   },
   {
     "url": "https://huurai0.hatenablog.com/entry/2016/10/07/182350",
@@ -1869737,9 +1869741,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "nishikiori-kazukiyo"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869748,7 +1869749,10 @@
       "decided_at": "2026-12-11T06:05:13.272907+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "nishikiori-kazukiyo"
+    ]
   },
   {
     "url": "https://reminder.top/690588019/",
@@ -1869819,9 +1869823,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-b31b171618f8237c"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869830,7 +1869831,10 @@
       "decided_at": "2026-12-11T06:05:13.274495+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-b31b171618f8237c"
+    ]
   },
   {
     "url": "https://realsound.jp/2015/07/post-3779.html",
@@ -1869862,9 +1869866,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-b31b171618f8237c"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869873,7 +1869874,10 @@
       "decided_at": "2026-12-11T06:05:13.275289+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-b31b171618f8237c"
+    ]
   },
   {
     "url": "https://realsound.jp/2022/06/post-1045650.html",
@@ -1869980,9 +1869984,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-b31b171618f8237c"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1869991,7 +1869992,10 @@
       "decided_at": "2026-12-11T06:05:13.277881+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-b31b171618f8237c"
+    ]
   },
   {
     "url": "https://www.cinra.net/article/202408-takenakanatsumi_imgwyk",
@@ -1870021,9 +1870025,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-0717ca6ba0a12df1"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870032,7 +1870033,10 @@
       "decided_at": "2026-12-11T06:05:13.278667+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-0717ca6ba0a12df1"
+    ]
   },
   {
     "url": "https://www.cinra.net/article/202212-idolish7part1_gtmnmcl",
@@ -1870179,9 +1870183,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-ac71102677f66f6f"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870190,7 +1870191,10 @@
       "decided_at": "2026-12-11T06:05:13.281819+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-ac71102677f66f6f"
+    ]
   },
   {
     "url": "https://www.cinra.net/article/interview-201408-awadol",
@@ -1870294,10 +1870298,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-8482614b0a68589a",
-      "historical-ac71102677f66f6f"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870306,7 +1870306,11 @@
       "decided_at": "2026-12-11T06:05:13.284110+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-8482614b0a68589a",
+      "historical-ac71102677f66f6f"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/458",
@@ -1870335,10 +1870339,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-8482614b0a68589a",
-      "historical-ac71102677f66f6f"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870347,7 +1870347,11 @@
       "decided_at": "2026-12-11T06:05:13.285000+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-8482614b0a68589a",
+      "historical-ac71102677f66f6f"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/45073",
@@ -1870415,9 +1870419,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-ec69f206a3a9ea00"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870426,7 +1870427,10 @@
       "decided_at": "2026-12-11T06:05:13.286820+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-ec69f206a3a9ea00"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/20819",
@@ -1870535,9 +1870539,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-b56845cb35cbe4b298"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870546,7 +1870547,10 @@
       "decided_at": "2026-12-11T06:05:13.289339+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/1197",
@@ -1870579,9 +1870583,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-b56845cb35cbe4b298"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870590,7 +1870591,10 @@
       "decided_at": "2026-12-11T06:05:13.290179+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/947",
@@ -1870623,9 +1870627,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-b56845cb35cbe4b298"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870634,7 +1870635,10 @@
       "decided_at": "2026-12-11T06:05:13.290981+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/4313",
@@ -1870667,9 +1870671,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-b56845cb35cbe4b298"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870678,7 +1870679,10 @@
       "decided_at": "2026-12-11T06:05:13.291921+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ]
   },
   {
     "url": "https://realsound.jp/2015/04/post-3033.html",
@@ -1870748,9 +1870752,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "nakai-masahiro"
-    ],
     "site_added_at": "2026-12-11T06:04:43.258645+00:00",
     "decision": {
       "result": "published",
@@ -1870759,7 +1870760,10 @@
       "decided_at": "2026-12-11T06:05:13.293590+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "nakai-masahiro"
+    ]
   },
   {
     "url": "https://realsound.jp/2014/09/post-1400.html",
@@ -1870795,6 +1870799,5525 @@
       "method": "human",
       "reason": "元記事を確認・掲載承認済み",
       "decided_at": "2026-12-11T06:05:13.294396+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kind.hatenadiary.org/entry/20080419/p1",
+    "title": "Perfumeサポ７ヶ月を振り返る。",
+    "author_id": "kind",
+    "published_at": "2008-04-19",
+    "verified_at": "2026-12-11",
+    "verification": "ブレイク前後の7か月を当時のファンが振り返り、現場の広がりと自身の期待の変化を記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5771c37ddb11b993cdc1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.154565+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xh52.hatenadiary.org/entry/20070913/p1",
+    "title": "#209 アイドリング大相撲九月場所 千秋楽",
+    "author_id": "archive-8350e1eb87d9bf09",
+    "published_at": "2007-09-13",
+    "verified_at": "2026-12-11",
+    "verification": "番組の相撲企画の進行とメンバーの応答を、放送時の細部に即して観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "82c1d854d8c471ffa95a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "idol-ing"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.155181+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20080606/1212754804",
+    "title": "愛のバランスは 大抵 不安定/KAT-TUN3rd雑感",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2008-06-06",
+    "verified_at": "2026-12-11",
+    "verification": "三枚目のアルバムを、曲の展開やメンバーごとの声を頼りに聴く同時代評。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4923ff965fd619e57d4b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "kat-tun"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.155828+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mimemyme.hatenadiary.org/entry/20081110/1226295297",
+    "title": "巷で噂のBeautiful daysですが",
+    "author_id": "archive-1ff72f30bfd270fc",
+    "published_at": "2008-11-10",
+    "verified_at": "2026-12-11",
+    "verification": "当時のシングルを、作りと歌声の印象に即して聴き、ファンとしての評価を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8795d1afa282135a0858",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "arashi"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.156414+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://jceiger.hatenadiary.org/entry/20141209/1418093461",
+    "title": "Negicco｢光のシュプール」ウイークリー5位速報値2万枚、2万枚、2万枚。Tパレのイタダキへ",
+    "author_id": "archive-3fa4f36362eb704f",
+    "published_at": "2014-12-09",
+    "verified_at": "2026-12-11",
+    "verification": "当時のチャートとレーベルの動きを手掛かりに、Negiccoの作品が届く範囲の変化を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ad6dd2f3d43c161c7e51",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "negicco"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "industry",
+      "history",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.157130+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://g-rokkor.hatenadiary.org/entry/2011/09/25/165734",
+    "title": "AKB48「フライングゲット」劇場盤個別握手会（110925）",
+    "author_id": "g-rokkor",
+    "published_at": "2011-09-25",
+    "verified_at": "2026-12-11",
+    "verification": "劇場盤握手会で会話と待ち時間がどう組み立てられたか、初期2010年代の接触イベントを参加者目線で記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a5a29248c21e311365e3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.157777+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nhokuto.hatenadiary.org/entry/20100826/1282832635",
+    "title": "ハロプロエッグ＠汐留AXステージ 8/26 幽霊と平野智美",
+    "author_id": "nhokuto",
+    "published_at": "2010-08-26",
+    "verified_at": "2026-12-11",
+    "verification": "汐留の新人ステージでの平野智美の立ち位置を、見つけた経緯や表現とともに記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4df9555438418ed92e3c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-trainees"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-301ee1c9a1da1976"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.158453+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kairaiongaku.hateblo.jp/entry/20121231/hpma2012loftplasone",
+    "title": "第11回ハロプロ楽曲大賞2012結果発表イベントに行って来た。",
+    "author_id": "kairaiongaku",
+    "published_at": "2012-12-31",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の結果発表会場で、特定の曲への反応や支持のまとまり方を観察する。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "005a8b24ef0e8a285d2d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.159089+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenadiary.org/entry/20050929/p1",
+    "title": "腕相撲対決 (弱い Ver.) in モーニング娘。 + Berryz工房",
+    "author_id": "hello-bc096dde88705a0e",
+    "published_at": "2005-09-29",
+    "verified_at": "2026-12-11",
+    "verification": "番組の対決企画の見せ方や、対戦中のメンバーの振る舞いの違いを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "913d9b2d9caa163a951a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "morning",
+      "berryz"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "media",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.159828+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://g-rokkor.hatenadiary.org/entry/2011/10/23/002013",
+    "title": "東京女子流 CONCERT*01 『Limited addiction』（111022）",
+    "author_id": "g-rokkor",
+    "published_at": "2011-10-23",
+    "verified_at": "2026-12-11",
+    "verification": "初期の単独公演での演目と歌を観察し、その時期のグループのステージを記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "db7059474f167fe929ba",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.160490+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://crossroad-2010.hatenadiary.org/entry/20120702/1341238286",
+    "title": "さくら学院 1st DVD ＜ＳＭＩＬＥ＞発売記念イベント 参加",
+    "author_id": "archive-ee3d6677848d392e",
+    "published_at": "2012-07-02",
+    "verified_at": "2026-12-11",
+    "verification": "DVDの発売時に開かれた場で、映像に残ったステージを出演者と観客がどう振り返ったかを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b59250557037d8cbd7dd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "history",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.161126+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kairaiongaku.hateblo.jp/entry/20141231/hpma14loftplusone",
+    "title": "第13回ハロプロ楽曲大賞’14結果発表イベントに行って来た。",
+    "author_id": "kairaiongaku",
+    "published_at": "2014-12-31",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の楽曲の集計会場に出席した筆者が、票の傾きと客席の反応を振り返る。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ef72b5eee6e36b5cfc89",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.161757+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nankai50000.seesaa.net/article/201405article_2.html",
+    "title": "田原俊彦の名曲「ラブ・シュプール」を最高の音で楽しむ",
+    "author_id": "archive-15fec23192e491d7",
+    "published_at": "2014-05-26",
+    "verified_at": "2026-12-11",
+    "verification": "曲の印象と聴取条件を照らしながら、田原俊彦が歌った「ラブ・シュプール」を聴く。",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "29511a1a566136156815",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "toshihiko-tahara"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "tahara-toshihiko"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.162365+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20100106/1262780092",
+    "title": "ジャニーズ楽曲対象2009",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2010-01-06",
+    "verified_at": "2026-12-11",
+    "verification": "2009年の楽曲の個人投票と選んだ理由から、同時代の歌を聴き比べる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "e1fa1632ba4c6efebd62",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.162927+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20091005/1254731572",
+    "title": "大逆転は恋の常識 信じてみなよ/SMAP 008〜TACOMAXをおすすめの巻",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2009-10-05",
+    "verified_at": "2026-12-11",
+    "verification": "『SMAP 008』を曲ごとに聴き、楽曲と五人の声が作る作品の特徴を考える。",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f9de508f56e6c263c87a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.163585+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nhokuto.hatenadiary.org/entry/20110121/1295631131",
+    "title": "AKB48 リクエストアワーセットリストベスト100 2011 /サテライト中継・新時代のアイドル現場/AKBというモンスター",
+    "author_id": "nhokuto",
+    "published_at": "2011-01-21",
+    "verified_at": "2026-12-11",
+    "verification": "中継を通じて参加したリクエストアワーから、2000年代の劇場と当時の現場の違いを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "28afd8ccf4ef9e24a7c4",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "live",
+      "industry",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.164350+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nhokuto.hatenadiary.org/entry/20101215/1292436484",
+    "title": "12/15 モーニング娘。コンサートツアー2010秋 〜ライバル サバイバル〜 亀井絵里・ジュンジュン・リンリン卒業スペシャル@横浜アリーナ/流れ行く時間と必然性の物語",
+    "author_id": "nhokuto",
+    "published_at": "2010-12-15",
+    "verified_at": "2026-12-11",
+    "verification": "三人の卒業公演を観て、離れるメンバーと続くグループの時間をどう受け止めたかを記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "fdd25ec3c78bd3499a2b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "morning"
+    ],
+    "member_ids": [
+      "kamei-eri",
+      "jun-jun",
+      "lin-lin"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "history",
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "jun-jun",
+      "kamei-eri",
+      "lin-lin"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.165261+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/11/28/000910",
+    "title": "東京パフォーマンスドール ZEPP TOUR 2014秋 〜DANCE SUMMIT”1×0”ver2.0〜ファイナルを見てきた。",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-11-28",
+    "verified_at": "2026-12-11",
+    "verification": "再始動後の公演で、踊り続ける構成と曲をつなぐ演出がどう機能したかを観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a5c661b8c0764367cd4c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-performance-doll"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.166012+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/2014/08/11/222050",
+    "title": "ジャニーズ舞台における「Show must go on」の変遷とは…",
+    "author_id": "sasagimame",
+    "published_at": "2014-08-11",
+    "verified_at": "2026-12-11",
+    "verification": "ジャニーズの舞台で繰り返される言葉が、異なる公演でどう役割を変えたかをたどる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5a6b435b5b4e49d8955b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.166662+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/20130825/1377446783",
+    "title": "Johnny's Film Festa 2013 - 中堅ジャニーズから学ぶ仕事論",
+    "author_id": "sasagimame",
+    "published_at": "2013-08-25",
+    "verified_at": "2026-12-11",
+    "verification": "イベントでの発言と実例から、中堅メンバーが仕事をどのように引き受けていたかを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d66ceb3865f621845a95",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "industry",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.167321+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kichinosuke.hatenadiary.org/entry/20070721/bohken",
+    "title": "ザ・冒険王 アイドリング!!!スペシャルライブ",
+    "author_id": "archive-c4e8bdb2ba8c2f7c",
+    "published_at": "2007-07-21",
+    "verified_at": "2026-12-11",
+    "verification": "お台場の屋外ステージを観覧した筆者が、当時の選曲と番組の外での見え方を記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f58b5254e3c767305c8d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "idol-ing"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.167930+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://g-rokkor.hatenadiary.org/entry/2011/11/18/003631",
+    "title": "東京女子流×ももいろクローバーZ",
+    "author_id": "g-rokkor",
+    "published_at": "2011-11-18",
+    "verified_at": "2026-12-11",
+    "verification": "二組が一緒に出演した時のステージで、選曲や見せ方の違いを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "1516aeb0eee18e502faa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style",
+      "momoclo"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "stapla",
+      "stardust"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.168507+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://g-rokkor.hatenadiary.org/entry/2011/10/31/005001",
+    "title": "AKB48「風は吹いている」劇場盤個別握手会（111030）",
+    "author_id": "g-rokkor",
+    "published_at": "2011-10-31",
+    "verified_at": "2026-12-11",
+    "verification": "劇場盤の握手会での実際の進行とやりとりを、2011年の参加者視点で残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b3b1765cd2334b5fbe8b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.169146+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://philluminati.hatenadiary.org/entry/20130611/p1",
+    "title": "SUPER☆GiRLS 生誕3周年記念SP アイドルストリートカーニバル 日本武道館 〜超絶少女たちの挑戦2013〜",
+    "author_id": "archive-437081f7c95990ec",
+    "published_at": "2013-06-11",
+    "verified_at": "2026-12-11",
+    "verification": "結成3周年の武道館で、曲、演出、グループの立ち位置がどう変化したかを観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2a23d4c1b5676b8ab3b1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "supagirl"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.169891+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kairaiongaku.hateblo.jp/entry/20151231/hpma15loftplusone",
+    "title": "第14回ハロプロ楽曲大賞’15結果発表イベントに行って来た",
+    "author_id": "kairaiongaku",
+    "published_at": "2015-12-31",
+    "verified_at": "2026-12-11",
+    "verification": "2015年の結果発表を、作品への評価が客席でどんな反応を生んだかと共に記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2e8b6af73100135826e2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.170509+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20110201/1296565754",
+    "title": "山下智久という屈強な美について",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2011-02-01",
+    "verified_at": "2026-12-11",
+    "verification": "山下智久の外見だけでなく、立ち姿や見せ方の印象を2011年時点の視聴経験から言葉にする。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d868881a568088563d37",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tomohisa-yamashita"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "yamashita-tomohisa"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.171077+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20111119/1321679074",
+    "title": "テゴマス「テゴマスのまほう」／KinKi Kids「K album」／関ジャニ∞「FIGHT」",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2011-11-19",
+    "verified_at": "2026-12-11",
+    "verification": "同じ時期に出た三作品を比較し、歌声の重なりとアルバムの音楽性が異なることを記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "82d7bc450e0d1977acaa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "kinki",
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.171794+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://crossroad-2010.hatenadiary.org/entry/20120707/1341666332",
+    "title": "［イベント］BABYMETAL「ヘドバ行脚ー！！」@大阪 難波ROCKETS",
+    "author_id": "archive-ee3d6677848d392e",
+    "published_at": "2012-07-07",
+    "verified_at": "2026-12-11",
+    "verification": "大阪での初期の現場を、会場の条件と歌唱・演目の届き方から記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a00cbfb93ce652d76aae",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.172445+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://crossroad-2010.hatenadiary.org/entry/20120708/1341748475",
+    "title": "［イベント］BABYMETAL「ヘドバ行脚ー！！」@愛知 ell.SIZE",
+    "author_id": "archive-ee3d6677848d392e",
+    "published_at": "2012-07-08",
+    "verified_at": "2026-12-11",
+    "verification": "愛知での初期公演について、観客とステージの距離や曲の反応を同時代の視点で記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "491542e32b66cfd2c648",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.173097+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenadiary.org/entry/20070603/p1",
+    "title": "ハロプロメンバーの名前にまつわるエトセトラ",
+    "author_id": "hello-bc096dde88705a0e",
+    "published_at": "2007-06-03",
+    "verified_at": "2026-12-11",
+    "verification": "名前の呼ばれ方や字の違いを個別例から見て、ファンの表記と試みを観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "eac8ecbbc2532cb1c1e6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.173692+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenadiary.org/entry/20070725/p1",
+    "title": "モーニング娘。のうち適当な者を挙げよ",
+    "author_id": "hello-bc096dde88705a0e",
+    "published_at": "2007-07-25",
+    "verified_at": "2026-12-11",
+    "verification": "メンバーを指す用語の文脈から、当時のモーニング娘。の見え方を考察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "09395de5db3d3fd7ac1d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "morning"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "history",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.174293+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kind.hatenadiary.org/entry/20080428/p3",
+    "title": "オレ的Perfume10大ニュース（上）",
+    "author_id": "kind",
+    "published_at": "2008-04-28",
+    "verified_at": "2026-12-11",
+    "verification": "当時のファンが選んだ活動の節目に、その時期のテレビや現場での受容を残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8bc2c54239aab109321e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.174872+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenadiary.org/entry/20070716/p2",
+    "title": "外国人がハロプロをリミックスするとこうなる",
+    "author_id": "hello-bc096dde88705a0e",
+    "published_at": "2007-07-16",
+    "verified_at": "2026-12-11",
+    "verification": "国外のファンによるリミックスの具体例から、受け手が音を組み替える文化を紹介する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2ec766df56409333a9b1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "creators",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.175454+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://setagaya.hatenadiary.org/entry/20100529/p2",
+    "title": "まなみのりさ１stアルバム『みんな元気ィ! 』発売記念イベント",
+    "author_id": "archive-5c3f6691a5ddaf47",
+    "published_at": "2010-05-29",
+    "verified_at": "2026-12-11",
+    "verification": "広島のグループの初アルバム期を、発売イベントの曲とステージを観た人の記録で補う。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d77bb1a04faafe773b12",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "manami-no-risa"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.176094+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://skicco.hateblo.jp/entry/20121016/p1",
+    "title": "東京女子流 「東京女子流 ROAD TO BUDOKAN プレライブ presented by PigooHD」 横浜BLITZ(18:45-)",
+    "author_id": "skicco",
+    "published_at": "2012-10-16",
+    "verified_at": "2026-12-11",
+    "verification": "初武道館に向かう時期の横浜公演を、ライブ構成と歌唱を見て振り返る。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b132608d6744fe2addb1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.176889+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kind.hatenadiary.org/entry/20080429/p1",
+    "title": "Perfumeトリビュートを考えてみた。",
+    "author_id": "kind",
+    "published_at": "2008-04-29",
+    "verified_at": "2026-12-11",
+    "verification": "楽曲を別の人がカバーすると仮定し、それぞれの曲が持つ音や表現を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8f5150fba0d4c17a3eaf",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "creators"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.177469+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20120102/p1",
+    "title": "ハロプロ楽曲大賞2011結果発表イベントと結果考察的なアレ",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2012-01-02",
+    "verified_at": "2026-12-11",
+    "verification": "2011年の投票結果を、支持が集まった曲と筆者の聴き方の違いから考察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "7d74e3a9516f3fde7f68",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.178104+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://crossroad-2010.hatenadiary.org/entry/20120729/1343524284",
+    "title": "［イベント］ さくら学院 公開授業 『サマースクール2012』前期日程 １日目 その２",
+    "author_id": "archive-ee3d6677848d392e",
+    "published_at": "2012-07-29",
+    "verified_at": "2026-12-11",
+    "verification": "公開授業形式の公演で、立ち位置やメンバーが話を受け渡す方法を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d606226ea49dec98e70b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.178796+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20110104/p1",
+    "title": "ハロプロ楽曲大賞2010結果発表イベントと結果考察的なアレ",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2011-01-04",
+    "verified_at": "2026-12-11",
+    "verification": "2010年の楽曲大賞結果を、作品ごとの反応と投票者の好みの違いからたどる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b67f1cbfbc22077f24d1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.179408+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20130129/1359430257",
+    "title": "ジャニーズ楽曲大賞2012投票",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2013-01-29",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の個人投票で選んだ作品の、歌や曲の進行の印象を具体的に記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "7f2adedce0457248a005",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.179972+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20140101/1388576421",
+    "title": "ジャニーズ楽曲大賞2013投票",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2014-01-01",
+    "verified_at": "2026-12-11",
+    "verification": "2013年の投票曲を選び、歌と作りの違いを同時代の短評で比較する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "0dd321ede4bd8277f7cd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.180521+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20111227/1324986701",
+    "title": "ジャニーズ楽曲大賞2011投票",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2011-12-27",
+    "verified_at": "2026-12-11",
+    "verification": "2011年の楽曲を曲ごとの魅力やグループの声の違いに即して選評する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2ef81323c1568eb92f92",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.181074+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://milanooo.hatenablog.com/entry/2015/11/06/153233",
+    "title": "Japonismは聴くジャニーズ批評",
+    "author_id": "archive-664b856acc1344c8",
+    "published_at": "2015-11-06",
+    "verified_at": "2026-12-11",
+    "verification": "アルバム『Japonism』を、旧ジャニーズの曲の系譜と嵐が引き受けた表現から論じる。",
+    "keywords": [
+      "1970年代",
+      "70年代",
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "aafd1d98a138962e56f3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "arashi"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.181645+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenadiary.org/entry/20071117/p1",
+    "title": "モーニング娘。の楽曲と食べ物",
+    "author_id": "hello-bc096dde88705a0e",
+    "published_at": "2007-11-17",
+    "verified_at": "2026-12-11",
+    "verification": "食べ物が登場する歌詞や演出を集め、曲の生活感や当時のイメージとの関係を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4c973c40746fc227bf92",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "morning"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.182245+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://skicco.hateblo.jp/entry/2014/10/28/233000",
+    "title": "Dorothy Little Happy（ドロシーリトルハッピー）と東京女子流の4年ぶりツーマンライヴ「J-GIRL POP WAVE -LIVE 20141028- プロトタイプ」を観てきました",
+    "author_id": "skicco",
+    "published_at": "2014-10-28",
+    "verified_at": "2026-12-11",
+    "verification": "4年ぶりのツーマンを観覧し、それまでの選曲やステージの作りがどう変わったかを記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "cd8db8131555f375f1ed",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style",
+      "dorothy-little-happy"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.183137+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://skicco.hateblo.jp/entry/20121222/p1",
+    "title": "ついに年齢解禁（笑）！東京女子流「TOKYO GIRLS′ STYLE『LIVE AT BUDOKAN 2012』」に行ってきました",
+    "author_id": "skicco",
+    "published_at": "2012-12-22",
+    "verified_at": "2026-12-11",
+    "verification": "武道館のステージで、曲と構成が初期のグループ像をどう見せたかをその日に記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "1979d79cbd91a3b68a44",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.183893+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kind.hatenadiary.org/entry/20080508/p1",
+    "title": "Perfumeを応援したくなる理由：観客との関係性",
+    "author_id": "kind",
+    "published_at": "2008-05-08",
+    "verified_at": "2026-12-11",
+    "verification": "ブレイク時のPerfumeを応援する理由を、舞台と観客が作る関係の具体例から考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "376dfffa112977f94cde",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.184492+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20090604/1244114616",
+    "title": "SMAPという文脈を理解するために",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2009-06-04",
+    "verified_at": "2026-12-11",
+    "verification": "後からグループを聴くときに必要なテレビ・音楽の文脈を、当時の筆者なりに整理する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ab490b243626bb3b7bc7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.185072+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20090421/1240319697",
+    "title": "SMAPという学問",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2009-04-21",
+    "verified_at": "2026-12-11",
+    "verification": "SMAPについて話す人ごとに共通する前提が異なることから、知り方やファンの距離を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ff5bd355e21437f963bb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.185602+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://lovemachines.hatenadiary.org/entry/20140409/1396981805",
+    "title": "「家」を失ったSMAPの来し方と行く末（「笑っていいとも！」最終回感想に代えて）",
+    "author_id": "archive-cc583ebd31515167",
+    "published_at": "2014-04-09",
+    "verified_at": "2026-12-11",
+    "verification": "『笑っていいとも！』の終了を、SMAPとテレビの関係を考え直す契機にした当時の論考。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ba2dd0083d0cc72aec07",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "history",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.186285+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://taku6100.hatenablog.com/entry/2011/11/06/225531",
+    "title": "満島ひかり賛 ……映画『一命』を見る価値のあるものにしているのは……",
+    "author_id": "auto-5bb62e00d401a06d",
+    "published_at": "2011-11-06",
+    "verified_at": "2026-12-11",
+    "verification": "『一命』における役の演じ方を具体的な場面から観察し、作品に与えた効果を論じる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "6b3054839998f8a83b65",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.186976+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://taku6100.hatenablog.com/entry/2014/03/07/201842",
+    "title": "映画『ハロー！純一』 ……ピンヒールにミニスカートの満島ひかりが新鮮……",
+    "author_id": "auto-5bb62e00d401a06d",
+    "published_at": "2014-03-07",
+    "verified_at": "2026-12-11",
+    "verification": "『ハロー！純一』の役における服装、動き、子役に対する芝居の印象を評する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d3f6f1b406d6e310ec51",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.187675+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://tomobrick.hatenablog.com/entry/20071224/1198455852",
+    "title": "木村カエラ、Superfly、鈴木亜美joins中田ヤスタカ、鈴木亜美 joins BUFFALO DAUGHTER、BONNIE PINK、直枝政広。",
+    "author_id": "archive-0455a617e0720f95",
+    "published_at": "2007-12-24",
+    "verified_at": "2026-12-11",
+    "verification": "複数名義のコラボ曲を同時期に聴き、鈴木亜美の声とサウンドの関係を比較する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "79d2c1a00b32e0346670",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakata-yasutaka",
+      "suzuki-ami"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.188460+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://milanooo.hatenablog.com/entry/2014/01/15/194324",
+    "title": "ジャニーズ楽曲大賞2013",
+    "author_id": "archive-664b856acc1344c8",
+    "published_at": "2014-01-15",
+    "verified_at": "2026-12-11",
+    "verification": "楽曲大賞の投票に、2013年の歌唱と音の好みを曲ごとの説明付きで記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f4621df25743d15aa096",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.189031+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kagekina-replica.hatenablog.com/entry/2015/08/12/114048",
+    "title": "JUMP担がV6担に紹介してみた。第3回「楽曲～Hey!Say!JUMP編～」",
+    "author_id": "archive-6b770a842d837205",
+    "published_at": "2015-08-12",
+    "verified_at": "2026-12-11",
+    "verification": "別グループのファンに曲を紹介する形で、Hey! Say! JUMPを各曲の違いから説明する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "dd3329ab31eaaf217daa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hey-say-jump",
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.189725+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mika610.hatenablog.com/entry/20100105/1262706137",
+    "title": "ジャニーズ楽曲大賞2009",
+    "author_id": "archive-0c1409b287fbd553",
+    "published_at": "2010-01-05",
+    "verified_at": "2026-12-11",
+    "verification": "2009年の投票を、収録曲の印象、歌い方、グループの異なる表現を踏まえて記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5cdf97b49a6df7336f99",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.190292+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2014/05/03/200956",
+    "title": "2013年にV6にハマり出した私が何となくハマりきれてないと感じる理由",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2014-05-03",
+    "verified_at": "2026-12-11",
+    "verification": "V6を聴き始めた人が、長く応援してきたファンとの距離と自分の入り口を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b3ca7ff2aac6bc2892ce",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.190954+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2015/01/12/173259",
+    "title": "私のジャニーズ楽曲大賞2014",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2015-01-12",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の旧ジャニーズ楽曲を、複数のグループの曲に対する具体的な評とともに選ぶ。",
+    "origin": "manual",
+    "status": "published",
+    "id": "156cf9c2bb269e419be0",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.191512+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2014/11/05/235127",
+    "title": "V6ファン見習いが『Sky's The Limit』を語る",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2014-11-05",
+    "verified_at": "2026-12-11",
+    "verification": "「Sky's The Limit」を初めて聴く側の視点から、声と曲の展開を細部まで評する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a33e4446766b077bc821",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.192140+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2014/10/17/150113",
+    "title": "Hey!Say!JUMPとジャニーズWESTは嵐と関ジャニ∞のような関係になればいい",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2014-10-17",
+    "verified_at": "2026-12-11",
+    "verification": "グループ間に成立する関係を、ファンが比較しながら当時期待したかたちを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b4ce341adebf46de7f99",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hey-say-jump",
+      "west",
+      "arashi",
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "industry",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.192857+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2014/03/02/232753",
+    "title": "私のジャニーズ楽曲大賞2013",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2013-12-31",
+    "verified_at": "2026-12-11",
+    "verification": "2013年に支持した楽曲を、ジャンルや歌い方に対する判断を交えて記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "eac109cb91d86d1ddc96",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.193438+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2015/02/01/154525",
+    "title": "私とジャニーズとインターネット",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2015-02-01",
+    "verified_at": "2026-12-11",
+    "verification": "インターネットとファン活動が重なった時期に、作品の知り方やファン同士の接点がどう変わったかを振り返る。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3d073c81cbdbcb61c7b3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.194005+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2015/09/21/210807",
+    "title": "V6ファン見習い3年目の私がV6について改めて考えてみる。",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2015-09-21",
+    "verified_at": "2026-12-11",
+    "verification": "三年かけてV6を聴いた過程から、自分が評価する表現とグループの変化を考え直す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "c349170d50a32fc1a668",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.194632+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://omguyz.hatenablog.com/entry/2015/12/07/232136",
+    "title": "WOWOWでV6を見た",
+    "author_id": "sd-e656c3bb625db51d",
+    "published_at": "2015-12-07",
+    "verified_at": "2026-12-11",
+    "verification": "放送された公演を観て、カメラが映す身体の動きとライブ映像の見え方を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "93b9a7273e01f49443fb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "media",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.195210+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/11/24/131209",
+    "title": "村上信五のアイドル感と関ジャニ∞のアイドル性を考えてみる。",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-11-24",
+    "verified_at": "2026-12-11",
+    "verification": "村上信五を入口に、テレビでの役割と舞台上で見えるグループのアイドル性を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "306190ffe7325cc189c8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [
+      "murakami-shingo"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "murakami-shingo"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.195856+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/11/08/021515",
+    "title": "関ジャニズムとは",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-11-08",
+    "verified_at": "2026-12-11",
+    "verification": "『関ジャニズム』の音が、当時のグループの個性をどう捉えているかを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ce48069e187310ca21fb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.196387+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/11/18/173502",
+    "title": "ライブで感じた関ジャニズム",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-11-18",
+    "verified_at": "2026-12-11",
+    "verification": "実際に観たライブを、曲とステージの動き、グループのアルバムの表現から読む。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3aa7c2e2cfcf29ebeba2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.196952+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/05/16/000000",
+    "title": "ジャニーズのもつシンメという文化について。",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-05-16",
+    "verified_at": "2026-12-11",
+    "verification": "「シンメ」という組み合わせを、舞台での配置とファンの見方を結び付けながら考察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "272f3a4a16862160fddf",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "performance",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.197543+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/09/23/020100",
+    "title": "渋谷すばると三馬鹿と。",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-09-23",
+    "verified_at": "2026-12-11",
+    "verification": "渋谷すばると同世代メンバーの関係が、グループの表現に出る場面を観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "68503f1a78a7423286e2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "shibutani-subaru"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.198102+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/06/05/134623",
+    "title": "渋谷すばる、動く。",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-06-05",
+    "verified_at": "2026-12-11",
+    "verification": "渋谷すばるの身体の動きと歌唱が結び付くところを、当時の表現から見ている。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a41d0e5e890d4a831a76",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "shibutani-subaru"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.198631+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/20130114/1358182438",
+    "title": "ジャニーズワールド演出の元ネタめも （２）",
+    "author_id": "sasagimame",
+    "published_at": "2013-01-14",
+    "verified_at": "2026-12-11",
+    "verification": "舞台演出で参照された公演や先行事例を手掛かりに、演目の系譜をたどる。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "5a9f2d6cf674e16c3f6f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.199235+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/20130804/1375630049",
+    "title": "V6 Concert tour2013 Oh! My! Goodnes! を今更振り返る",
+    "author_id": "sasagimame",
+    "published_at": "2013-08-04",
+    "verified_at": "2026-12-11",
+    "verification": "公演後に選曲や演出を振り返り、V6の歌と身体表現がステージでどう機能したかを読む。",
+    "origin": "manual",
+    "status": "published",
+    "id": "beb283a217a0e998cd68",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.199925+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/20130106/1357490282",
+    "title": "ジャニーズワールド演出の元ネタめも （１）",
+    "author_id": "sasagimame",
+    "published_at": "2013-01-06",
+    "verified_at": "2026-12-11",
+    "verification": "舞台演出の中で引き継がれた演目と構成を、他作品の情報を参照しながら記録する。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "47bdca5c7f91eb4ff26b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.200518+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/2015/02/02/010656",
+    "title": "『2015新春ジャニーズ・ワールド』ストーリーのメモ的な何か",
+    "author_id": "sasagimame",
+    "published_at": "2015-02-02",
+    "verified_at": "2026-12-11",
+    "verification": "新春公演の筋書きと舞台の見せ方を細かく再構成し、同時点の演出を記録する。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "785c4689a363ba7e398d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.201149+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/2015/11/27/182503",
+    "title": "SMAPは少年漫画の世界をつくったのか",
+    "author_id": "sasagimame",
+    "published_at": "2015-11-27",
+    "verified_at": "2026-12-11",
+    "verification": "少年漫画のような物語とSMAPの関係を、当時のテレビとファンの受け取り方から検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "89cd01aab084b5bd7ce9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "history",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.201798+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/2015/02/21/111409",
+    "title": "V6ファンアンケート(3) V6が気になったきっかけは？",
+    "author_id": "sasagimame",
+    "published_at": "2015-02-21",
+    "verified_at": "2026-12-11",
+    "verification": "ファンがグループに入った経路をアンケートの回答例から考察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "33d96633e948faa782d3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.202438+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/20131027/1382889040",
+    "title": "ABC座2013 ジャニーズ伝説 @日生劇場 10/14 13:00〜",
+    "author_id": "sasagimame",
+    "published_at": "2013-10-27",
+    "verified_at": "2026-12-11",
+    "verification": "『ジャニーズ伝説』の場面配置や実演に注目し、事務所の歴史を舞台がどう作るかを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b729d873ff48dc40fd19",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "abc-z"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "performance",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.203098+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sasagimame.hatenablog.com/entry/2014/04/21/003141",
+    "title": "ジャニーズとインターネットの関係ってどんな感じだっけ (2014年4月現在)",
+    "author_id": "sasagimame",
+    "published_at": "2014-04-21",
+    "verified_at": "2026-12-11",
+    "verification": "公式サイトの運用や画像などの扱いを通じ、2014年当時の事務所とネットの関係を整理する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "dda19b95df4115d74e7e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.203765+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://salty24.hatenablog.com/entry/2015/01/04/020315",
+    "title": "ジャニーズ楽曲大賞2014に投票しました",
+    "author_id": "archive-86c40ca86781190c",
+    "published_at": "2015-01-04",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の楽曲への投票により、聴き続けた曲と評価した理由を残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d1b71ad2a682c5d8baba",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.204344+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pritznn.hatenablog.com/entry/20130112/1357939386",
+    "title": "ジャニーズ楽曲大賞2012",
+    "author_id": "starto-6429b5968fb7cda7",
+    "published_at": "2013-01-12",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の票を曲ごとの歌・録音・構成に対する短評付きで記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "441edeb3db95d0467b74",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.204901+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://tomobrick.hatenablog.com/entry/20071204/1196780351",
+    "title": "ジャニーズ楽曲大賞2007",
+    "author_id": "archive-0455a617e0720f95",
+    "published_at": "2007-12-04",
+    "verified_at": "2026-12-11",
+    "verification": "2007年時点で支持した楽曲を、好きになった理由の分かる文章で並べる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "76f878d11ae6dbbcb5fa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.205441+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2015/01/21/005931",
+    "title": "ジャニーズ楽曲大賞2014に投票したよ",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2015-01-21",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の個人楽曲投票を、支持した理由とグループをまたぐ選曲付きで記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "14cb968cfc3e3279f03f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.206026+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2015/01/15/011637",
+    "title": "ジャニーズWEST 1st コンサート 一発めぇぇぇぇぇぇぇ！",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2015-01-15",
+    "verified_at": "2026-12-11",
+    "verification": "初コンサートでの選曲、構成、複数の声と客席との関係を同時代の筆者が記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5cbb5195ca8337e36b8e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "west"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.206678+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2015/05/17/003508",
+    "title": "ジャニーズWEST 1st Tour パリピポ",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2015-05-17",
+    "verified_at": "2026-12-11",
+    "verification": "最初期のツアーを、歌、客席の様子、公演におけるグループの見せ方に即して観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "fcc6110769f3398858c9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "west"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.207285+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2014/01/16/023201",
+    "title": "ジャニーズ楽曲大賞2013に投票してみた",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2014-01-16",
+    "verified_at": "2026-12-11",
+    "verification": "2013年の投票曲を、筆者が聴いた音と歌声の印象とともに記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "32e493dec355a0f75f21",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.207871+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2015/09/19/101258",
+    "title": "A.B.C-Z Summer Paradaise in TDC",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2015-09-19",
+    "verified_at": "2026-12-11",
+    "verification": "A.B.C-Zの公演を曲順と舞台上の身体表現に着目して記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4fb10b3e4665b8937afa",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "abc-z"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.208479+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siestasuki.hatenablog.com/entry/20140121/1390242947",
+    "title": "ジャニーズ楽曲大賞2013",
+    "author_id": "archive-2b589be2cecee3b2",
+    "published_at": "2014-01-21",
+    "verified_at": "2026-12-11",
+    "verification": "男性アイドルの曲をグループ横断で聴き、耳に残った曲と理由を2013年の投票とともに残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "33096aea17f9386ce889",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.209042+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siestasuki.hatenablog.com/entry/20150109/1420810788",
+    "title": "ジャニーズ楽曲大賞2014",
+    "author_id": "archive-2b589be2cecee3b2",
+    "published_at": "2015-01-09",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の楽曲に対する聴取体験を、曲の選出理由を添えてまとめる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d3ce5600387da0ab125e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.209595+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://soooodium.hatenablog.com/entry/20101231/1293760651",
+    "title": "ジャニーズ楽曲大賞2010に投票しました",
+    "author_id": "archive-124babbc19a142da",
+    "published_at": "2010-12-31",
+    "verified_at": "2026-12-11",
+    "verification": "2010年の選曲を、歌唱と楽曲そのものへの個人評が読める形で記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "fce07a2b4eb86957de26",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.210181+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://tedpapa.hatenablog.com/entry/2014/01/20/055016",
+    "title": "松田聖子の全盛、前田敦子の全盛、渡辺麻友の全盛（KC）",
+    "author_id": "tedpapa",
+    "published_at": "2014-01-20",
+    "verified_at": "2026-12-11",
+    "verification": "三人の「全盛」がどう見えるかを、異なる時代のファン経験と結び付けて考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3810437ab892171ef84d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "history",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "maeda-atsuko",
+      "matsuda-seiko",
+      "p-95c867b3d44adab8d2"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.210814+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://110kin.hatenablog.com/entry/2014/05/20/081651",
+    "title": "(速報前)AKB48選抜総選挙2014大予想",
+    "author_id": "archive-a63eba272fb3407b",
+    "published_at": "2014-05-20",
+    "verified_at": "2026-12-11",
+    "verification": "開票前の具体的なデータ・経験を手掛かりに予想し、総選挙がどう読まれたかを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b26a56cd46ac304647b1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "industry",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.211419+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://yuu1111.hatenablog.com/entry/2007/12/05/165939",
+    "title": "ジャニーズ楽曲大賞2007",
+    "author_id": "starto-e523eb9611e31cf7",
+    "published_at": "2007-12-05",
+    "verified_at": "2026-12-11",
+    "verification": "2007年時点の男性アイドル楽曲を、個人的な選曲理由とともに残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "dfc3bd0ccdbe0d81b49f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.212027+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://110kin.hatenablog.com/entry/2014/07/06/225810",
+    "title": "［ネタバレ］『DOCUMENTARY of AKB48 The time has come 少女たちは、今、その背中に何を思う？』を見てきました",
+    "author_id": "archive-a63eba272fb3407b",
+    "published_at": "2014-07-06",
+    "verified_at": "2026-12-11",
+    "verification": "ドキュメンタリーを通じ、物語を編集する仕方とグループの関係を読み解く。",
+    "origin": "manual",
+    "status": "published",
+    "id": "c8a400ad3cf9ee18ae54",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "media",
+      "industry",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.212840+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://aerodynamik.hatenablog.com/entry/20100916/p1",
+    "title": "上京したてのPerfumeが中田ヤスタカと最初に録音した3曲とは＠Perfume LOCKS! 100909",
+    "author_id": "aerodynamik",
+    "published_at": "2010-09-16",
+    "verified_at": "2026-12-11",
+    "verification": "公開ラジオの発言を手掛かりに、初期録音と中田ヤスタカとの制作を同時代に検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2bf35e0928c3e4361efe",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakata-yasutaka"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.213572+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://aerodynamik.hatenablog.com/entry/20110225/p1",
+    "title": "中田ヤスタカ「Perfume3人の合わさった時の声が今凄くいい」＠Marquee Vol.83",
+    "author_id": "aerodynamik",
+    "published_at": "2011-02-25",
+    "verified_at": "2026-12-11",
+    "verification": "当時の制作者の談話から、三人の声を合わせた制作で何が聞かれていたかを検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "93d49a6a80395aa35275",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakata-yasutaka"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.214281+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://aerodynamik.hatenablog.com/entry/20140115/p1",
+    "title": "観覧記録 Perfume 4th Tour in DOME 「LEVEL3」＠東京ドーム",
+    "author_id": "aerodynamik",
+    "published_at": "2014-01-15",
+    "verified_at": "2026-12-11",
+    "verification": "ドーム公演での演出、曲のつなぎと客席からの見え方を現場で記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b4bcd7a14a60bddf21a3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.214966+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://aerodynamik.hatenablog.com/entry/20141027/p1",
+    "title": "観覧記録 東京女子流 TGS Discography in October 4th Album「Killing Me Softly」＠赤坂BLITZ",
+    "author_id": "aerodynamik",
+    "published_at": "2014-10-27",
+    "verified_at": "2026-12-11",
+    "verification": "アルバム曲をまとめて演じた赤坂公演を、曲の並びとライブでの音に着目して観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "30565d90ae856e42962d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.215761+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://aerodynamik.hatenablog.com/entry/20140928/p1",
+    "title": "観覧記録 東京女子流 HARDBOILED NIGHT 第3夜「Devil in a Blue Dress 青いドレスの女」＠赤坂BLITZ",
+    "author_id": "aerodynamik",
+    "published_at": "2014-09-28",
+    "verified_at": "2026-12-11",
+    "verification": "音楽と芝居が組み合わさった公演で、演出と各曲の配置を観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4526e997e6d4b8316223",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.216538+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://aerodynamik.hatenablog.com/entry/20141028/p1",
+    "title": "観覧記録 東京女子流 HARDBOILED NIGHT 第4夜 「Farewell, My Lovely さらば愛しき女よ」＠赤坂BLITZ",
+    "author_id": "aerodynamik",
+    "published_at": "2014-10-28",
+    "verified_at": "2026-12-11",
+    "verification": "シリーズの別公演を、演目の違いとステージ上の動きと共に記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5549354b97ac529de560",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.217326+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20101208/p1",
+    "title": "「第9回ハロプロ楽曲大賞2010」投票",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2010-12-08",
+    "verified_at": "2026-12-11",
+    "verification": "2010年のハロプロ曲を、選んだ曲に対する具体的な印象と理由付きで残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ef8a00f1b96d38ce7f22",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.217921+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20111130/p1",
+    "title": "第10回ハロプロ楽曲大賞2011〜アイドル楽曲部門〜",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2011-11-30",
+    "verified_at": "2026-12-11",
+    "verification": "ハロプロ外の2011年の曲を、選評とともに収めた当時の横断的な聴取記録。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3ccaa1f3590832c66619",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.218521+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20121206/p1",
+    "title": "「第11回ハロプロ楽曲大賞2012」投票",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2012-12-06",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の投票曲を、アレンジ、歌唱、印象の違いに即して並べる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b5cca7a5744a187511c9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.219112+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenablog.com/entry/2013/12/19/hpremix2013",
+    "title": "2013年に聴いたハロプロリミックス",
+    "author_id": "archive-66d604e0628d55c5",
+    "published_at": "2013-12-19",
+    "verified_at": "2026-12-11",
+    "verification": "2013年に聴いたファンリミックスの具体的な音と、曲へのアプローチの違いを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "7428809476ea41b86865",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "creators",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.219700+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluephobos.hatenablog.com/entry/2013/12/05/hpma2013entry",
+    "title": "第 12 回ハロプロ楽曲大賞 2013 投票",
+    "author_id": "archive-66d604e0628d55c5",
+    "published_at": "2013-12-05",
+    "verified_at": "2026-12-11",
+    "verification": "2013年に投票した曲に対し、曲の選び方や当時の聴こえ方を短評にまとめる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "69509e47d88e03e56af7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.220301+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hosimi.hatenablog.com/entry/20131221/p1",
+    "title": "Negicco X'mas Party 2013＠新潟LOTS（12/20）",
+    "author_id": "archive-f8d2bebe1dac59bf",
+    "published_at": "2013-12-21",
+    "verified_at": "2026-12-11",
+    "verification": "新潟の2013年公演の曲・演出・観客の反応を会場から記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "59fd5cc809f3fb1e169e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "negicco"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.220957+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hosimi.hatenablog.com/entry/20131223/p1",
+    "title": "Negicco × 2.5D「NegiSUMMIT vol.8」（12/23）",
+    "author_id": "archive-f8d2bebe1dac59bf",
+    "published_at": "2013-12-23",
+    "verified_at": "2026-12-11",
+    "verification": "Negiccoが別の規模や客層で演じたイベントを、曲とトークの印象を含め観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ca7730d4d35d1736f04c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "negicco"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "fandom",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.221605+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://journeytune.hatenablog.com/entry/2014/04/04/221311",
+    "title": "2013年度さくら学院卒業式—そして僕らはまた新年度を迎える",
+    "author_id": "archive-835eca3f59231be2",
+    "published_at": "2014-04-04",
+    "verified_at": "2026-12-11",
+    "verification": "2013年度卒業式を、四人がグループで担った役割と最後の公演での表現の双方から振り返る。",
+    "origin": "manual",
+    "status": "published",
+    "id": "712d564b686627bcdbe1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "live",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-95211a96ca374408",
+      "historical-ee591ddfa8b8787f",
+      "historical-fb1df95908758e65",
+      "p-686c35c88bae891af9"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.222265+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://journeytune.hatenablog.com/entry/2013/10/27/073624",
+    "title": "10/24 ひめキュンフルーツ缶 シークレットアコースティックライブ",
+    "author_id": "archive-835eca3f59231be2",
+    "published_at": "2013-10-27",
+    "verified_at": "2026-12-11",
+    "verification": "アコースティックの公演で、普段のライブとは異なる歌の聞こえ方と楽曲の印象を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8ef36a19642e86b74c1f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "himekyun-fruit-can"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.222920+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://journeytune.hatenablog.com/entry/2013/12/18/030744",
+    "title": "12.8 さくら学院 デビュー3周年記念ライブ",
+    "author_id": "archive-835eca3f59231be2",
+    "published_at": "2013-12-18",
+    "verified_at": "2026-12-11",
+    "verification": "3周年のライブを観て、当時のメンバーの見せ方と選曲・寸劇の構成を記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "9b2567b80c5fc485381c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.223519+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://journeytune.hatenablog.com/entry/20131019/1382167230",
+    "title": "ひめキュンフルーツ缶 - 情熱、エモーション。",
+    "author_id": "archive-835eca3f59231be2",
+    "published_at": "2013-10-19",
+    "verified_at": "2026-12-11",
+    "verification": "ひめキュンフルーツ缶の音源を、ロックとアイドルの表現の交差から掘り下げる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "155442032a53d17a3ec7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "himekyun-fruit-can"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.224121+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://journeytune.hatenablog.com/entry/2014/07/20/002938",
+    "title": "『DOCUMENTARY of AKB48 The time has come 少女たちは、今、その背中に何を想う？』感想",
+    "author_id": "archive-835eca3f59231be2",
+    "published_at": "2014-07-20",
+    "verified_at": "2026-12-11",
+    "verification": "ドキュメンタリーの編集で描かれたグループと人物を、視聴した筆者が当時の現場と照らす。",
+    "origin": "manual",
+    "status": "published",
+    "id": "fad4b5148525b00c770e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "media",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.224889+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://meeeres.hatenablog.com/entry/20070808/1186508188",
+    "title": "Perfume @カエラジ",
+    "author_id": "archive-cbfd2808319ddbe8",
+    "published_at": "2007-08-08",
+    "verified_at": "2026-12-11",
+    "verification": "ラジオで放送された内容と当時の活動を重ね、初期のPerfumeがどう紹介されたか記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "7242ed919f0302068b39",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "music",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.225443+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://meeeres.hatenablog.com/entry/20070811/1186764751",
+    "title": "Perfume の受け入れられ方（実践編）",
+    "author_id": "archive-cbfd2808319ddbe8",
+    "published_at": "2007-08-11",
+    "verified_at": "2026-12-11",
+    "verification": "2007年の露出とリスナーの反応を手掛かりに、Perfumeが広がった経路を同時代に考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "7b2f88e092c44d0cdff9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "industry",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.226043+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mirokristel.hatenablog.com/entry/2013/02/26/004018",
+    "title": "PASSPO☆@赤坂ブリッツ／山本精一@東高円寺UFO CLUB 2013.2.24 (sun)",
+    "author_id": "archive-61ea42fa3f99a4a8",
+    "published_at": "2013-02-26",
+    "verified_at": "2026-12-11",
+    "verification": "赤坂の公演で、楽曲のロック色とアイドルのステージ上の見え方を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8d546678b5589e7a0953",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "passpo"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.226755+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://natsuiro17.hatenablog.com/entry/2014/11/25/210700",
+    "title": "道重さゆみさん卒業に寄せて",
+    "author_id": "archive-571594b1af07c84a",
+    "published_at": "2014-11-25",
+    "verified_at": "2026-12-11",
+    "verification": "卒業の時点で、道重さゆみがグループでどう見えてきたかをファンの記憶から捉え直す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "e16b67b06b0df53a5717",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "morning"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "michishige-sayumi"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.227312+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://oktn7260.hatenablog.com/entry/2015/12/09/232533",
+    "title": "ハロプロ楽曲大賞'15 ～お気に入り10曲を選んでみた～",
+    "author_id": "archive-ec9874c5496353f3",
+    "published_at": "2015-12-09",
+    "verified_at": "2026-12-11",
+    "verification": "お気に入りの10曲を、音の特徴や好みを具体的に述べて選ぶ同時代の個人評。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f3f667e9c5daecf2f835",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.227950+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/01/11/000000",
+    "title": "2014年アイドル楽曲大賞（インディーズ/地方アイドル楽曲部門）の結果をちょっと考えてみた。",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-01-11",
+    "verified_at": "2026-12-11",
+    "verification": "地方・インディーズ部門の得票を眺め、多様な現場の曲がどう評価されたかを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3bde6e7ec157e59a69e6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "industry",
+      "music",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.228644+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/06/17/143850",
+    "title": "東京女子流2年ぶり2度目の日比谷野外音楽堂でのライブ",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-06-17",
+    "verified_at": "2026-12-11",
+    "verification": "二度目の日比谷野音での曲の展開やステージと客席のやりとりを、現地の視点から論じる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4b52fc142dc6e67366c5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.229263+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://pinkslip-idol.hatenablog.com/entry/2014/03/17/000000",
+    "title": "東京女子流主演映画『5つ数えれば君の夢』感想",
+    "author_id": "archive-3113d633f9c68917",
+    "published_at": "2014-03-17",
+    "verified_at": "2026-12-11",
+    "verification": "主演映画を観て、メンバーが普段の公演とは別の場でどう見えたかを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b0212d8429441c0ac393",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.229860+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kagekina-replica.hatenablog.com/entry/2015/08/23/172329",
+    "title": "JUMP担がV6担に聞いてみた",
+    "author_id": "archive-6b770a842d837205",
+    "published_at": "2015-08-23",
+    "verified_at": "2026-12-11",
+    "verification": "別グループを応援する筆者が、V6ファンの回答から曲や出演者の知られ方の違いをたどる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "b42b1a63d4881d19704d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "v6",
+      "hey-say-jump"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.230426+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://kagekina-replica.hatenablog.com/entry/2015/07/10/195053",
+    "title": "JUMP担がV6担に紹介してみた。第2回「兄組弟組～Hey!Say!JUMP編～」",
+    "author_id": "archive-6b770a842d837205",
+    "published_at": "2015-07-10",
+    "verified_at": "2026-12-11",
+    "verification": "Hey! Say! JUMPの内部で使われる「兄組・弟組」を、V6ファンに説明できるよう歴史から整理する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d6be90bfdc76ca190950",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hey-say-jump",
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.231126+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mika610.hatenablog.com/entry/20130113/1358054979",
+    "title": "ジャニーズ楽曲大賞2012 に投票しました！",
+    "author_id": "archive-0c1409b287fbd553",
+    "published_at": "2013-01-13",
+    "verified_at": "2026-12-11",
+    "verification": "曲名と投票の理由を記録し、当時の個人が男性アイドルの何を聴いていたかを示す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ea23e132cc4b7cfd94e7",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.231726+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://milanooo.hatenablog.com/entry/2015/01/06/151046",
+    "title": "ジャニーズワールド2012をふりかえる",
+    "author_id": "archive-664b856acc1344c8",
+    "published_at": "2015-01-06",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の舞台を場面ごとに再訪し、登場するグループや演出による語りを論じる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5d5fe384daba9cde4fa5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "performance",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.232299+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://risacchi.hatenablog.com/entry/20120430/1335795114",
+    "title": "【PV感想】AKB48 26thシングル「真夏のSounds good!」&NMB48 4thシングル「ナギイチ」",
+    "author_id": "archive-d29088a1d50e45ba",
+    "published_at": "2012-04-30",
+    "verified_at": "2026-12-11",
+    "verification": "同時期に発表された二組のMVを比べ、曲に対する出演者の見せ方や編集の差を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2cc7bac3ea8cfc8ef52e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "akb48",
+      "nmb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "music",
+      "media",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.233051+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://seiyuu.hatenablog.com/entry/20041215/p3",
+    "title": "声優アイドル論 id:tori_nekoさん（12/13・14日） [FROM：山口在住者のヲタ雑記]",
+    "author_id": "archive-dbfef80076d06708",
+    "published_at": "2004-12-15",
+    "verified_at": "2026-12-11",
+    "verification": "別の書き手の議論を受け、2004年時点の声優アイドルを業界とファンがどう捉えていたかを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5022537649de7be7edce",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "industry",
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.233769+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://seiyuu.hatenablog.com/entry/20041217/p2",
+    "title": "続・声優アイドル論？",
+    "author_id": "archive-dbfef80076d06708",
+    "published_at": "2004-12-17",
+    "verified_at": "2026-12-11",
+    "verification": "声優アイドルをめぐる当時の相互批評の続編。歌、役と本人への支持がどこで交わるかを検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d3226d38959f94d94291",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "industry",
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.234305+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://salty24.hatenablog.com/entry/2015/12/26/185207",
+    "title": "ジャニーズ楽曲大賞2015に投票しました",
+    "author_id": "archive-86c40ca86781190c",
+    "published_at": "2015-12-26",
+    "verified_at": "2026-12-11",
+    "verification": "2015年の選曲とファンの評価を、複数の作品への短評として記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "6307fc80d7f630d29cdd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.234888+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://salty24.hatenablog.com/entry/2015/12/30/114854",
+    "title": "ジャニーズワールド2015-16 12/14夜・12/19夜【その1】",
+    "author_id": "archive-86c40ca86781190c",
+    "published_at": "2015-12-30",
+    "verified_at": "2026-12-11",
+    "verification": "同じ舞台の複数公演を観て、演目と配役の見え方を比較しながら記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f8578470bfda59e502d0",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "performance",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.235518+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sotoboriumetarou.hatenablog.com/entry/2015/11/21/233430",
+    "title": "〔観覧日記〕Negiccoと、ツーマンにくりだそうツアー！！！(ゲスト：the band apart)",
+    "author_id": "archive-941c91f77a414e82",
+    "published_at": "2015-11-21",
+    "verified_at": "2026-12-11",
+    "verification": "バンドとのツーマン公演で、二組の音楽がステージと客席でどう出会ったかを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "57138cf1a2c450a66f4e",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "negicco"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.236242+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2015/07/14/164042",
+    "title": "A.B.C-Z Early summer concert",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2015-07-14",
+    "verified_at": "2026-12-11",
+    "verification": "公演の構成とメンバーによる踊り・曲の解釈から、A.B.C-Zのステージの特徴を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "34ce3148743bb53c43b6",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "abc-z"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.236844+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://siesta721105.hatenablog.com/entry/2015/06/08/233108",
+    "title": "ジャニーズ銀座2015 E(Snow Man)",
+    "author_id": "archive-29a6b2f90f3430a0",
+    "published_at": "2015-06-08",
+    "verified_at": "2026-12-11",
+    "verification": "デビュー前グループの公演を、曲、振付と役割の配置から同時代の言葉で記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "edaae22c6ef672b9418d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "snowman"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.237455+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://tatesen.hatenablog.com/entry/2014/05/11/182424",
+    "title": "【テレビレビュー】「泣けるアイドリング!!! 自分で送って 自分で泣ける 自分へのファンレター」",
+    "author_id": "archive-4055857c7473d1dc",
+    "published_at": "2014-05-11",
+    "verified_at": "2026-12-11",
+    "verification": "番組の手紙の企画を細部まで見て、番組内で本人が何を語り、どう反応したかを検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "26642d7aa6a9c964d48f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "idol-ing"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.238180+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://akeras.hatenablog.com/entry/2015/06/07/175226",
+    "title": "A.B.C-Zは好きかい？",
+    "author_id": "archive-4e042942cb50bf0e",
+    "published_at": "2015-06-07",
+    "verified_at": "2026-12-11",
+    "verification": "当時のA.B.C-Zの曲やパフォーマンスを、入り口になった経験からファンが説明する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "5b05f6571617da9b51cf",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "abc-z"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.238751+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mellowmellow.hatenablog.com/entry/2014/12/15/014159",
+    "title": "これを買わずに2014年は終われないジャニーズDVD",
+    "author_id": "archive-166aa0fd84c8de1b",
+    "published_at": "2014-12-15",
+    "verified_at": "2026-12-11",
+    "verification": "2014年の映像作品を、楽曲の配置や舞台の映し方の違いが分かるように紹介する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "e32c8a87942f76eb77f1",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.239356+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mellowmellow.hatenablog.com/entry/2014/04/13/1455",
+    "title": "ジャニーズ舞台の名曲~知念侑李のダンスと重岡大毅の歌声~",
+    "author_id": "archive-166aa0fd84c8de1b",
+    "published_at": "2014-04-13",
+    "verified_at": "2026-12-11",
+    "verification": "ジャニーズの舞台曲を、知念の踊りと重岡の声を具体的に聞き分けながら振り返る。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4ce2f41b6c1e05f51b5a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hey-say-jump",
+      "west"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "chinen-yuri",
+      "shigeoka-daiki"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.240008+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mellowmellow.hatenablog.com/entry/2014/04/20/110639",
+    "title": "Mステ「ええじゃないか」最高に輝いてたジャニーズWEST",
+    "author_id": "archive-166aa0fd84c8de1b",
+    "published_at": "2014-04-20",
+    "verified_at": "2026-12-11",
+    "verification": "デビュー期の『Mステ』出演で、曲の節とグループの振る舞いがどう一体となったかを観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "64de817bb049567ccd20",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "west"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.240638+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mellowmellow.hatenablog.com/entry/2015/01/09/215903",
+    "title": "胸が高鳴ったジャニーズ楽曲2014",
+    "author_id": "archive-166aa0fd84c8de1b",
+    "published_at": "2015-01-09",
+    "verified_at": "2026-12-11",
+    "verification": "2014年に聴いた曲を、音や歌詞への具体的な反応とともに選出する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "41d081c0b232271ef9d0",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.241216+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://yuu1111.hatenablog.com/entry/2015/05/18/145223",
+    "title": "ジャニーズ銀座2015 トラジュクリエ①～そうさ僕らはスーパーボーイ！",
+    "author_id": "starto-e523eb9611e31cf7",
+    "published_at": "2015-05-18",
+    "verified_at": "2026-12-11",
+    "verification": "デビュー前のTravis Japanの舞台を、踊り・曲の構成と当日の見え方を含めて記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a9779a3ceff8c3e44bf8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "travis-japan"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.241878+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://yuu1111.hatenablog.com/entry/2015/05/19/142202",
+    "title": "ジャニーズ銀座2015 トラジュクリエ②～こんな好きな人に出逢う季節二度とない",
+    "author_id": "starto-e523eb9611e31cf7",
+    "published_at": "2015-05-19",
+    "verified_at": "2026-12-11",
+    "verification": "当時の舞台の後半演目について、メンバーの動きと曲の流れを現場から観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "266fcf17f32056102b82",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "travis-japan"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.242548+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://bluetone2016.hatenablog.com/entry/2012/02/08/212455",
+    "title": "Perfume 3rd Tour 「JPN」@さいたまスーパーアリーナ",
+    "author_id": "archive-862431949ec57244",
+    "published_at": "2012-02-08",
+    "verified_at": "2026-12-11",
+    "verification": "『JPN』ツアーの公演を観て、ステージの音や曲順、映像の見え方を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "ebc5c6caf972a36d3b72",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.243209+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20070924/p1",
+    "title": "ハロプロ楽曲大賞イベント終了",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2007-09-24",
+    "verified_at": "2026-12-11",
+    "verification": "楽曲大賞イベントでの選曲と当日の反応を、2000年代のファンの視点から記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "7c4a6f5d6fec4d874f6c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.243776+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hanzo510.hatenablog.com/entry/20061209/p1",
+    "title": "2006ハロプロ楽曲大賞への道・２",
+    "author_id": "hello-0dce052104fdab29",
+    "published_at": "2006-12-09",
+    "verified_at": "2026-12-11",
+    "verification": "2006年の候補曲を読み解き、その年の歌や曲に対する聴き手の基準を具体化する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f49554400aac39dfc107",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.244347+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xxaffettoxx.hatenablog.com/entry/2015/09/20/142336",
+    "title": "Endless SHOCKでライバル役を演じてほしいジャニーズ5選",
+    "author_id": "archive-333dfa68ea49eff7",
+    "published_at": "2015-09-20",
+    "verified_at": "2026-12-11",
+    "verification": "『Endless SHOCK』を見て、対する役にどんな声・動き・芝居を求めるかを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "693169dac9e4c5792433",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "koichi-domoto"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.244996+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://cackle7pm.hatenablog.com/entry/20120721/p2",
+    "title": "BABYMETAL初体験記「LEGEND~コルセット祭り~」＠目黒鹿鳴館",
+    "author_id": "archive-1a6adce7bee512f1",
+    "published_at": "2012-07-21",
+    "verified_at": "2026-12-11",
+    "verification": "鹿鳴館で初めて観たBABYMETALを、声・楽曲・衣装・観客への伝わり方から記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "a096830fff9085dcfe7a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "babymetal"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.245638+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://chimadinho.hatenablog.com/entry/20121205/p1",
+    "title": "ハロプロ楽曲大賞2012の話。",
+    "author_id": "archive-49142540f8c9aef4",
+    "published_at": "2012-12-05",
+    "verified_at": "2026-12-11",
+    "verification": "2012年の選曲を、好みと曲の評価がわかる個人評として記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "2e84a5c4fca70fc5ce5f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.246206+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://meeeres.hatenablog.com/entry/20090608/1244428817",
+    "title": "Perfume Night vol.5",
+    "author_id": "archive-cbfd2808319ddbe8",
+    "published_at": "2009-06-08",
+    "verified_at": "2026-12-11",
+    "verification": "当時のファン主催イベントで、どの曲が踊られ、どんな人が交流したかを記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "8d4b72fde85e8ae2c9ba",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "live",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.246769+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://meeeres.hatenablog.com/entry/20090509/1241848376",
+    "title": "Perfumeワンマンライブ『ディスコ！ディスコ！ディスコ！』記念前夜祭 非公式ファントークイベント＠阿佐ヶ谷ロフトA",
+    "author_id": "archive-cbfd2808319ddbe8",
+    "published_at": "2009-05-09",
+    "verified_at": "2026-12-11",
+    "verification": "非公式の公開トークで、音楽とファン文化についてどのような議論が交わされたかを記録する。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "a30e69edb39f9399056b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "perfume"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.247533+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hokko.hatenablog.com/entry/20131228/p1",
+    "title": "けちょめるモ！〜けちょん生誕祭☓ゆるめるモ！１周年記念〜in新宿MARZ",
+    "author_id": "archive-e389b35b162e079d",
+    "published_at": "2013-12-28",
+    "verified_at": "2026-12-11",
+    "verification": "グループ1周年の小規模な現場で、出演者とファンの関係がどう見えたかを記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "4bf1cc750856a026cdd9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "yurumerumo"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "fandom",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.248207+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hokko.hatenablog.com/entry/20131202/p1",
+    "title": "ハロプロ楽曲大賞2013",
+    "author_id": "archive-e389b35b162e079d",
+    "published_at": "2013-12-02",
+    "verified_at": "2026-12-11",
+    "verification": "2013年の投票曲を、楽曲の音と歌の印象を具体的に述べて選ぶ。",
+    "origin": "manual",
+    "status": "published",
+    "id": "6665c773f32ae0b85269",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hello-project"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello"
+    ],
+    "topic_ids": [
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.248774+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://milanooo.hatenablog.com/entry/2015/09/21/232418",
+    "title": "アイドルと恋愛のコンプライアンス",
+    "author_id": "archive-664b856acc1344c8",
+    "published_at": "2015-09-21",
+    "verified_at": "2026-12-11",
+    "verification": "ファンから恋愛をどう受け取られるかと、仕事上求められるルールがどう関係するかを検討する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "fb6f2f2c07a8c5656e3b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "industry",
+      "fandom",
+      "media"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.249337+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mfluder.hatenablog.com/entry/20110211/p1",
+    "title": "11:00- 東京女子流「Love like candy floss」リリース記念インストアライブ USTREAM ishimaru soft 本店 7Fホールを見ながらだらだら書く",
+    "author_id": "mfluder",
+    "published_at": "2011-02-11",
+    "verified_at": "2026-12-11",
+    "verification": "Ustream中継を見ながら、初期曲の歌い方や会場のスクリーン越しの見え方を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "f05f6425ec70b33adb1f",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "performance",
+      "live"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.250207+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mfluder.hatenablog.com/entry/20110206/p2",
+    "title": "中江友梨のリベンジUSTREAM東京女子流公式USTREAM「中江友梨・小西彩乃のどないやねんトーク」を見ながらだらだら書く(15:00-17:00)",
+    "author_id": "mfluder",
+    "published_at": "2011-02-06",
+    "verified_at": "2026-12-11",
+    "verification": "初期配信で二人が会話をどう継ぎ、互いの得意な役割がどう見えたかを観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "64519a9b2bc30edb794b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-97aa2b1da47c9feb",
+      "historical-991e7e23dd7daf16"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.251030+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mfluder.hatenablog.com/entry/20110501/p1",
+    "title": "東京女子流 1st JAPAN TOUR 2011 -鼓動の秘密- @ 心斎橋クラブクアトロ",
+    "author_id": "mfluder",
+    "published_at": "2011-05-01",
+    "verified_at": "2026-12-11",
+    "verification": "初ツアーの大阪公演で、曲に対する歌・ダンスの受け持ちと客席からの見え方を記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "32f9bb1162fa59c3988a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.251733+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mfluder.hatenablog.com/entry/20110507/p2",
+    "title": "東京女子流 1st JAPAN TOUR 2011 -鼓動の秘密- @ 広島クラブクアトロ",
+    "author_id": "mfluder",
+    "published_at": "2011-05-07",
+    "verified_at": "2026-12-11",
+    "verification": "初ツアーの広島公演を、曲の仕上がりと広島の現場での表現を観察して記す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "36080cb3c95c77f618f4",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.252413+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mfluder.hatenablog.com/entry/20110731/p3",
+    "title": "東京女子流 LIVE*025『H・A・N・A・B・I』 を見ながらだらだら書く + ちょっとした感想",
+    "author_id": "mfluder",
+    "published_at": "2011-07-31",
+    "verified_at": "2026-12-11",
+    "verification": "2011年の公演を配信で観て、選曲、グループの表現とそれ以前の公演のつながりを考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "41931a875c2be165faf9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "tokyo-girls-style"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.253130+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2014/05/post-620.html",
+    "title": "A.B.C-Z五関、JUMP山田、キスマイ藤ヶ谷……ダンスに注目したい若手ジャニーズたち",
+    "author_id": "writer-2fac9748aef611ba",
+    "published_at": "2014-05-28",
+    "verified_at": "2026-12-11",
+    "verification": "三人のダンスを、各グループでの動きの見え方や強みから比べる。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "松下博夫",
+    "origin": "manual",
+    "status": "published",
+    "id": "12181eef13e119470122",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "abc-z",
+      "hey-say-jump",
+      "kis-my-ft2"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "fujigaya-taisuke",
+      "goseki-koichi",
+      "yamada-ryosuke"
+    ],
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.253874+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2014/03/post-352.html",
+    "title": "Kis-My-Ft2、CDセールス20万枚超の背景 ジャニーズ若手における“実験”の場に",
+    "author_id": "writer-33816b888bcaf3d0",
+    "published_at": "2014-03-18",
+    "verified_at": "2026-12-11",
+    "verification": "販売実績の背景を、当時の楽曲と事務所が若手に試した売り方の両方から考察する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "柴那典",
+    "origin": "manual",
+    "status": "published",
+    "id": "dbfcab169bc8ab29736b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "kis-my-ft2"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.254557+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2014/10/post-1618.html",
+    "title": "関ジャニ∞、クドカン＆銀杏BOYZ・峯田の提供曲で１位に “バカ過ぎて切ない”楽曲の持つ意義とは？",
+    "author_id": "writer-33816b888bcaf3d0",
+    "published_at": "2014-10-25",
+    "verified_at": "2026-12-11",
+    "verification": "提供作家の違いがグループの歌に何をもたらしたかを、具体的な曲の言葉と音から考える。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "柴那典",
+    "origin": "manual",
+    "status": "published",
+    "id": "0f062c914ebb73d2a3f2",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "creators",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:11:09.481247+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:11:35.255316+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"

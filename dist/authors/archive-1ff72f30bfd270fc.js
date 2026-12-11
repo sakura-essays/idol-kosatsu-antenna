@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8795d1afa282135a0858","https://mimemyme.hatenadiary.org/entry/20081110/1226295297","巷で噂のBeautiful daysですが","archive-1ff72f30bfd270fc","2008-11-10",["arashi"],[],[],["starto"],["music","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["26642d7aa6a9c964d48f","https://tatesen.hatenablog.com/entry/2014/05/11/182424","【テレビレビュー】「泣けるアイドリング!!! 自分で送って 自分で泣ける 自分へのファンレター」","archive-4055857c7473d1dc","2014-05-11",["idol-ing"],[],[],["jp-female"],["media","performance"]]];

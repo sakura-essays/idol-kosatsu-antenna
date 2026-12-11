@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fce07a2b4eb86957de26","https://soooodium.hatenablog.com/entry/20101231/1293760651","ジャニーズ楽曲大賞2010に投票しました","archive-124babbc19a142da","2010-12-31",[],[],[],["starto"],["music","performance"]]];

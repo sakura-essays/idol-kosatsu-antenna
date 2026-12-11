@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f58b5254e3c767305c8d","https://kichinosuke.hatenadiary.org/entry/20070721/bohken","ザ・冒険王 アイドリング!!!スペシャルライブ","archive-c4e8bdb2ba8c2f7c","2007-07-21",["idol-ing"],[],[],["jp-female"],["live","performance","history"]]];
