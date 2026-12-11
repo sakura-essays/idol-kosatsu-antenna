@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b9c95fc9430179dfda35","https://mikiki.tokyo.jp/articles/-/40482","K-POP第2世代の革命とは? 復活した2NE1や少女時代、KARA、東方神起、SUPER JUNIORらの功績を今こそ再評価","writer-a635932ad49ddd56","2025-02-04",["snsd","kara","tvxq","super-junior","2ne1"],[],[],["kpop"],["music","history","industry"],"まつもと たくお",null,null,null,"Mikiki","publisher"]];

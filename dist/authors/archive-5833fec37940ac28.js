@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["193d460d0303f3f8a65e","https://ameblo.jp/idolifesingingcafe/entry-12683435782.html","平成時代のアイドル 平成一桁時代を中心として","archive-5833fec37940ac28","2021-08-12",[],[],[],["culture"],["history","media","industry"]]];

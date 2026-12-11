@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3b6245304b53880cbd50","https://reminder.top/740903548/","【未唯mie インタビュー】ピンク・レディー新解釈！度肝を抜いた５拍子の「ペッパー警部」","writer-5bf0c5c13e715415","2023-03-01",["pink-lady"],[],[],["jp-female"],["creators","member","music","performance"],"金澤寿和",null,null,["historical-87a4ba41ab8f7e60"],"Re:minder","publisher",null,"インタビュー"]];

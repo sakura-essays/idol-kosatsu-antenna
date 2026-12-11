@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["97e4152f5de9a814e678","https://shueisha.online/articles/-/201436","《鈴木亜美×後藤真希》「朝、家を出るとファンの人がいて、授業が終わるとそこにいる」「寝る時間も考える時間も落ち込む時間もなかった」あみーゴとゴマキが語る25年前のアイドル事情","writer-1336f94f307bdcf8","2024-03-13",[],["goto-maki"],[],["jp-female"],["fandom","history","member"],"後藤真希・鈴木亜美",null,null,["goto-maki","suzuki-ami"],"集英社オンライン","publisher",null,"対談"]];

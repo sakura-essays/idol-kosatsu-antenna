@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6bb55f67331894b7b045","https://syuna1973.hatenablog.com/entry/2008/05/07/000000","ポリリズム / Perfume (2007)","archive-3c9443a958903593","2008-05-07",["perfume"],[],[],["jp-female"],["music","performance"]]];

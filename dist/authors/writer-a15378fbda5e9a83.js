@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3141c9c856caabba0567","https://reminder.top/459456936/","バク転できないジャニーズ、シブがき隊が「スシ食いねェ！」で極めたアイドル像","writer-a15378fbda5e9a83","2021-02-01",["shibugakitai"],[],[],["starto"],["performance","music","history"],"ﾐﾁｭﾙﾙ©︎たかはしみさお",null,null,null,"Re:minder","publisher"]];

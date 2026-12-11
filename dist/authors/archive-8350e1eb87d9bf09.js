@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4533ed6675151376379c","https://xh52.hatenadiary.org/entry/20070727/p2","#175 取材ング!!! 週刊ファミ通","archive-8350e1eb87d9bf09","2007-07-27",["idol-ing"],[],[],["jp-female"],["media","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8801306159a177532675","https://www.cinra.net/article/202205-briefing-btsrm_iktaycl","BTSのRMが苦悩を明かす。「アイドルというシステムは、人に成熟する時間を与えない」","writer-686e8139799b973e","2022-06-15",["bts"],[],[],["kpop"],["history","industry","member"],"生田綾",null,null,["historical-e11066131581f19c"],"CINRA","publisher"]];

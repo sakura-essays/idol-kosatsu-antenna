@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a03cd093e726d7127c52","https://omnivosounds.hatenablog.com/entry/ima2014","アイドル楽曲大賞2014 個人的な投票結果とか","archive-023a0e534b26e0ae","2014-12-05",[],[],[],["culture"],["music","history","performance"]]];

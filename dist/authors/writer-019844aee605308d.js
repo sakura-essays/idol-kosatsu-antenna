@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a71ffaf88ff6d55f478a","https://mikiki.tokyo.jp/articles/-/38866","Negicco『What A Wonderful World』20年の感慨を奏でるconnieの曲に感涙 上質で等身大なポップスを成立させた6年ぶりのフルアルバム","writer-019844aee605308d","2024-08-26",["negicco"],[],[],["jp-female"],["music","creators","history"],"澤田 大輔",null,null,null,"Mikiki","publisher"]];

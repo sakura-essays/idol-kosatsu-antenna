@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2b2f06d50db7f12ab7e9","https://bluetone2016.hatenablog.com/entry/2010/12/30/223700","MJ presents密着！Perfume ドーム5万人ライブへの挑戦","archive-862431949ec57244","2010-12-30",["perfume"],[],[],["jp-female"],["media","performance","live"]]];

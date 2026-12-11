@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["97f1c3525fc9a92396db","https://reminder.top/123883951/","工藤静香の終わりなき旅、黄砂に吹かれるトサカ前髪","writer-03ff97ecd44006b7","2019-09-06",[],[],[],["jp-female"],["history","media","member"],"上村彰子",null,null,["kudo-shizuka"],"Re:minder","publisher"]];

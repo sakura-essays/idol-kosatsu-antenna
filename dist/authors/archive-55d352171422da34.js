@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ee3a2e975c4d20279348","https://yama0507.hatenadiary.org/entry/20090923/1253711266","アイドリング!!! 6th LIVE『やーッ!おーッ!!ング!!!』","archive-55d352171422da34","2009-09-23",["idol-ing"],[],[],["jp-female"],["live","performance","history"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d85e24a615084798374b","https://reminder.top/119430877/","中森明菜の陰と陽。あまりクローズアップされない「Dear Friend」の魅力","writer-89091ebf93cf6c13","2022-06-11",[],[],[],["jp-female"],["member","music","performance"],"永江幸司",null,["1980年代","80年代"],["nakamori-akina"],"Re:minder","publisher"]];

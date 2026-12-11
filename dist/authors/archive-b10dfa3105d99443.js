@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["73a93530b1c5b59d6335","https://mimipon5.blog.fc2.com/blog-entry-17.html","山口百恵 引退会見から結婚まで 武道館コンサートの熱唱と永遠の人へ","archive-b10dfa3105d99443","2016-05-11",[],[],[],["jp-female"],["history","member","performance"],null,null,null,["yamaguchi-momoe"]]];

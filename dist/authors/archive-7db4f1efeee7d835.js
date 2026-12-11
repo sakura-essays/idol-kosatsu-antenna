@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c8d1bac2085d39e7700a","https://ameblo.jp/palerider216/entry-10621752762.html","ribbon「サイレント・サマー」のハプニング映像！","archive-7db4f1efeee7d835","2010-08-17",["ribbon-otome"],[],[],["jp-female"],["media","performance","history"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d8762e55e6d3d030e114","https://bluephobos.hatenablog.com/entry/2013/11/13/ima2013entry","第 2 回アイドル楽曲大賞 2013 投票","archive-66d604e0628d55c5","2013-11-13",[],[],[],["culture"],["music","history","performance"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["202beed7ffc1c4785a46","https://reminder.top/473824680/","竹内まりやがアイドルだった時代「不思議なピーチパイ」それは奇跡のグッドタイミング♪","writer-e5af6ecbca864a0c","2021-04-24",[],[],[],["jp-female"],["history","member","music"],"Nao",null,["1970年代","70年代"],["takeuchi-mariya"],"Re:minder","publisher"]];

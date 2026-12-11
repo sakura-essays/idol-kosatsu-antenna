@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b1b4906cf526db9b3f10","https://reminder.top/365504810/","工藤静香はなぜ進化し続けるのか？攻めのアルバム「Dynamic」が証明した圧倒的なタフネス","writer-297e95297356c75e","2026-07-01",[],[],[],["jp-female"],["history","member","music"],"臼井孝",null,null,["kudo-shizuka"],"Re:minder","publisher"]];

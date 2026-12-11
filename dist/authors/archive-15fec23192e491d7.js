@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bef45d3669d4af29e2e1","https://nankai50000.seesaa.net/article/201108article_3.html","田原俊彦の名曲を聴く","archive-15fec23192e491d7","2011-08-11",["toshihiko-tahara"],[],[],["jp-male"],["member","music","performance"],null,null,["1980年代","80年代"],["tahara-toshihiko"]]];

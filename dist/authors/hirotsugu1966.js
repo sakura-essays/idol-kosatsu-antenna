@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["f3b96048f8410572d7ad","https://note.com/hirotsugu1966/n/n71442ebe70b6","沢田研二「TOKIO」","hirotsugu1966","2026-11-03T00:00:00+00:00",["tokio"],[],[],["starto"],["performance"]]];
+window.ANTENNA.authorArticles=[["f3b96048f8410572d7ad","https://note.com/hirotsugu1966/n/n71442ebe70b6","沢田研二「TOKIO」","hirotsugu1966","2026-11-03T00:00:00+00:00",["tokio"],[],[],["starto"],["performance"],null,null,null,["sawada-kenji"]]];

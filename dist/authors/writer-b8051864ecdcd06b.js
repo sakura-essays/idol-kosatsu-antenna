@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["17bfbc70572de49f52f6","https://reminder.top/344063605/","増田惠子ソロ40周年の新曲、上田知華が作曲した「Et j’aime la vie ～ 今が好き」","writer-b8051864ecdcd06b","2022-05-26",["pink-lady"],[],[],["jp-female"],["creators","history","member","music"],"長井英治",null,null,["historical-79961d63a564a4fb","historical-8a98d012f2297219"],"Re:minder","publisher"]];

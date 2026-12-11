@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["12e9794aec0e08c0a319","https://journeytune.hatenablog.com/entry/2013/12/11/022547","2013年アイドル楽曲大賞／2013年ベストアイドルソング","archive-835eca3f59231be2","2013-12-11",[],[],[],["culture"],["music","history","performance"]]];

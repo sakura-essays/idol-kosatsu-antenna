@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a099d3e036384943f2d2","https://ameblo.jp/cherrycreekjp/entry-12552339283.html","アタシらもここらで一発？「Live Version」 CoCo","archive-9b03a0a136f6b36f","2007-01-06",["coco-otome"],[],[],["jp-female"],["music","performance"],null,null,["1980年代","80年代","1990年代","90年代"]]];

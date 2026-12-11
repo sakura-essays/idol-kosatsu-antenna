@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["983259fa6f815cb782f3","https://reminder.top/510509867/","最高視聴率 41.9％ 伝説の音楽番組「ザ・ベストテン」終焉へのカウントダウン","writer-1079e5a9fd582e9f","2023-12-23",[],[],[],["culture"],["media","history","industry"],"さかいけんじろう",null,null,null,"Re:minder","publisher"]];

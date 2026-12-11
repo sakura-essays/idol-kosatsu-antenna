@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["784b4a05f37a5ac899ad","https://captain-tanzawa.hatenablog.com/entry/20141230/1419965884","第3回アイドル楽曲大賞2014","archive-b35a6536b57788c2","2014-12-30",[],[],[],["culture"],["music","history","performance"]]];

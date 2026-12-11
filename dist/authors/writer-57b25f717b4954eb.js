@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e65b642545d76625c661","https://mikiki.tokyo.jp/articles/-/28773","Kaede（Negicco）『Youth - Original Soundtrack』鬼才 佐藤優介と作り上げたクセになる箱庭的〈架空の映画サントラ〉","writer-57b25f717b4954eb","2021-06-15",["negicco"],[],[],["jp-female"],["creators","member","music"],"天野 龍太郎",null,["1980年代","80年代"],["historical-7d8eeb35552f9739"],"Mikiki","publisher",null,"インタビュー"]];
