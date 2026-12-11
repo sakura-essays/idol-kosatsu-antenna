@@ -65,6 +65,22 @@ class ArchiveRecordsTest(unittest.TestCase):
         active = dict(group, search_only=False)
         self.assertNotEqual(taxonomy_hash(base), taxonomy_hash({'groups': [*base['groups'], active]}))
 
+    def test_signed_archive_author_correction_requires_matching_prior_record(self):
+        corrected = {**self.row, 'corrects_author_id': 'old', 'byline': '確認した署名'}
+        write(self.root / 'config/archive/batch.json', [corrected])
+        for origin in ('manual', 'rss'):
+            with self.subTest(origin=origin):
+                previous = {**self.row, 'author_id': 'old', 'origin': origin,
+                            'status': 'published', 'decision': {'method': 'human'}}
+                additions, _ = self.load({self.url: previous})
+                if origin == 'manual':
+                    self.assertEqual(previous['author_id'], 'writer')
+                    self.assertEqual(previous['byline'], '確認した署名')
+                    self.assertNotIn('corrects_author_id', additions[0])
+                else:
+                    self.assertEqual(previous['author_id'], 'old')
+                    self.assertEqual(additions, [])
+
     def test_subject_review_updates_only_matching_published_metadata(self):
         tax = {'members': [{'id': 'person', 'name': '山田次郎', 'group_ids': []}],
                'topics': [{'id': 'member'}, {'id': 'media'}]}

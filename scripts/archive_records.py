@@ -38,7 +38,15 @@ def archive_batches(root, records, sources, manual, moderation):
                     or not row.get('verified_at') or not row.get('verification')):
                 raise ValueError(f'Invalid archive article in {path}: {url}')
             if previous and previous['author_id'] != author['id']:
-                continue
+                # A signed correction can reassign a reviewed static article without changing its URL.
+                if (previous['author_id'] != row.get('corrects_author_id')
+                        or previous.get('origin') != 'manual' or previous_method != 'human'
+                        or previous.get('title') != row['title']
+                        or previous.get('published_at') != row['published_at']
+                        or not row.get('byline')):
+                    continue
+                previous.update(author_id=author['id'], byline=row['byline'],
+                                verified_at=row['verified_at'], verification=row['verification'])
             if url in additions and additions[url] != row:
                 raise ValueError(f'Conflicting archive decisions for {url}')
             additions[url] = row
@@ -51,7 +59,8 @@ def archive_batches(root, records, sources, manual, moderation):
                 'reviewed_at': row['verified_at'],
                 **row['classification'],
             }
-    metadata = [{k: v for k, v in row.items() if k != 'classification'} for row in additions.values()]
+    metadata = [{k: v for k, v in row.items() if k not in {'classification', 'corrects_author_id'}}
+                for row in additions.values()]
     return manual + metadata, {
         **moderation, 'articles': {**moderation.get('articles', {}), **overrides}
     }
