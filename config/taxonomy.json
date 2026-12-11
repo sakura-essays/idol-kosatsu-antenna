@@ -3135,6 +3135,138 @@
       "collection_category_ids": [
         "stardust"
       ]
+    },
+    {
+      "id": "babymetal",
+      "name": "BABYMETAL",
+      "category_id": "jp-female",
+      "aliases": [
+        "ベビメタ"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "coco-otome",
+      "name": "CoCo",
+      "category_id": "jp-female",
+      "aliases": [
+        "CoCo（乙女塾）"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "ribbon-otome",
+      "name": "ribbon",
+      "category_id": "jp-female",
+      "aliases": [
+        "ribbon（乙女塾）"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "ringo-musume",
+      "name": "りんご娘",
+      "category_id": "jp-female",
+      "aliases": [
+        "RINGOMUSUME"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "dempagumi-inc",
+      "name": "でんぱ組.inc",
+      "category_id": "jp-female",
+      "aliases": [
+        "でんぱ組"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "wink",
+      "name": "Wink",
+      "category_id": "jp-female",
+      "aliases": [
+        "ウィンク"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "speed",
+      "name": "SPEED",
+      "category_id": "jp-female",
+      "aliases": [],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "pink-lady",
+      "name": "ピンク・レディー",
+      "category_id": "jp-female",
+      "aliases": [
+        "ピンクレディー",
+        "ピンクレディ",
+        "Pink Lady"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "candies",
+      "name": "キャンディーズ",
+      "category_id": "jp-female",
+      "aliases": [
+        "Candies"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "otome-corporation",
+      "name": "オトメ☆コーポレーション",
+      "category_id": "jp-female",
+      "aliases": [
+        "オトメコーポレーション"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "ebisu-muscats",
+      "name": "恵比寿マスカッツ",
+      "category_id": "jp-female",
+      "aliases": [
+        "恵比寿★マスカッツ"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "onyanko-club",
+      "name": "おニャン子クラブ",
+      "category_id": "jp-female",
+      "aliases": [
+        "おニャン子"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
     }
   ],
   "members": [

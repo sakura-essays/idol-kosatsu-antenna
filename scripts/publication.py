@@ -9,7 +9,16 @@ CULTURE=r'アイドル|推し活|ファンダム|オタク文化|妄ツイ文化
 # Common nouns and short aliases cannot alone establish an idol subject.
 AMBIGUOUS={'嵐','超特急','Perfume','SEVENTEEN','TWICE','・・・・・・・・・','元凶','Butter','フルーツバスケット'}
 def digest(s):return hashlib.sha256(s.encode()).hexdigest()
-def taxonomy_hash(tax):return digest(json.dumps(tax,ensure_ascii=False,sort_keys=True))
+def taxonomy_hash(tax):
+    groups = tax.get('groups')
+    if groups is not None:
+        # Reviewed archive groups are navigation labels and have no automatic aliases.
+        # Adding them must not invalidate existing feed evidence or its release queue.
+        automatic = [group for group in groups if not (
+            group.get('search_only') and group.get('archive_only')
+        )]
+        tax = {**tax, 'groups': automatic}
+    return digest(json.dumps(tax, ensure_ascii=False, sort_keys=True))
 def evidence(title,text,tax):
     from catalog import automatic_group_aliases, suggest,match
     whole=title+' '+text

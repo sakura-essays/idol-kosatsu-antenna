@@ -12,6 +12,7 @@ from article_page import Page
 from build import FIELDS, write_article_data
 from feed import write
 from people import PersonIndex
+from publication import taxonomy_hash
 
 
 class ArchiveRecordsTest(unittest.TestCase):
@@ -56,6 +57,13 @@ class ArchiveRecordsTest(unittest.TestCase):
         records = {self.url: {'author_id': 'writer', 'status': 'published', 'decision': {'method': 'human'}}}
         articles, _ = self.load(records)
         self.assertEqual(len(articles), 1)
+
+    def test_manually_classified_archive_groups_preserve_feed_evidence(self):
+        base = {'groups': [{'id': 'old', 'search_only': True}]}
+        group = {'id': 'historical', 'search_only': True, 'archive_only': True}
+        self.assertEqual(taxonomy_hash(base), taxonomy_hash({'groups': [*base['groups'], group]}))
+        active = dict(group, search_only=False)
+        self.assertNotEqual(taxonomy_hash(base), taxonomy_hash({'groups': [*base['groups'], active]}))
 
     def test_subject_review_updates_only_matching_published_metadata(self):
         tax = {'members': [{'id': 'person', 'name': '山田次郎', 'group_ids': []}],
