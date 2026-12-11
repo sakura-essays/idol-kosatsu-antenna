@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7b6f8239dc9a788db678","https://mikiki.tokyo.jp/articles/-/22434","堀江由衣『文学少女の歌集』文学少女が呼び起こす青い輝き","writer-bd60db1f0a49b0b4","2019-08-07",[],[],[],["culture"],["member","music","performance"],"北野 創",null,null,["historical-ac71102677f66f6f"],"Mikiki","publisher"]];

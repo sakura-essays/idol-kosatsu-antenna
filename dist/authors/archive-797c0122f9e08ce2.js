@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c243eb076414c110a77c","https://note.com/mi_sya313/n/n349d67df7838","渡辺美里から小室哲哉、SPEEDにつながる音楽の爆誕を、SONYのビジネスモデルから考察する","archive-797c0122f9e08ce2","2026-11-17",["speed"],[],[],["culture","jp-female"],["creators","industry","member","music"],null,null,null,["komuro-tetsuya"]]];

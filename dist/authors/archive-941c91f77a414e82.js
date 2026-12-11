@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["955df40d3c3ec07076ee","https://sotoboriumetarou.hatenablog.com/entry/2015/12/02/002817","〔雑記〕第4回アイドル楽曲大賞2015に投票したぜ。","archive-941c91f77a414e82","2015-12-02",[],[],[],["culture"],["music","history","performance"],null,null,["1980年代","80年代"]]];

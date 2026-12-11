@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0fd6e0d124849acf8c08","https://realsound.jp/2015/07/post-3779.html","w-inds.が語る、J-POPの新標準 「“失敗する”というイメージがまったく沸かなかった」","writer-6d6bc21462a341ef","2015-07-08",["winds"],[],[],["jp-male"],["creators","history","member","music"],"佐藤公郎",null,null,["historical-b31b171618f8237c"],"Real Sound","publisher",null,"インタビュー"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bd0e6c10859d27334010","https://oktn7260.hatenablog.com/entry/2015/11/20/221553","アイドル楽曲大賞2015 ～気になる42曲をリストアップしてみた～","archive-ec9874c5496353f3","2015-11-20",[],[],[],["culture"],["music","history","performance"]]];

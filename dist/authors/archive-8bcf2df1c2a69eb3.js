@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d0d07ed29c96b231eb95","https://r-akfk.hatenablog.com/entry/2015/12/12/115116","アイドル楽曲大賞 2015","archive-8bcf2df1c2a69eb3","2015-12-12",[],[],[],["culture"],["music","history","performance"]]];

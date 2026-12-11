@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3851e875ada9ae4d2398","https://www.cinra.net/article/column-201710-faky","FAKYはフェイクじゃない。女性が彼女たちに憧れるヒミツに迫る","writer-55d7629c06a2e112","2017-10-24",["faky"],[],[],["jp-female"],["performance","industry","history"],"後藤美波（CINRA.NET編集部）",null,null,null,"CINRA","publisher"]];

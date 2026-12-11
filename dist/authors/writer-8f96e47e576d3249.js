@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["06b41b3068e992a91ba5","https://reminder.top/690588019/","SMAP以前、独断！80年代ジャニーズソングランキング！","writer-8f96e47e576d3249","2016-01-24",[],[],[],["starto"],["music","history"],"gaki6523",null,["1980年代","80年代"],null,"Re:minder","publisher"]];

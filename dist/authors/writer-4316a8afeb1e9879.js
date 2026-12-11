@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e27cf02366f00763732b","https://mikiki.tokyo.jp/articles/-/20819","バックストリート・ボーイズ 『DNA』 ショーン・メンデスやラウヴら若手も貢献、新境地を開拓した強力盤","writer-4316a8afeb1e9879","2019-02-28",["backstreet-boys"],[],[],["overseas"],["music","industry","history"],"村上 ひさし",null,null,null,"Mikiki","publisher"]];

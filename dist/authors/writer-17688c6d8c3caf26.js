@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["19fa7c1a41ff12acf75d","https://www.cinra.net/article/202306-bish_iktay","BiSHが来週、解散。人生を捧げた約8年3か月の活動は、彼女たちにとってどんな時間だったか","writer-17688c6d8c3caf26","2023-06-22",["bish"],[],[],["jp-female"],["history","industry","member"],"2023-06-22",null,null,null,"CINRA","publisher"]];

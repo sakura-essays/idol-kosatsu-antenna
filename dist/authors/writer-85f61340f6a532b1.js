@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cc378afac2e53bd563df","https://www.cinra.net/article/202212-idolish7part1_gtmnmcl","アイドルを苦しめる好きの感情はどこに向かうのか？『アイドリッシュセブン』に見る、観客の「まなざし」【前編】","writer-85f61340f6a532b1","2022-12-15",["idolish7"],[],[],["culture"],["fandom","media","industry"],"上岡磨奈",null,null,null,"CINRA","publisher"]];

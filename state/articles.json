@@ -154974,7 +154974,10 @@
       "origin": "page",
       "truncated": false,
       "taxonomy_hash": "a9ddfb1696e5ac706b0873f358ce528aaab5d5bbd9ca902f4287fd29f0963270"
-    }
+    },
+    "person_ids": [
+      "historical-c266627d46c6e9a3"
+    ]
   },
   {
     "url": "https://note.com/ngc__3/n/n0c19b33c3118",
@@ -1101022,10 +1101025,10 @@
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new",
+    "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "person_ids": [
       "matsuda-seiko"
-    ],
-    "site_added_at": "2026-12-11T05:55:03.187596+00:00"
+    ]
   },
   {
     "url": "https://tedpapa.hatenablog.com/entry/2026/08/28/212829",
@@ -1246205,22 +1246208,29 @@
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
     "id": "52739262eb6a7e2d4070",
-    "status": "pending",
-    "reason": "insufficient_context",
+    "status": "published",
+    "reason": "元記事を確認・掲載承認済み",
     "group_ids": [],
     "member_ids": [],
     "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "industry"
+    ],
     "auto_candidate": "pending",
     "decision": {
-      "result": "pending",
-      "method": "automatic",
-      "reason": "insufficient_context",
-      "decided_at": "2026-12-05T13:58:14.741988+00:00",
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:01.956172+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00"
   },
   {
     "url": "https://note.com/s_four_octaves/n/n806d5acc9128",
@@ -1862475,9 +1862485,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "kusumi-koharu"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1862486,7 +1862493,10 @@
       "decided_at": "2026-12-11T05:55:22.529684+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kusumi-koharu"
+    ]
   },
   {
     "url": "https://nhokuto.hatenadiary.org/entry/20101128/1290964094",
@@ -1862513,9 +1862523,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-301ee1c9a1da1976"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1862524,7 +1862531,10 @@
       "decided_at": "2026-12-11T05:55:22.530266+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-301ee1c9a1da1976"
+    ]
   },
   {
     "url": "https://onehundredpeach2.hatenadiary.org/entry/20080527",
@@ -1862553,9 +1862563,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "matsuura-aya"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1862564,7 +1862571,10 @@
       "decided_at": "2026-12-11T05:55:22.530732+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "matsuura-aya"
+    ]
   },
   {
     "url": "https://akitachibanya.hatenadiary.jp/entry/2014/06/04/112949",
@@ -1862694,9 +1862704,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-2a6b4d5f4643026642"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1862705,7 +1862712,10 @@
       "decided_at": "2026-12-11T05:55:22.532547+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-2a6b4d5f4643026642"
+    ]
   },
   {
     "url": "https://su.hatenadiary.com/entry/2016/08/19/141216",
@@ -1862768,9 +1862778,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "nakata-yasutaka"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1862779,7 +1862786,10 @@
       "decided_at": "2026-12-11T05:55:22.533522+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "nakata-yasutaka"
+    ]
   },
   {
     "url": "https://perfumenight.hatenadiary.org/entry/20081108/1226172074",
@@ -1862947,9 +1862957,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "mitsui-aika"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1862958,7 +1862965,10 @@
       "decided_at": "2026-12-11T05:55:22.536156+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "mitsui-aika"
+    ]
   },
   {
     "url": "https://nhokuto.hatenadiary.org/entry/20120606/1339006616",
@@ -1863018,9 +1863028,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "yamaguchi-momoe"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863029,7 +1863036,10 @@
       "decided_at": "2026-12-11T05:55:22.537067+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "yamaguchi-momoe"
+    ]
   },
   {
     "url": "https://su.hatenadiary.com/entry/2016/09/17/100539",
@@ -1863055,9 +1863065,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-2a6b4d5f4643026642"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863066,7 +1863073,10 @@
       "decided_at": "2026-12-11T05:55:22.537496+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-2a6b4d5f4643026642"
+    ]
   },
   {
     "url": "https://su.hatenadiary.com/entry/2016/01/01/000000",
@@ -1863094,9 +1863104,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-2a6b4d5f4643026642"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863105,7 +1863112,10 @@
       "decided_at": "2026-12-11T05:55:22.537884+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-2a6b4d5f4643026642"
+    ]
   },
   {
     "url": "https://loving-rabbit.hatenadiary.org/entry/20070831/1188529829",
@@ -1863270,9 +1863280,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-94aec0c630217446"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863281,7 +1863288,10 @@
       "decided_at": "2026-12-11T05:55:22.540331+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-94aec0c630217446"
+    ]
   },
   {
     "url": "https://motoski2007.hatenablog.com/entry/20070623/p2",
@@ -1863306,9 +1863316,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "minamino-yoko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863317,7 +1863324,10 @@
       "decided_at": "2026-12-11T05:55:22.540728+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "minamino-yoko"
+    ]
   },
   {
     "url": "https://akitachibanya.hatenadiary.jp/entry/2014/07/03/143116",
@@ -1863415,9 +1863425,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "p-2a6b4d5f4643026642"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863426,7 +1863433,10 @@
       "decided_at": "2026-12-11T05:55:22.542133+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "p-2a6b4d5f4643026642"
+    ]
   },
   {
     "url": "https://nhokuto.hatenadiary.org/entry/20140518/1400402411",
@@ -1863728,9 +1863738,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-991e7e23dd7daf16"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863739,7 +1863746,10 @@
       "decided_at": "2026-12-11T05:55:22.546686+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-991e7e23dd7daf16"
+    ]
   },
   {
     "url": "https://bmparadise.blog.fc2.com/blog-entry-6.html",
@@ -1863975,9 +1863985,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "michishige-sayumi"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1863986,7 +1863993,10 @@
       "decided_at": "2026-12-11T05:55:22.549762+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "michishige-sayumi"
+    ]
   },
   {
     "url": "https://cackle7pm.hatenablog.com/entry/20120805/p1",
@@ -1864604,9 +1864614,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "goto-maki"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1864615,7 +1864622,10 @@
       "decided_at": "2026-12-11T05:55:22.558468+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "goto-maki"
+    ]
   },
   {
     "url": "https://kindmoon-diary.hatenablog.com/entry/20131202/1385991623",
@@ -1865333,9 +1865343,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-6def1ed4975b4856"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1865344,7 +1865351,10 @@
       "decided_at": "2026-12-11T05:55:22.568053+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-6def1ed4975b4856"
+    ]
   },
   {
     "url": "https://nankai50000.seesaa.net/article/201108article_3.html",
@@ -1865375,9 +1865385,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "tahara-toshihiko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1865386,7 +1865393,10 @@
       "decided_at": "2026-12-11T05:55:22.568453+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "tahara-toshihiko"
+    ]
   },
   {
     "url": "https://ameblo.jp/yozora1989/entry-12787078079.html",
@@ -1865413,9 +1865423,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-81781071b63e9bb4"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1865424,7 +1865431,10 @@
       "decided_at": "2026-12-11T05:55:22.568907+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-81781071b63e9bb4"
+    ]
   },
   {
     "url": "https://xh52.hatenadiary.org/entry/20070727/p2",
@@ -1865624,9 +1865634,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-810f19d9d8bd68fa"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1865635,7 +1865642,10 @@
       "decided_at": "2026-12-11T05:55:22.571614+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-810f19d9d8bd68fa"
+    ]
   },
   {
     "url": "https://gustron.blog.fc2.com/blog-entry-1556.html",
@@ -1865934,9 +1865944,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "yamaguchi-momoe"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1865945,7 +1865952,10 @@
       "decided_at": "2026-12-11T05:55:22.575739+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "yamaguchi-momoe"
+    ]
   },
   {
     "url": "https://mirokristel.hatenablog.com/entry/2013/10/16/012841",
@@ -1866011,9 +1866021,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-4b2f9c167c9f3479"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866022,7 +1866029,10 @@
       "decided_at": "2026-12-11T05:55:22.576812+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-4b2f9c167c9f3479"
+    ]
   },
   {
     "url": "https://cackle7pm.hatenablog.com/entry/2013/01/02/024656",
@@ -1866388,9 +1866398,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "matsuda-seiko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866399,7 +1866406,10 @@
       "decided_at": "2026-12-11T05:55:22.581536+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "matsuda-seiko"
+    ]
   },
   {
     "url": "https://reminder.top/498845015/",
@@ -1866431,9 +1866441,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-f880312704e845ac"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866442,7 +1866449,10 @@
       "decided_at": "2026-12-11T05:55:22.582028+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-f880312704e845ac"
+    ]
   },
   {
     "url": "https://reminder.top/410935258/",
@@ -1866477,9 +1866487,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-5707ff18fcfab852"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866488,7 +1866495,10 @@
       "decided_at": "2026-12-11T05:55:22.582533+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-5707ff18fcfab852"
+    ]
   },
   {
     "url": "https://reminder.top/239688981/",
@@ -1866522,9 +1866532,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-0f196196b05d5b20"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866533,7 +1866540,10 @@
       "decided_at": "2026-12-11T05:55:22.583016+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-0f196196b05d5b20"
+    ]
   },
   {
     "url": "https://reminder.top/120466708/",
@@ -1866569,9 +1866579,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "yakushimaru-hiroko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866580,7 +1866587,10 @@
       "decided_at": "2026-12-11T05:55:22.583521+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "yakushimaru-hiroko"
+    ]
   },
   {
     "url": "https://reminder.top/448900769/",
@@ -1866614,9 +1866624,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-179526382857ee6d"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866625,7 +1866632,10 @@
       "decided_at": "2026-12-11T05:55:22.584028+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-179526382857ee6d"
+    ]
   },
   {
     "url": "https://reminder.top/473824680/",
@@ -1866657,9 +1866667,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "takeuchi-mariya"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866668,7 +1866675,10 @@
       "decided_at": "2026-12-11T05:55:22.584518+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "takeuchi-mariya"
+    ]
   },
   {
     "url": "https://reminder.top/348916050/",
@@ -1866702,10 +1866712,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "matsuda-seiko",
-      "nakamori-akina"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866714,7 +1866720,11 @@
       "decided_at": "2026-12-11T05:55:22.585014+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "matsuda-seiko",
+      "nakamori-akina"
+    ]
   },
   {
     "url": "https://reminder.top/752915991/",
@@ -1866785,9 +1866795,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-1d140fa99a9c32a3"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866796,7 +1866803,10 @@
       "decided_at": "2026-12-11T05:55:22.586024+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-1d140fa99a9c32a3"
+    ]
   },
   {
     "url": "https://reminder.top/291680455/",
@@ -1866866,9 +1866876,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-7fedbf2bdc76160e"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866877,7 +1866884,10 @@
       "decided_at": "2026-12-11T05:55:22.587014+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-7fedbf2bdc76160e"
+    ]
   },
   {
     "url": "https://reminder.top/459456936/",
@@ -1866950,9 +1866960,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-20c2e3621fd835b7"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1866961,7 +1866968,10 @@
       "decided_at": "2026-12-11T05:55:22.587998+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-20c2e3621fd835b7"
+    ]
   },
   {
     "url": "https://reminder.top/510509867/",
@@ -1867108,10 +1867118,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "goto-maki",
-      "suzuki-ami"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867120,18 +1867126,22 @@
       "decided_at": "2026-12-11T05:55:22.590203+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "goto-maki",
+      "suzuki-ami"
+    ]
   },
   {
     "url": "https://www.cinra.net/article/202306-bish_iktay",
     "title": "BiSHが来週、解散。人生を捧げた約8年3か月の活動は、彼女たちにとってどんな時間だったか",
-    "author_id": "writer-17688c6d8c3caf26",
+    "author_id": "writer-53badcf2b539f9c5",
     "published_at": "2023-06-22",
     "verified_at": "2026-12-11",
     "verification": "8年余りの活動がメンバーにとってどのような時間だったか、複数の節目を追う。",
     "source_kind": "publisher",
     "publisher": "CINRA",
-    "byline": "2023-06-22",
+    "byline": "柴那典",
     "origin": "manual",
     "status": "published",
     "id": "19fa7c1a41ff12acf75d",
@@ -1867188,9 +1867198,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-e11066131581f19c"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867199,7 +1867206,10 @@
       "decided_at": "2026-12-11T05:55:22.591212+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-e11066131581f19c"
+    ]
   },
   {
     "url": "https://realsound.jp/2015/10/post-4761.html",
@@ -1867351,10 +1867361,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-1e84ebd6233338cf",
-      "koizumi-kyoko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867363,7 +1867369,11 @@
       "decided_at": "2026-12-11T05:55:22.593292+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-1e84ebd6233338cf",
+      "koizumi-kyoko"
+    ]
   },
   {
     "url": "https://reminder.top/176677089/",
@@ -1867393,10 +1867403,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-b242a0fd2db6c622",
-      "nakamori-akina"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867405,7 +1867411,11 @@
       "decided_at": "2026-12-11T05:55:22.593783+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-b242a0fd2db6c622",
+      "nakamori-akina"
+    ]
   },
   {
     "url": "https://www.cinra.net/article/column-bis-bis01-1-php",
@@ -1867436,9 +1867446,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-38d93c0457471b4a"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867447,7 +1867454,10 @@
       "decided_at": "2026-12-11T05:55:22.594312+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-38d93c0457471b4a"
+    ]
   },
   {
     "url": "https://www.cinra.net/article/column-bis-bis02-1-php",
@@ -1867478,9 +1867488,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-38d93c0457471b4a"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867489,7 +1867496,10 @@
       "decided_at": "2026-12-11T05:55:22.594845+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-38d93c0457471b4a"
+    ]
   },
   {
     "url": "https://reminder.top/463580818/",
@@ -1867521,9 +1867531,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "kawai-naoko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867532,7 +1867539,10 @@
       "decided_at": "2026-12-11T05:55:22.595345+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kawai-naoko"
+    ]
   },
   {
     "url": "https://reminder.top/365504810/",
@@ -1867560,9 +1867570,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "kudo-shizuka"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867571,7 +1867578,10 @@
       "decided_at": "2026-12-11T05:55:22.595852+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kudo-shizuka"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/44269",
@@ -1867601,9 +1867611,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "sakurai-sho"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867612,7 +1867619,10 @@
       "decided_at": "2026-12-11T05:55:22.596430+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "sakurai-sho"
+    ]
   },
   {
     "url": "https://reminder.top/740903548/",
@@ -1867644,9 +1867654,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-87a4ba41ab8f7e60"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867655,7 +1867662,10 @@
       "decided_at": "2026-12-11T05:55:22.596950+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-87a4ba41ab8f7e60"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/18572",
@@ -1867686,9 +1867696,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-80b3968b24d19fa3"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867697,7 +1867704,10 @@
       "decided_at": "2026-12-11T05:55:22.597506+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-80b3968b24d19fa3"
+    ]
   },
   {
     "url": "https://realsound.jp/2014/10/post-1621.html",
@@ -1867726,9 +1867736,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-1aa366a09ad34b76"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867737,7 +1867744,10 @@
       "decided_at": "2026-12-11T05:55:22.598006+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-1aa366a09ad34b76"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/28773",
@@ -1867772,9 +1867782,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-7d8eeb35552f9739"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867783,7 +1867790,10 @@
       "decided_at": "2026-12-11T05:55:22.598601+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-7d8eeb35552f9739"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/30227",
@@ -1867814,9 +1867824,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-83d5a120f2f5a3d4"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867825,7 +1867832,10 @@
       "decided_at": "2026-12-11T05:55:22.599179+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-83d5a120f2f5a3d4"
+    ]
   },
   {
     "url": "https://realsound.jp/2015/05/post-3326.html",
@@ -1867854,9 +1867864,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-1aa366a09ad34b76"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867865,7 +1867872,10 @@
       "decided_at": "2026-12-11T05:55:22.599657+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-1aa366a09ad34b76"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/34987",
@@ -1867896,9 +1867906,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-7d8eeb35552f9739"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867907,7 +1867914,10 @@
       "decided_at": "2026-12-11T05:55:22.600233+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-7d8eeb35552f9739"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/34988",
@@ -1867938,9 +1867948,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-83d5a120f2f5a3d4"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867949,7 +1867956,10 @@
       "decided_at": "2026-12-11T05:55:22.600778+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-83d5a120f2f5a3d4"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/34989",
@@ -1867980,9 +1867990,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-c266627d46c6e9a3"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1867991,7 +1867998,10 @@
       "decided_at": "2026-12-11T05:55:22.601325+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-c266627d46c6e9a3"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/38848",
@@ -1868022,9 +1868032,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-c266627d46c6e9a3"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868033,7 +1868040,10 @@
       "decided_at": "2026-12-11T05:55:22.601890+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-c266627d46c6e9a3"
+    ]
   },
   {
     "url": "https://mikiki.tokyo.jp/articles/-/38866",
@@ -1868100,9 +1868110,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-1aa366a09ad34b76"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868111,7 +1868118,10 @@
       "decided_at": "2026-12-11T05:55:22.603018+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-1aa366a09ad34b76"
+    ]
   },
   {
     "url": "https://realsound.jp/2021/06/post-799220.html",
@@ -1868145,9 +1868155,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-35aaf8bbd64a0574"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868156,7 +1868163,10 @@
       "decided_at": "2026-12-11T05:55:22.603580+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-35aaf8bbd64a0574"
+    ]
   },
   {
     "url": "https://realsound.jp/2015/08/post-4367.html",
@@ -1868307,9 +1868317,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "kimura-takuya"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868318,7 +1868325,10 @@
       "decided_at": "2026-12-11T05:55:22.632774+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kimura-takuya"
+    ]
   },
   {
     "url": "https://reminder.top/114553387/",
@@ -1868346,9 +1868356,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "sawada-kenji"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868357,7 +1868364,10 @@
       "decided_at": "2026-12-11T05:55:22.633380+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "sawada-kenji"
+    ]
   },
   {
     "url": "https://realsound.jp/2026/12/post-2604472.html",
@@ -1868391,11 +1868401,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "aiba-masaki",
-      "ninomiya-kazunari",
-      "sakurai-sho"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868404,7 +1868409,12 @@
       "decided_at": "2026-12-11T05:55:22.633995+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "aiba-masaki",
+      "ninomiya-kazunari",
+      "sakurai-sho"
+    ]
   },
   {
     "url": "https://reminder.top/116468140/",
@@ -1868436,9 +1868446,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "asaka-yui"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868447,7 +1868454,10 @@
       "decided_at": "2026-12-11T05:55:22.634490+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "asaka-yui"
+    ]
   },
   {
     "url": "https://reminder.top/118873212/",
@@ -1868475,11 +1868485,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "asaka-yui",
-      "historical-179526382857ee6d",
-      "minamino-yoko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868488,7 +1868493,12 @@
       "decided_at": "2026-12-11T05:55:22.635013+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "asaka-yui",
+      "historical-179526382857ee6d",
+      "minamino-yoko"
+    ]
   },
   {
     "url": "https://reminder.top/117770625/",
@@ -1868518,9 +1868528,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "tahara-toshihiko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868529,7 +1868536,10 @@
       "decided_at": "2026-12-11T05:55:22.635528+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "tahara-toshihiko"
+    ]
   },
   {
     "url": "https://reminder.top/119683630/",
@@ -1868561,10 +1868571,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "komuro-tetsuya",
-      "okada-yukiko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868573,7 +1868579,11 @@
       "decided_at": "2026-12-11T05:55:22.636045+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "komuro-tetsuya",
+      "okada-yukiko"
+    ]
   },
   {
     "url": "https://reminder.top/119430877/",
@@ -1868605,9 +1868615,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "nakamori-akina"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868616,7 +1868623,10 @@
       "decided_at": "2026-12-11T05:55:22.636540+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "nakamori-akina"
+    ]
   },
   {
     "url": "https://reminder.top/119374195/",
@@ -1868648,9 +1868658,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "nakamori-akina"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868659,7 +1868666,10 @@
       "decided_at": "2026-12-11T05:55:22.637082+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "nakamori-akina"
+    ]
   },
   {
     "url": "https://reminder.top/123883951/",
@@ -1868687,9 +1868697,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "kudo-shizuka"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868698,7 +1868705,10 @@
       "decided_at": "2026-12-11T05:55:22.637535+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kudo-shizuka"
+    ]
   },
   {
     "url": "https://reminder.top/122680233/",
@@ -1868764,9 +1868774,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "koizumi-kyoko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868775,7 +1868782,10 @@
       "decided_at": "2026-12-11T05:55:22.638543+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "koizumi-kyoko"
+    ]
   },
   {
     "url": "https://reminder.top/430164751/",
@@ -1868803,9 +1868813,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "sakurada-junko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868814,7 +1868821,10 @@
       "decided_at": "2026-12-11T05:55:22.639020+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "sakurada-junko"
+    ]
   },
   {
     "url": "https://realsound.jp/2023/04/post-1294336.html",
@@ -1868846,11 +1868856,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "morita-go",
-      "nagase-tomoya",
-      "takizawa-hideaki"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868859,7 +1868864,12 @@
       "decided_at": "2026-12-11T05:55:22.639546+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "morita-go",
+      "nagase-tomoya",
+      "takizawa-hideaki"
+    ]
   },
   {
     "url": "https://realsound.jp/movie/2016/06/post-1916.html",
@@ -1868891,9 +1868901,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "morita-go"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868902,7 +1868909,10 @@
       "decided_at": "2026-12-11T05:55:22.640049+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "morita-go"
+    ]
   },
   {
     "url": "https://reminder.top/344063605/",
@@ -1868933,10 +1868943,6 @@
       "music"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "historical-79961d63a564a4fb",
-      "historical-8a98d012f2297219"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868945,7 +1868951,11 @@
       "decided_at": "2026-12-11T05:55:22.640580+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "historical-79961d63a564a4fb",
+      "historical-8a98d012f2297219"
+    ]
   },
   {
     "url": "https://realsound.jp/2024/07/post-1711819.html",
@@ -1868976,9 +1868986,6 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "kusanagi-tsuyoshi"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1868987,7 +1868994,10 @@
       "decided_at": "2026-12-11T05:55:22.641136+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "kusanagi-tsuyoshi"
+    ]
   },
   {
     "url": "https://realsound.jp/2025/01/post-1890865.html",
@@ -1869021,11 +1869031,6 @@
       "member"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "inagaki-goro",
-      "katori-shingo",
-      "kusanagi-tsuyoshi"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
@@ -1869034,7 +1869039,12 @@
       "decided_at": "2026-12-11T05:55:22.641703+00:00",
       "rule_version": "eligibility-2.2"
     },
-    "migration_cohort": "new"
+    "migration_cohort": "new",
+    "person_ids": [
+      "inagaki-goro",
+      "katori-shingo",
+      "kusanagi-tsuyoshi"
+    ]
   },
   {
     "url": "https://realsound.jp/movie/2017/04/post-4888.html",
@@ -1869070,15 +1869080,1721 @@
       "performance"
     ],
     "auto_candidate": "pending",
-    "person_ids": [
-      "inohara-yoshihiko"
-    ],
     "site_added_at": "2026-12-11T05:55:03.187596+00:00",
     "decision": {
       "result": "published",
       "method": "human",
       "reason": "元記事を確認・掲載承認済み",
       "decided_at": "2026-12-11T05:55:22.642216+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new",
+    "person_ids": [
+      "inohara-yoshihiko"
+    ]
+  },
+  {
+    "url": "https://note.com/s_four_octaves/n/n93fed78120c6",
+    "title": "Peaky Oyanagiさんと｢60〜90年代の旧ジャニーズ楽曲｣をテーマに対談してみた 【対談/インタビューシリーズ②】",
+    "author_id": "s_four_octaves",
+    "published_at": "2025-01-17",
+    "verified_at": "2026-12-11",
+    "verification": "60〜90年代の旧ジャニーズ楽曲について、聴き手同士が作品と流行の関係を掘り下げる。",
+    "editorial_kind": "対談",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f74084a331cfa9112fd0",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.260846+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/dk0319/n/n19ef9f5f4446",
+    "title": "田原俊彦ライブ評11月10日。東京国際フォーラム。",
+    "author_id": "archive-5d87f46217d37608",
+    "published_at": "2021-11-11",
+    "verified_at": "2026-12-11",
+    "verification": "田原俊彦の舞台上での踊りと客席への届き方を、具体的な公演を観た筆者が短く評する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d31ad95cb74cdd760032",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "toshihiko-tahara"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "tahara-toshihiko"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.261579+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/9451380790/n/n532c62784daf",
+    "title": "声優が歌う、小室哲哉作品",
+    "author_id": "archive-3e330534fdfa17a4",
+    "published_at": "2022-01-30",
+    "verified_at": "2026-12-11",
+    "verification": "主に声優が歌った提供曲を集め、作家の曲が声の違いによってどう響くかを比較する。",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "851ed84c6d4304fe1fea",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "komuro-tetsuya"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.262218+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/mi_sya313/n/n349d67df7838",
+    "title": "渡辺美里から小室哲哉、SPEEDにつながる音楽の爆誕を、SONYのビジネスモデルから考察する",
+    "author_id": "archive-797c0122f9e08ce2",
+    "published_at": "2026-11-17",
+    "verified_at": "2026-12-11",
+    "verification": "制作人脈とレーベルの売り方を辿り、渡辺美里以後の時期にJ-POPのヒットが生まれた条件を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "c243eb076414c110a77c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "speed"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture",
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "industry",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "komuro-tetsuya"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.263015+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sotoboriumetarou.hatenablog.com/entry/2015/12/02/002817",
+    "title": "〔雑記〕第4回アイドル楽曲大賞2015に投票したぜ。",
+    "author_id": "archive-941c91f77a414e82",
+    "published_at": "2015-12-02",
+    "verified_at": "2026-12-11",
+    "verification": "主流とライブアイドルを含む2015年の選曲に、曲ごとの印象と支持した理由を残す。",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "955df40d3c3ec07076ee",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.263731+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://sharp.hatenablog.com/entry/2015/11/30/233417",
+    "title": "アイドル楽曲大賞2015に投票した",
+    "author_id": "archive-f9eecba5e50eb168",
+    "published_at": "2015-11-30",
+    "verified_at": "2026-12-11",
+    "verification": "2015年の個人投票を、各曲で面白かった音の特徴とあわせて記録する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "21df36f0c8aaa9236f82",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.264391+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://r-akfk.hatenablog.com/entry/2015/12/12/115116",
+    "title": "アイドル楽曲大賞 2015",
+    "author_id": "archive-8bcf2df1c2a69eb3",
+    "published_at": "2015-12-12",
+    "verified_at": "2026-12-11",
+    "verification": "複数グループの2015年の曲を、歌や楽曲構成の印象に即して短評する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d0d07ed29c96b231eb95",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.265044+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://oktn7260.hatenablog.com/entry/2015/11/20/221553",
+    "title": "アイドル楽曲大賞2015 ～気になる42曲をリストアップしてみた～",
+    "author_id": "archive-ec9874c5496353f3",
+    "published_at": "2015-11-20",
+    "verified_at": "2026-12-11",
+    "verification": "候補に挙げた42曲の聴きどころを記録し、2015年の多様な音楽性を横断する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "bd0e6c10859d27334010",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.265788+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://nicogori.hatenablog.com/entry/20090111/1231606778",
+    "title": "未知の女優、女優のみち vol.１",
+    "author_id": "archive-8a25a16bc8e913a5",
+    "published_at": "2009-01-11",
+    "verified_at": "2026-12-11",
+    "verification": "2009年の時点で、アイドル・歌手の経歴を持つ満島ひかりが、俳優の場で示した特徴を観察する。",
+    "origin": "manual",
+    "status": "published",
+    "id": "9b875be88cb3ab5a0c5b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.266443+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://taku6100.hatenablog.com/entry/2013/11/17/232417",
+    "title": "映画『夏の終り』 ……満島ひかりと同時代に生きているという幸運……",
+    "author_id": "auto-5bb62e00d401a06d",
+    "published_at": "2013-11-17",
+    "verified_at": "2026-12-11",
+    "verification": "映画『夏の終り』を観た筆者が、声や目線を含めた演技が場面を成立させる仕方を論じる。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3beb401d84c31baf9da5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.267222+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://tearofmermaid.hatenablog.com/entry/2017/03/18/022516",
+    "title": "愚行録 2017.3.9(木) ティーチ・イン覚書",
+    "author_id": "archive-4a2d091c9971956e",
+    "published_at": "2017-03-18",
+    "verified_at": "2026-12-11",
+    "verification": "『愚行録』の上映後のトークから、役づくりと人物の見え方に関係する発言を記録する。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "55b0381fff3d5309753c",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "media",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.267929+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://hiko1985.hatenablog.com/entry/2016/05/21/032639",
+    "title": "ミュージック・ポートレイト「坂元裕二×満島ひかり」",
+    "author_id": "sd-c6ab9eaaac987133",
+    "published_at": "2016-05-21",
+    "verified_at": "2026-12-11",
+    "verification": "『ミュージック・ポートレイト』で選ばれた曲と発言から、活動が行き来した音楽と演技の領域を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "3d68507527bfa5ed9818",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.268627+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ami-go40.hatenablog.com/entry/2016/05/13/233420",
+    "title": "ミュージックポートレイト 妻夫木聡×満島ひかり",
+    "author_id": "archive-a20b47e9cd9d4f7b",
+    "published_at": "2016-05-13",
+    "verified_at": "2026-12-11",
+    "verification": "音楽を振り返る番組の感想に、本人の語りと歌手・俳優の経歴をどう受け止めたかを残す。",
+    "origin": "manual",
+    "status": "published",
+    "id": "95fb3d8f2e05839a29e8",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "mitsushima-hikari"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.269304+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://huurai0.hatenablog.com/entry/2016/10/07/182350",
+    "title": "声優ソロアーティストデビュー年表（1979～2026年）",
+    "author_id": "archive-781d30c0ac020d8e",
+    "published_at": "2016-10-07",
+    "verified_at": "2026-12-11",
+    "verification": "声優の音楽デビューをレコード・CDの情報から継続的にまとめ、アイドル展開と併読できる資料。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "17aa42f0764bc13e2de3",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.270020+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://huurai0.hatenablog.com/entry/2016/10/11/175321",
+    "title": "声優ユニットデビュー年表（1978～2026年）作成中",
+    "author_id": "archive-781d30c0ac020d8e",
+    "published_at": "2016-10-11",
+    "verified_at": "2026-12-11",
+    "verification": "声優ユニットがいつ楽曲を出したかを継続的に記録したファン資料。",
+    "editorial_kind": "記録",
+    "origin": "manual",
+    "status": "published",
+    "id": "7e5668085942fd87a5dc",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.270731+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://zak-69.hatenablog.com/entry/2019/09/08/221758",
+    "title": "音楽と声優②〜声優音楽の音楽性〜",
+    "author_id": "archive-f9562babf8cf35d6",
+    "published_at": "2019-09-08",
+    "verified_at": "2026-12-11",
+    "verification": "声優の歌う音楽を、アニメとの関係や制作・曲の特徴から横断して論じる。",
+    "keywords": [
+      "1990年代",
+      "90年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "f79d95e7fa9205365dce",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.271386+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://tirou.hatenablog.com/entry/20160924/p1",
+    "title": "田中秀臣先生と「ご当地アイドルの経済学」",
+    "author_id": "archive-5abc108022ad0df6",
+    "published_at": "2016-09-24",
+    "verified_at": "2026-12-11",
+    "verification": "ご当地アイドルを産業として論じた著作を題材に、地域とファン活動の関係を考える。",
+    "origin": "manual",
+    "status": "published",
+    "id": "d1b6028267dac74dbb09",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "history",
+      "industry",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.272084+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/786457078/",
+    "title": "錦織一清【最新インタビュー 前編】ブルースが教えてくれた、年齢を重ねて歌うということ",
+    "author_id": "writer-6e6b7b4c6c9544a7",
+    "published_at": "2026-07-03",
+    "verified_at": "2026-12-11",
+    "verification": "少年隊を経た錦織が、年齢を重ねてブルースをどう歌うかを自身の言葉で振り返る。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "濱口英樹",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "a8a02f0897382898b69d",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "shonentai",
+      "kazukiyo-nishikiori"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male",
+      "starto"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nishikiori-kazukiyo"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.272907+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/690588019/",
+    "title": "SMAP以前、独断！80年代ジャニーズソングランキング！",
+    "author_id": "writer-8f96e47e576d3249",
+    "published_at": "2016-01-24",
+    "verified_at": "2026-12-11",
+    "verification": "SMAP以前の楽曲を当時の複数グループから選び、曲が印象に残った理由を短評で添える。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "gaki6523",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "06b41b3068e992a91ba5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.273666+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2019/07/post-395305.html",
+    "title": "w-inds.が語る、攻めのダンスチューン「Get Down」誕生背景「いまの自分たちが映える曲を」",
+    "author_id": "writer-96fc7209615bc174",
+    "published_at": "2019-07-30",
+    "verified_at": "2026-12-11",
+    "verification": "ダンスを前面に出した曲の制作で、自分たちに映える音を選んだ理由を本人たちに聞く。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "森朋之",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "d2149752525a4da77f78",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "winds"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-b31b171618f8237c"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.274495+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/07/post-3779.html",
+    "title": "w-inds.が語る、J-POPの新標準 「“失敗する”というイメージがまったく沸かなかった」",
+    "author_id": "writer-6d6bc21462a341ef",
+    "published_at": "2015-07-08",
+    "verified_at": "2026-12-11",
+    "verification": "活動の節目で制作に関わる比重を増やした経緯と、長く聴かれるアルバムを作る考えを本人たちが語る。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "佐藤公郎",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "0fd6e0d124849acf8c08",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "winds"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "creators",
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-b31b171618f8237c"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.275289+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2022/06/post-1045650.html",
+    "title": "ASTRO、FANTASTICS、JO1、w-inds.出演の『MTV LIVE MATCH』 多くの熱狂生んだ4組のステージを観て",
+    "author_id": "writer-7948cff6fa999194",
+    "published_at": "2022-06-06",
+    "verified_at": "2026-12-11",
+    "verification": "複数のボーイズグループが同じ舞台に立つ公演で、曲、歌、客席の盛り上がりの差に注目する。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "新 亜希子",
+    "origin": "manual",
+    "status": "published",
+    "id": "b9e813720041b7cdfe12",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "winds",
+      "jo1"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "live",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.276156+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/30349",
+    "title": "w-inds.『20XX “We are”』歩みを止めず挑む2人のいま届けたい音楽と言葉がグッと伝わってくる感動作",
+    "author_id": "writer-e7c76ac3fe4d70e3",
+    "published_at": "2021-11-25",
+    "verified_at": "2026-12-11",
+    "verification": "二人体制の盤を、従来のダンス音楽とのつながりと新たな音の両方から短く評する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "長澤 香奈",
+    "origin": "manual",
+    "status": "published",
+    "id": "a33fe9a3d39694192cee",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "winds"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "music",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.276998+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/13037",
+    "title": "w-inds.が新フェイズに突入! 橘慶太が初の全面プロデュース手掛け、同時代のダンス・サウンド乗りこなした新シングルを語る",
+    "author_id": "writer-68cc1f5855790419",
+    "published_at": "2017-01-11",
+    "verified_at": "2026-12-11",
+    "verification": "橘が全面プロデュースを手掛けた時のダンス・サウンドと、制作側に回る意味を聞く。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "三宅 正一・出嶌 孝次",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "4731fe5f4d5a102d5d19",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "winds"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-male"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-b31b171618f8237c"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.277881+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/202408-takenakanatsumi_imgwyk",
+    "title": "「推し」の健康、考えていますか？ 振付演出家の竹中夏海が語るアイドルの労働問題",
+    "author_id": "writer-cb5e3871955b9162",
+    "published_at": "2024-08-12",
+    "verified_at": "2026-12-11",
+    "verification": "振付演出の現場で見えた労働、健康、ファンができる距離の取り方を聞き取る。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "今川彩香",
+    "editorial_kind": "インタビュー",
+    "origin": "manual",
+    "status": "published",
+    "id": "6be629ce223980aafc9b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "fandom",
+      "industry",
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-0717ca6ba0a12df1"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.278667+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/202212-idolish7part1_gtmnmcl",
+    "title": "アイドルを苦しめる好きの感情はどこに向かうのか？『アイドリッシュセブン』に見る、観客の「まなざし」【前編】",
+    "author_id": "writer-85f61340f6a532b1",
+    "published_at": "2022-12-15",
+    "verified_at": "2026-12-11",
+    "verification": "アニメの視線やファンとアイドルの距離を手掛かりに、実際の文化とも重なる「好き」の働きを論じる。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "上岡磨奈",
+    "origin": "manual",
+    "status": "published",
+    "id": "cc378afac2e53bd563df",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "idolish7"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "fandom",
+      "media",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.279507+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://reminder.top/322089528/",
+    "title": "わずか１年で解散した【チェキッ娘】まさかのテレ東音楽祭で復活！27年ぶりの生放送出演",
+    "author_id": "writer-ab891ce48cf986ce",
+    "published_at": "2025-07-08",
+    "verified_at": "2026-12-11",
+    "verification": "短期間で解散したチェキッ娘が再び歌った番組を機に、当時のテレビ中心の活動をたどる。",
+    "source_kind": "publisher",
+    "publisher": "Re:minder",
+    "byline": "ミゾロギ・ダイスケ",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "66f75845368c297a56bc",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "checkicco"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "media",
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.280288+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.jstage.jst.go.jp/article/jasmin/2008s/0/2008s_0_82/_article/-char/ja",
+    "title": "創作活動の普及におけるウェブ・コミュニティの役割 「初音ミク」はいかにアイドルになりえたか",
+    "author_id": "writer-8634ccb833f3f720",
+    "published_at": "2008-08-07",
+    "verified_at": "2026-12-11",
+    "verification": "初音ミクが出現した時期の創作コミュニティを、参加者と投稿を増やす仕組みから説明する。",
+    "source_kind": "research",
+    "publisher": "J-STAGE",
+    "byline": "梅本 克",
+    "editorial_kind": "学会発表要旨",
+    "origin": "manual",
+    "status": "published",
+    "id": "de3367ff7a4ee22988ed",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hatsune-miku"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "industry",
+      "fandom",
+      "creators"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.281093+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/22434",
+    "title": "堀江由衣『文学少女の歌集』文学少女が呼び起こす青い輝き",
+    "author_id": "writer-bd60db1f0a49b0b4",
+    "published_at": "2019-08-07",
+    "verified_at": "2026-12-11",
+    "verification": "アルバムの選曲と声が、文学少女という作品のテーマをどう形作ったかを聴く。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "北野 創",
+    "origin": "manual",
+    "status": "published",
+    "id": "7b6f8239dc9a788db678",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-ac71102677f66f6f"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.281819+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/interview-201408-awadol",
+    "title": "アイドルブームはどこまで行く？異色イベント発の「泡ドル」鼎談",
+    "author_id": "writer-53badcf2b539f9c5",
+    "published_at": "2014-08-21",
+    "verified_at": "2026-12-11",
+    "verification": "異色の公演企画について制作側の鼎談を記録し、2014年のアイドルイベントの広がりを検討する。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "柴那典",
+    "editorial_kind": "座談会",
+    "origin": "manual",
+    "status": "published",
+    "id": "cdc6d7e8ac00cd516696",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "industry",
+      "live",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.282581+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://www.cinra.net/article/column-201710-faky",
+    "title": "FAKYはフェイクじゃない。女性が彼女たちに憧れるヒミツに迫る",
+    "author_id": "writer-55d7629c06a2e112",
+    "published_at": "2017-10-24",
+    "verified_at": "2026-12-11",
+    "verification": "ダンスと歌を前面に出したガールズグループの表現が、女性の受け手にどう届くかを考える。",
+    "source_kind": "publisher",
+    "publisher": "CINRA",
+    "byline": "後藤美波（CINRA.NET編集部）",
+    "origin": "manual",
+    "status": "published",
+    "id": "3851e875ada9ae4d2398",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "faky"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "performance",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.283309+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/5372",
+    "title": "堀江由衣『ワールドエンドの庭』可憐な歌声が導く超絶ガーリーな音世界に心弾む清 竜人ら参加の新作",
+    "author_id": "writer-e2c46cb375cf11c7",
+    "published_at": "2015-02-16",
+    "verified_at": "2026-12-11",
+    "verification": "可憐な声と参加作家の音が組み合わさるアルバムを、収録曲の具体例から評する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "土田 真弓",
+    "origin": "manual",
+    "status": "published",
+    "id": "e2b0b5cf1a89ff1ea845",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-8482614b0a68589a",
+      "historical-ac71102677f66f6f"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.284110+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/458",
+    "title": "堀江由衣『The♡World’s♡End』アニメ「ゴールデンタイム」の狂ったシューゲイザー曲、清 竜人とのエキセントリックなぶっ飛びソング",
+    "author_id": "writer-e2c46cb375cf11c7",
+    "published_at": "2014-03-25",
+    "verified_at": "2026-12-11",
+    "verification": "シューゲイザーを取り入れた楽曲で、堀江の声と清竜人の作曲がどんな効果を持つかを短評する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "土田 真弓",
+    "origin": "manual",
+    "status": "published",
+    "id": "0ad3321eacb754bc6dc9",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-8482614b0a68589a",
+      "historical-ac71102677f66f6f"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.285000+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/45073",
+    "title": "1996年のUK音楽シーンで何があった? オアシスのネブワース公演、スパイス・ガールズ、ダンスミュージックの主流化、「トレインスポッティング」……",
+    "author_id": "writer-866b3df1e798145c",
+    "published_at": "2026-06-01",
+    "verified_at": "2026-12-11",
+    "verification": "1996年の英国の音楽状況において、スパイス・ガールズが占めた場所をジャンルや市場の動きの中で説明する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "妹沢 奈美",
+    "origin": "manual",
+    "status": "published",
+    "id": "57b653c64c8358891181",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "spice-girls"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "overseas"
+    ],
+    "topic_ids": [
+      "history",
+      "music",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.285973+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/26776",
+    "title": "メラニー・C『Melanie C』スパイス・ガールズ再結成ツアーで深めた〈求められる自分自身〉への確信が滲む",
+    "author_id": "writer-1b13cdb076f9077a",
+    "published_at": "2020-11-12",
+    "verified_at": "2026-12-11",
+    "verification": "再結成を経た歌手のソロ盤を聴き、グループの経験と作り直された個人の歌手像を考える。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "出嶌 孝次",
+    "origin": "manual",
+    "status": "published",
+    "id": "793200ca642539d37ac5",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "spice-girls"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "overseas"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "historical-ec69f206a3a9ea00"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.286820+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/20819",
+    "title": "バックストリート・ボーイズ 『DNA』 ショーン・メンデスやラウヴら若手も貢献、新境地を開拓した強力盤",
+    "author_id": "writer-4316a8afeb1e9879",
+    "published_at": "2019-02-28",
+    "verified_at": "2026-12-11",
+    "verification": "後年の作品が新しい作家を取り入れながら、昔からのハーモニーをどう更新したかを見る。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "村上 ひさし",
+    "origin": "manual",
+    "status": "published",
+    "id": "e27cf02366f00763732b",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "backstreet-boys"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "overseas"
+    ],
+    "topic_ids": [
+      "music",
+      "industry",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.287652+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/5605",
+    "title": "US版「The X Factor」発の女子5人組、フィフス・ハーモニーの初作はDrルークやM・トレイナーら手掛けた溌剌ポップス揃い",
+    "author_id": "writer-83575fedecdf1d4c",
+    "published_at": "2015-03-04",
+    "verified_at": "2026-12-11",
+    "verification": "オーディション発のグループの初作を、歌唱の配置とポップの作家陣に注目して評する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "池谷 昌之",
+    "origin": "manual",
+    "status": "published",
+    "id": "67ad7841c2caac0d3ffb",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "fifth-harmony"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "overseas"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.288549+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/934",
+    "title": "武藤彩未『永遠と瞬間』2014年、来るべき素敵はいま、このたったひとりの希望に彩られている",
+    "author_id": "writer-4dd8e02dd55a069e",
+    "published_at": "2014-05-08",
+    "verified_at": "2026-12-11",
+    "verification": "さくら学院後のソロ作で、現代の歌手が80年代アイドル音楽を引き受ける方法を考察する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "久保田 泰平",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "a9f8f96de447806ea39a",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.289339+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/1197",
+    "title": "武藤彩未『永遠と瞬間』本人の嗜好で選ばれた80年代アイドル歌謡を再現するような世界観のメジャー・デビュー盤",
+    "author_id": "writer-1b13cdb076f9077a",
+    "published_at": "2014-05-19",
+    "verified_at": "2026-12-11",
+    "verification": "80年代風というまとめ方を一段掘り下げ、当人の選曲、声、アレンジを収録曲ごとに評価する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "出嶌 孝次",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "7225afd39251cc77a470",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "history",
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.290179+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/947",
+    "title": "武藤彩未『永遠と瞬間』〈懐かしいけど新しい〉ファースト・アルバムの制作陣が語る、武藤彩未の魅力",
+    "author_id": "writer-4dd8e02dd55a069e",
+    "published_at": "2014-05-08",
+    "verified_at": "2026-12-11",
+    "verification": "制作スタッフが語る歌い手の特徴を通じ、ソロとしての曲と声の設計を知る資料。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "久保田 泰平",
+    "editorial_kind": "インタビュー",
+    "keywords": [
+      "1980年代",
+      "80年代"
+    ],
+    "origin": "manual",
+    "status": "published",
+    "id": "df6305be4b004f526f10",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female"
+    ],
+    "topic_ids": [
+      "creators",
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.290981+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/4313",
+    "title": "℃-ute、ドロシー、武藤彩未、さくら学院に超満員のファンが熱狂! タワレコ35周年イベント〈EBISU 6DAYS〉4日目レポ",
+    "author_id": "writer-5b701f9211669c34",
+    "published_at": "2014-11-20",
+    "verified_at": "2026-12-11",
+    "verification": "同じ公演に出たグループとソロの音楽、ステージの構成をそれぞれの曲を示しながら比較する。",
+    "source_kind": "publisher",
+    "publisher": "Mikiki",
+    "byline": "Mikiki編集部・埼玉 泰史",
+    "origin": "manual",
+    "status": "published",
+    "id": "afd15e64ee26d21983bc",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "c-ute",
+      "dorothy-little-happy",
+      "sakura-gakuin"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "hello",
+      "jp-female"
+    ],
+    "topic_ids": [
+      "live",
+      "member",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "p-b56845cb35cbe4b298"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.291921+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/04/post-3033.html",
+    "title": "Hey! Say! JUMPがアイドル路線に回帰した理由とは？ キュートな新シングルから考察",
+    "author_id": "writer-405839775ee19dec",
+    "published_at": "2015-04-19",
+    "verified_at": "2026-12-11",
+    "verification": "新譜の響きと見せ方から、Hey! Say! JUMPがアイドル性の強い路線を選び直した理由を考える。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "佐藤結衣",
+    "origin": "manual",
+    "status": "published",
+    "id": "0ae977bf606bf91666dd",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "hey-say-jump"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "performance",
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.292770+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2015/03/post-2644.html",
+    "title": "SMAP・中居正広だけじゃない!? 個性的な歌声で色を添えるジャニーズメンバーたち",
+    "author_id": "writer-2fac9748aef611ba",
+    "published_at": "2015-03-05",
+    "verified_at": "2026-12-11",
+    "verification": "技術や美声で一括りにできない歌声を、曲の中で果たす役割を聴いて論じる。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "松下博夫",
+    "origin": "manual",
+    "status": "published",
+    "id": "2618d6c803cc4cc186dc",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "smap"
+    ],
+    "member_ids": [
+      "nakai-masahiro"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "member",
+      "music",
+      "performance"
+    ],
+    "auto_candidate": "pending",
+    "person_ids": [
+      "nakai-masahiro"
+    ],
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.293590+00:00",
+      "rule_version": "eligibility-2.2"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://realsound.jp/2014/09/post-1400.html",
+    "title": "関ジャニ∞、デビュー10年で培った魅力 ジャニーズの異端児はいかにして人気を拡大したか",
+    "author_id": "writer-405839775ee19dec",
+    "published_at": "2014-09-28",
+    "verified_at": "2026-12-11",
+    "verification": "デビュー10年の時点から、音楽と番組の積み重ねが関ジャニ∞らしさを形作る過程を考える。",
+    "source_kind": "publisher",
+    "publisher": "Real Sound",
+    "byline": "佐藤結衣",
+    "origin": "manual",
+    "status": "published",
+    "id": "8c45fe8c6528a59b4864",
+    "reason": "元記事を確認・掲載承認済み",
+    "group_ids": [
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "music",
+      "history",
+      "industry"
+    ],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-11T06:04:43.258645+00:00",
+    "decision": {
+      "result": "published",
+      "method": "human",
+      "reason": "元記事を確認・掲載承認済み",
+      "decided_at": "2026-12-11T06:05:13.294396+00:00",
       "rule_version": "eligibility-2.2"
     },
     "migration_cohort": "new"

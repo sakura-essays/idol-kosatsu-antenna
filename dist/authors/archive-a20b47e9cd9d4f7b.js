@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["95fb3d8f2e05839a29e8","https://ami-go40.hatenablog.com/entry/2016/05/13/233420","ミュージックポートレイト 妻夫木聡×満島ひかり","archive-a20b47e9cd9d4f7b","2016-05-13",[],[],[],["jp-female"],["history","media","member"],null,null,null,["mitsushima-hikari"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6be629ce223980aafc9b","https://www.cinra.net/article/202408-takenakanatsumi_imgwyk","「推し」の健康、考えていますか？ 振付演出家の竹中夏海が語るアイドルの労働問題","writer-cb5e3871955b9162","2024-08-12",[],[],[],["culture"],["creators","fandom","industry","member"],"今川彩香",null,null,["historical-0717ca6ba0a12df1"],"CINRA","publisher",null,"インタビュー"]];

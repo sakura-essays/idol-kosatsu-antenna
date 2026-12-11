@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d1b6028267dac74dbb09","https://tirou.hatenablog.com/entry/20160924/p1","田中秀臣先生と「ご当地アイドルの経済学」","archive-5abc108022ad0df6","2016-09-24",[],[],[],["culture"],["history","industry","fandom"]]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["57b653c64c8358891181","https://mikiki.tokyo.jp/articles/-/45073","1996年のUK音楽シーンで何があった? オアシスのネブワース公演、スパイス・ガールズ、ダンスミュージックの主流化、「トレインスポッティング」……","writer-866b3df1e798145c","2026-06-01",["spice-girls"],[],[],["overseas"],["history","music","industry"],"妹沢 奈美",null,null,null,"Mikiki","publisher"]];

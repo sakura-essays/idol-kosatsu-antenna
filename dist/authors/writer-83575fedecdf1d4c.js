@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["67ad7841c2caac0d3ffb","https://mikiki.tokyo.jp/articles/-/5605","US版「The X Factor」発の女子5人組、フィフス・ハーモニーの初作はDrルークやM・トレイナーら手掛けた溌剌ポップス揃い","writer-83575fedecdf1d4c","2015-03-04",["fifth-harmony"],[],[],["overseas"],["music","performance","history"],"池谷 昌之",null,null,null,"Mikiki","publisher"]];

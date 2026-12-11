@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b9e813720041b7cdfe12","https://realsound.jp/2022/06/post-1045650.html","ASTRO、FANTASTICS、JO1、w-inds.出演の『MTV LIVE MATCH』 多くの熱狂生んだ4組のステージを観て","writer-7948cff6fa999194","2022-06-06",["winds","jo1"],[],[],["jp-male"],["live","performance"],"新 亜希子",null,null,null,"Real Sound","publisher"]];

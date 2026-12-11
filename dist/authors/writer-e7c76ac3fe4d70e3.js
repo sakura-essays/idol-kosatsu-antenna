@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a33fe9a3d39694192cee","https://mikiki.tokyo.jp/articles/-/30349","w-inds.『20XX “We are”』歩みを止めず挑む2人のいま届けたい音楽と言葉がグッと伝わってくる感動作","writer-e7c76ac3fe4d70e3","2021-11-25",["winds"],[],[],["jp-male"],["music","history"],"長澤 香奈",null,null,null,"Mikiki","publisher"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4731fe5f4d5a102d5d19","https://mikiki.tokyo.jp/articles/-/13037","w-inds.が新フェイズに突入! 橘慶太が初の全面プロデュース手掛け、同時代のダンス・サウンド乗りこなした新シングルを語る","writer-68cc1f5855790419","2017-01-11",["winds"],[],[],["jp-male"],["creators","member","music","performance"],"三宅 正一・出嶌 孝次",null,null,["historical-b31b171618f8237c"],"Mikiki","publisher",null,"インタビュー"]];

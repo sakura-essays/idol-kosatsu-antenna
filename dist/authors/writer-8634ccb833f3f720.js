@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["de3367ff7a4ee22988ed","https://www.jstage.jst.go.jp/article/jasmin/2008s/0/2008s_0_82/_article/-char/ja","創作活動の普及におけるウェブ・コミュニティの役割 「初音ミク」はいかにアイドルになりえたか","writer-8634ccb833f3f720","2008-08-07",["hatsune-miku"],[],[],["culture"],["industry","fandom","creators"],"梅本 克",null,null,null,"J-STAGE","research",null,"学会発表要旨"]];

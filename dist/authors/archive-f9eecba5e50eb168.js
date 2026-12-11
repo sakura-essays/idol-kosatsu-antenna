@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["21df36f0c8aaa9236f82","https://sharp.hatenablog.com/entry/2015/11/30/233417","アイドル楽曲大賞2015に投票した","archive-f9eecba5e50eb168","2015-11-30",[],[],[],["culture"],["music","history","performance"]]];
