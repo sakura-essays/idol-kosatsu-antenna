@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["808f35455018a013ef6e","https://note.com/rapid_heron8575/n/ne56be4cb6c39","ボーイズグループを推す理由","rapid_heron8575","2026-06-28T14:25:55+00:00",["milk"],[],[],["ebidan","jp-male","stardust"],[]]];

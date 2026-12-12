@@ -1,13 +1,13 @@
 {
   "new_article_candidates": 8,
-  "checked": 40,
+  "checked": 44,
   "new_continuous_writers": 1,
-  "last_run": "2026-12-11T16:00:04.201741+00:00",
-  "people": 3777,
-  "searched_people": 53,
-  "unsearched_people": 3724,
+  "last_run": "2026-12-12T10:07:53.300849+00:00",
+  "people": 4017,
+  "searched_people": 55,
+  "unsearched_people": 3962,
   "groups_in_taxonomy": 348,
-  "groups_with_people": 187,
+  "groups_with_people": 194,
   "roster_coverage": {
     "akb48": 418,
     "sixtones": 6,
@@ -185,6 +185,15 @@
     "stapla": 26,
     "ebu": 3,
     "satori-boys-club": 3,
+    "ringo-musume": 9,
+    "dempagumi-inc": 4,
+    "ebisu-muscats": 81,
+    "onyanko-club": 55,
+    "dorothy-little-happy": 1,
+    "checkicco": 20,
+    "supagirl": 33,
+    "manami-no-risa": 3,
+    "himekyun-fruit-can": 36,
     "hiromi-go": 1,
     "toma-ikuta": 1,
     "shunsuke-kazama": 1,
@@ -193,17 +202,15 @@
     "candy-tune": 7,
     "cutie-street": 8,
     "bis-idol": 2,
-    "ringo-musume": 1,
-    "onyanko-club": 1,
     "negicco": 3
   },
   "statuses_cumulative": {
-    "published": 91,
-    "excluded": 231,
-    "pending": 874,
-    "duplicate": 55
+    "published": 97,
+    "excluded": 241,
+    "pending": 865,
+    "duplicate": 56
   },
-  "archives_pending": 77,
+  "archives_pending": 76,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -224,7 +231,7 @@
     {
       "name": "お餅",
       "url": "https://ameblo.jp/omotinoimi",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "アイドル紹介センター",
@@ -552,139 +559,37 @@
       "continuous": false
     }
   ],
-  "person_articles_added": 2,
-  "archive_articles_added": 1,
+  "person_articles_added": 0,
+  "archive_articles_added": 6,
   "article_examples": [
     {
-      "url": "https://note.com/sexy_palalize190/n/n9cc6cdf32c37",
-      "title": "【NMB48】池田典愛（てんな）卒業発表に思うこと。",
-      "published_at": "2026-09-14T03:24:38+00:00",
+      "url": "https://ameblo.jp/motokar/entry-12984573908.html",
+      "title": "市場原理をより明確に示すのは、やはり官より民だな...",
+      "published_at": "2026-11-21T22:52:00+00:00",
       "origin": "person",
       "page_evidence": {
         "version": "eligibility-2.2",
-        "title_hash": "64e9c1ee0d0dc24a0211653931155aec7c86ede5ebbd3d791be41f7cb3f904ba",
-        "body_hash": "35631d53e528bc0fc899dbafa3457652fd9adda28fd9a796d826fe4cf71bcbca",
-        "body_length": 2040,
+        "title_hash": "f5be678fcd6261d5323ddb6257f131ee24f31f60bcd48cc94aa35b430d28e6c2",
+        "body_hash": "db0f092639fd137acbd9c8f2c30ab6e204303ca0c217289bb8b6bf086e31a484",
+        "body_length": 2092,
         "classification": {
           "group_ids": [
-            "akb48",
-            "hello-project",
-            "nmb48"
-          ],
-          "category_ids": [
-            "48",
-            "hello"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-00944a795853070c5e"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_person_commentary",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "akb48",
-        "hello-project",
-        "nmb48"
-      ],
-      "profile": "note.com/sexy_palalize190",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-00944a795853070c5e"
-      ]
-    },
-    {
-      "url": "https://note.com/idol_information/n/nea58fb3d8f8a",
-      "title": "【NMB48】池田 典愛｜完全網羅プロフィール＆経歴・最新情報まとめ",
-      "published_at": "2026-05-07T14:14:22+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "bb558b60f0116de414264b1bd8fee4b799b1fcd404a02f68025b6fb69f317ad4",
-        "body_hash": "69495e1c92ee69ddda8fa2da92aa1fd7086de1352aed9b08ab42e520fa3ad8bd",
-        "body_length": 4088,
-        "classification": {
-          "group_ids": [
-            "nmb48"
-          ],
-          "category_ids": [
-            "48"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-00944a795853070c5e"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "original_person_commentary",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "nmb48"
-      ],
-      "profile": "note.com/idol_information",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "p-00944a795853070c5e"
-      ]
-    },
-    {
-      "url": "https://ameblo.jp/southcat47/entry-12984812376.html",
-      "title": "Juice=Juiceの紅白落選はなぜ？盛れ！ミ・アモーレ大ヒットでも初出場ならずの理由は？",
-      "published_at": "2026-11-18T05:25:26+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "version": "eligibility-2.2",
-        "title_hash": "c4aa7b7d55cb29827b1ebd9e7cacba93fdba887d7298bc9d2dcbc900993d688b",
-        "body_hash": "0e4e768d3dcaf63916d9fe0171422c7b8c8aad1630a1c5daa855517b9794dfa9",
-        "body_length": 4492,
-        "classification": {
-          "group_ids": [
-            "akb48",
-            "andteam",
-            "angerme",
             "cutie-street",
-            "ebidan",
             "equal-love",
             "fruits-zipper",
-            "hana",
-            "hello-project",
+            "hinatazaka46",
+            "ilife",
             "juice",
-            "nogizaka46"
+            "nogizaka46",
+            "not-equal-me",
+            "sakurazaka46"
           ],
           "category_ids": [
-            "48",
             "hello",
             "jp-female",
-            "jp-male",
             "sakamichi"
           ],
-          "member_ids": [
-            "danbara-ruru",
-            "inoue-rei",
-            "kudo-yume",
-            "matsunaga-riai",
-            "arisawa-ichika",
-            "irie-risa",
-            "ebata-kisaki",
-            "ishiyama-sakura",
-            "endo-akari",
-            "kawashima-mifu"
-          ],
+          "member_ids": [],
           "person_ids": [],
           "song_ids": []
         },
@@ -697,75 +602,248 @@
         "person_rule": 3
       },
       "group_ids": [
-        "akb48",
-        "andteam",
-        "angerme",
         "cutie-street",
-        "ebidan",
         "equal-love",
         "fruits-zipper",
-        "hana",
-        "hello-project",
+        "hinatazaka46",
+        "ilife",
         "juice",
-        "nogizaka46"
+        "nogizaka46",
+        "not-equal-me",
+        "sakurazaka46"
       ],
-      "profile": "ameblo.jp/southcat47",
+      "profile": "ameblo.jp/motokar",
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-archive",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/omotinoimi/entry-12985919604.html",
+      "title": "ノイミー　ノットイコールミー　新メンバーオーディション　櫻井もも　鬼レンチャン",
+      "published_at": "2026-11-28T21:01:20+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "7e7d127595582a3c8997400db907b20064e9e6b2dcf1e16d10c32b08d1d9703c",
+        "body_hash": "f853f1fd6e577d9ddd79563e5da8b40ff87beb11267220971cd5283321099acf",
+        "body_length": 1015,
+        "classification": {
+          "group_ids": [
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "not-equal-me"
+      ],
+      "profile": "ameblo.jp/omotinoimi",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/omotinoimi/entry-12985188524.html",
+      "title": "ノイミー　ノットイコールミー　新メンバーオーディション　指原莉乃　アイドル　イコラブ",
+      "published_at": "2026-11-22T21:04:21+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "027bb8a44fad561aedd9b1d96017976bf7f8b4c416ec45a8ea65afff5836ea43",
+        "body_hash": "8369c07fb248207de90270c089fc75e6936ca222f6bd3fc7c330c497348966a9",
+        "body_length": 1707,
+        "classification": {
+          "group_ids": [
+            "equal-love",
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "equal-love",
+        "not-equal-me"
+      ],
+      "profile": "ameblo.jp/omotinoimi",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/omotinoimi/entry-12984546490.html",
+      "title": "ノイミー　ノットイコールミー　新メンバーオーディション　櫻井もも　永田詩央里　指原莉乃　イコラブ",
+      "published_at": "2026-11-15T21:02:49+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "de72e3a0bc656d965b188c6f0b50483dff0db83cec4903a335b28fa4067dc6c6",
+        "body_hash": "57dc86236d6abfbd3156e52e96ca53b6515aa7646d7381bb27800ae4f54e50b8",
+        "body_length": 926,
+        "classification": {
+          "group_ids": [
+            "equal-love",
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "p-511b1a9d3fcda005de"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_person_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "equal-love",
+        "not-equal-me"
+      ],
+      "profile": "ameblo.jp/omotinoimi",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/omotinoimi/entry-12984461476.html",
+      "title": "ノイミー　ノットイコールミー　新メンバーオーディション　指原莉乃　イコールラブ　イコラブ",
+      "published_at": "2026-11-14T21:03:37+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "0747a5954480a02b8b1043ad162c2126c04b03c0782b1ce813d4c3d7ea7a715f",
+        "body_hash": "67128b54f0462cd32afd0effc9f7fbd12409930f5434a3cec79e65654a29a468",
+        "body_length": 1697,
+        "classification": {
+          "group_ids": [
+            "equal-love",
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "equal-love",
+        "not-equal-me"
+      ],
+      "profile": "ameblo.jp/omotinoimi",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/omotinoimi/entry-12983455013.html",
+      "title": "ノイミー　ノットイコールミー　新メンバーオーディション　指原莉乃　アイドル　オーディション",
+      "published_at": "2026-11-03T21:03:36+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "version": "eligibility-2.2",
+        "title_hash": "15c1d179eca726e6ed8305ca078a9af34a36603a135e3ad2bfa7bb9ef17ee4ef",
+        "body_hash": "f60d410940b67712af522f78bba86e246898a41a735824feb305c0d82547c229",
+        "body_length": 1263,
+        "classification": {
+          "group_ids": [
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "original_idol_commentary",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "not-equal-me"
+      ],
+      "profile": "ameblo.jp/omotinoimi",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
       "discovery_people": []
     }
   ],
-  "new_writer_profiles": [
-    {
-      "name": "怜悧のみあだよ",
-      "url": "https://note.com/sexy_palalize190"
-    }
-  ],
-  "new_writers": 1,
+  "new_writer_profiles": [],
+  "new_writers": 0,
   "errors": {
-    "roster:ValueError": 1,
-    "roster:HTTP 404": 16,
-    "article-link:ValueError": 3,
-    "writer-archive:ValueError": 11,
-    "note-person:ValueError": 5,
-    "note-person:HTTP 503": 1,
-    "note-person:Deferred": 4
+    "writer-archive:ValueError": 14
   },
-  "error_count": 41,
+  "error_count": 14,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 76
+      "links": 61
     },
     "ameba-person": {
       "requests": 2,
-      "links": 57
+      "links": 58
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 0
-    },
-    "hatena-group": {
-      "requests": 1
+      "links": 30
     }
   },
   "groups_found": {
-    "akb48": 2,
-    "hello-project": 2,
-    "nmb48": 2,
-    "andteam": 1,
-    "angerme": 1,
     "cutie-street": 1,
-    "ebidan": 1,
-    "equal-love": 1,
+    "equal-love": 4,
     "fruits-zipper": 1,
-    "hana": 1,
+    "hinatazaka46": 1,
+    "ilife": 1,
     "juice": 1,
-    "nogizaka46": 1
+    "nogizaka46": 1,
+    "not-equal-me": 6,
+    "sakurazaka46": 1
   },
   "media_found": {
-    "note": 2,
-    "ameba": 1
+    "ameba": 6
   },
-  "last_success": "2026-12-11T16:00:04.201741+00:00"
+  "last_success": "2026-12-12T10:07:53.300849+00:00"
 }

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ff55967a34a7bd3a2c80","https://note.com/itsleerand_0506/n/n9994ff149c41","なぜ僕はアイドルに「赤・青・緑」を求めなかったのか？──色彩と趣味嗜好の記憶をたどる","itsleerand_0506","2026-12-02T13:34:16+00:00",[],[],[],["culture"],[]]];

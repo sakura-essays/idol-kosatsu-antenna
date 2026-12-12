@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ad48d86e8da9d5931a21","https://note.com/inj_ansys/n/n0e4fc6989604","【ライブ参戦簡易レポ】初の国立競技場！＝LOVE STADIUM LIVE「Beyond \"KYUN\"♡」","inj_ansys","2026-06-28T03:17:53+00:00",["equal-love"],[],[],["jp-female"],[]]];

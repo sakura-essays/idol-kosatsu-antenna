@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["77a36779c43898390ef5","https://note.com/cute_drake2921/n/n21ba70e3eb36","初東京ドーム公演、INIの光が感想を語る","cute_drake2921","2026-11-01T08:17:31+00:00",["ini"],[],[],["jp-male"],[]]];

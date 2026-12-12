@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["173c9a4371b05ca496cd","https://note.com/taiga_korea/n/nbde4c2bd40ef","K-POPを好きになると、推しの幸せを願うようになる。","taiga_korea","2026-07-10T13:21:31+00:00",[],[],[],["culture"],[]]];
+window.ANTENNA.authorArticles=[["173c9a4371b05ca496cd","https://note.com/taiga_korea/n/nbde4c2bd40ef","K-POPを好きになると、推しの幸せを願うようになる。","taiga_korea","2026-07-10T13:21:31+00:00",[],[],[],["culture"],[]],["23c3115373dff2e086c4","https://note.com/taiga_korea/n/n28285cc78207","韓国アイドルは「実力」だけでは売れない","taiga_korea","2026-07-09T13:53:49+00:00",[],[],[],["culture"],[]]];
