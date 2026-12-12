@@ -34,7 +34,11 @@ def due(article, fingerprint, now):
         return True
     resume = timestamp(state.get('next'))
     # A closed record remains recoverable on source update or a new rule/dictionary.
-    return not state.get('closed') and (resume is None or resume <= now)
+    # Closed records are scheduled for a low-frequency retry, not permanently excluded.
+    if state.get('closed'):
+        last = timestamp(state.get('last'))
+        return last is None or now-last >= DAY*30
+    return resume is None or resume <= now
 
 
 def outcome(article, status, fingerprint, now):

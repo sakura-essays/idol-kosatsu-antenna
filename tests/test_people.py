@@ -44,7 +44,8 @@ class PersonSubjectsTests(unittest.TestCase):
         for title, body, name in cases:
             with self.subTest(title=title):
                 result = self.assess(title, body, truncated=True)
-                self.assertEqual(result['reason'], 'original_person_commentary')
+                self.assertEqual(result['result'], 'published')
+                self.assertEqual(result['legacy_reason'], 'original_person_commentary')
                 names = [self.people.people[x]['name'] for x in result['classification']['person_ids']]
                 self.assertEqual(names, [name])
                 self.assertEqual(result['classification']['group_ids'],
@@ -89,7 +90,7 @@ class PersonSubjectsTests(unittest.TestCase):
         title = '【役者解剖】錦戸亮が捨てたもの'
         body = ('錦戸亮の役者としての動きを見る。怒鳴る前に身体が答えを出す演技が独特だ。'
                 '言葉より先に手が動く。その順番が視線を変える。\n購入はこちら')
-        self.assertEqual(self.assess(title, body, origin='page')['reason'], 'original_person_commentary')
+        self.assertEqual(self.assess(title, body, origin='page')['result'], 'published')
         headline = '草彅剛のダンスにファンから反響'
         digest = '草彅剛のダンスにファンから反響。ファンが素晴らしいと絶賛。\nYahoo! ニュース 引用'
         self.assertEqual(self.assess(headline, digest, origin='page')['reason'], 'news_roundup')

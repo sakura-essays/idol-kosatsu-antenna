@@ -38,10 +38,10 @@ class AutonomousTests(unittest.TestCase):
         return self.classifier.assess(title,body,tags,origin='page')['result']
 
     def test_short_negative_and_abstract_opinions(self):
-        self.assertEqual(self.classify('AKB48の配信','歌声が好き。'), 'published')
+        self.assertEqual(self.classify('AKB48の配信','歌声が好き。'), 'excluded')
         self.assertEqual(self.classify('同じことを繰り返す夜','AKB48の公演に行った。AKB48の歌唱に違和感がある。'), 'published')
-        self.assertEqual(self.classify('今日の話','TWICEのライブに行った。BTSの歌声にも心を打たれた。'), 'published')
-        self.assertEqual(self.classify('週末','地方アイドルの特典会に行った。心に残る。'), 'published')
+        self.assertNotEqual(self.classify('今日の話','TWICEのライブに行った。BTSの歌声にも心を打たれた。'), 'published')
+        self.assertNotEqual(self.classify('週末','地方アイドルの特典会に行った。心に残る。'), 'published')
 
     def test_announcement_incidental_and_fiction(self):
         self.assertEqual(self.classify('AKB48 出演情報','新しいテレビ出演をお知らせします。日時は公式から。'), 'excluded')

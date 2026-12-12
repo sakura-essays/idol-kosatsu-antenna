@@ -480,7 +480,7 @@ class Discovery:
     def review(self, limit, revisit):
         buckets = collections.defaultdict(list)
         for row in self.queue.values():
-            if (row['status'] != 'pending' or row['url'] in self.blocked or already_handled(self.records.get(row['url']))
+            if (row['status'] not in ('pending','closed') or row['url'] in self.blocked or already_handled(self.records.get(row['url']))
                     or (timestamp(row.get('next')) or self.now) > self.now or (row.get('attempts') and not revisit)
                     or excluded_source(self.author(row['candidate']), self.moderation)):
                 continue
@@ -515,6 +515,7 @@ class Discovery:
                 task['next'] = (self.now + 7*DAY).isoformat()
                 if task['attempts'] >= 3:
                     task['status'] = 'closed'
+                    task['next'] = (self.now + 30*DAY).isoformat()
             self.metrics['checked'] += 1
         if choices:
             self.save()

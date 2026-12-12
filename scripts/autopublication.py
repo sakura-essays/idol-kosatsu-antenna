@@ -8,7 +8,8 @@ from feed import fiction_guard
 from people import LISTING, OFF_TOPIC, SUBJECT_RULE, PersonIndex
 from publication import AMBIGUOUS, digest
 
-VERSION = 'eligibility-2.2'
+VERSION = 'eligibility-3.0'
+LEGACY_VERSION = 'eligibility-2.2'
 TOPIC = r'アイドル|ハロプロ|ハロー！プロジェクト|ジャニーズ|STARTO|K[ -]?POP|坂道シリーズ'
 FANDOM = r'推しメン|チェキ|特典会|生誕祭|卒コン|対バン|推し活|ファンダム|オタ活|ヲタ活|ミーグリ|(?:個別)?握手会|推しについて|推しの配信|FCイベント|バーイベ'
 PERFORMANCE = r'ライブ|コンサート|公演|楽曲|歌詞|ダンス|歌唱|パフォーマンス|歌声|振り付け|振付|生歌|MV|ミュージックビデオ|ステージ|劇場'
@@ -78,6 +79,12 @@ class Classifier:
         return _match(value, self.aliases, contextual=True)
 
     def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False):
+        return self._assess(title, text, tags, history, origin=origin, truncated=truncated, editorial=True)
+
+    def assess_legacy(self, title, text, tags=(), history=(), *, origin='rss', truncated=False):
+        return self._assess(title, text, tags, history, origin=origin, truncated=truncated, editorial=False)
+
+    def _assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False, editorial=True):
         title = title.strip()
         text = '\n'.join(line.strip() for line in text.splitlines() if not NOISE.fullmatch(line))
         text = text[:45_000]
@@ -183,9 +190,19 @@ class Classifier:
             result, reason = 'excluded', 'unrelated_topic'
         elif re.search(OTHER, title) and not (topic_title or topical):
             result, reason = ('pending' if truncated else 'excluded'), 'unrelated_topic'
+        extra = {}
+        if editorial:
+            from editorial import assess
+            ed = assess(title, text, groups=groups, people=people, title_subject=topic_title,
+                        title_person=bool(self.people.title_hints(title)), section_subjects=section_groups,
+                        tags=tags, history=history, origin=origin, truncated=truncated, legacy_reason=reason)
+            extra['editorial'] = ed
+            extra['legacy_reason'] = reason
+            result = {'A':'published','B':'published','C':'reference','D':'excluded','E':'pending'}[ed['class']]
+            reason = ed['rule']
         if result == 'excluded':
             classification['person_ids'] = []
-        return {'version': VERSION, 'title_hash': digest(title), 'body_hash': digest(text),
+        return {**extra, 'version': VERSION if editorial else LEGACY_VERSION, 'title_hash': digest(title), 'body_hash': digest(text),
                 'body_length': len(text), 'classification': classification, 'result': result,
                 'reason': reason, 'origin': origin, 'truncated': truncated, 'person_subject_rule': SUBJECT_RULE}
 
@@ -210,7 +227,7 @@ def auto_decision(article, source, fingerprint, now):
     page = current(article, 'page_evidence', fingerprint)
     if article.get('origin') == 'person':
         from person_articles import RULE_VERSION
-        if not page or page.get('person_rule') != RULE_VERSION:
+        if not page or (page.get('person_rule') != RULE_VERSION and page.get('editorial',{}).get('confidence')!='editorial_review'):
             return 'pending', 'person_body_recheck_required', None
         rss = None
     else:
@@ -218,26 +235,21 @@ def auto_decision(article, source, fingerprint, now):
     # Old pending page evidence predates person recognition. Fresh positive RSS
     # evidence can resolve it, while an explicit old page exclusion still wins.
     if (page and page['result'] == 'pending' and page.get('person_subject_rule') != SUBJECT_RULE
-            and rss and rss['reason'] == 'original_person_commentary'):
+            and rss and rss.get('legacy_reason',rss['reason']) == 'original_person_commentary'):
         page = None
     ev = page or rss
+    if ev is None:
+        # Legacy evidence is usable only to retain an already released article or
+        # its archive position while awaiting a new assessment.
+        for key in ('page_evidence','auto_evidence'):
+            old = article.get(key, {})
+            if (old.get('version') == LEGACY_VERSION and old.get('title_hash') == digest(article['title'])
+                    and article.get('status') in ('published','archive') and old.get('result') == 'published'):
+                return 'pending', 'legacy_editorial_recheck', old
     state = article.get('retry', {})
-    if state.get('cause') == 'source_not_public' and state.get('closed') and state.get('version') == VERSION:
-        return 'excluded', 'source_not_public', ev
     if source.get('publication_mode') == 'manual' and not source.get('auto_class'):
         return 'pending', 'explicit_manual_source', ev
     if not ev or ev['result'] == 'pending':
-        # A weak page extraction must never become evidence of irrelevance.
-        if state.get('closed') and state.get('version') == VERSION and state.get('taxonomy_hash') == fingerprint:
-            return 'excluded', state['closed'], ev
-        old = article.get('rss_evidence', {})
-        if (not ev and old.get('result') == 'excluded' and old.get('title_hash') == digest(article['title'])
-                and (old.get('reason', '').startswith('創作') or old.get('reason') == '無関係な題材の明示')):
-            return 'excluded', 'legacy_explicit_exclusion', None
-        return 'pending', ev['reason'] if ev else 'collect_article_evidence', ev
-    if (ev['result'] == 'published' and page is None and source.get('auto_class') == 'C'
-            and ev['truncated'] and ev['reason'] != 'original_person_commentary'):
-        if state.get('closed') and state.get('version') == VERSION and state.get('taxonomy_hash') == fingerprint:
-            return 'excluded', state['closed'], ev
-        return 'pending', 'verify_low_frequency_source_excerpt', ev
+        return 'pending', state.get('cause') or (ev['reason'] if ev else 'collect_article_evidence'), ev
+    # Low-frequency feeds deserve exactly the same eligibility criterion.
     return ev['result'], ev['reason'], ev

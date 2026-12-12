@@ -137,7 +137,7 @@ def inspect_entry(task, source, classifier, fingerprint, network):
     if not body or not title or not valid_date(published) or not page.available:
         raise ValueError('public body, title or date unavailable')
     host = urlsplit(url).hostname.removeprefix('www.')
-    if (host in NEWS_PUBLISHERS or UNSUITABLE.search(' '.join((title, author, site)))
+    if (UNSUITABLE.search(' '.join((title, author, site)))
             or shared_group_blog(author, classifier) or RUMOUR.search(title + '\n' + body[:900])
             or (task.get('people') and PERSONAL_SUBJECT.search(title) and re.search(r'店|場所|住所|職業|経営|住ん|兄弟|家族構成|出身', title))):
         return 'excluded', 'non_editorial_or_rumour', None, page
@@ -153,7 +153,7 @@ def inspect_entry(task, source, classifier, fingerprint, network):
     direct = bool(firsthand and re.search(VOICE, voice_body, re.I) and SPECIFIC.search(voice_body))
     evidence = classifier.assess(title, body, tags, origin='page')
     expected = {classifier.people.identities.get(ident, ident) for ident in task.get('people', [])}
-    if evidence['result'] == 'published' and (not (direct or evidence['reason'] == 'original_person_commentary') or (
+    if evidence['result'] == 'published' and (not (direct or bool(evidence['classification']['person_ids'])) or (
             expected and not expected.intersection(evidence['classification']['person_ids']))):
         return 'pending', 'unverified_subject_or_observation', None, page
     result = evidence['result']

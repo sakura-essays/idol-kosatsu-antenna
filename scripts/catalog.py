@@ -86,11 +86,25 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
     from person_pages import NON_EDITORIAL
     people = people if people is not None else PersonIndex(tax)
     rule_version=AUTO_VERSION if autonomous else VERSION
+    from editorial import RULE_VERSION as EDITORIAL_VERSION
+    # Reviewed metadata only (no body). Matching title/hash prevents stale decisions.
+    editorial_reviews = read(ROOT/'config/editorial-review.json', {}) if autonomous else {}
+
 
     backlog=set(migration.get('backlog_urls',[])); released=set(migration.get('released_urls',[]))
     for u,a in records.items():
         before=(a.get('status'),a.get('reason'),a.get('decision',{}).get('method'))
         previous_metadata={f:a[f] for f in fields if f in a}
+        review=editorial_reviews.get(u,{})
+        if review.get('title') == a['title'] and review.get('page_evidence',{}).get('version') == AUTO_VERSION:
+            prior_page=a.get('page_evidence',{})
+            new_page=review['page_evidence']
+            # Never overwrite a more recent body fetch.
+            if (prior_page.get('body_hash') == new_page.get('body_hash') or prior_page.get('editorial',{}).get('judged_at','') <= new_page.get('editorial',{}).get('judged_at','')):
+                a['page_evidence']={**new_page, **({'person_rule':prior_page['person_rule']} if prior_page.get('person_rule') else {})}
+            if review.get('review_label') in ('A','B') and review.get('body_verified') and before[0]!='published':
+                a['archive_released_on']=a.get('archive_released_on') or now.date().isoformat()
+
 
         a['id']=hashlib.sha256(u.encode()).hexdigest()[:20]
         a['status']='pending';a['reason']='記事単位の確認待ち'
@@ -125,7 +139,7 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
             if (before[0]=='published' and before[2]=='automatic' and not o and migration.get('enabled',False)
                 and valid_date(a.get('published_at')) and title_confirmed
                 and reason not in {'explicit_privacy_or_reprint','fiction','legacy_explicit_exclusion'}
-                and not (status=='excluded' and ev and ev.get('origin')=='page')
+                and not (status in ('excluded','reference') and ev and ev.get('editorial',{}).get('class') in ('C','D'))
                 and (a.get('origin') != 'person' or a.get('page_evidence', {}).get('person_rule') == PERSON_RULE)
                 and source.get('publication_mode')!='manual'):
                 a['status']='published'
@@ -157,13 +171,43 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
             if o.get('status')=='published' and o.get('verified_nonfiction') and o.get('reviewed_at') and valid_date(a.get('published_at')) and a['category_ids']:
                 a['status']='published';a['reason']='元記事を確認・掲載承認済み'
         if o.get('status') in ('pending','excluded'):a['status']=o['status'];a['reason']='管理者による保留・除外'
+        if autonomous:
+            # A, B are equally eligible. C is separate; D is retained internally.
+            # Legacy/uncertain published material remains visible until a conclusive
+            # review; a failed fetch by itself is not a negative finding.
+            from autopublication import current as current_evidence
+            ev=current_evidence(a,'page_evidence',fingerprint) or current_evidence(a,'auto_evidence',fingerprint)
+            ed=(ev or {}).get('editorial',{})
+            if ed.get('version') == EDITORIAL_VERSION:
+                a['editorial']={k:ed[k] for k in ('version','class','rule','body_status','needs_recheck') if k in ed}
+                cls=ed['class']
+                if o.get('status') not in ('pending','excluded'):
+                    if cls in ('C','D'):
+                        a['status']='reference' if cls=='C' else 'excluded'
+                        a['reason']=ed['rule']
+                    elif (cls in ('A','B') and o.get('status')=='published'
+                          and o.get('reviewed_title')!=a['title'] and ed['body_status']=='public_body'
+                          and valid_date(a.get('published_at'))):
+                        a['status']='published';a['reason']='title_change_body_reverified'
+                        a.update(ev['classification'])
+            else:
+                a['editorial']={'version':EDITORIAL_VERSION,'class':'E','relevance':'uncertain',
+                                'eligibility':'uncertain','rule':'legacy_evidence_needs_recheck',
+                                'body_status':'not_retrieved','needs_recheck':True}
+                # Curated publisher records explicitly identified as primary material.
+                if a.get('editorial_kind') in ('対談','インタビュー','座談会','一問一答') and a['status']=='published':
+                    a['editorial']={**a['editorial'],'class':'C','relevance':'related','eligibility':'reference',
+                                    'rule':'verified_archive_editorial_kind','body_status':'legacy_review','needs_recheck':True}
+                    a['status']='reference';a['reason']='verified_archive_editorial_kind'
+            a['editorial']['legacy_visible']=a['status']=='published' and a['editorial']['class']=='E'
+
         if collections_by_group:
             a['category_ids'] = sorted(set(a['category_ids']) |
                                        {category for group in a['group_ids']
                                         for category in collections_by_group.get(group, ())})
         if u in blocked or a['author_id'] in blocked_authors or not source or a['author_id'] in stopped:
             a['status']='excluded';a['reason']='掲載停止（再取得防止）';method='block'
-        if a['status'] in ('published', 'archive'):
+        if a['status'] in ('published', 'archive', 'reference'):
             explicit = o.get('person_ids') if o.get('reviewed_title') == a['title'] else None
             verified_subject = explicit is not None or 'person_ids' in a
             if explicit is not None:
@@ -187,6 +231,8 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
         if autonomous and a['status']=='published':
             a.pop('title_changed', None)
             a['site_added_at']=a.get('site_added_at') or (a.get('decision',{}).get('decided_at') if before[0]=='published' else today) or today
+        if autonomous and before[0] and before[0]!=a['status'] and not a.get('pre_editorial_status'):
+            a['pre_editorial_status']={'status':before[0],'reason':before[1],'method':before[2]}
         current=(a['status'],a['reason'],method)
         if before!=current or a.get('decision',{}).get('rule_version')!=rule_version:
             a['decision']={'result':a['status'],'method':method,'reason':a['reason'],'decided_at':dt.datetime.now(dt.timezone.utc).isoformat(),'rule_version':rule_version}

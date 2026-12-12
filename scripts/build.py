@@ -6,7 +6,7 @@ from person_pages import digest, generate, group_anchor, publication_key, sitema
 from person_link_check import verify_links
 from sister_people import published_coverage
 FIELDS=('id','url','title','author_id','published_at','group_ids','member_ids','song_ids','category_ids','topic_ids')
-OPTIONAL_FIELDS=('byline','edition','keywords','person_ids','publisher','source_kind','access','editorial_kind')
+OPTIONAL_FIELDS=('byline','edition','keywords','person_ids','publisher','source_kind','access','editorial_kind','editorial_class')
 
 def visual_settings(taxonomy):
     design = read(ROOT/'config/group-colors.json', {})
@@ -126,6 +126,7 @@ def build():
     articles = [
         {key: record.get(key, []) for key in FIELDS}
         | {key: record[key] for key in OPTIONAL_FIELDS if record.get(key)}
+        | ({'editorial_class':record['editorial']['class']} if record.get('editorial',{}).get('class') in ('A','B') else {})
         for record in records if record['status'] == 'published'
     ]
     articles.sort(key=lambda article: article['published_at'], reverse=True)
@@ -142,6 +143,13 @@ def build():
     for p in read(ROOT/'config/pickups.json',[]):
         if p['url'] in available and p.get('reviewed_at') and p.get('criteria') and 1<=len(p.get('note',''))<=160 and p['url'] not in {x['url'] for x in picks}:picks.append({'url':p['url'],'note':p['note']})
     out=ROOT/'dist';out.mkdir(exist_ok=True)
+    # Separate reference index; never inject reference rows into essay search,
+    # author counts or person page counts.
+    references=sorted((r for r in records if r['status']=='reference'),
+                      key=lambda r:r.get('published_at') or '', reverse=True)
+    links=''.join('<li><a href="'+html.escape(r['url'],quote=True)+'" rel="noopener noreferrer">'+html.escape(r['title'])+'</a> — '+html.escape((r.get('published_at') or '')[:10])+'</li>' for r in references)
+    (out/'references.html').write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一次資料・参考資料｜アイドル考察アンテナ</title><link rel="stylesheet" href="style.css"><main style="max-width:60rem;margin:auto;padding:1.25rem"><p><a href="index.html">記事を探す</a> / <a href="people/">人物一覧</a></p><h1>一次資料・参考資料</h1><p>独立した考察記事とは区別したインタビュー・対談・記録です。本文は転載していません。</p><p>'+str(len(references))+'件</p><ol>'+links+'</ol></main></html>',encoding='utf-8')
+
     for p in (ROOT/'web').iterdir():shutil.copy2(p,out/p.name)
     ad=out/'authors';shutil.rmtree(ad,ignore_errors=True);ad.mkdir()
     parts = write_article_data(out, articles, by_author)

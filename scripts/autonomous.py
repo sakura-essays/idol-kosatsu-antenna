@@ -146,31 +146,33 @@ def recheck_queue(root, records, sources, candidates, discovery_state, classifie
     by_source = {s['id']:s for s in sources}
     manual = {canonical(u) for u in moderation.get('articles',{})}
     migrations = {row['url'] for row in read(root/'config/reassessment.json',{}).get('articles',[])}
-    eligible = [a for a in records.values() if a.get('origin') == 'rss' and a['url'] not in manual
-                and a.get('decision', {}).get('method') != 'block' and a.get('reason') != 'explicit_manual_source']
-    people = [a for a in eligible if a['status'] in ('pending', 'excluded')
-              and classifier.people.title_hints(a['title']) and a.get('reason') in {
-                  'insufficient_context', 'unrelated_topic', 'collect_article_evidence',
-                  'recheck_exhausted:insufficient_context', 'verify_low_frequency_source_excerpt',
-                  'promotion_without_comment',
-              }
-              and a.get('page_evidence', {}).get('person_subject_rule') != SUBJECT_RULE
-              and a.get('retry', {}).get('person_subject_rule') != SUBJECT_RULE]
-    selected = [a for a in eligible if a['status']=='pending'
-                and a.get('auto_candidate') in {'pending','published'} and due(a,fingerprint,now)]
+    eligible = [a for a in records.values() if a['author_id'] in by_source
+                and a.get('decision', {}).get('method') != 'block'
+                and a.get('reason') not in ('explicit_manual_source','管理者による保留・除外')
+                and due(a,fingerprint,now)]
+    selected = [a for a in eligible if a.get('origin')=='rss' and a['status']=='pending'
+                and a['url'] not in manual and a.get('auto_candidate') in {'pending','published'}]
+    migration = [a for a in eligible if a['status'] in ('published','archive','excluded','reference')
+                 and a.get('editorial',{}).get('needs_recheck',True)
+                 and (not current(a,'page_evidence',fingerprint) or a.get('editorial',{}).get('class')=='E')]
+    # Rotate by oldest attempt; no priority based on author popularity or identity.
+    migration.sort(key=lambda a: (a.get('retry',{}).get('last',''), a['status']!='published',
+                                  a.get('first_seen_at',''), a['url']))
+    migration = migration[:limit//3]
+    people = [a for a in selected if classifier.people.title_hints(a['title'])]
     def priority(article):
         recent = timestamp(article.get('published_at'))
         ev = article.get('auto_evidence') or article.get('rss_evidence',{})
         hint = bool(classifier.subjects(article['title']) or ev.get('classification',{}).get('group_ids'))
         started = bool(article.get('retry',{}).get('first'))
-        return (article['url'] not in migrations, not started, not (recent and now-recent < dt.timedelta(days=7)),
+        return (article['url'] not in migrations, not (recent and now-recent < dt.timedelta(days=7)), not started,
                 not hint, article.get('first_seen_at',''))
     people.sort(key=lambda a: (a['url'] not in migrations,
                                not bool((date := timestamp(a.get('published_at'))) and now - date < dt.timedelta(days=7)),
                                not bool(a.get('page_evidence')), priority(a)))
     priority_people = people[:max(1, limit // 2)] if limit else []
     priority_urls = {a['url'] for a in priority_people}
-    selected = priority_people + sorted((a for a in selected if a['url'] not in priority_urls), key=priority)
+    selected = migration + priority_people + sorted((a for a in selected if a['url'] not in priority_urls), key=priority)
 
     def check(article):
         source = by_source[article['author_id']]
@@ -308,6 +310,10 @@ def run(root, settings, *, check_limit=300):
     pending = [a for a in records.values() if a['status']=='pending' and (a['decision']['method']=='human' or a['reason']=='explicit_manual_source')]
     discovered['found'] = len(set(candidates)-existing_candidates-existing_profiles)
     metrics = summary(records,sources,candidates,now,discovered,previous,rechecked,taken,logs,cache,moderation)
+    from editorial import RULE_VERSION
+    metrics['editorial_version'] = RULE_VERSION
+    metrics['editorial_classes'] = dict(collections.Counter(a.get('editorial',{}).get('class','E') for a in records.values()))
+    metrics['legacy_visible'] = sum(a.get('editorial',{}).get('legacy_visible',False) for a in records.values())
     metrics['bootstrap_evidence_imported'] = imported
     metrics['bootstrap_writers_registered'] = len(set(bundle.get('writer_ids',[])) & {s['id'] for s in sources})
     status = {'attempted_at':now.isoformat(),'feeds':logs,'failures':metrics['failed_feeds'],'metrics':metrics}

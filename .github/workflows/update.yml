@@ -42,7 +42,7 @@ jobs:
       - name: Check migration state
         id: migration
         run: |
-          python -c 'import json, pathlib; s=json.load(open("state/status.json")); print("needed="+("yes" if "metrics" not in s or pathlib.Path("state/bootstrap-articles.json").is_file() else "no"))' >> "$GITHUB_OUTPUT"
+          PYTHONPATH=scripts python -c 'import json, pathlib; from editorial import RULE_VERSION; s=json.load(open("state/status.json")); print("needed="+("yes" if s.get("metrics",{}).get("editorial_version") != RULE_VERSION or pathlib.Path("state/bootstrap-articles.json").is_file() else "no"))' >> "$GITHUB_OUTPUT"
           python - <<'PY' >> "$GITHUB_OUTPUT"
           import json
           from pathlib import Path
