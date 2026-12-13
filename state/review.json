@@ -7,7 +7,27 @@
     "origin": "rss",
     "first_seen_at": "2026-12-02T23:47:35.205777+00:00",
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 120,
+        "sentence_count": 5,
+        "interpretation_count": 2,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-12T23:58:54.407431+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
       "title_hash": "a89ef6e861385ac19ceca89f1e0838907ee6db149a1571d8af44688d0a7afe35",
       "body_hash": "2bd186027961aab1388eeaed520c3a55f9b7272bf40be54d8154e98258ed06e3",
       "body_length": 121,
@@ -23,7 +43,7 @@
         "song_ids": []
       },
       "result": "published",
-      "reason": "original_idol_commentary",
+      "reason": "contextual_interpretation",
       "origin": "rss",
       "truncated": true,
       "person_subject_rule": 2,
@@ -47,11 +67,19 @@
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-08T02:43:00.375069+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:06.752733+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
-    "title_changed": true
+    "title_changed": true,
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    }
   },
   {
     "url": "https://note.com/tikokuda/n/n2130aa8fbb68",
@@ -61,7 +89,27 @@
     "origin": "rss",
     "first_seen_at": "2026-12-03T11:55:47.074860+00:00",
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "related",
+        "eligibility": "uncertain",
+        "rule": "incomplete_content_requires_recheck",
+        "confidence": "low",
+        "body_status": "rss_excerpt",
+        "body_length": 15,
+        "sentence_count": 2,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-13T00:00:25.268049+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
       "title_hash": "9a07f794819da7e3134afdd45b9da393c7e22a05f1f10ea37e2fb44f100f10db",
       "body_hash": "2d0271ed8255eaeb81a51d954bbeb49a7336e1b04e768b8efa98901b3064a2be",
       "body_length": 16,
@@ -79,7 +127,7 @@
         "song_ids": []
       },
       "result": "pending",
-      "reason": "insufficient_context",
+      "reason": "incomplete_content_requires_recheck",
       "origin": "rss",
       "truncated": true,
       "person_subject_rule": 2,
@@ -105,11 +153,19 @@
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-10T03:48:16.118086+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:14.570507+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
-    "title_changed": true
+    "title_changed": true,
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "incomplete_content_requires_recheck",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    }
   },
   {
     "url": "https://me-me-koyagi.hatenablog.com/entry/2026/12/01/015602",
@@ -119,7 +175,27 @@
     "origin": "rss",
     "first_seen_at": "2026-12-03T12:54:59.690654+00:00",
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 5554,
+        "sentence_count": 172,
+        "interpretation_count": 8,
+        "observation_count": 2,
+        "information_count": 27,
+        "generic_reaction_count": 2,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-13T00:00:54.775801+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
       "title_hash": "4cc8f62b5483a959bd6192fdfc92dade208b7804d5e03fd62cbab51d736e9abb",
       "body_hash": "0105616848f23de06232cd4a96af8b2edb27a3bd04a70a1f0e6fcfa11f07e294",
       "body_length": 5554,
@@ -165,7 +241,7 @@
         "song_ids": []
       },
       "result": "published",
-      "reason": "original_idol_commentary",
+      "reason": "contextual_interpretation",
       "origin": "rss",
       "truncated": false,
       "person_subject_rule": 2,
@@ -189,11 +265,19 @@
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-08T02:43:07.702294+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:16.212500+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
-    "title_changed": true
+    "title_changed": true,
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    }
   },
   {
     "url": "https://note.com/mercury9/n/n261a1e5f53bd",
@@ -239,70 +323,27 @@
       "stardust"
     ],
     "topic_ids": [],
-    "auto_candidate": "published",
+    "auto_candidate": "pending",
     "site_added_at": "2026-12-03T21:07:24.258253+00:00",
     "decision": {
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-05T19:47:28.126149+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:20.005192+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
-    "title_changed": true
-  },
-  {
-    "url": "https://note.com/lively_fennel526/n/n819b547b3d3d",
-    "title": "藤吉夏鈴の「恩返し」は誰に向けられたものなのか",
-    "author_id": "lively_fennel526",
-    "published_at": "2026-12-03T22:05:46+00:00",
-    "verified_at": "2026-12-04",
-    "verification": "RSS掲載を確認。公開本文で本人の「作品」発言と読まれ方を論じることを確認",
-    "verification_url": "https://note.com/lively_fennel526/n/n819b547b3d3d",
-    "origin": "manual",
-    "status": "pending",
-    "id": "b3977f7ee4a3070fe3dd",
-    "reason": "確認後のタイトル変更・再確認待ち",
-    "group_ids": [],
-    "member_ids": [],
-    "song_ids": [],
-    "category_ids": [],
-    "topic_ids": [],
-    "auto_candidate": "pending",
-    "site_added_at": "2026-12-04T02:43:31.686951+00:00",
-    "decision": {
-      "result": "pending",
-      "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-05T02:19:29.125496+00:00",
-      "rule_version": "eligibility-2.2"
-    },
-    "migration_cohort": "new",
-    "first_seen_at": "2026-12-04T02:55:14.213050+00:00",
-    "auto_evidence": {
-      "version": "eligibility-2.2",
-      "title_hash": "d4237cd64ce0007e8fa361a07cde93d5472df2bde4101c7f389b7885f5b2f8d9",
-      "body_hash": "b8b831652db58bd1ddbf13c4c193c74f86d212c5619dba158b7166a01feeb425",
-      "body_length": 111,
-      "classification": {
-        "group_ids": [
-          "sakurazaka46"
-        ],
-        "category_ids": [
-          "sakamichi"
-        ],
-        "member_ids": [],
-        "person_ids": [],
-        "song_ids": []
-      },
-      "result": "pending",
-      "reason": "insufficient_context",
-      "origin": "rss",
-      "truncated": true,
-      "person_subject_rule": 2,
-      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
-    },
-    "title_changed": true
+    "title_changed": true,
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "relevance": "uncertain",
+      "eligibility": "uncertain",
+      "rule": "legacy_evidence_needs_recheck",
+      "body_status": "not_retrieved",
+      "needs_recheck": true,
+      "legacy_visible": false
+    }
   },
   {
     "url": "https://dyhmfs.hatenablog.jp/entry/20261127/1795705200",
@@ -327,14 +368,34 @@
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-04T14:03:33.506547+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:21.019366+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
     "first_seen_at": "2026-12-04T13:55:37.428142+00:00",
     "title_changed": true,
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 17812,
+        "sentence_count": 615,
+        "interpretation_count": 49,
+        "observation_count": 38,
+        "information_count": 50,
+        "generic_reaction_count": 88,
+        "own_analysis_count": 2,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-12T23:57:17.236086+00:00"
+      },
+      "legacy_reason": "non_editorial_or_other_person",
+      "version": "eligibility-3.0",
       "title_hash": "a8e2d9b33bf64c7832657ac74e1933d113f7a1d50ab922056b2858e11330b603",
       "body_hash": "e27dbf3d1b659d204166ace2bf14e53f0d2757f0ad65d641c7c64232398eee2d",
       "body_length": 17812,
@@ -355,12 +416,20 @@
         "person_ids": [],
         "song_ids": []
       },
-      "result": "excluded",
-      "reason": "non_editorial_or_other_person",
+      "result": "published",
+      "reason": "contextual_interpretation",
       "origin": "rss",
       "truncated": false,
       "person_subject_rule": 2,
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
     }
   },
   {
@@ -386,14 +455,34 @@
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-04T14:03:33.524859+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:21.039629+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
     "first_seen_at": "2026-12-04T13:55:37.428142+00:00",
     "title_changed": true,
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 17511,
+        "sentence_count": 412,
+        "interpretation_count": 27,
+        "observation_count": 12,
+        "information_count": 29,
+        "generic_reaction_count": 44,
+        "own_analysis_count": 5,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-12T23:57:23.632244+00:00"
+      },
+      "legacy_reason": "original_person_commentary",
+      "version": "eligibility-3.0",
       "title_hash": "90bca242f9a4648314cbd56a5731679e76f511df9799c0ad40b9385bdefa2a9c",
       "body_hash": "8e97e7892ec15b85bc0cda5c932f68edcd4b302ef614d605931f10f7359af99a",
       "body_length": 17511,
@@ -413,11 +502,19 @@
         "song_ids": []
       },
       "result": "published",
-      "reason": "original_person_commentary",
+      "reason": "contextual_interpretation",
       "origin": "rss",
       "truncated": false,
       "person_subject_rule": 2,
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
     }
   },
   {
@@ -449,14 +546,34 @@
       "result": "pending",
       "method": "human",
       "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-04T14:03:33.531994+00:00",
-      "rule_version": "eligibility-2.2"
+      "decided_at": "2026-12-13T00:01:21.047442+00:00",
+      "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
     "first_seen_at": "2026-12-04T13:55:37.428142+00:00",
     "title_changed": true,
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 2559,
+        "sentence_count": 108,
+        "interpretation_count": 15,
+        "observation_count": 4,
+        "information_count": 0,
+        "generic_reaction_count": 1,
+        "own_analysis_count": 5,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-12T23:57:09.115057+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
       "title_hash": "4e588cf08887175ad1b36f5651ca2d6d5c9c63f4b4ed00e6db646ed953d41e98",
       "body_hash": "34ebc1b3d293ca03f9c9d0d0b993b7907763080a84dcb35110e140db3f51138c",
       "body_length": 2559,
@@ -474,11 +591,19 @@
         "song_ids": []
       },
       "result": "published",
-      "reason": "original_idol_commentary",
+      "reason": "contextual_interpretation",
       "origin": "rss",
       "truncated": false,
       "person_subject_rule": 2,
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
     }
   }
 ]
