@@ -24,7 +24,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-12T23:58:54.407431+00:00"
+        "judged_at": "2026-12-13T04:58:42.102037+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -106,7 +106,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-13T00:00:25.268049+00:00"
+        "judged_at": "2026-12-13T05:02:27.667477+00:00"
       },
       "legacy_reason": "insufficient_context",
       "version": "eligibility-3.0",
@@ -192,7 +192,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-13T00:00:54.775801+00:00"
+        "judged_at": "2026-12-13T05:03:02.505591+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -287,7 +287,27 @@
     "origin": "rss",
     "first_seen_at": "2026-12-03T21:07:24.258253+00:00",
     "auto_evidence": {
-      "version": "eligibility-2.2",
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 335,
+        "sentence_count": 14,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 2,
+        "generic_reaction_count": 2,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-13T04:56:12.716053+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
       "title_hash": "5e8cce914296cba43d8f81d5b972b5b7f92bae376ac0e5ce5e189fb3e07dfa03",
       "body_hash": "4ea94dc08a6e6466deb24e4a11a51d754457674dc515480159e591fc0e229cc6",
       "body_length": 338,
@@ -303,7 +323,7 @@
         "song_ids": []
       },
       "result": "published",
-      "reason": "original_idol_commentary",
+      "reason": "contextual_interpretation",
       "origin": "rss",
       "truncated": true,
       "person_subject_rule": 2,
@@ -323,7 +343,7 @@
       "stardust"
     ],
     "topic_ids": [],
-    "auto_candidate": "pending",
+    "auto_candidate": "published",
     "site_added_at": "2026-12-03T21:07:24.258253+00:00",
     "decision": {
       "result": "pending",
@@ -336,11 +356,9 @@
     "title_changed": true,
     "editorial": {
       "version": "editorial-1.0",
-      "class": "E",
-      "relevance": "uncertain",
-      "eligibility": "uncertain",
-      "rule": "legacy_evidence_needs_recheck",
-      "body_status": "not_retrieved",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
       "needs_recheck": true,
       "legacy_visible": false
     }

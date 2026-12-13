@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6dfe72c8d03a32b98050","https://note.com/qyir_x/n/n1835098fc40f","AKB48が大好きすぎることについて","qyir_x","2026-12-03T22:45:04+00:00",["akb48"],["maeda-atsuko"],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];
