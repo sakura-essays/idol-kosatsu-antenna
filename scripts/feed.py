@@ -13,7 +13,20 @@ def read(path, default):
 
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp=path.with_suffix(path.suffix+'.tmp');temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');temp.replace(path)
+    temp=path.with_suffix(path.suffix+'.tmp')
+    if path.name=='articles.json' and path.parent.name=='state' and isinstance(data,list):
+        # One article per line, still an ordinary JSON array. Avoid exceeding
+        # GitHub's per-file size limit as versioned decision metadata grows.
+        with temp.open('w',encoding='utf-8') as stream:
+            stream.write('[\n')
+            for i,row in enumerate(data):
+                if i:
+                    stream.write(',\n')
+                stream.write(json.dumps(row,ensure_ascii=False,separators=(',',':')))
+            stream.write('\n]\n')
+    else:
+        temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    temp.replace(path)
 
 class Text(HTMLParser):
     def __init__(self): super().__init__(); self.parts=[];self.links=[];self.skip=0

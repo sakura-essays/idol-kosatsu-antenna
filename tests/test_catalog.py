@@ -51,6 +51,14 @@ class CatalogTests(unittest.TestCase):
    with patch('collect.ROOT',p),patch('collect.fetch',side_effect=TimeoutError('fixture failure')),patch('collect.time.sleep'):
     self.assertEqual(run(),2)
    after=read(p/'state/articles.json',[]);self.assertEqual({a['url'] for a in initial},{a['url'] for a in after});self.assertTrue(all(a['status']=='published' for a in after))
+ def test_article_state_compact_roundtrip(self):
+  from feed import write
+  with tempfile.TemporaryDirectory() as tmp:
+   path=pathlib.Path(tmp)/'state'/'articles.json'
+   rows=[{'title':'記事','editorial':{'class':'A'}},{'title':'別記事'}]
+   write(path,rows)
+   self.assertEqual(read(path,[]),rows)
+   self.assertEqual(len(path.read_text().splitlines()),4)
  def test_publication_has_valid_identifiers(self):
   rows,_,_=load_catalog();self.assertEqual(len({a['url'] for a in rows}),len(rows))
   for a in rows:
