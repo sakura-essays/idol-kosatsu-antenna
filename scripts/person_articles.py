@@ -157,13 +157,13 @@ def inspect_entry(task, source, classifier, fingerprint, network):
             expected and not expected.intersection(evidence['classification']['person_ids']))):
         return 'pending', 'unverified_subject_or_observation', None, page
     result = evidence['result']
-    if result != 'published':
+    if result not in ('published','reference'):
         return result, evidence['reason'], None, page
     evidence['taxonomy_hash'] = fingerprint
     evidence['person_rule'] = RULE_VERSION
     record = {'url': url, 'title': title, 'published_at': published, 'origin': 'person',
               'page_evidence': evidence, 'group_ids': evidence['classification']['group_ids']}
-    return 'published', evidence['reason'], (record, author), page
+    return result, evidence['reason'], (record, author), page
 
 
 def article_url(url, source):

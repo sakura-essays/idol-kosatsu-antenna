@@ -15,8 +15,10 @@ def ingest(records,items,source,*,classifier=None,fingerprint=None,now=None):
         except ValueError:continue
         if not item['title'] or not owned(u,source):continue
         old=records.get(u,{})
-        if old.get('origin') == 'person':
+        if old.get('origin') == 'person' and old.get('title') == item['title']:
             continue  # A feed excerpt must not replace a body-verified discovery.
+        # A changed title on a person-discovered URL must still trigger a body
+        # recheck; never treat the RSS excerpt as a new person verification.
         row={**old, 'url':u, 'title':item['title'], 'author_id':source['id'],
              'published_at':old.get('published_at') or item['published_at'],
              'origin':old.get('origin','rss'), 'first_seen_at':old.get('first_seen_at') or now.isoformat()}
@@ -35,6 +37,8 @@ def ingest(records,items,source,*,classifier=None,fingerprint=None,now=None):
             changed=bool(previous) and any(ev[field] != previous.get(field) for field in ('title_hash','body_hash'))
             if changed or titled:
                 row.pop('page_evidence',None)
+                if changed and not titled:
+                    row['editorial_review_invalidated_at']=now.isoformat()
                 row.pop('retry',None)
             if titled:
                 row['title_changed']=True

@@ -150,7 +150,7 @@ def recheck_queue(root, records, sources, candidates, discovery_state, classifie
                 and a.get('decision', {}).get('method') != 'block'
                 and a.get('reason') not in ('explicit_manual_source','管理者による保留・除外')
                 and due(a,fingerprint,now)]
-    selected = [a for a in eligible if a.get('origin')=='rss' and a['status']=='pending'
+    selected = [a for a in eligible if a.get('origin') in ('rss','person') and a['status']=='pending'
                 and a['url'] not in manual and a.get('auto_candidate') in {'pending','published'}]
     migration = [a for a in eligible if a['status'] in ('published','archive','excluded','reference')
                  and a.get('editorial',{}).get('needs_recheck',True)

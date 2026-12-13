@@ -102,6 +102,16 @@ class PersonDiscoveryTests(unittest.TestCase):
         self.assertEqual(merge_articles(articles,sources,d.state,self.fingerprint), 0)
         self.assertEqual(self.discovery().run(), report)
 
+    def test_reference_is_archived_without_promoting_essay_writer(self):
+        self.now_routes[FIRST] = entry(FIRST, '稲熊ひなインタビュー',
+                                       'インタビューで聞いた。<br>―歌唱について？<br>本人：表情を変えた。<br>―なぜ？')
+        d = self.discovery()
+        d.roster.refresh = lambda *_: None
+        d.run()
+        self.assertEqual(d.queue[FIRST]['status'],'reference')
+        self.assertEqual(d.accepted[FIRST]['page_evidence']['editorial']['class'],'C')
+        self.assertFalse(d.archives.get('note.com/essaywriter',{}).get('qualified'))
+
     def test_same_name_other_person_does_not_publish(self):
         self.now_routes[FIRST] = entry(FIRST, '稲熊ひなの一日',
                                        '稲熊ひな選手が陸上大会で走った。表情の変化が面白いと思う。')

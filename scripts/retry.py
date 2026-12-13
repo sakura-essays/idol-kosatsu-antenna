@@ -25,6 +25,9 @@ def check_page(article, classifier, network, fingerprint, history=()):
         raise ValueError('public article body unavailable')
     ev = classifier.assess(article['title'], body, tags, history, origin='page', truncated=not page.available)
     ev['taxonomy_hash'] = fingerprint
+    if article.get('origin') == 'person':
+        from person_articles import RULE_VERSION
+        ev['person_rule'] = RULE_VERSION
     return ev, published, page
 
 

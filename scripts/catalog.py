@@ -100,7 +100,9 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
             prior_page=a.get('page_evidence',{})
             new_page=review['page_evidence']
             # Never overwrite a more recent body fetch.
-            if (prior_page.get('body_hash') == new_page.get('body_hash') or prior_page.get('editorial',{}).get('judged_at','') <= new_page.get('editorial',{}).get('judged_at','')):
+            if (prior_page.get('body_hash') == new_page.get('body_hash') or
+                    max(prior_page.get('editorial',{}).get('judged_at',''),a.get('editorial_review_invalidated_at',''))
+                    <= new_page.get('editorial',{}).get('judged_at','')):
                 a['page_evidence']={**new_page, **({'person_rule':prior_page['person_rule']} if prior_page.get('person_rule') else {})}
             if review.get('review_label') in ('A','B') and review.get('body_verified') and before[0]!='published':
                 a['archive_released_on']=a.get('archive_released_on') or now.date().isoformat()

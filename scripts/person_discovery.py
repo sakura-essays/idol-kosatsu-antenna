@@ -107,7 +107,7 @@ def already_handled(row):
         return True
     if row and row.get('origin') == 'person':
         return row.get('page_evidence', {}).get('person_rule') == RULE_VERSION
-    return bool(row and row.get('status') in ('published', 'archive'))
+    return bool(row and row.get('status') in ('published', 'archive', 'reference'))
 
 
 def merge_articles(records, sources, state, fingerprint):
@@ -455,6 +455,9 @@ class Discovery:
         self.body_index[signature] = task['url']
         self.accepted[task['url']] = {**record, 'profile': key, 'first_seen_at': task['first_seen_at'],
                                       'discovery_channel': task['channel'], 'discovery_people': task['people']}
+        if record['page_evidence']['result']=='reference':
+            self.metrics['references_added'] += 1
+            return 'reference','verified_reference'
         if task.get('revalidate'):
             self.reconfirmed.add(task['url'])
         else:
@@ -506,7 +509,7 @@ class Discovery:
                 if isinstance(value, Deferred):
                     continue
                 status = 'excluded' if isinstance(value, RobotsDenied) or getattr(value, 'code', None) in {404, 410} else 'pending'
-            if status == 'published':
+            if status in ('published','reference'):
                 status, reason = self.accept(task, task['candidate'], value, page)
             if not task.get('attempts'):
                 self.unchecked -= 1

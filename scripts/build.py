@@ -151,7 +151,11 @@ def build():
     (out/'references.html').write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一次資料・参考資料｜アイドル考察アンテナ</title><link rel="stylesheet" href="style.css"><main style="max-width:60rem;margin:auto;padding:1.25rem"><p><a href="index.html">記事を探す</a> / <a href="people/">人物一覧</a></p><h1>一次資料・参考資料</h1><p>独立した考察記事とは区別したインタビュー・対談・記録です。本文は転載していません。</p><p>'+str(len(references))+'件</p><ol>'+links+'</ol></main></html>',encoding='utf-8')
 
     for p in (ROOT/'web').iterdir():shutil.copy2(p,out/p.name)
-    ad=out/'authors';shutil.rmtree(ad,ignore_errors=True);ad.mkdir()
+    ad=out/'authors'
+    # Preserve deployed landing URLs even when every article moves to C/D/E.
+    # Retired pages display no removed article or personal metadata.
+    previous_author_ids={p.stem for p in ad.glob('*.html')} | set(read(ROOT/'config/preserved-author-pages.json',[]))
+    shutil.rmtree(ad,ignore_errors=True);ad.mkdir()
     parts = write_article_data(out, articles, by_author)
     topic_counts = collections.Counter(topic for article in articles for topic in article['topic_ids'])
     attached = collections.defaultdict(set)
@@ -219,8 +223,14 @@ def build():
     page('index.html','人気の大小を離れて、アイドルを読む。',articles)
     page('writers.html','書き手から、違う景色へ。',articles,'<script>window.VIEW="writers";</script>')
     for a in authors:page('authors/'+a['id']+'.html',a['name']+' の記事',by_author[a['id']],'<script>window.PRESET_AUTHOR='+json.dumps(a['id'])+';</script>')
+    active_ids={a['id'] for a in authors}
+    for ident in previous_author_ids-active_ids:
+        if not re.fullmatch('[a-zA-Z0-9_-]+',ident):
+            continue
+        (ad/(ident+'.html')).write_text('<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>掲載記事の再確認中｜アイドル考察アンテナ</title><link rel="stylesheet" href="../style.css"><main style="max-width:52rem;margin:auto;padding:1.25rem"><h1>現在、この書き手の通常掲載記事はありません。</h1><p>掲載区分の再確認、公開終了、取り下げ等により、現在の考察一覧には表示していません。</p><p><a href="../index.html">記事を探す</a> ／ <a href="../references.html">一次資料・参考資料</a></p></main></html>',encoding='utf-8')
+        (ad/(ident+'.js')).write_text('window.ANTENNA.authorArticles=[];\n',encoding='utf-8')
     (out/'.nojekyll').touch()
-    paths=['','writers.html','about.html','people/','people/groups/']+['authors/'+a['id']+'.html' for a in authors]
+    paths=['','writers.html','about.html','references.html','people/','people/groups/']+['authors/'+a['id']+'.html' for a in authors]
     sitemap(out,base,[(base+'/'+path,'') for path in paths]+person_urls)
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
     write(ROOT/'state/articles.json',records)
