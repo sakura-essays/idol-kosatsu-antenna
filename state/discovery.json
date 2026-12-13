@@ -2424,204 +2424,6 @@
   },
   "day": "2026-12-13",
   "dynamic_indexes": {
-    "https://note.com/tag/Blog?mode=new": {
-      "url": "https://note.com/tag/Blog?mode=new",
-      "family": "sakamichi",
-      "channel": "note-related-tag",
-      "term": "Blog"
-    },
-    "https://note.com/tag/%E9%9F%B3%E6%A5%BD%E7%95%AA%E7%B5%84?mode=new": {
-      "url": "https://note.com/tag/%E9%9F%B3%E6%A5%BD%E7%95%AA%E7%B5%84?mode=new",
-      "family": "sakamichi",
-      "channel": "note-related-tag",
-      "term": "音楽番組"
-    },
-    "https://note.com/tag/%E3%82%B5%E3%83%9E%E3%83%BC%E3%83%84%E3%82%A4%E3%83%B3%E3%83%86%E3%83%BC%E3%83%AB?mode=new": {
-      "url": "https://note.com/tag/%E3%82%B5%E3%83%9E%E3%83%BC%E3%83%84%E3%82%A4%E3%83%B3%E3%83%86%E3%83%BC%E3%83%AB?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "サマーツインテール"
-    },
-    "https://note.com/tag/%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4%E5%85%A8%E5%9B%BD%E3%83%84%E3%82%A2%E3%83%BC2026?mode=new": {
-      "url": "https://note.com/tag/%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4%E5%85%A8%E5%9B%BD%E3%83%84%E3%82%A2%E3%83%BC2026?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "ニアジョイ全国ツアー2026"
-    },
-    "https://note.com/tag/%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4?mode=new": {
-      "url": "https://note.com/tag/%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A4?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "ニアジョイ"
-    },
-    "https://note.com/tag/%E5%A4%8F%E3%81%AF%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC?mode=new": {
-      "url": "https://note.com/tag/%E5%A4%8F%E3%81%AF%E3%82%B8%E3%83%A5%E3%82%A8%E3%83%AA%E3%83%BC?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "夏はジュエリー"
-    },
-    "https://note.com/tag/tif2026?mode=new": {
-      "url": "https://note.com/tag/tif2026?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "tif2026"
-    },
-    "https://note.com/tag/%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A44%E5%91%A8%E5%B9%B4%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88?mode=new": {
-      "url": "https://note.com/tag/%E3%83%8B%E3%82%A2%E3%82%B8%E3%83%A7%E3%82%A44%E5%91%A8%E5%B9%B4%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "ニアジョイ4周年コンサート"
-    },
-    "https://note.com/tag/%E3%81%B1%E3%83%BC%E3%81%A6%E3%81%83%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93?mode=new": {
-      "url": "https://note.com/tag/%E3%81%B1%E3%83%BC%E3%81%A6%E3%81%83%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "ぱーてぃーちゃん"
-    },
-    "https://note.com/tag/%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E8%8D%98?mode=new": {
-      "url": "https://note.com/tag/%E3%81%8A%E3%82%82%E3%81%97%E3%82%8D%E8%8D%98?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "おもしろ荘"
-    },
-    "https://note.com/tag/%E3%81%B1%E3%83%BC%E3%81%A6%E3%81%83%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93%E3%83%9D%E3%83%BC%E3%82%BA?mode=new": {
-      "url": "https://note.com/tag/%E3%81%B1%E3%83%BC%E3%81%A6%E3%81%83%E3%83%BC%E3%81%A1%E3%82%83%E3%82%93%E3%83%9D%E3%83%BC%E3%82%BA?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "ぱーてぃーちゃんポーズ"
-    },
-    "https://note.com/tag/%E3%82%A4%E3%83%B4%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%B3?mode=new": {
-      "url": "https://note.com/tag/%E3%82%A4%E3%83%B4%E3%82%B5%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%A9%E3%83%B3?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "イヴサンローラン"
-    },
-    "https://note.com/tag/sweetsteady?mode=new": {
-      "url": "https://note.com/tag/sweetsteady?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "sweetsteady"
-    },
-    "https://note.com/tag/%E3%81%99%E3%81%84%E3%81%99%E3%81%A6?mode=new": {
-      "url": "https://note.com/tag/%E3%81%99%E3%81%84%E3%81%99%E3%81%A6?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "すいすて"
-    },
-    "https://note.com/tag/m%E3%82%B9%E3%83%86?mode=new": {
-      "url": "https://note.com/tag/m%E3%82%B9%E3%83%86?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "mステ"
-    },
-    "https://note.com/tag/%E3%82%AB%E3%83%AF%E3%83%A9%E3%83%9C?mode=new": {
-      "url": "https://note.com/tag/%E3%82%AB%E3%83%AF%E3%83%A9%E3%83%9C?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "カワラボ"
-    },
-    "https://note.com/tag/kawaiilab?mode=new": {
-      "url": "https://note.com/tag/kawaiilab?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "kawaiilab"
-    },
-    "https://note.com/tag/%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1?mode=new": {
-      "url": "https://note.com/tag/%E3%82%AB%E3%83%A9%E3%82%AA%E3%82%B1?mode=new",
-      "family": "bmsg",
-      "channel": "note-related-tag",
-      "term": "カラオケ"
-    },
-    "https://note.com/tag/%E5%8F%B0%E6%B9%BE%E6%97%85%E8%A1%8C?mode=new": {
-      "url": "https://note.com/tag/%E5%8F%B0%E6%B9%BE%E6%97%85%E8%A1%8C?mode=new",
-      "family": "bmsg",
-      "channel": "note-related-tag",
-      "term": "台湾旅行"
-    },
-    "https://note.com/tag/%E5%9C%B0%E4%B8%8B%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB?mode=new": {
-      "url": "https://note.com/tag/%E5%9C%B0%E4%B8%8B%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB?mode=new",
-      "family": "48",
-      "channel": "note-related-tag",
-      "term": "地下アイドル"
-    },
-    "https://note.com/tag/fyp?mode=new": {
-      "url": "https://note.com/tag/fyp?mode=new",
-      "family": "kawaii-lab",
-      "channel": "note-related-tag",
-      "term": "fyp"
-    },
-    "https://note.com/tag/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3?mode=new": {
-      "url": "https://note.com/tag/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "ミュージシャン"
-    },
-    "https://note.com/tag/likejennie?mode=new": {
-      "url": "https://note.com/tag/likejennie?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "likejennie"
-    },
-    "https://note.com/tag/juicejuice?mode=new": {
-      "url": "https://note.com/tag/juicejuice?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "juicejuice"
-    },
-    "https://note.com/tag/%E6%AE%B5%E5%8E%9F%E7%91%A0%E3%80%85?mode=new": {
-      "url": "https://note.com/tag/%E6%AE%B5%E5%8E%9F%E7%91%A0%E3%80%85?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "段原瑠々"
-    },
-    "https://note.com/tag/breakout?mode=new": {
-      "url": "https://note.com/tag/breakout?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "breakout"
-    },
-    "https://note.com/tag/bcj26?mode=new": {
-      "url": "https://note.com/tag/bcj26?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "bcj26"
-    },
-    "https://note.com/tag/isaac?mode=new": {
-      "url": "https://note.com/tag/isaac?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "isaac"
-    },
-    "https://note.com/tag/johnt?mode=new": {
-      "url": "https://note.com/tag/johnt?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "johnt"
-    },
-    "https://note.com/tag/%E4%BA%95%E4%B8%8A%E7%8E%B2%E9%9F%B3?mode=new": {
-      "url": "https://note.com/tag/%E4%BA%95%E4%B8%8A%E7%8E%B2%E9%9F%B3?mode=new",
-      "family": "hello",
-      "channel": "note-related-tag",
-      "term": "井上玲音"
-    },
-    "https://note.com/tag/%E3%83%9E%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2?mode=new": {
-      "url": "https://note.com/tag/%E3%83%9E%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "マスメディア"
-    },
-    "https://note.com/tag/%E8%BF%91%E7%95%BF%E5%9C%B0%E6%96%B9%E6%97%85%E8%A1%8C?mode=new": {
-      "url": "https://note.com/tag/%E8%BF%91%E7%95%BF%E5%9C%B0%E6%96%B9%E6%97%85%E8%A1%8C?mode=new",
-      "family": "kpop",
-      "channel": "note-related-tag",
-      "term": "近畿地方旅行"
-    },
-    "https://note.com/tag/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%90%88%E8%A1%86%E5%9B%BD%E6%97%85%E8%A1%8C?mode=new": {
-      "url": "https://note.com/tag/%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E5%90%88%E8%A1%86%E5%9B%BD%E6%97%85%E8%A1%8C?mode=new",
-      "family": "ikonoijoy",
-      "channel": "note-related-tag",
-      "term": "アメリカ合衆国旅行"
-    },
     "https://note.com/tag/%E8%92%BC%E4%BA%95%E7%BF%94%E5%A4%AA?mode=new": {
       "url": "https://note.com/tag/%E8%92%BC%E4%BA%95%E7%BF%94%E5%A4%AA?mode=new",
       "family": "culture",
@@ -3323,6 +3125,204 @@
       "family": "starto",
       "channel": "note-related-tag",
       "term": "ALFEE"
+    },
+    "https://note.com/tag/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%83%9D%E3%83%BC%E3%83%88%E3%83%AC%E3%82%A4%E3%83%88?mode=new": {
+      "url": "https://note.com/tag/%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%83%9D%E3%83%BC%E3%83%88%E3%83%AC%E3%82%A4%E3%83%88?mode=new",
+      "family": "culture",
+      "channel": "note-related-tag",
+      "term": "ミュージックポートレイト"
+    },
+    "https://note.com/tag/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%84%9F%E6%83%B3?mode=new": {
+      "url": "https://note.com/tag/%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%BC%E3%83%88%E6%84%9F%E6%83%B3?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "コンサート感想"
+    },
+    "https://note.com/tag/LIVE?mode=new": {
+      "url": "https://note.com/tag/LIVE?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "LIVE"
+    },
+    "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%97%E3%83%AD%E3%82%A8%E3%83%83%E3%82%B0?mode=new": {
+      "url": "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%97%E3%83%AD%E3%82%A8%E3%83%83%E3%82%B0?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "ハロプロエッグ"
+    },
+    "https://note.com/tag/%E3%83%80%E3%83%B3%E3%82%B9%E3%83%9C%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97?mode=new": {
+      "url": "https://note.com/tag/%E3%83%80%E3%83%B3%E3%82%B9%E3%83%9C%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97?mode=new",
+      "family": "jp-male",
+      "channel": "note-related-tag",
+      "term": "ダンスボーカルグループ"
+    },
+    "https://note.com/tag/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E6%84%9F%E6%83%B3?mode=new": {
+      "url": "https://note.com/tag/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E6%84%9F%E6%83%B3?mode=new",
+      "family": "jp-male",
+      "channel": "note-related-tag",
+      "term": "コンテンツ感想"
+    },
+    "https://note.com/tag/%E8%B6%85%E7%89%B9%E6%80%A5?mode=new": {
+      "url": "https://note.com/tag/%E8%B6%85%E7%89%B9%E6%80%A5?mode=new",
+      "family": "jp-male",
+      "channel": "note-related-tag",
+      "term": "超特急"
+    },
+    "https://note.com/tag/Berryz%E5%B7%A5%E6%88%BF?mode=new": {
+      "url": "https://note.com/tag/Berryz%E5%B7%A5%E6%88%BF?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "Berryz工房"
+    },
+    "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%97%E3%83%AD?mode=new": {
+      "url": "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%97%E3%83%AD?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "ハロプロ"
+    },
+    "https://note.com/tag/DVD?mode=new": {
+      "url": "https://note.com/tag/DVD?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "DVD"
+    },
+    "https://note.com/tag/WaT?mode=new": {
+      "url": "https://note.com/tag/WaT?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "WaT"
+    },
+    "https://note.com/tag/%E3%83%86%E3%82%B4%E3%83%9E%E3%82%B9?mode=new": {
+      "url": "https://note.com/tag/%E3%83%86%E3%82%B4%E3%83%9E%E3%82%B9?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "テゴマス"
+    },
+    "https://note.com/tag/%E7%A8%B2%E5%9E%A3%E5%90%BE%E9%83%8E?mode=new": {
+      "url": "https://note.com/tag/%E7%A8%B2%E5%9E%A3%E5%90%BE%E9%83%8E?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "稲垣吾郎"
+    },
+    "https://note.com/tag/%E5%9B%BD%E5%88%86%E5%A4%AA%E4%B8%80?mode=new": {
+      "url": "https://note.com/tag/%E5%9B%BD%E5%88%86%E5%A4%AA%E4%B8%80?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "国分太一"
+    },
+    "https://note.com/tag/ask?mode=new": {
+      "url": "https://note.com/tag/ask?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "ask"
+    },
+    "https://note.com/tag/KinKi%20Kids?mode=new": {
+      "url": "https://note.com/tag/KinKi%20Kids?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "KinKi Kids"
+    },
+    "https://note.com/tag/SixTONES?mode=new": {
+      "url": "https://note.com/tag/SixTONES?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "SixTONES"
+    },
+    "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88?mode=new": {
+      "url": "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%BC%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "ハロープロジェクト"
+    },
+    "https://note.com/tag/%E6%84%8F%E8%A6%8B%E3%81%AB%E3%81%AF%E5%80%8B%E4%BA%BA%E5%B7%AE%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99?mode=new": {
+      "url": "https://note.com/tag/%E6%84%8F%E8%A6%8B%E3%81%AB%E3%81%AF%E5%80%8B%E4%BA%BA%E5%B7%AE%E3%81%8C%E3%81%82%E3%82%8A%E3%81%BE%E3%81%99?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "意見には個人差があります"
+    },
+    "https://note.com/tag/%E3%82%AA%E3%82%BF%E6%B4%BB%E5%8B%95?mode=new": {
+      "url": "https://note.com/tag/%E3%82%AA%E3%82%BF%E6%B4%BB%E5%8B%95?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "オタ活動"
+    },
+    "https://note.com/tag/2003%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new": {
+      "url": "https://note.com/tag/2003%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "2003年現場履歴"
+    },
+    "https://note.com/tag/2005%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new": {
+      "url": "https://note.com/tag/2005%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "2005年現場履歴"
+    },
+    "https://note.com/tag/2006%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new": {
+      "url": "https://note.com/tag/2006%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "2006年現場履歴"
+    },
+    "https://note.com/tag/HP%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E5%88%97%E4%BC%9D?mode=new": {
+      "url": "https://note.com/tag/HP%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E5%88%97%E4%BC%9D?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "HPオールスター列伝"
+    },
+    "https://note.com/tag/%E3%81%82%E3%82%84%E3%82%84?mode=new": {
+      "url": "https://note.com/tag/%E3%81%82%E3%82%84%E3%82%84?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "あやや"
+    },
+    "https://note.com/tag/2023%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new": {
+      "url": "https://note.com/tag/2023%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "2023年現場履歴"
+    },
+    "https://note.com/tag/2024%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new": {
+      "url": "https://note.com/tag/2024%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "2024年現場履歴"
+    },
+    "https://note.com/tag/2025%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new": {
+      "url": "https://note.com/tag/2025%E5%B9%B4%E7%8F%BE%E5%A0%B4%E5%B1%A5%E6%AD%B4?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "2025年現場履歴"
+    },
+    "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%BC%E3%82%BA%E5%85%A8%E8%88%AC?mode=new": {
+      "url": "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%BC%E3%82%BA%E5%85%A8%E8%88%AC?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "ジャニーズ全般"
+    },
+    "https://note.com/tag/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC?mode=new": {
+      "url": "https://note.com/tag/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "レビュー"
+    },
+    "https://note.com/tag/ske48?mode=new": {
+      "url": "https://note.com/tag/ske48?mode=new",
+      "family": "48",
+      "channel": "note-related-tag",
+      "term": "ske48"
+    },
+    "https://note.com/tag/%E5%9D%82%E6%9C%AC%E7%9C%9F%E5%87%9B?mode=new": {
+      "url": "https://note.com/tag/%E5%9D%82%E6%9C%AC%E7%9C%9F%E5%87%9B?mode=new",
+      "family": "48",
+      "channel": "note-related-tag",
+      "term": "坂本真凛"
+    },
+    "https://note.com/tag/%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88?mode=new": {
+      "url": "https://note.com/tag/%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "アーティスト"
     }
   }
 }

@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["309ce7240fbc768ac785","https://note.com/59hitori_life/n/n5554e35599a8","「TAIPEI」を見た瞬間、私はもう「行く」と決めていた","59hitori_life","2026-09-12T10:00:20+00:00",["be-first"],[],[],["jp-male"],[]]];
+window.ANTENNA.authorArticles=[["309ce7240fbc768ac785","https://note.com/59hitori_life/n/n5554e35599a8","「TAIPEI」を見た瞬間、私はもう「行く」と決めていた","59hitori_life","2026-09-12T10:00:20+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];
