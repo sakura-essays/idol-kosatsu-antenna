@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1926f8cbebbf887cd46b","https://note.com/famous_godwit629/n/ndbd6c2f4881c","なぜ一部の日本社会は、働く大人を「〇〇女子」と呼びたがるのか──アイドル的価値観の幼さと、働く人の尊厳について対等な尊厳のサンプリング","famous_godwit629","2026-11-15T13:40:00+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

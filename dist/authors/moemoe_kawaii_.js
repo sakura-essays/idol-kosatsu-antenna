@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["469bc99190c437dde67a","https://note.com/moemoe_kawaii_/n/n726f59d01bd4","どうしようもなく君が好きと感じてる","moemoe_kawaii_","2026-11-28T15:02:28+00:00",["not-equal-me"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

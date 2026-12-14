@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["212e71bd93072b058353","https://note.com/ameya_ruu/n/n161f24273b59","2026.12.03","ameya_ruu","2026-12-03T15:51:30+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

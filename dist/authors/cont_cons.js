@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b792fae2a12edf389671","https://note.com/cont_cons/n/n51b69822ff08","フィリピンのアニメ産業〜7,500人から1.5万人へ〜市場規模が1億4,100万ドルへ","cont_cons","2026-11-06T03:00:00+00:00",["bnk48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];

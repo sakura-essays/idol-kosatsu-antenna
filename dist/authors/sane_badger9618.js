@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e49140072730b4dfea66","https://note.com/sane_badger9618/n/n42e7db2064f9","noteはじめます","sane_badger9618","2026-11-22T07:25:29+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

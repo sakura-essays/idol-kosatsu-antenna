@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["76c8915a21a00e9923a6","https://note.com/reiarrive/n/ndd3d97087003","Grokが答える「あいす生誕祭 幕張2DAYS開催の衝撃」｜REI :","reiarrive","2026-11-08T00:32:14+00:00",["akb48","cutie-street","fruits-zipper","ilife","nogizaka46","tokisen"],[],[],["48","jp-female","sakamichi","stapla","stardust"],[],null,null,null,null,null,null,null,null,"A"]];

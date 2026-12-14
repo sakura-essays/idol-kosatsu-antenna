@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["761d668668e50a9f721d","https://note.com/hinatazaka_fpo/n/nf4fefd57a33c","ミーグリ集計における「絶対評価」と「相対評価」——『ミトレル』と『ひなポケ』の棲み分けについて","hinatazaka_fpo","2026-12-04T12:33:56+00:00",["hinatazaka46"],[],[],["sakamichi"],[],null,null,null,null,null,null,null,null,"A"]];
