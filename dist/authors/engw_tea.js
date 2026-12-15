@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6acf7af3e0220d411f03","https://note.com/engw_tea/n/nc97045316d30","好き歌詞　INI","engw_tea","2026-11-02T18:00:10+00:00",["ini"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];

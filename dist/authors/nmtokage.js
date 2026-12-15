@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["98b33c2f396e74124aaf","https://note.com/nmtokage/n/nf94ff9c56916","人生最長の推し活を終えた話","nmtokage","2026-10-14T14:03:23+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];
