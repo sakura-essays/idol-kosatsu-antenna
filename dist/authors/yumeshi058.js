@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bfd14791045d1eb1b291","https://note.com/yumeshi058/n/ndcb7c0adc4c6","【AKB48】サンコンコン全通レポ！自称ライトファンが111曲浴びてきた感想","yumeshi058","2026-10-04T08:30:06+00:00",["akb48"],[],[],["48"],["live","performance","fandom"],null,null,null,null,null,null,null,null,"B"]];

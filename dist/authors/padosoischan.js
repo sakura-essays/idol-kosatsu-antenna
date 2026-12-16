@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9b5214dfa6814e7652c4","https://note.com/padosoischan/n/n63ba2e386d50","えびしゃちライブのチケットがあたった今、アイドルのかたちについて考えたい。","padosoischan","2025-10-17T11:39:52+00:00",["ebichu","team-shachi"],[],[],["jp-female","stapla","stardust"],["history","industry"],null,null,null,null,null,null,null,null,"A"]];

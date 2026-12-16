@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["491a7fede9fe0565de02","https://note.com/sakichi0501/n/n2d1c0348d84e","【個人的な意見として】「岡山県備前市×OCHA NORMA 地域活性化コンサート ナルチカ 2023 OCHA NORMA in 備前」スペシャルゲストのお知らせについて","sakichi0501","2023-09-16T02:15:57+00:00",["ocha-norma"],["nishizaki-miku"],[],["hello"],["industry","live","fandom"],null,null,null,null,null,null,null,null,"A"]];

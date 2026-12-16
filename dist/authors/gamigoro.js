@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cee5a2c5c7f17811d9b9","https://note.com/gamigoro/n/n4ccd234207a9","初めて生のSEVENTEENを見た記録","gamigoro","2023-12-06T03:38:23+00:00",["seventeen"],[],[],["kpop"],["live","performance","fandom"],null,null,null,null,null,null,null,null,"B"]];

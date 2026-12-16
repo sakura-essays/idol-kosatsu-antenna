@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e4319b815cbaf95b74a9","https://note.com/jininyangwenli/n/n1dce73cf7e3f","東大院卒ドルオタが考察するファイナルライブの美学〜「推しは推せる時に推せ」の構造的真実〜","jininyangwenli","2026-03-31T15:14:11+00:00",[],[],[],["culture"],["live","fandom","industry"],null,null,null,null,null,null,null,null,"A"]];

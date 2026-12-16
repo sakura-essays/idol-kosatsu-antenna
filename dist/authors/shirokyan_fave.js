@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0af8675457ee08a8a5ec","https://note.com/shirokyan_fave/n/n44732b018230","#7【楽曲考察】白キャン新曲_ぼっち_メロコア×葛藤×？","shirokyan_fave","2023-01-29T09:31:54+00:00",[],[],[],["culture"],["music","performance"],null,null,null,null,null,null,null,null,"A"]];

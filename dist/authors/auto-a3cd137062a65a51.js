@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["06806150bca3b0afb4c7","https://ameblo.jp/youyouikouyo/entry-12986769975.html","【HKT解説】HKT48の冬の曲とポケモンの氷タイプの数は比例する！【ポケモン解説】","auto-a3cd137062a65a51","2026-12-07T00:11:09+00:00",["hkt48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];

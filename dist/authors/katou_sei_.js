@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["567a35680ebb3fd2d48f","https://note.com/katou_sei_/n/n9d9b77ecc5db","「乃木坂46、終末のユートピア〜この地獄を生き抜くためのアイドル批評〜」第2回雑感","katou_sei_","2022-12-27T08:59:42+00:00",["nogizaka46"],[],[],["sakamichi"],["fandom","industry","media"],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1f339f0649c4f4b78cca","https://note.com/jddxm1/n/n46668191b872","ハロプロとペニーレーン24とシャケナベイベーについて","jddxm1","2026-09-22T03:34:12+00:00",["hello-project","ocha-norma"],["saito-madoka","kitahara-momo","tsutsui-roko"],[],["hello"],["live","history","industry"],null,null,null,null,null,null,null,null,"A"]];

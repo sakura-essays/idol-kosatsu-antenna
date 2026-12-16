@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0f9dbc5f39c8f020d4c5","https://note.com/pure_kalmia9215/n/n3d5c1942ca22","#25.ふと遡ると曲数にびっくりするIMP.の楽曲","pure_kalmia9215","2026-03-08T08:00:03+00:00",["imp"],["moto-shunsuke"],[],["jp-male"],["music","fandom","history"],null,null,null,null,null,null,null,null,"B"]];
