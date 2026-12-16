@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9e391fed66d4c6d9eb75","https://bdfd2.hatenadiary.org/entry/20051217/1134809539","#9「最高のラストプレゼント」","arashi-6da5234e5ebedfc2","2005-12-17",["arashi"],[],[],["starto"],["media","member","performance"],null,null,null,["matsumoto-jun"],null,null,null,null,"B"]];
