@@ -5105,5 +5105,117 @@
       "person_subject_rule": 2,
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     }
+  },
+  "https://attt5attt.hatenablog.com/entry/20160614/p1": {
+    "title": "NEWS ZERO （リーダー論）大野智さんと櫻井翔さんの対談に関する呟き",
+    "review_label": "B",
+    "body_verified": true,
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "B",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "editorial_body_review",
+        "confidence": "editorial_review",
+        "body_status": "public_body",
+        "body_length": 1878,
+        "sentence_count": 38,
+        "interpretation_count": 2,
+        "observation_count": 1,
+        "information_count": 1,
+        "generic_reaction_count": 7,
+        "own_analysis_count": 1,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T02:36:57.769307+00:00",
+        "review_note": "対談を見た筆者自身の感想。大野の表情と声、櫻井がグループ内外をつなぐ聞き手であることを解釈している。"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "ce0f627c3216121cd1298166c157764b8fddb20cf0484453bbe59d019499f83d",
+      "body_hash": "af451720ea93be153bc70684502c5262eeadbed9d1c425bf36cd2233c42ce2df",
+      "body_length": 1878,
+      "classification": {
+        "group_ids": [
+          "arashi"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [
+          "ohno-satoshi",
+          "sakurai-sho"
+        ],
+        "song_ids": [],
+        "topic_ids": [
+          "media",
+          "member"
+        ]
+      },
+      "result": "published",
+      "reason": "editorial_body_review",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    }
+  },
+  "https://bdfd2.hatenadiary.org/entry/20051217/1134809539": {
+    "title": "#9「最高のラストプレゼント」",
+    "review_label": "B",
+    "body_verified": true,
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "B",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "editorial_body_review",
+        "confidence": "editorial_review",
+        "body_status": "public_body",
+        "body_length": 1224,
+        "sentence_count": 38,
+        "interpretation_count": 3,
+        "observation_count": 1,
+        "information_count": 1,
+        "generic_reaction_count": 5,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T02:36:57.769338+00:00",
+        "review_note": "『花より男子』放送当時の最終回評。松本潤が道明寺の傲慢さや一途さと、コミカルな幕切れに混じるほろ苦さを表現した点を論じる。"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "96324c8b7ce89e526845e62a8e94fd3db617c8d8fddf50e85a5b7f0e60019d0d",
+      "body_hash": "28d49a8b64f3569e73235c9c70df1605cf7f80dfce3352ecf68803a682c9e289",
+      "body_length": 1224,
+      "classification": {
+        "group_ids": [
+          "arashi"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [
+          "matsumoto-jun"
+        ],
+        "song_ids": [],
+        "topic_ids": [
+          "media",
+          "member",
+          "performance"
+        ]
+      },
+      "result": "published",
+      "reason": "editorial_body_review",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    }
   }
 }
