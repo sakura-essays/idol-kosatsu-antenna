@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0ac3f69eb7915abc0ab6","https://www.billboard-japan.com/d_news/detail/153277/2","＜ライブレポート＞僕が見たかった青空、デビュー2周年を祝う【アオゾラサマーフェスティバル2025】ーー青空が似合う“23人”といえば？","writer-ae071a71b8349488","2025-09-11",["boku-ao"],[],[],["jp-female"],["live","member","performance"],"一条皓太",null,null,["idol-person-32f7556b8761b8"],"Billboard JAPAN","publisher"]];

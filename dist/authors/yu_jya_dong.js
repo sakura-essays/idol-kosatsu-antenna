@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8ac6d73b3f58ee863467","https://note.com/yu_jya_dong/n/n1cef9a9379aa","ORβIT 『FUN』","yu_jya_dong","2025-05-03",["orbit"],[],[],["jp-male"],["music"]],["723053703fe5a3c74e58","https://note.com/yu_jya_dong/n/n6b1acbd23429","ORβIT 『I can't breathe』","yu_jya_dong","2025-05-03",["orbit"],[],[],["jp-male"],["music","performance"]]];

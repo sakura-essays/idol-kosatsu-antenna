@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7970ae13ed8068452941","https://note.com/arachifgx/n/n38adaaec6617","unSea 2nd Anniversary One Man Live \"AQUARIUM\"","arachifgx","2025-09-08",["unsea"],[],[],["jp-female"],["live","history"]]];

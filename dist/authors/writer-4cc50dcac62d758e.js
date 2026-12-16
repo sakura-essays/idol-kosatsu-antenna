@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a40ea827f635809a0914","https://lp.p.pia.jp/article/series/202961/281573/index.html","初ライブから見えてきた確信！　BiTE A SHOCKが受け継ぐべきBiSHの魂とは？","writer-4cc50dcac62d758e","2023-07-19",["bite-a-shock"],[],[],["culture"],["live","history","music"],"西澤裕郎",null,null,null,"ぴあ","publisher"]];

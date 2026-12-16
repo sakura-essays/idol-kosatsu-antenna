@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f9c8697daec71fd9fc31","https://note.com/sergiota/n/n525702e3b7d1","【ラフ×ラフ】「消えたくなるほど君が好きだ」は、なぜライブで完成したのか","sergiota","2026-03-26",["rough-laugh"],[],[],["jp-female"],["live","music"]]];

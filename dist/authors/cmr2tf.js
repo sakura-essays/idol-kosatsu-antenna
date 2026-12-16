@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["200e57ae6c56b4a51f2e","https://note.com/cmr2tf/n/n84386842d9c7","DIALOGUE＋ LIVE 2026 「Dear our Summer」ライブの感想","cmr2tf","2026-08-08",["dialogue-plus"],[],[],["jp-female"],["live","performance"]]];

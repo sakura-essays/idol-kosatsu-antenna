@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["06c9101ccbbe91d1bb52","https://note.com/buono_nefnenechi/n/nd4584086eda2","久々にネフラリゼの事を真面目に語ってみた。","buono_nefnenechi","2026-08-13",["nefralise"],[],[],["jp-female"],["music","history"]]];

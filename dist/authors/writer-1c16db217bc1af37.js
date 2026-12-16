@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d8320118446677dbf1c6","https://ototoy.jp/news/125316","【ライブレポート】衛星とカラテア、4年間の軌跡とその先へ――4th Anniversary LIVE「ー絢爛とー」 - News - OTOTOY","writer-1c16db217bc1af37","2025-08-05",["eisei-karatea"],[],[],["jp-female"],["live","performance","history"],"ニシダケン",null,null,null,"OTOTOY","publisher"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["609943df68f0f9f9f16c","https://fanfun.jp/213527/","【リポート】HelloYouth、最高の輝き放った6周年記念ライブ","writer-42410286f4895c1a","2024-08-09",["hello-youth"],[],[],["jp-female"],["live","history"],"ファンファン福岡編集部",null,null,null,"ファンファン福岡","publisher"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["bc6ffaa238087ccce9c5","https://note.com/hnmtbk945/n/n070ba0d7bd97","【BALLISTIK BOYZ】IMPACTで駆け抜けた話","hnmtbk945","2025-11-25",["ballistik-boyz"],[],[],["jp-male"],["live","performance"]]];
