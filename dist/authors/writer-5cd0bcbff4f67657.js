@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["4d5c6c33d96234bdb14e","https://news.mynavi.jp/article/tviki-128/","『相葉マナブ』“2人きり”で際立つ相葉雅紀＆澤部佑の好相性 - テレビ解説者･木村隆志の週刊テレ贔屓(128)","writer-5cd0bcbff4f67657","2020-07-01",["arashi"],[],[],["starto"],["media","member"],"木村隆志",null,null,["aiba-masaki"],"マイナビニュース","publisher"]];

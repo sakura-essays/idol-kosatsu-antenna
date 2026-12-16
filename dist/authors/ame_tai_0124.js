@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["b86a73282f3f3963b2b7","https://note.com/ame_tai_0124/n/n7bc42c0b0a1e","【ライブレポ】メジャーとは違う距離感。渋谷の対バンイベントで地下アイドル4組を観てきた話","ame_tai_0124","2026-09-13",["tonalia"],[],[],["jp-female"],["live","fandom"]]];

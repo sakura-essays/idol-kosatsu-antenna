@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["f0f897c248c280530ed7","https://note.com/light_flax3014/n/n3aba7246a7c9","Live W 『#RESONANCE』～OCTPATH×TAGRIGHT～　(TAGRIGHTファンによる感想)","light_flax3014","2026-10-16",["tagright"],[],[],["jp-male"],["live","performance"]]];

@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["135c88eb01ddb807b311","https://spice.eplus.jp/articles/328507","パンダドラゴン　6年間の軌跡から見えたアイドルとしての「強さ」、大田区民ホール アプリコ 大ホール公演をレポート","writer-6e41090a8b99b317","2024-05-07",["pandadragon"],[],[],["jp-male"],["live","history","performance"],"株式会社イープラス H.K",null,null,null,"SPICE","publisher"]];

@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["1348caeeb5d2fc815d35","https://realsound.jp/2025/12/post-2260407.html","WOLF HOWL HARMONYがLOVEREDと交わす約束　念願の単独公演で届けるまっすぐな愛情","writer-b64ea0690282d279","2025-12-25",["wolf-howl-harmony"],[],[],["jp-male"],["live","performance"],"小林千絵",null,null,null,"Real Sound","publisher"]];

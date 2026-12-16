@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["83971d66d09989f6d3cd","https://atkruka0710.hatenadiary.org/entry/20041225/1103985822","West Side Story","arashi-4f03bbfe8a2809c6","2004-12-25",["arashi"],[],[],["starto"],["creators","live","media","member","performance"],null,null,null,["matsumoto-jun","ohno-satoshi","sakurai-sho"],null,null,null,null,"A"]];

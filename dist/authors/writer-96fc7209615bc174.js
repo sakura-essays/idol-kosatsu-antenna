@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["90351d5d7f014303d2d4","https://realsound.jp/2026/12/post-2609337.html","吉井和哉、ASIAN KUNG-FU GENERATION、Ayumu Imazu、星街すいせい、水曜日のカンパネラ、龍宮城…注目新譜6作レビュー","writer-96fc7209615bc174","2026-12-11",["ryugujo"],[],[],["jp-male"],["music","performance"],"森朋之",null,null,null,"Real Sound","publisher"]];

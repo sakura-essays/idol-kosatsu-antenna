@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["1c6d81b9b4761f212864","https://www.oricon.co.jp/news/2047895/full/","NGT48発足で“地方アイドル”の勢力図は変化するのか？","writer-5df0d106235eaecb","2015-01-30",["ngt48","negicco","linq"],[],[],["48","jp-female"],["industry","history","fandom"],"オリコンニュース編集部",null,null,null,"ORICON NEWS","publisher"]];

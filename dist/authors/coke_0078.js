@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["e6bcac9363dc5abd0b38","https://note.com/coke_0078/n/n263c108e6c8e","【第2回、第3回】CYNHNのボーカル分析とその役割","coke_0078","2026-11-15",["cynhn"],[],[],["jp-female"],["member","music","performance"],null,null,null,["idol-person-53765d4ea5c136","idol-person-675932b86c7e5a","idol-person-68509248e8c1d0","idol-person-b380718780ddf4"]]];

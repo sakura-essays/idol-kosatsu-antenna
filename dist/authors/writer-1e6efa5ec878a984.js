@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["e982245e83ad0ab2bc56","https://galpo.info/feature/208/list/14024","【834枚の軌跡】八戸が揺れた！pacchi 単独ライブで最高の景色。 新グループ「はっちゃん」も電撃デビュー！～館鼻岸壁朝市の潮風が「地方創生モデル」へ進化。八戸市公会堂が熱狂に包まれた「888 大作戦」で見えた新しい夢～","writer-1e6efa5ec878a984","2026-02-18",["pacchi"],[],[],["jp-female"],["live","fandom","history"],"ガルポ！編集部",null,null,null,"ガルポ！","publisher"]];

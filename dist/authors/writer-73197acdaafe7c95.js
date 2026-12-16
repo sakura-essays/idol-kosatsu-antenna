@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["0b12c04949c6abf7a7e5","https://lp.p.pia.jp/article/news/447528/index.html?detail=true","パンダドラゴン、２度目の日本武道館公演で「世界で一番ポップなアイドル」への進化を証明！32曲3時間の圧巻カーニバルをレポート","writer-73197acdaafe7c95","2026-02-04",["pandadragon"],[],[],["jp-male"],["live","performance","fandom"],"ぴあ",null,null,null,"ぴあ","publisher"]];

@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["d74ed8149ae684ff619f","https://www.en.gekirock.com/livereport/2023/11/jiemei/","ジエメイ","writer-e1db25ec7688b8a6","2023-11-24",["jiemei"],[],[],["jp-female"],["live","music","performance"],"長澤智典",null,null,null,"激ロック","publisher"]];

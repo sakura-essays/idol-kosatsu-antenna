@@ -1,0 +1,215 @@
+{
+  "run_at": "2026-12-16T07:45:57.319724+00:00",
+  "last_success": "2026-12-16T07:45:57.319724+00:00",
+  "registered_sources": 2351,
+  "sources": {
+    "active": 29,
+    "complete": 6,
+    "limited": 1,
+    "unstarted": 2315
+  },
+  "articles": {
+    "deferred_pending": 1,
+    "excluded": 50,
+    "pending": 12,
+    "published": 23,
+    "queued": 13,
+    "recent": 22,
+    "retry": 1,
+    "staged": 62,
+    "uncertain": 3
+  },
+  "cumulative_discovered": 125,
+  "cumulative_reviewed": 111,
+  "cumulative_duplicates": 131,
+  "approved_for_automatic_publication": 23,
+  "pending_in_central_queue": 13,
+  "new_pending_budget_remaining": 6,
+  "catalog_import_cursor": 0,
+  "listing_by_medium": [
+    {
+      "medium": "ameba",
+      "successes": 12,
+      "attempts": 12
+    },
+    {
+      "medium": "blogger",
+      "successes": 0,
+      "attempts": 0
+    },
+    {
+      "medium": "fc2",
+      "successes": 0,
+      "attempts": 0
+    },
+    {
+      "medium": "hatena",
+      "successes": 0,
+      "attempts": 2
+    },
+    {
+      "medium": "livedoor",
+      "successes": 0,
+      "attempts": 0
+    },
+    {
+      "medium": "note",
+      "successes": 9,
+      "attempts": 9
+    },
+    {
+      "medium": "publisher",
+      "successes": 0,
+      "attempts": 40
+    },
+    {
+      "medium": "website",
+      "successes": 0,
+      "attempts": 2
+    },
+    {
+      "medium": "wordpress",
+      "successes": 0,
+      "attempts": 0
+    }
+  ],
+  "recent_listing_errors": [
+    {
+      "id": "crow2",
+      "medium": "hatena",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "starto-38fc8dd3de5cc13d",
+      "medium": "website",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-83c47333a3cd7b28",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-320bd3bb031ef7cc",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-6e271b050202b554",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-609de00fa4b60322",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-5f5e0ead4a329d1b",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-3e7eae9023bbf91e",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-09e7602883f34d6d",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-81d95ef57134c511",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-8dabf5b0c7c6e451",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-6301c1bdc0b03c80",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-68315dd80b822107",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-1336f94f307bdcf8",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    },
+    {
+      "id": "writer-c60f29ccb69859ab",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-16T07:43:36.710640+00:00",
+      "next": "2026-12-16T13:43:36.710640+00:00"
+    }
+  ],
+  "recent_article_errors": [
+    {
+      "author": "next_action61",
+      "url": "https://note.com/next_action61/n/nc0cd9c88ca33",
+      "reason": "HTTP 404",
+      "next": "2026-12-16T13:45:57.319724+00:00"
+    }
+  ],
+  "note_sitemap": {
+    "last_success": "2026-12-16T07:43:36.710640+00:00",
+    "next": null,
+    "remaining": [
+      "https://note.com/sitemaps/production/note.com/notes1.xml.gz",
+      "https://note.com/sitemaps/production/note.com/notes2.xml.gz",
+      "https://note.com/sitemaps/production/note.com/notes3.xml.gz",
+      "https://note.com/sitemaps/production/note.com/notes4.xml.gz",
+      "https://note.com/sitemaps/production/note.com/notes5.xml.gz",
+      "https://note.com/sitemaps/production/note.com/notes6.xml.gz"
+    ],
+    "error": ""
+  },
+  "this_run": {
+    "reviewed": 111,
+    "excluded": 50,
+    "published": 23,
+    "recent": 22,
+    "unavailable": 1,
+    "uncertain": 3,
+    "pending": 12,
+    "sources_with_listing_or_sitemap": 0,
+    "deferred_pending": 1
+  }
+}

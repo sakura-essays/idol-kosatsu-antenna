@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["fcd2ef0e7d4a00e7e224","https://note.com/midnightnote_o0/n/n75a672e25a58","アイドルソング好きな歌詞熱弁大会","midnightnote_o0","2026-11-29T07:19:52+00:00",["equal-love","ilife","nogizaka46","not-equal-me"],[],[],["jp-female","sakamichi"],[],null,null,null,null,null,null,null,null,"A"]];

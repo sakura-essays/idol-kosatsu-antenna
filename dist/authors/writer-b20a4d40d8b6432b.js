@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["b9da384f18691d35afc3","https://realsound.jp/tech/2021/05/post-753337.html","嵐・二宮和也「ジャにのちゃんねる」怒涛の1週間を徹底解説　魅力は“親近感”と“YouTubeへのリスペクト”にあり","writer-b20a4d40d8b6432b","2021-05-01",["arashi"],["ninomiya-kazunari"],[],["starto"],["creators","live","media","member"],"稲垣恵美",null,null,["ninomiya-kazunari"],"Real Sound","publisher"]];

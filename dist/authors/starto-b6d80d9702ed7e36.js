@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["0d20a38f92869dd1aa7d","https://7seyana.hatenablog.com/entry/20090902/p1","堂本光一ソロツアー　Best Performance and Music　大阪公演 その２。","starto-b6d80d9702ed7e36","2009-09-01T15:00:00+00:00",["kinki","koichi-domoto"],["domoto-koichi"],[],["jp-male","starto"],["live"],null,null,null,null,null,null,null,null,"A"]];

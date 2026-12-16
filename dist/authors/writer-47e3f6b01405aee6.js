@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["a6941d9021c2bd74c83f","https://www.livefans.jp/report/pc/64235","OCTPATH　シングル表題曲とアルバムリード曲を網羅した全26曲、ファンへの感謝と祝福に満ちた結成5周年ライブをレポート","writer-47e3f6b01405aee6","2026-12-15",["octpath"],[],[],["jp-male"],["live","member","performance"],"田中大",null,null,["idol-person-303a642ff25309"],"LiveFans","publisher"]];

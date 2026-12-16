@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["b6bf2cfa8c09a05e8858","https://storywriter.tokyo/2026/12/02/9108/","【LIVE REPORT】KiSS KiSS、会場いっぱいのKiSSERSと迎えたラストライブ──全27曲で届けた最後の「かわいい」","writer-6fd34f09f8925103","2026-12-02",["kiss-kiss"],[],[],["jp-female"],["live","history","performance"],"StoryWriter編集部",null,null,null,"StoryWriter","publisher"]];

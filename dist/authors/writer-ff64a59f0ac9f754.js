@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["1726c05ccdde9ee6062d","https://realsound.jp/movie/2025/09/post-2142410.html","二宮和也は“迷う”からこそ“魅せる”ことができる　『8番出口』の繊細な芝居を読み解く","writer-ff64a59f0ac9f754","2025-09-02",["arashi"],[],[],["starto"],["media","member","performance"],"みくまゆたん",null,null,["ninomiya-kazunari"],"Real Sound","publisher"]];

@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["ec9df9863d8f3c675fac","https://barks.jp/news/965573/","【ライブレポート】FAKY、流行りを追うのではない。流行りと張り合えるプロフェッショナルなショー","writer-1a3ec0c06aae4295","2023-03-16",["faky"],[],[],["jp-female"],["live","performance","history"],"東條祥恵",null,null,null,"BARKS","publisher"]];

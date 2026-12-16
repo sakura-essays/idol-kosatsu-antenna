@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["19c2dfd0f622d9c84258","https://www.jprime.jp/articles/-/26442","嵐・櫻井翔が『大病院占拠』で主演、キャスターや司会は好評でも俳優としては未知数、知られざるキャスター就任の裏話も","writer-54f436317d8e930e","2023-01-14",["arashi"],["sakurai-sho"],[],["starto"],["history","media","member","performance"],"高堀冬彦",null,null,["sakurai-sho"],"週刊女性PRIME","publisher"]];

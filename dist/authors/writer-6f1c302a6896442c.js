@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["7cf9b414de691343a6d4","https://spice.eplus.jp/articles/294412","Kolokol ONE MAN SHOW 「Universe」、21曲で綴られた物語が見せたもの","writer-6f1c302a6896442c","2021-10-26",["kolokol"],[],[],["jp-female"],["live","music","performance"],"SPICE編集部",null,null,null,"SPICE","publisher"]];

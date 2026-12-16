@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["798b854b7ff8988d05a8","https://note.com/tim_a_loop/n/n5d131fcb85f3","眩しい君が好きだ | なみだ色の消しごむ&nbsp;高松穂乃花 卒業公演『茜色の約束』 感想","tim_a_loop","2026-08-23",["namikeshi"],[],[],["jp-female"],["history","live","member"],null,null,null,["idol-person-f0d3508af42713"]]];

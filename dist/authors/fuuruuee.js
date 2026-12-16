@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["fb4bcdc722fa07741d0e","https://note.com/fuuruuee/n/neae8d827c82d","【BTS・EXO・ATEEZ】ファンク／R&B／ロック_メインボーカルからK-POP男性グループを聞いてみた","fuuruuee","2025-10-10T06:12:08+00:00",["bts","exo","ateez"],[],[],["kpop"],["music","performance"],null,null,null,null,null,null,null,null,"A"]];

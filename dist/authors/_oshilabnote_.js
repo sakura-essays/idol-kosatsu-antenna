@@ -1,1 +1,0 @@
-window.ANTENNA.authorArticles=[["347b4f009580c5a30d10","https://note.com/_oshilabnote_/n/nb4d86b07d69c","気づけばずっとオタク。AKB48から始まった私の推し活遍歴","_oshilabnote_","2026-12-04T11:06:20+00:00",["akb48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];
