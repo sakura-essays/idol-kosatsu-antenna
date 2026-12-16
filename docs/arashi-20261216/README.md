@@ -17,7 +17,7 @@
 
 基準時点の公開嵐記事は219本、書き手130名義、うちRSS保有73名義。本文を照合した非掲載5件では、再掲載対象は大阪公演記1件。残りは別グループの公演記、ニュース紹介、発売告知、CM動画リンクだった。
 
-登録したRSSは[ハイトーンボイス研究所](https://hightonelab.jp/feed/)、[櫻井翔くん注視ブログ](https://rssblog.ameba.jp/amnos-kamikaze626125/rss20.xml)、[ドラゴン](https://note.com/musiclover_0317/rss)の3件。公開フィードの応答と収録対象の記事原文を照合した。時間境界より後の新着は既存の掲載判定に従う。移転・休止したサイトは記事単位で収録した。
+登録したRSSは[ハイトーンボイス研究所](https://hightonelab.jp/feed/)、[櫻井翔くん注視ブログ](https://rssblog.ameba.jp/amnos-kamikaze626125/rss20.xml)、[ドラゴン](https://note.com/musiclover_0317/rss)の3件。公開フィードの応答と収録対象の記事原文を照合した。新規掲載103本と人物分類を修正した6本は原文のHTTP 200を確認した。新規掲載ではReal Soundが58本で、媒体の偏りが残る。時間境界より後の新着は既存の掲載判定に従う。移転・休止したサイトは記事単位で収録した。
 
 ## 年代と分野
 
@@ -66,7 +66,7 @@
 
 - 『硫黄島からの手紙』の公開直後には、二宮の口調が当時の日本兵として浮いて聞こえるという映画評もあった。[LACROIXのちょっと辛口映画批評２](https://lacroix.hatenablog.com/entry/20070101/p1)
 
-- 長い腕と脚がつくる相葉の踊り、国立のソロ公演で5人のユニゾンに変わる瞬間を追った2015年の個人ブログ。[明日も遊んでね、グッナイ](https://3ta17.hatenablog.com/entry/2015/03/03/004354)
+- 長い腕と脚がつくる相葉の踊り、国立公演で相葉のソロが5人のユニゾンに変わる瞬間を追った2015年の個人ブログ。[明日も遊んでね、グッナイ](https://3ta17.hatenablog.com/entry/2015/03/03/004354)
 
 - 大野のフェイクを曲ごとに聴いた2008年の記録。デビュー時の録音とライブでの聞こえ方も比べる。[嵐んとこの大野さん](https://pu-pu-pu.hatenadiary.org/entry/20081009/1223570410)
 
@@ -93,3 +93,9 @@
 - 桜井翔、相葉ちゃん、ニノ、松潤、大野くんは人物IDに照合。大ちゃん、リーダー、MJのうち曖昧な呼び名は、嵐を指定した検索で使用できる。記事本文での無条件な人物置換は行わない。単独クエリの人物結果は主題タグを使う。
 
 - 活動終了と大野智の退所は本人の告知と最終公演情報を確認した。大野智の個人活動窓口は[さと島](https://sato-jima.com/)。櫻井翔は[個人公式サイト](https://sho-sakurai.com/)と[STARTOの案内](https://starto.jp/s/p/artist/152)、相葉雅紀は[STARTOの案内](https://starto.jp/s/p/artist/148/profile)を確認。二宮和也は[オフィスにの](https://office-nino.co.jp/)、松本潤は[独立発表](https://corporate.starto.jp/s/e/news/detail/10008)と[MJC公式](https://mjc.inc/)を照合した。[STARTOの大野智に関する発表](https://corporate.starto.jp/s/e/news/detail/10062)・[最終公演の公式案内](https://online.familyclub.jp/s/jno/news/detail/10533)
+
+## 公開確認
+
+2026年12月16日11時41分（日本時間）に、GitHub Pagesから取得した公開検索データと人物別ページを照合。新規・再分類を含む対象URLが揃い、大野くん・桜井翔・相葉ちゃん・ニノ・松潤でそれぞれ37・33・27・25・28本を取得した。嵐を付けた曖昧な呼称3件と、2人がともに主題の記事を探す10組の検索も検証した。公開全体は同時期の自動収集を含め10,423本で、URLの重複は0件。
+
+[実装コミット](https://github.com/sakura-essays/idol-kosatsu-antenna/commit/7a64b95da6984b1dce6085a9f7800db86436fb33)、[RSS表題と追加記事](https://github.com/sakura-essays/idol-kosatsu-antenna/commit/3de4de912b2308e848bbf89ec3223a77557d7abf)、[再判定の修正](https://github.com/sakura-essays/idol-kosatsu-antenna/commit/c44a7cf04e4051e589d81bf3a86e09c22ee5e908)。[新規RSSの取得を含む初回実行](https://github.com/sakura-essays/idol-kosatsu-antenna/actions/runs/49700543179)と[最終の回帰テスト・公開実行](https://github.com/sakura-essays/idol-kosatsu-antenna/actions/runs/49703425317)は成功。Pythonの回帰テスト95件とJavaScriptの検索テストが通過した。
