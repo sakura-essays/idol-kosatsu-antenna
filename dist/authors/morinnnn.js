@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["d213d7b3585078a71a92","https://note.com/morinnnn/n/nb8ebaa6b0547","僕がヲタクになった話","morinnnn","2023-04-22T20:08:36+00:00",["akb48","hinatazaka46","nogizaka46","sakurazaka46"],[],[],["48","sakamichi"],[],null,null,null,null,null,null,null,null,"A"]];
+window.ANTENNA.authorArticles=[["d213d7b3585078a71a92","https://note.com/morinnnn/n/nb8ebaa6b0547","僕がヲタクになった話","morinnnn","2023-04-22T20:08:36+00:00",["akb48","hinatazaka46","nogizaka46","sakurazaka46"],[],[],["48","sakamichi"],["fandom"],null,null,null,null,null,null,null,null,"A"]];

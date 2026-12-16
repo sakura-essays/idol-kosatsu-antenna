@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["7de0e45a4c5881ea06a7","https://ameblo.jp/jin-h-kaji/entry-11799611056.html","◆AKB48グループと違って…“初々しい”と今、話題沸騰wwww～♪","sd-fc76a8a8c95dd764","2014-03-19T02:06:00+00:00",["akb48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];
+window.ANTENNA.authorArticles=[];
