@@ -55,6 +55,14 @@ class PersonSubjectsTests(unittest.TestCase):
         matches = self.people.from_title("なぜ面白い？ キムタクら豪華共演をレビュー", [])
         self.assertNotIn("kimura-takuya", matches)
 
+    def test_arashi_names_require_context_for_nicknames(self):
+        self.assertEqual(self.people.hits('桜井翔'), {'sakurai-sho'})
+        self.assertNotIn('ninomiya-kazunari', self.people.hits('ニノさんの新番組'))
+        self.assertEqual(self.people.hits('ニノの歌声と松潤の演出', {'arashi'}),
+                         {'ninomiya-kazunari', 'matsumoto-jun'})
+        self.assertFalse({'ohno-satoshi', 'matsumoto-jun'} &
+                         self.people.hits('大ちゃん、リーダー、MJ', {'arashi'}))
+
     def test_comparison_and_whitespace_spellings(self):
         result = self.assess('前田 敦子と藤吉夏鈴の演技を比べる',
                              '前田敦子の台詞を置く位置が独特で面白い。藤吉夏鈴の視線を外すタイミングも面白い。')

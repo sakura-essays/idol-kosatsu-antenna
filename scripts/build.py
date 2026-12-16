@@ -71,7 +71,8 @@ def person_data(people, articles):
     counts = collections.Counter(ident for article in articles for ident in article.get('person_ids', []))
     return [
         {'id': person['id'], 'name': person['name'], 'count': counts[person['id']]}
-        | {key: person[key] for key in ('aliases', 'nicknames', 'reading', 'roles') if person.get(key)}
+        | {key: person[key] for key in ('aliases', 'nicknames', 'group_nicknames', 'subject_search_only', 'reading', 'roles')
+           if person.get(key)}
         | {'groups': {group: {key: relation[key] for key in ('status', 'start', 'end') if key in relation}
                       for group, relation in person['memberships'].items()}}
         for person in people.values()

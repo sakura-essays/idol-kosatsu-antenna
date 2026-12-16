@@ -113,6 +113,12 @@ class PersonIndex:
             'roles': [], 'sources': [], 'strong': False, 'strong_aliases': [],
         })
         person['aliases'] = sorted(set([*person['aliases'], *row.get('aliases', []), name]) - {person['name']})
+        if row.get('group_nicknames'):
+            person['group_nicknames'] = person.get('group_nicknames', {}) | {
+                group: names for group, names in row['group_nicknames'].items() if group in memberships
+            }
+        if row.get('subject_search_only'):
+            person['subject_search_only'] = True
         for field in ('nicknames', 'roles', 'sources', 'strong_aliases'):
             person[field] = sorted(set(person[field]) | set(row.get(field, [])))
         person['strong'] |= bool(row.get('strong'))

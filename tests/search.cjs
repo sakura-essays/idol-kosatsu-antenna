@@ -84,3 +84,27 @@ assert.deepEqual(C.filter(personRows, {q: '前田敦子、Karin Fujiyoshi'}, [],
   ['compare']);
 assert.deepEqual(C.filter(personRows, {person: 'karin'}, [], [], [], peopleIndex).map(row => row.id),
   ['compare']);
+
+const arashiPeople = C.personLookup(require('../config/people.json')
+  .filter(row => row.group_ids?.includes('arashi'))
+  .map(row => ({...row,
+    aliases: [...(row.aliases || []), ...taxonomy.members.find(member => member.id === row.id).aliases],
+    groups: {arashi: {}},
+  })));
+const arashiRows = [
+  {...a, id: 'ohno', group_ids: ['arashi'], person_ids: ['ohno-satoshi'], search: '重心の話'},
+  {...a, id: 'sho', group_ids: ['arashi'], person_ids: ['sakurai-sho'], search: '言葉の選び方'},
+  {...a, id: 'both', group_ids: ['arashi'], person_ids: ['ohno-satoshi', 'sakurai-sho'], search: '歌とラップ'},
+  {...a, id: 'only-mention', group_ids: ['arashi'], member_ids: ['ohno-satoshi'], search: '大野智と櫻井翔の出演情報'},
+  {...a, id: 'other', group_ids: ['smap'], search: 'リーダーの話'},
+];
+const arashiSearch = filters =>
+  C.filter(arashiRows, filters, taxonomy.groups, taxonomy.members, taxonomy.categories, arashiPeople).map(row => row.id);
+assert.deepEqual(arashiSearch({q:'大野くん'}), ['ohno', 'both']);
+assert.deepEqual(arashiSearch({q:'桜井翔'}), ['sho', 'both']);
+assert.deepEqual(arashiSearch({q:'嵐 リーダー'}), ['ohno', 'both']);
+assert.deepEqual(arashiSearch({q:'大ちゃん', group:'arashi'}), ['ohno', 'both']);
+assert.deepEqual(arashiSearch({q:'リーダー'}), ['other']);
+assert.deepEqual(arashiSearch({q:'大野智、翔くん'}), ['both']);
+assert.deepEqual(C.personQuery('MJ', arashiPeople), []);
+assert.deepEqual(C.personQuery('arashi mj', arashiPeople, taxonomy.groups), ['matsumoto-jun']);

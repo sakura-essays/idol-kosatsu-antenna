@@ -1,6 +1,11 @@
 {
   "articles": {
-    "https://ameblo.jp/7788877/entry-12986206827.html": {"status": "excluded", "reviewed_title": "【＜元SMAP　草彅剛さん＞12月1日　草彅剛とM!LK佐野勇斗＆吉田仁人が一緒にダンス！「夢に", "reviewed_at": "2026-12-04", "reason": "公開本文を確認。ニュース記事の引用と告知が中心で、独立した記事としての考察を確認できない。"},
+    "https://ameblo.jp/7788877/entry-12986206827.html": {
+      "status": "excluded",
+      "reviewed_title": "【＜元SMAP　草彅剛さん＞12月1日　草彅剛とM!LK佐野勇斗＆吉田仁人が一緒にダンス！「夢に",
+      "reviewed_at": "2026-12-04",
+      "reason": "公開本文を確認。ニュース記事の引用と告知が中心で、独立した記事としての考察を確認できない。"
+    },
     "https://note.com/fubuki_hp/n/n6c4fc616def1": {
       "status": "published",
       "verified_nonfiction": true,
@@ -11743,6 +11748,29 @@
       "topic_ids": [
         "music"
       ]
+    },
+    "https://ameblo.jp/kishioaddict704/entry-11649395340.html": {
+      "group_ids": [
+        "arashi"
+      ],
+      "category_ids": [
+        "starto"
+      ],
+      "member_ids": [],
+      "person_ids": [
+        "ninomiya-kazunari",
+        "ohno-satoshi"
+      ],
+      "song_ids": [],
+      "topic_ids": [
+        "live",
+        "member",
+        "performance"
+      ],
+      "status": "published",
+      "verified_nonfiction": true,
+      "reviewed_title": "【嵐】Popcorn Tour in 大阪",
+      "reviewed_at": "2026-12-16"
     }
   },
   "blocked_urls": [],

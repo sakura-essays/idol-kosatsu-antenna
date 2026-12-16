@@ -5048,5 +5048,62 @@
       "person_subject_rule": 2,
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     }
+  },
+  "https://ameblo.jp/kishioaddict704/entry-11649395340.html": {
+    "title": "【嵐】Popcorn Tour in 大阪",
+    "review_label": "B",
+    "body_verified": true,
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "B",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "editorial_body_review",
+        "confidence": "editorial_review",
+        "body_status": "public_body",
+        "body_length": 6285,
+        "sentence_count": 439,
+        "interpretation_count": 6,
+        "observation_count": 1,
+        "information_count": 3,
+        "generic_reaction_count": 5,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T02:17:00.039405+00:00",
+        "review_note": "公演当時の観客が横から見た水の演出の死角、大野の生の長音と振付、二宮のピアノと映像が客席に与えた効果を記録。"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "2d4327e9b7a38daf8a731861e4349ec275cf32a56ef2a7d2ee5c6a52f2beb850",
+      "body_hash": "ea726b8c773465aea1b9bf50f6b2949fb3bd176631b9ebf20b078d92ebcca531",
+      "body_length": 6285,
+      "classification": {
+        "group_ids": [
+          "arashi"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [
+          "ninomiya-kazunari",
+          "ohno-satoshi"
+        ],
+        "song_ids": [],
+        "topic_ids": [
+          "live",
+          "member",
+          "performance"
+        ]
+      },
+      "result": "published",
+      "reason": "editorial_body_review",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    }
   }
 }

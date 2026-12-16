@@ -23871,5 +23871,53 @@
     "publisher_profiles": [
       "https://toyokeizai.net/list/author/581"
     ]
+  },
+  {
+    "id": "arashi-4a628933161b23f7",
+    "name": "Hiro",
+    "url": "https://hightonelab.jp",
+    "platform": "個人サイト",
+    "feed": "https://hightonelab.jp/feed/",
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "arashi"
+    ],
+    "registered_at": "2026-12-16",
+    "representative_url": "https://hightonelab.jp/masaki-aiba-singing-style/",
+    "discovered_via": "arashi-20261216",
+    "auto_publish_after": "2026-12-16T12:00:00+09:00"
+  },
+  {
+    "id": "arashi-f992b9685f003ede",
+    "name": "ゆうり",
+    "url": "https://ameblo.jp/amnos-kamikaze626125",
+    "platform": "ameba",
+    "feed": "https://rssblog.ameba.jp/amnos-kamikaze626125/rss20.xml",
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "arashi"
+    ],
+    "registered_at": "2026-12-16",
+    "representative_url": "https://ameblo.jp/amnos-kamikaze626125/entry-12960428174.html",
+    "discovered_via": "arashi-20261216",
+    "auto_publish_after": "2026-12-16T12:00:00+09:00"
+  },
+  {
+    "id": "arashi-d964c348274dc4db",
+    "name": "ドラゴン",
+    "url": "https://note.com/musiclover_0317",
+    "platform": "note",
+    "feed": "https://note.com/musiclover_0317/rss",
+    "enabled": true,
+    "publication_mode": "standard",
+    "groups": [
+      "arashi"
+    ],
+    "registered_at": "2026-12-16",
+    "representative_url": "https://note.com/musiclover_0317/n/nb8deb70ca228",
+    "discovered_via": "arashi-20261216",
+    "auto_publish_after": "2026-12-16T12:00:00+09:00"
   }
 ]
