@@ -13,6 +13,7 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlsplit
 
+from archive_backfill import themes
 from archive_catalog import CatalogIndex
 from archive_routes import NOTE_INDEX, NOTE_MAP, article_link, listing, medium, publisher_source, seeds, sitemap, source_label
 from article_page import Page
@@ -29,6 +30,21 @@ from publication import taxonomy_hash
 
 GUIDE = re.compile(r'アクセス|会場への行き方|購入方法|予約方法|チケットの狙い方|当日の流れ')
 DIARY = re.compile(r'^(?:\d{1,2}月\d{1,2}日[・：:、]|【日常】)')
+PRESS_CREDIT = re.compile(
+    r'(?m)^[（(]\s*(?:20\d{2}[/年])?\d{1,2}[/月]\d{1,2}日?[- 　]+\d{1,2}:\d{2}\s+'
+    r'(?:スポーツ報知|日刊スポーツ|サンケイスポーツ|スポニチ(?:アネックス)?|デイリースポーツ|共同通信|時事通信)[）)]\s*$'
+)
+
+
+def news_reprint(body):
+    credit = PRESS_CREDIT.search(body)
+    if not credit:
+        return False
+    before = body[:credit.start()]
+    intro, marker, story = before.partition('《')
+    after = re.sub(r'(?m)^.*(?:Simplog|ブログ)を見る\s*$', '', body[credit.end():]).strip()
+    return bool(marker and len(intro.strip()) < 110 and len(story.strip()) > 120 and not after)
+
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
@@ -164,9 +180,12 @@ def verify(task, source, network, classifier, fingerprint, now):
         raise ValueError('original title, publication date or public body unavailable')
     if timestamp(published) >= now - dt.timedelta(days=3):
         return 'recent', 'outside_archive_window', None, None
+    if news_reprint(body):
+        return 'excluded', 'dated_news_reprint_without_independent_text', None, None
     evidence = classifier.assess(title, body, tags, source.get('groups', ()),
                                  origin='page', truncated=not page.available)
     evidence['taxonomy_hash'] = fingerprint
+    evidence['classification']['topic_ids'] = themes(title)
     result, reason = evidence['result'], evidence['reason']
     record = {'url': task['url'], 'author_id': source['id'], 'title': title, 'origin': 'author-archive',
               'published_at': published, 'first_seen_at': task['found'], 'page_evidence': evidence}

@@ -122,6 +122,9 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
             a['auto_candidate']=status
             if not o and ev and (ev['result']=='published' or archive and ev['result']=='reference'):
                 a.update(ev['classification'])
+                if archive and not a.get('topic_ids'):
+                    from archive_backfill import themes
+                    a['topic_ids'] = [topic for topic in themes(a['title']) if topic in ids['topics']]
             a['status'],a['reason']=status,reason
             if archive and status != 'pending':
                 a.pop('archive_review_required', None)

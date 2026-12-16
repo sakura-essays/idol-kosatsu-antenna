@@ -13,7 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scripts'))
 
 from archive_catalog import CatalogIndex, import_outcomes, write_index
 from archive_routes import NOTE_INDEX, listing, sitemap
-from author_archive import Archive
+from author_archive import Archive, news_reprint
 from catalog import apply
 from collect import ingest
 from feed import ROOT, read, write
@@ -225,6 +225,7 @@ class AuthorArchiveTests(unittest.TestCase):
         self.assertEqual(row['published_at'], DATE)
         self.assertEqual(row['site_added_at'], NOW.isoformat())
         self.assertTrue(row['person_ids'])
+        self.assertIn('performance', row['topic_ids'])
         self.assertIn('akb48', row['group_ids'])
         ingest(records, [{'url': new+'?utm_source=rss', 'title': row['title'], 'published_at': DATE, 'text': ''}], self.note)
         self.assertEqual(len(records), 1)
@@ -239,6 +240,12 @@ class AuthorArchiveTests(unittest.TestCase):
         self.assertEqual(release_archives(rows, NOW, daily_limit=1, author_limit=5, archive_limit=1), 1)
         self.assertIn('archive_released_on', discovered)
         self.assertNotIn('archive_released_on', more_rss)
+
+    def test_dated_news_reprint_requires_independent_writing(self):
+        report = '短い前置き\n《元記事の見出し》\n' + ('開催日時と出演者一覧を発表した。' * 10)
+        credit = '\n（2014/3/19-06:01 スポーツ報知）'
+        self.assertTrue(news_reprint(report + credit + '\n書き手のSimplogを見る'))
+        self.assertFalse(news_reprint(report + credit + '\nここから私自身の観察を書く。'))
 
     def test_invalid_sitemap_and_robots_never_fetch_restricted_paths(self):
         url = 'https://note.com/writer/archives'
