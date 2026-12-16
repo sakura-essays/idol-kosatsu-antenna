@@ -1,40 +1,40 @@
 {
-  "run_at": "2026-12-16T13:02:07.664971+00:00",
-  "last_success": "2026-12-16T13:02:07.664971+00:00",
+  "run_at": "2026-12-16T20:59:36.481787+00:00",
+  "last_success": "2026-12-16T20:59:36.481787+00:00",
   "registered_sources": 2352,
   "sources": {
-    "active": 51,
-    "complete": 33,
-    "limited": 3,
-    "unavailable": 2,
-    "unstarted": 2263
+    "active": 58,
+    "complete": 47,
+    "limited": 4,
+    "unavailable": 4,
+    "unstarted": 2239
   },
   "articles": {
-    "deferred_pending": 5,
-    "excluded": 106,
-    "pending": 24,
-    "published": 28,
-    "queued": 151,
-    "recent": 34,
-    "redirect": 6,
-    "retry": 17,
-    "staged": 679,
-    "uncertain": 4
+    "deferred_pending": 10,
+    "excluded": 172,
+    "pending": 36,
+    "published": 33,
+    "queued": 164,
+    "recent": 35,
+    "redirect": 7,
+    "retry": 38,
+    "staged": 991,
+    "uncertain": 5
   },
-  "cumulative_discovered": 375,
-  "cumulative_unique_urls_detected": 1054,
-  "cumulative_reviewed": 201,
-  "cumulative_duplicates": 902,
-  "approved_for_automatic_publication": 28,
-  "published_in_catalog": 16,
-  "pending_in_central_queue": 25,
+  "cumulative_discovered": 500,
+  "cumulative_unique_urls_detected": 1491,
+  "cumulative_reviewed": 291,
+  "cumulative_duplicates": 1290,
+  "approved_for_automatic_publication": 33,
+  "published_in_catalog": 17,
+  "pending_in_central_queue": 37,
   "new_pending_budget_remaining": 12,
-  "catalog_import_cursor": 53,
+  "catalog_import_cursor": 70,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 40,
-      "attempts": 40
+      "successes": 54,
+      "attempts": 54
     },
     {
       "medium": "blogger",
@@ -48,8 +48,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 28,
-      "attempts": 30
+      "successes": 34,
+      "attempts": 36
     },
     {
       "medium": "livedoor",
@@ -58,13 +58,13 @@
     },
     {
       "medium": "note",
-      "successes": 30,
-      "attempts": 30
+      "successes": 42,
+      "attempts": 42
     },
     {
       "medium": "publisher",
-      "successes": 17,
-      "attempts": 88
+      "successes": 30,
+      "attempts": 122
     },
     {
       "medium": "website",
@@ -79,171 +79,171 @@
   ],
   "recent_listing_errors": [
     {
-      "id": "writer-0c2f12aa3e2f67b1",
+      "id": "writer-320bd3bb031ef7cc",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-609de00fa4b60322",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-0717ca6ba0a12df1",
+      "medium": "publisher",
+      "error": "HTTP 403",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-30T20:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-3e7eae9023bbf91e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-16T20:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-09e7602883f34d6d",
+      "medium": "publisher",
+      "error": "invalid or oversized sitemap",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-17T08:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-6301c1bdc0b03c80",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-68315dd80b822107",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-a15378fbda5e9a83",
       "medium": "publisher",
       "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-16T19:02:07.664971+00:00"
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-17T02:59:36.481787+00:00"
     },
     {
-      "id": "writer-a635932ad49ddd56",
+      "id": "writer-1336f94f307bdcf8",
       "medium": "publisher",
       "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2027-01-30T13:02:07.664971+00:00"
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-16T20:59:36.481787+00:00"
     },
     {
-      "id": "writer-8634ccb833f3f720",
+      "id": "writer-5bf0c5c13e715415",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-17T08:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-57b25f717b4954eb",
       "medium": "publisher",
       "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-16T19:02:07.664971+00:00"
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
     },
     {
-      "id": "writer-55d7629c06a2e112",
+      "id": "writer-b8051864ecdcd06b",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-17T02:59:36.481787+00:00"
+    },
+    {
+      "id": "writer-5b701f9211669c34",
       "medium": "publisher",
       "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2027-01-30T13:02:07.664971+00:00"
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
     },
     {
-      "id": "writer-866b3df1e798145c",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2027-01-30T13:02:07.664971+00:00"
-    },
-    {
-      "id": "writer-4cc50dcac62d758e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-16T19:02:07.664971+00:00"
-    },
-    {
-      "id": "writer-b64ea0690282d279",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2027-01-30T13:02:07.664971+00:00"
-    },
-    {
-      "id": "writer-14c9fa78fb50dd97",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-16T13:02:07.664971+00:00"
-    },
-    {
-      "id": "writer-1a3ec0c06aae4295",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-16T13:02:07.664971+00:00"
-    },
-    {
-      "id": "writer-6e41090a8b99b317",
+      "id": "writer-6f1c302a6896442c",
       "medium": "publisher",
       "error": "HTTP 403",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-30T13:02:07.664971+00:00"
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2026-12-30T20:59:36.481787+00:00"
     },
     {
-      "id": "writer-ae071a71b8349488",
+      "id": "writer-e1db25ec7688b8a6",
       "medium": "publisher",
       "error": "HTTP 404",
-      "last": "2026-12-16T13:02:07.664971+00:00",
-      "next": "2026-12-16T19:02:07.664971+00:00"
-    },
-    {
-      "id": "writer-d5e1ace8aa176ae0",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T07:51:11.163163+00:00",
-      "next": "2027-01-30T07:51:11.163163+00:00"
-    },
-    {
-      "id": "writer-59124c996a1250fc",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T07:51:11.163163+00:00",
-      "next": "2027-01-30T07:51:11.163163+00:00"
-    },
-    {
-      "id": "writer-9aa48b425f122b57",
-      "medium": "publisher",
-      "error": "HTTP 403",
-      "last": "2026-12-16T07:51:11.163163+00:00",
-      "next": "2026-12-30T07:51:11.163163+00:00"
-    },
-    {
-      "id": "writer-95924a942b9432ed",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-16T07:51:11.163163+00:00",
-      "next": "2027-01-30T07:51:11.163163+00:00"
+      "last": "2026-12-16T20:59:36.481787+00:00",
+      "next": "2027-01-30T20:59:36.481787+00:00"
     }
   ],
   "recent_article_errors": [
     {
-      "author": "writer-85f61340f6a532b1",
-      "url": "https://www.cinra.net/article/202612-whn-kouhaku_edteam",
+      "author": "writer-55d7629c06a2e112",
+      "url": "https://www.cinra.net/article/column-complexbunka-oyagakanemochi02-1-php",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-85f61340f6a532b1",
-      "url": "https://www.cinra.net/article/202612-whn-koe_edteam",
+      "author": "writer-55d7629c06a2e112",
+      "url": "https://www.cinra.net/article/interview-2010-12-13-000000-php",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-85f61340f6a532b1",
-      "url": "https://www.cinra.net/article/202612-whn-gogh_edteam",
+      "author": "writer-55d7629c06a2e112",
+      "url": "https://www.cinra.net/article/interview-2010-06-29-000000-php",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-85f61340f6a532b1",
-      "url": "https://www.cinra.net/article/202212-idolish7part2_gtmnmcl",
+      "author": "writer-14c9fa78fb50dd97",
+      "url": "https://www.animatetimes.com/news/img.php?id=1727402458&p=1&n=3",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-85f61340f6a532b1",
-      "url": "https://www.cinra.net/article/202306-idolish7_gtmnmcl",
+      "author": "writer-14c9fa78fb50dd97",
+      "url": "https://www.animatetimes.com/news/img.php?id=1727402458&p=1&n=2",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-83575fedecdf1d4c",
-      "url": "https://mikiki.tokyo.jp/articles/-/15030",
-      "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "author": "writer-14c9fa78fb50dd97",
+      "url": "https://www.animatetimes.com/news/img.php?id=1727402458&p=1&n=1",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-6fd34f09f8925103",
-      "url": "https://storywriter.tokyo/2026/12/02/9108/?share=facebook",
-      "reason": "cross-publisher redirect",
-      "next": "2026-12-16T13:51:45.894388+00:00"
-    },
-    {
-      "author": "writer-6fd34f09f8925103",
-      "url": "https://storywriter.tokyo/2026/12/02/9108/?share=twitter",
-      "reason": "cross-publisher redirect",
-      "next": "2026-12-16T13:51:45.894388+00:00"
-    },
-    {
-      "author": "writer-4316a8afeb1e9879",
-      "url": "https://mikiki.tokyo.jp/articles/-/46737",
+      "author": "writer-a635932ad49ddd56",
+      "url": "https://mikiki.tokyo.jp/articles/-/42228",
       "reason": "multiple article authors",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "next": "2026-12-16T19:02:32.083721+00:00"
     },
     {
-      "author": "writer-95924a942b9432ed",
-      "url": "https://mikiki.tokyo.jp/list/column/JAZZ",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-16T13:51:45.894388+00:00"
+      "author": "auto-533466c2fe9d0daf",
+      "url": "https://suhaigenba.blog.fc2.com/blog-entry-283.html",
+      "reason": "original title, publication date or public body unavailable",
+      "next": "2026-12-16T19:02:32.083721+00:00"
+    },
+    {
+      "author": "auto-533466c2fe9d0daf",
+      "url": "https://suhaigenba.blog.fc2.com/blog-entry-284.html",
+      "reason": "original title, publication date or public body unavailable",
+      "next": "2026-12-16T19:02:32.083721+00:00"
+    },
+    {
+      "author": "auto-533466c2fe9d0daf",
+      "url": "https://suhaigenba.blog.fc2.com/blog-entry-285.html",
+      "reason": "original title, publication date or public body unavailable",
+      "next": "2026-12-16T19:02:32.083721+00:00"
     }
   ],
   "note_sitemap": {
@@ -259,14 +259,12 @@
   },
   "this_run": {
     "sources_selected": 36,
-    "listing_attempts": 64,
-    "new_urls_staged": 393,
-    "listing_successes": 48,
-    "duplicates": 372,
+    "listing_attempts": 66,
+    "new_urls_staged": 436,
+    "listing_successes": 45,
+    "duplicates": 388,
     "sources_attempted": 36,
-    "note_sitemap_sources": 90,
-    "note_sitemap_owned_urls": 94,
     "discovered": 125,
-    "sources_with_listing_or_sitemap": 126
+    "sources_with_listing_or_sitemap": 36
   }
 }
