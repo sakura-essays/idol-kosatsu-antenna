@@ -1,29 +1,39 @@
 {
-  "run_at": "2026-12-16T07:43:36.710640+00:00",
-  "last_success": "2026-12-16T07:43:36.710640+00:00",
+  "run_at": "2026-12-16T07:51:11.163163+00:00",
+  "last_success": "2026-12-16T07:51:11.163163+00:00",
   "registered_sources": 2351,
   "sources": {
-    "active": 29,
-    "complete": 6,
+    "active": 42,
+    "complete": 21,
     "limited": 1,
-    "unstarted": 2315
+    "unavailable": 1,
+    "unstarted": 2286
   },
   "articles": {
-    "queued": 125,
-    "staged": 62
+    "deferred_pending": 1,
+    "excluded": 50,
+    "pending": 12,
+    "published": 23,
+    "queued": 138,
+    "recent": 22,
+    "retry": 1,
+    "staged": 406,
+    "uncertain": 3
   },
-  "cumulative_discovered": 125,
-  "cumulative_reviewed": 0,
-  "cumulative_duplicates": 131,
-  "approved_for_automatic_publication": 0,
-  "pending_in_central_queue": 8,
+  "cumulative_discovered": 250,
+  "cumulative_unique_urls_detected": 656,
+  "cumulative_reviewed": 111,
+  "cumulative_duplicates": 529,
+  "approved_for_automatic_publication": 23,
+  "published_in_catalog": 0,
+  "pending_in_central_queue": 13,
   "new_pending_budget_remaining": 12,
   "catalog_import_cursor": 0,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 12,
-      "attempts": 12
+      "successes": 28,
+      "attempts": 28
     },
     {
       "medium": "blogger",
@@ -32,13 +42,13 @@
     },
     {
       "medium": "fc2",
-      "successes": 0,
-      "attempts": 0
+      "successes": 1,
+      "attempts": 2
     },
     {
       "medium": "hatena",
-      "successes": 0,
-      "attempts": 2
+      "successes": 12,
+      "attempts": 14
     },
     {
       "medium": "livedoor",
@@ -47,13 +57,13 @@
     },
     {
       "medium": "note",
-      "successes": 9,
-      "attempts": 9
+      "successes": 20,
+      "attempts": 20
     },
     {
       "medium": "publisher",
-      "successes": 0,
-      "attempts": 40
+      "successes": 9,
+      "attempts": 64
     },
     {
       "medium": "website",
@@ -68,6 +78,97 @@
   ],
   "recent_listing_errors": [
     {
+      "id": "writer-d5e1ace8aa176ae0",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-59124c996a1250fc",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-9aa48b425f122b57",
+      "medium": "publisher",
+      "error": "HTTP 403",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2026-12-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "auto-533466c2fe9d0daf",
+      "medium": "fc2",
+      "error": "cross-publisher redirect",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2026-12-16T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-95924a942b9432ed",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-85f61340f6a532b1",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-4316a8afeb1e9879",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-83575fedecdf1d4c",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-6fd34f09f8925103",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-1c16db217bc1af37",
+      "medium": "publisher",
+      "error": "<urlopen error timed out>",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2026-12-16T13:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-42410286f4895c1a",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2026-12-16T13:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-47e3f6b01405aee6",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2027-01-30T07:51:11.163163+00:00"
+    },
+    {
+      "id": "writer-1e6efa5ec878a984",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-16T07:51:11.163163+00:00",
+      "next": "2026-12-16T07:51:11.163163+00:00"
+    },
+    {
       "id": "crow2",
       "medium": "hatena",
       "error": "[Errno -3] Temporary failure in name resolution",
@@ -80,105 +181,20 @@
       "error": "[Errno -3] Temporary failure in name resolution",
       "last": "2026-12-16T07:43:36.710640+00:00",
       "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-83c47333a3cd7b28",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-320bd3bb031ef7cc",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-6e271b050202b554",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-609de00fa4b60322",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-5f5e0ead4a329d1b",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-3e7eae9023bbf91e",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-09e7602883f34d6d",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-81d95ef57134c511",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-8dabf5b0c7c6e451",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-6301c1bdc0b03c80",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-68315dd80b822107",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-1336f94f307bdcf8",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
-    },
-    {
-      "id": "writer-c60f29ccb69859ab",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-16T07:43:36.710640+00:00",
-      "next": "2026-12-16T13:43:36.710640+00:00"
     }
   ],
-  "recent_article_errors": [],
+  "recent_article_errors": [
+    {
+      "author": "next_action61",
+      "url": "https://note.com/next_action61/n/nc0cd9c88ca33",
+      "reason": "HTTP 404",
+      "next": "2026-12-16T13:45:57.319724+00:00"
+    }
+  ],
   "note_sitemap": {
-    "last_success": "2026-12-16T07:43:36.710640+00:00",
+    "last_success": "2026-12-16T07:51:11.163163+00:00",
     "next": null,
     "remaining": [
-      "https://note.com/sitemaps/production/note.com/notes1.xml.gz",
       "https://note.com/sitemaps/production/note.com/notes2.xml.gz",
       "https://note.com/sitemaps/production/note.com/notes3.xml.gz",
       "https://note.com/sitemaps/production/note.com/notes4.xml.gz",
@@ -190,12 +206,13 @@
   "this_run": {
     "sources_selected": 36,
     "listing_attempts": 65,
-    "listing_successes": 21,
-    "duplicates": 131,
+    "new_urls_staged": 469,
+    "listing_successes": 49,
+    "duplicates": 398,
     "sources_attempted": 36,
-    "note_sitemap_sources": 109,
-    "note_sitemap_owned_urls": 109,
+    "note_sitemap_sources": 106,
+    "note_sitemap_owned_urls": 107,
     "discovered": 125,
-    "sources_with_listing_or_sitemap": 143
+    "sources_with_listing_or_sitemap": 142
   }
 }
