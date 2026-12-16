@@ -127,4 +127,3 @@ def import_outcomes(root, records, sources, moderation):
     if not imported and cursor == stamp.get('cursor', 0):
         return None
     return {'generation': identity, 'cursor': cursor, 'urls': imported}
-

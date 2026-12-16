@@ -87,7 +87,7 @@ def recheck(article, classifier, network, fingerprint, now, history=()):
     return None
 
 
-def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_reserve=0):
+def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_limit=None):
     today = now.date().isoformat()
     released_today = [a for a in records.values() if a.get('archive_released_on') == today]
     counts = collections.Counter(a['author_id'] for a in released_today)
@@ -111,8 +111,11 @@ def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_r
                     slots -= 1
         return initial - slots
 
-    used = sum(a.get('origin') == 'author-archive' for a in released_today)
-    reserved = min(remaining, max(0, archive_reserve - used))
-    used_reserve = distribute((a for a in pending if a.get('origin') == 'author-archive'), reserved) if reserved else 0
-    return used_reserve + distribute((a for a in pending if not a.get('archive_released_on')),
-                                     remaining - used_reserve)
+    if archive_limit is None:
+        return distribute(pending, remaining)
+    used_archive = sum(a.get('origin') == 'author-archive' for a in released_today)
+    regular_remaining = max(0, daily_limit - (len(released_today) - used_archive))
+    archive_remaining = max(0, archive_limit - used_archive)
+    regular = (a for a in pending if a.get('origin') != 'author-archive')
+    archive = (a for a in pending if a.get('origin') == 'author-archive')
+    return distribute(regular, regular_remaining) + distribute(archive, archive_remaining)

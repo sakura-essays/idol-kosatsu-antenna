@@ -266,11 +266,11 @@ def load_catalog(*, include_people=False, include_archive=False):
     archive_import = import_outcomes(ROOT, records, sources, moderation) if include_archive else None
     apply(records, sources, manual, moderation, tax, settings=settings, people=people)
     archive_settings = read(ROOT/'config/author-archive.json', {}) if include_archive else {}
-    if (added or archive_settings.get('enabled')) and settings.get('enabled') and settings.get('autonomous'):
+    if (added or archive_import or archive_settings.get('enabled')) and settings.get('enabled') and settings.get('autonomous'):
         now = dt.datetime.now(dt.timezone.utc)
         released = release_archives(records, now, settings.get('archive_daily_limit', 140),
                                     settings.get('archive_author_daily_limit', 5),
-                                    archive_reserve=archive_settings.get('daily_release_reserve', 0))
+                                    archive_limit=archive_settings.get('daily_release_limit'))
         if released:
             apply(records, sources, manual, moderation, tax, settings=settings, now=now, people=people)
     apply_person_reviews(ROOT, records, people, tax)

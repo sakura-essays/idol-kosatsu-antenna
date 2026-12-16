@@ -218,7 +218,7 @@ class AuthorArchiveTests(unittest.TestCase):
         self.assertEqual(receipt['urls'], [new])
         apply(records, [self.note], [], {}, self.tax, settings=self.settings, now=NOW)
         self.assertEqual(records[new]['status'], 'archive')
-        release_archives(records, NOW, daily_limit=3, author_limit=1, archive_reserve=1)
+        release_archives(records, NOW, daily_limit=3, author_limit=1, archive_limit=1)
         apply(records, [self.note], [], {}, self.tax, settings=self.settings, now=NOW)
         row = records[new]
         self.assertEqual(row['status'], 'published')
@@ -230,6 +230,15 @@ class AuthorArchiveTests(unittest.TestCase):
         self.assertEqual(len(records), 1)
         self.assertEqual(records[new]['origin'], 'author-archive')
         self.assertIn('page_evidence', records[new])
+
+    def test_archive_release_progresses_after_existing_daily_limit_is_used(self):
+        approved = {'author_id': 'normal', 'status': 'published', 'archive_released_on': NOW.date().isoformat()}
+        discovered = {'author_id': 'other', 'origin': 'author-archive', 'status': 'archive', 'published_at': DATE}
+        more_rss = {'author_id': 'rss', 'origin': 'rss', 'status': 'archive', 'published_at': DATE}
+        rows = {'approved': approved, 'discovered': discovered, 'rss': more_rss}
+        self.assertEqual(release_archives(rows, NOW, daily_limit=1, author_limit=5, archive_limit=1), 1)
+        self.assertIn('archive_released_on', discovered)
+        self.assertNotIn('archive_released_on', more_rss)
 
     def test_invalid_sitemap_and_robots_never_fetch_restricted_paths(self):
         url = 'https://note.com/writer/archives'
