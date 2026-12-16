@@ -33641,7 +33641,8 @@
     "first": "2026-11-25T04:29:46.282858+00:00",
     "status": "D",
     "additional_articles": [
-      "https://ameblo.jp/beyooooonds-blog/entry-12975828539.html?frm=theme"
+      "https://ameblo.jp/beyooooonds-blog/entry-12975828539.html?frm=theme",
+      "https://ameblo.jp/beyooooonds-blog/entry-12987208565.html"
     ],
     "attempts": 1,
     "last": "2026-12-05T02:11:27.806585+00:00",
@@ -39495,7 +39496,11 @@
     "attempts": 1,
     "last": "2026-12-08T02:35:16.949757+00:00",
     "reason": "multi-author group blog",
-    "next": "2027-01-07T02:35:16.949757+00:00"
+    "next": "2027-01-07T02:35:16.949757+00:00",
+    "additional_articles": [
+      "https://ameblo.jp/countrygirls/entry-12282423408.html",
+      "https://ameblo.jp/countrygirls/entry-12282424636.html"
+    ]
   },
   "note.com/shimapiiii": {
     "id": "shimapiiii",
@@ -77975,7 +77980,8 @@
     "additional_articles": [
       "https://ameblo.jp/tsubaki-factory-new/entry-12975920704.html",
       "https://ameblo.jp/tsubaki-factory-new/entry-12983610653.html?frm=theme",
-      "https://ameblo.jp/tsubaki-factory-new/entry-12985631843.html"
+      "https://ameblo.jp/tsubaki-factory-new/entry-12985631843.html",
+      "https://ameblo.jp/tsubaki-factory-new/entry-12987160387.html"
     ]
   },
   "ssl4.eir-parts.net": {
@@ -78005,7 +78011,8 @@
     "status": "unverified",
     "additional_articles": [
       "https://ameblo.jp/tsubaki-factory/entry-12702410820.html",
-      "https://ameblo.jp/tsubaki-factory/entry-12899227926.html"
+      "https://ameblo.jp/tsubaki-factory/entry-12899227926.html",
+      "https://ameblo.jp/tsubaki-factory/entry-12987213504.html"
     ]
   },
   "note.com/tikokuda": {
@@ -116144,7 +116151,8 @@
     "first": "2026-12-14T14:55:41.351573+00:00",
     "status": "unverified",
     "additional_articles": [
-      "http://www.k2.dion.ne.jp/~prse/hpma/2007/"
+      "http://www.k2.dion.ne.jp/~prse/hpma/2007/",
+      "http://www.k2.dion.ne.jp/~prse/hpma/2008/"
     ]
   },
   "believe2016.hatenablog.com": {
@@ -123402,5 +123410,108 @@
       "https://note.com/skerok/n/nc88f7068a114",
       "https://note.com/skerok/n/n28c33588d51e"
     ]
+  },
+  "tohostage.com": {
+    "id": "auto-9562a6334c625bb2",
+    "url": "https://www.tohostage.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.tohostage.com/1789/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified"
+  },
+  "3ta17.hatenablog.com": {
+    "id": "auto-91be8eb71098f006",
+    "url": "https://3ta17.hatenablog.com",
+    "feed": "https://3ta17.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://3ta17.hatenablog.com/entry/2015/03/03/004354",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified"
+  },
+  "ebdnmawards.hatenablog.com": {
+    "id": "auto-8845ed97569dfcd2",
+    "url": "https://ebdnmawards.hatenablog.com",
+    "feed": "https://ebdnmawards.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "http://ebdnmawards.hatenablog.com/entry/2016/12/30/153716",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified"
+  },
+  "edamame-7.hatenablog.com": {
+    "id": "auto-32a8a818c8aa1b73",
+    "url": "https://edamame-7.hatenablog.com",
+    "feed": "https://edamame-7.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://edamame-7.hatenablog.com/entry/2018/03/27/185057",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://edamame-7.hatenablog.com/entry/2018/03/31/015955"
+    ]
+  },
+  "edo17.hatenablog.jp": {
+    "id": "auto-8084eb9008afe468",
+    "url": "https://edo17.hatenablog.jp",
+    "feed": "https://edo17.hatenablog.jp/feed",
+    "platform": "hatena",
+    "article": "https://edo17.hatenablog.jp/entry/20050427/p1",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "http://edo17.hatenablog.jp/entry/2015/12/07/013016",
+      "http://edo17.hatenablog.jp/entry/2016/12/05/002748"
+    ]
+  },
+  "endscape.hatenablog.com": {
+    "id": "auto-a227682f24bca1eb",
+    "url": "https://endscape.hatenablog.com",
+    "feed": "https://endscape.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://endscape.hatenablog.com/entry/2018/03/27/232000",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://endscape.hatenablog.com/entry/2018/06/09/234016",
+      "https://endscape.hatenablog.com/entry/2023/05/13/133640",
+      "https://endscape.hatenablog.com/entry/2023/06/11/223619"
+    ]
+  },
+  "everydaysmile.hatenadiary.org": {
+    "id": "auto-5d21d5ef3730d592",
+    "url": "https://everydaysmile.hatenadiary.org",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://everydaysmile.hatenadiary.org/entry/20091231/1262192012",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-16T08:02:12.434880+00:00",
+    "status": "unverified"
   }
 }
