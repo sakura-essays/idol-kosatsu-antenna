@@ -25,20 +25,43 @@ function articleScopes(article, groups, design, people = new Map()){
 }
 const personKey = value => norm(value).replace(/[\s\u200b]+/g, '');
 function personLookup(people) {
-  const index = new Map();
+  const names = new Map();
+  const scoped = new Map();
+  const subjectOnly = new Set();
+  const add = (index, key, id) => {
+    if (!index.has(key)) index.set(key, new Set());
+    index.get(key).add(id);
+  };
   for (const row of people) {
     for (const value of [row.name, row.reading, ...(row.aliases || []), ...(row.nicknames || [])]) {
       const key = personKey(value);
       if (key.length < 2) continue;
-      if (!index.has(key)) index.set(key, new Set());
-      index.get(key).add(row.id);
+      add(names, key, row.id);
+      for (const group of Object.keys(row.groups || {})) add(scoped, group + '\0' + key, row.id);
+    }
+    for (const [group, nicknames] of Object.entries(row.group_nicknames || {}))
+      for (const value of nicknames) add(scoped, group + '\0' + personKey(value), row.id);
+    if (row.subject_search_only) subjectOnly.add(row.id);
+  }
+  return { names, scoped, subjectOnly };
+}
+function personQuery(query, index, groups = [], group = '') {
+  if (!index) return [];
+  const parts = query.split(/\s+/);
+  let explicitGroup = false;
+  if (parts.length > 1) {
+    const explicit = groups.find(row => [row.name, ...(row.aliases || [])]
+      .some(name => norm(name) === parts[0]));
+    if (explicit) {
+      group = explicit.id;
+      explicitGroup = true;
+      query = parts.slice(1).join(' ');
     }
   }
-  return index;
-}
-function personQuery(query, index) {
   const resolve = value => {
-    const ids = index.get(personKey(value));
+    const key = personKey(value);
+    const scoped = group && index.scoped.get(group + '\0' + key);
+    const ids = scoped || (!explicitGroup && index.names.get(key));
     return ids?.size === 1 ? [...ids][0] : '';
   };
   const single = resolve(query);
@@ -48,7 +71,7 @@ function personQuery(query, index) {
   const ids = terms.map(resolve);
   return ids.length > 1 && ids.every(Boolean) ? [...new Set(ids)] : [];
 }
-function filter(rows, filters, groups = [], members = [], categories = [], people = new Map()) {
+function filter(rows, filters, groups = [], members = [], categories = [], people) {
   const { q, category, group, topic, era, author, scope, person, source_kind } = filters;
   const query = norm(q);
   const terms = query.split(' ').filter(Boolean);
@@ -58,10 +81,11 @@ function filter(rows, filters, groups = [], members = [], categories = [], peopl
   const legacy = exact.length && members
     .filter(m => [m.name, ...(m.aliases || [])].some(alias => norm(alias) === query))
     .map(m => m.id);
-  const queried = family ? [] : personQuery(query, people);
+  const queried = family ? [] : personQuery(query, people, groups, group);
   const required = person ? [...new Set([person, ...queried])] : queried.length > 1 ? queried : [];
   const keywordMatch = a => queried.length !== 1 || a.person_ids?.includes(queried[0]) ||
-    a.member_ids?.includes(queried[0]) || Boolean(exact.length && a.group_ids.some(id => exact.includes(id)));
+    (!people?.subjectOnly.has(queried[0]) && a.member_ids?.includes(queried[0])) ||
+    Boolean(exact.length && a.group_ids.some(id => exact.includes(id)));
   return rows.filter(a =>
     (!exact.length || a.group_ids.some(id => exact.includes(id)) ||
       (legacy.length && a.member_ids?.some(id => legacy.includes(id))) ||

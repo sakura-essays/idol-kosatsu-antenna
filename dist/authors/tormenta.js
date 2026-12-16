@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["4546845da7798e519d4a","https://tormenta.exblog.jp/3004391/","嵐コンサート2006③☆　待ちわびてたCARNIVAL NIGHT","tormenta","2006-08-06T09:34:00+00:00",["arashi"],[],[],["starto"],["live","performance"]]];
+window.ANTENNA.authorArticles=[["4546845da7798e519d4a","https://tormenta.exblog.jp/3004391/","嵐コンサート2006③☆　待ちわびてたCARNIVAL NIGHT","tormenta","2006-08-06T09:34:00+00:00",["arashi"],[],[],["starto"],["creators","live","member","performance"],null,null,null,["ohno-satoshi"]]];

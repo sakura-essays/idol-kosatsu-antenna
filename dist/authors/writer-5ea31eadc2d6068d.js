@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b0210bc1b65d68e0e5c4","https://realsound.jp/2024/03/post-1598693.html","STARTO ENTERTAINMENTドーム公演は“カウコン”になり得るのか　松本潤のライブ演出への期待","writer-5ea31eadc2d6068d","2024-03-16",["arashi"],[],[],["starto"],["creators","history","live","member"],"菜本かな",null,null,["matsumoto-jun"],"Real Sound","publisher"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0b2c0f175d9e98f48ed4","https://realsound.jp/2026/08/post-2507292.html","松本潤、26年半の嵐の物語の先で迎えた43歳の誕生日　新境地拓き続ける俳優活動、無二の演出家として歩く道","writer-7c9a07af727cc716","2026-08-30",["arashi"],["matsumoto-jun"],[],["starto"],["creators","history","live","member"],"小林禄",null,null,["matsumoto-jun"],"Real Sound","publisher"]];

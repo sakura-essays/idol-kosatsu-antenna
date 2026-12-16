@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8bf8ad83b026d5f6dd95","https://realsound.jp/movie/2020/05/post-551075.html","『鍵のかかった部屋』は“謎解き”“脱出ゲーム”ブームを先取り？　大野智の不思議な魅力ともマッチ","writer-549a326529bf0d80","2020-05-12",["arashi"],[],[],["starto"],["media","member","performance"],"久保田和馬",null,null,["ohno-satoshi"],"Real Sound","publisher"]];

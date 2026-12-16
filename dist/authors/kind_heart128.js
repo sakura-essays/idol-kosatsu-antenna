@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b893b7d6ed91b44ae3e5","https://note.com/kind_heart128/n/n45ded9a90b5f","≠MEになれなかった矢野咲香は悩める社会人に希望を与えてくれた","kind_heart128","2026-12-14T04:43:42+00:00",["not-equal-me"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

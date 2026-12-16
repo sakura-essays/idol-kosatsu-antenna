@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9f35290918afaaeeb16b","https://bunshun.jp/articles/-/33829","「意識高い系かよ」嵐ドキュメンタリーを冷やかし半分で見たら、松潤に持ってかれた話","writer-57cacafff555cccb","2020-02-15",["arashi"],[],[],["starto"],["creators","history","live","member"],"urbansea",null,null,["matsumoto-jun"],"文春オンライン","publisher",null,null,"A"]];

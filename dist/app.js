@@ -22,7 +22,7 @@ const searchFields = {
   category_ids: maps.categories, topic_ids: maps.topics, person_ids: people,
 };
 const termsByField = Object.entries(searchFields).map(([field, lookup]) => [field,
-  new Map([...lookup].map(([id, row]) => [id, [row.name, ...(row.aliases || [])].join(' ')])),
+  new Map([...lookup].map(([id, row]) => [id, [row.name, ...(row.aliases || []), ...(row.nicknames || [])].join(' ')])),
 ]);
 function prepareRows(articles) {
   return articles.map(a => ({
@@ -114,8 +114,10 @@ function groupSummary(row) {
   }).filter(Boolean).join(' / ');
 }
 function renderPeople() {
-  const query = C.personKey($('person-query').value);
-  const matches = query ? peopleOrder.filter(row =>
+  const entered = C.norm($('person-query').value);
+  const query = C.personKey(entered);
+  const resolved = C.personQuery(entered, personNames, D.taxonomy.groups);
+  const matches = resolved.length ? resolved.map(id => people.get(id)) : query ? peopleOrder.filter(row =>
     [row.name, row.reading, ...(row.aliases || []), ...(row.nicknames || []),
       ...Object.keys(row.groups).flatMap(id => {
         const group = maps.groups.get(id);
@@ -178,7 +180,7 @@ const params=new URLSearchParams();for(const [k,v] of Object.entries(f))if(v)par
 const isWriters=window.VIEW==='writers';
 function clearDraw(){ $('draw-result').replaceChildren();$('draw-panel').hidden=true; }
 function peopleInCurrentSearch() {
-  const queried = C.personQuery(C.norm($('query').value), personNames);
+  const queried = C.personQuery(C.norm($('query').value), personNames, D.taxonomy.groups, $('group').value);
   return [...new Set([selectedPerson, ...queried].filter(Boolean))];
 }
 function render(){

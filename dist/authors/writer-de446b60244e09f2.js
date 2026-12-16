@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6a2108198952c13df491","https://www.nikkansports.com/entertainment/column/moviereview/news/201808260000447.html","身がすくむ二宮の取り調べシーン／検察側の罪人（日）","writer-de446b60244e09f2","2018-08-26",["arashi"],[],[],["starto"],["media","member","performance"],"杉山理紗",null,null,["ninomiya-kazunari"],"日刊スポーツ","publisher"]];

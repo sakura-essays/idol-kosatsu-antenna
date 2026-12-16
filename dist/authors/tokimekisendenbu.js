@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["22616cc2b1c4ea999cf4","https://note.com/tokimekisendenbu/n/ncc3d413dc4cd","【武道館_遠征記】『超とき宣ラストTOUR 2026』オレンジ色の輝きの中、太陽フレアを見たオタク","tokimekisendenbu","2026-10-06T02:24:27+00:00",["tokisen"],[],[],["jp-female","stapla","stardust"],[],null,null,null,null,null,null,null,null,"A"]];

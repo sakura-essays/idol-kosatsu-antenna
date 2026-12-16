@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["52c669e2152f577c2668","https://realsound.jp/2020/02/post-508783.html","嵐 大野智の歌声の特徴は？　「two」「Hung up on」……ソロ楽曲からみえるボーカリストとしての魅力","writer-d8192d711c7d63d8","2020-02-22",["arashi"],["ohno-satoshi"],[],["starto"],["member","music","performance"],"一条皓太",null,null,["ohno-satoshi"],"Real Sound","publisher"]];

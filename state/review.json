@@ -24,7 +24,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-15T14:33:29.108593+00:00"
+        "judged_at": "2026-12-16T02:27:31.057209+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -82,6 +82,87 @@
     }
   },
   {
+    "url": "https://note.com/ddmaru_saku/n/nec8cc5e08a1a",
+    "title": "王道から懐かしい曲まで🌸 15th BACKSLIVE_day1感想",
+    "author_id": "ddmaru_saku",
+    "published_at": "2026-10-05T05:03:22+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-02T23:47:35.205777+00:00",
+    "auto_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "rss_excerpt",
+        "body_length": 482,
+        "sentence_count": 30,
+        "interpretation_count": 2,
+        "observation_count": 0,
+        "information_count": 1,
+        "generic_reaction_count": 1,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-16T02:27:38.939271+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "a3a569626f643dcd0e159e8ad36eb3c48a46759a487d237a23801f6986d851f5",
+      "body_hash": "33a800770c0e97b3bc406ada7425d76ef9646c90533bbcde44918b1ac7d94b1e",
+      "body_length": 483,
+      "classification": {
+        "group_ids": [],
+        "category_ids": [
+          "culture"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "rss",
+      "truncated": true,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "id": "1a6abed52c9ef1372d6f",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "site_added_at": "2026-12-02T23:47:35.205777+00:00",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-16T02:28:47.735135+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "title_changed": true,
+    "pre_editorial_status": {
+      "status": "published",
+      "reason": "元記事を確認・掲載承認済み",
+      "method": "human"
+    }
+  },
+  {
     "url": "https://note.com/tikokuda/n/n2130aa8fbb68",
     "title": "⑦横尾渉 (Kis-My-Ft2)【推し語りアドベント2026】",
     "author_id": "tikokuda",
@@ -106,7 +187,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-14T14:58:36.863130+00:00"
+        "judged_at": "2026-12-16T02:22:24.109106+00:00"
       },
       "legacy_reason": "insufficient_context",
       "version": "eligibility-3.0",
@@ -192,7 +273,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-14T14:59:19.496136+00:00"
+        "judged_at": "2026-12-16T02:23:02.740209+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -304,7 +385,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-14T14:59:37.707022+00:00"
+        "judged_at": "2026-12-16T02:23:19.969945+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -393,7 +474,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-14T15:00:44.223265+00:00"
+        "judged_at": "2026-12-16T02:24:21.454454+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -625,40 +706,12 @@
     }
   },
   {
-    "url": "https://yakkofeemusiclog.hatenablog.com/entry/2020/04/29/190946",
-    "author_id": "auto-2fe6fa80807f7673",
-    "title": "曲ごとに歌声が変化するアーティスト①　大野智(嵐)",
-    "verified_at": "2026-12-04",
-    "verification": "公開本文と公開元の掲載日を取得し、人物への具体的な観察があることを照合。",
-    "published_at": "2020-04-29T10:09:46+00:00",
-    "verification_url": "https://yakkofeemusiclog.hatenablog.com/entry/2020/04/29/190946",
-    "origin": "manual",
-    "status": "pending",
-    "id": "40d23466825bd87f3ddf",
-    "reason": "確認後のタイトル変更・再確認待ち",
-    "group_ids": [
-      "arashi"
-    ],
-    "member_ids": [
-      "ohno-satoshi"
-    ],
-    "song_ids": [],
-    "category_ids": [
-      "starto"
-    ],
-    "topic_ids": [],
-    "auto_candidate": "pending",
-    "site_added_at": "2026-12-04T12:50:36.908501+00:00",
-    "decision": {
-      "result": "pending",
-      "method": "human",
-      "reason": "確認後のタイトル変更・再確認待ち",
-      "decided_at": "2026-12-13T00:01:21.047442+00:00",
-      "rule_version": "eligibility-3.0"
-    },
-    "migration_cohort": "new",
-    "first_seen_at": "2026-12-04T13:55:37.428142+00:00",
-    "title_changed": true,
+    "url": "https://ameblo.jp/amnos-kamikaze626125/entry-12968186643.html",
+    "title": "“嵐は終わらない”という願い　～櫻井翔くんの万感の思い神演説～",
+    "author_id": "arashi-f992b9685f003ede",
+    "published_at": "2026-06-03T09:48:09+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-16T02:20:50.653546+00:00",
     "auto_evidence": {
       "editorial": {
         "version": "editorial-1.0",
@@ -668,22 +721,22 @@
         "rule": "contextual_interpretation",
         "confidence": "moderate",
         "body_status": "rss_excerpt",
-        "body_length": 2559,
-        "sentence_count": 108,
-        "interpretation_count": 15,
-        "observation_count": 4,
-        "information_count": 0,
-        "generic_reaction_count": 1,
-        "own_analysis_count": 5,
+        "body_length": 4001,
+        "sentence_count": 140,
+        "interpretation_count": 21,
+        "observation_count": 5,
+        "information_count": 3,
+        "generic_reaction_count": 7,
+        "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-15T14:31:24.338401+00:00"
+        "judged_at": "2026-12-16T02:20:56.971995+00:00"
       },
-      "legacy_reason": "original_idol_commentary",
+      "legacy_reason": "insufficient_context",
       "version": "eligibility-3.0",
-      "title_hash": "4e588cf08887175ad1b36f5651ca2d6d5c9c63f4b4ed00e6db646ed953d41e98",
-      "body_hash": "34ebc1b3d293ca03f9c9d0d0b993b7907763080a84dcb35110e140db3f51138c",
-      "body_length": 2559,
+      "title_hash": "e6892036db02ce3177a8699ce96caa5d6e276780d2021fbbe2a26c70aab6681f",
+      "body_hash": "734aae0149117fd43f6a936fb5a356a0df86058964fac19c68e7c8b3e9f010a0",
+      "body_length": 4001,
       "classification": {
         "group_ids": [
           "arashi"
@@ -692,7 +745,7 @@
           "starto"
         ],
         "member_ids": [
-          "ohno-satoshi"
+          "sakurai-sho"
         ],
         "person_ids": [],
         "song_ids": []
@@ -704,6 +757,21 @@
       "person_subject_rule": 2,
       "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
     },
+    "id": "f1268a023a4553e7f160",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "arashi"
+    ],
+    "member_ids": [
+      "sakurai-sho"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
     "editorial": {
       "version": "editorial-1.0",
       "class": "A",
@@ -711,6 +779,97 @@
       "body_status": "rss_excerpt",
       "needs_recheck": true,
       "legacy_visible": false
-    }
+    },
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-16T02:29:12.032051+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/amnos-kamikaze626125/entry-12960428174.html",
+    "title": "【We are ARASHI＠札幌】「忘れないでいよう」",
+    "author_id": "arashi-f992b9685f003ede",
+    "published_at": "2026-03-22T07:52:25+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-16T02:20:50.653546+00:00",
+    "auto_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 5496,
+        "sentence_count": 200,
+        "interpretation_count": 11,
+        "observation_count": 3,
+        "information_count": 1,
+        "generic_reaction_count": 15,
+        "own_analysis_count": 1,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-16T02:20:57.034654+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "3ddf7c3bd5723070bab27b2f93afb400d97cc898b05c255501b4328881a23d8e",
+      "body_hash": "05414c50afafd2a4220a1efb3ca09834045f9bb4009caaf8140e6ea922cade5b",
+      "body_length": 5496,
+      "classification": {
+        "group_ids": [
+          "arashi"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "sakurai-sho",
+          "matsumoto-jun"
+        ],
+        "person_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "rss",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "id": "4712b1d15dfbadc99e39",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "arashi"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-16T02:29:12.032759+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]

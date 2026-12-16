@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e2d54c376ac606bfadbe","https://note.wowow.co.jp/n/n5b2a373f685c","二宮和也の、精緻な数式のようで絶対に“外さない”演技と“新しさ”について『８番出口』から紐解く","writer-32e49c31e7e61e08","2026-04-16",["arashi"],[],[],["starto"],["media","member","performance"],"SYO",null,null,["ninomiya-kazunari"],"WOWOW","publisher"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2be902368e0cb206ff10","https://realsound.jp/2014/04/post-384.html","嵐・大野智の歌がナチュラルに響く理由　心配性な少年はどう変わってきたか","writer-4940e41af4e18dc4","2014-04-05",["arashi"],["ohno-satoshi"],[],["starto"],["member","music","performance"],"北濱信哉",null,null,["ohno-satoshi"],"Real Sound","publisher"]];

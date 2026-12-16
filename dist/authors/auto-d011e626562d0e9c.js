@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a87949780cfdf45b5859","https://ameblo.jp/sho-hamudunkk2412/entry-12985999433.html","久しぶりのBUGS LIFE@ベストアーティスト","auto-d011e626562d0e9c","2026-11-29T21:30:19+00:00",["number-i"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];

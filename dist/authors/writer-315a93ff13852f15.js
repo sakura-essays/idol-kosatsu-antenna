@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["facefb0f7f8b3eb8e417","https://realsound.jp/movie/2021/10/post-883317.html","『和田家の男たち』で3年ぶり連ドラ主演　相葉雅紀の演技の魅力は“親近感”と“安心感”にあり","writer-315a93ff13852f15","2021-10-22",["arashi"],[],[],["starto"],["history","media","member","performance"],"北村有",null,null,["aiba-masaki"],"Real Sound","publisher"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ccff21c138d9f41bbbd6","https://realsound.jp/movie/2024/09/post-1773321.html","二宮和也の演技力の凄さが詰まった『ブラックペアン2』　渡海と天城を別人にする“声と仕草”","writer-874e5b34ceefd2c8","2024-09-08",["arashi"],[],[],["starto"],["media","member","performance"],"久保田ひかる",null,null,["ninomiya-kazunari"],"Real Sound","publisher"]];

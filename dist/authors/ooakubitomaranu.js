@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["37d2453dc8305b3f0a2a","https://note.com/ooakubitomaranu/n/nf0897706695b","推しは来るべき時に、向こうからやってきてくれる","ooakubitomaranu","2026-11-26T10:03:19+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

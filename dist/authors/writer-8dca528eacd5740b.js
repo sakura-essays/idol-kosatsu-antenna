@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c951da05db7d73e5f137","https://realsound.jp/tech/2018/08/post-229762.html","嵐・二宮和也、ラジオで“ゲームの例え”連発　ゲーマー・ニノの素が楽しめる『BAY STORM』の魅力","writer-8dca528eacd5740b","2018-08-01",["arashi"],["ninomiya-kazunari"],[],["starto"],["media","member"],"橋川良寛",null,null,["ninomiya-kazunari"],"Real Sound","publisher"]];

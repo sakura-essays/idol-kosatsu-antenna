@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2596667e3070fbcab32d","https://www.cinematoday.jp/page/A0007463","二宮和也～圧倒的な存在感と失われない素朴さが共存　世界が認めた演技派俳優","writer-4ef32148bdc6f4b2","2020-10-11",["arashi"],[],[],["starto"],["history","media","member","performance"],"新亜希子",null,null,["ninomiya-kazunari"],"シネマトゥデイ","publisher"]];

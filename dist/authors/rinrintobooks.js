@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ed780544efb02878ff80","https://note.com/rinrintobooks/n/n9069c55b98cf","突然ですが推しを布教します","rinrintobooks","2026-10-16T09:50:29+00:00",["akb48","hello-project"],[],[],["48","hello"],[],null,null,null,null,null,null,null,null,"A"]];
