@@ -169,7 +169,10 @@ class Discovery:
             if group['category_id'] in priority_categories
             or priority_categories.intersection(group.get('collection_category_ids', []))
         }
-        self.priority_people = set(self.config.get('priority_people', []))
+        coverage = read(root / 'state/idol-coverage.json', {})
+        underrepresented = {row['id'] for row in coverage.get('people', [])
+                            if row['registered'] and row['essays'] == 0}
+        self.priority_people = set(self.config.get('priority_people', [])) | underrepresented
         self.group_writers = collections.Counter(g for source in sources for g in source.get('groups', []))
         self.added = []
         self.reconfirmed = set()

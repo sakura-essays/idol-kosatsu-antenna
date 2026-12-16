@@ -67,20 +67,30 @@ def archive_batches(root, records, sources, manual, moderation):
 
 
 def apply_person_reviews(root, records, people, taxonomy):
-    """Apply verified person topics to published records without changing decisions."""
+    """Apply reviewed subject tags to already-published records."""
     seen = set()
     topic_ids = {topic['id'] for topic in taxonomy['topics']}
+    group_categories = {row['id']: [row['category_id'], *row.get('collection_category_ids', [])]
+                        for row in taxonomy.get('groups', [])}
     for path in batch_paths(root / 'config/person-subjects'):
         for row in batch_rows(path):
             url = canonical(row['url'])
             article = records.get(url)
             if (url in seen or not row.get('verified_at') or not row.get('verification')
-                    or not set(row['person_ids']) <= people.people.keys()
+                    or not set(row.get('person_ids', [])) <= people.people.keys()
+                    or not set(row.get('add_group_ids', [])) <= group_categories.keys()
                     or not set(row.get('topic_ids', [])) <= topic_ids):
                 raise ValueError(f'Invalid person review in {path}: {url}')
             seen.add(url)
             if (not article or article['status'] != 'published' or row['title'] != article['title']
                     or row['author_id'] != article['author_id']):
+                continue
+            if row.get('add_group_ids'):
+                additions = row['add_group_ids']
+                categories = {category for ident in additions for category in group_categories[ident]}
+                article['group_ids'] = sorted(set(article.get('group_ids', [])) | set(additions))
+                article['category_ids'] = sorted(set(article.get('category_ids', [])) | categories)
+            if 'person_ids' not in row:
                 continue
             if row['person_ids']:
                 article['person_ids'] = sorted(set(row['person_ids']))

@@ -83,9 +83,10 @@ class ArchiveRecordsTest(unittest.TestCase):
 
     def test_subject_review_updates_only_matching_published_metadata(self):
         tax = {'members': [{'id': 'person', 'name': '山田次郎', 'group_ids': []}],
-               'topics': [{'id': 'member'}, {'id': 'media'}]}
+               'topics': [{'id': 'member'}, {'id': 'media'}],
+               'groups': [{'id': 'known', 'category_id': 'culture'}]}
         write(self.root / 'config/person-subjects/batch.json', [
-            {**self.row, 'person_ids': ['person'], 'topic_ids': ['media']}
+            {**self.row, 'person_ids': ['person'], 'topic_ids': ['media'], 'add_group_ids': ['known']}
         ])
         decision = {'method': 'human', 'reason': 'previous decision'}
         for status, title in [('published', '過去記事'), ('published', '改題後'), ('excluded', '過去記事')]:
@@ -96,9 +97,12 @@ class ArchiveRecordsTest(unittest.TestCase):
                 self.assertEqual(article['decision'], decision)
                 if status == 'published' and title == '過去記事':
                     self.assertEqual(article['person_ids'], ['person'])
+                    self.assertEqual(article['group_ids'], ['known'])
+                    self.assertEqual(article['category_ids'], ['culture'])
                     self.assertEqual(article['topic_ids'], ['media', 'member'])
                 else:
                     self.assertNotIn('person_ids', article)
+                    self.assertNotIn('group_ids', article)
 
 
     def test_legacy_pages_use_the_visible_publication_day(self):

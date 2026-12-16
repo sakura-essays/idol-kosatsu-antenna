@@ -1,5 +1,5 @@
 """Build public metadata and static, directly addressable author pages."""
-import collections,datetime as dt,html,json,shutil,re,hashlib
+import collections,datetime as dt,html,json,shutil,re,hashlib,os
 from feed import ROOT,UA,read,safe_url,write
 from catalog import load_catalog, match
 from person_pages import digest, generate, group_anchor, publication_key, sitemap, topics
@@ -250,5 +250,7 @@ def build():
         from rejudge import report
         write(ROOT/'state/publication-dry-run.json',report())
 
+    from idol_coverage import main as audit_coverage
+    audit_coverage(ROOT, refresh=os.environ.get('GITHUB_EVENT_NAME') == 'schedule', records=records)
     print('Built',len(articles),'articles /',len(authors),'authors')
 if __name__=='__main__':build()
