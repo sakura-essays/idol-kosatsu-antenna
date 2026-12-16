@@ -1,5 +1,5 @@
 {
-  "published_catalog_size": 10423,
+  "published_catalog_size": 10477,
   "groups": [
     {
       "id": "bnk48",
@@ -24,7 +24,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 2,
-        "pending": 5,
+        "excluded": 2,
+        "pending": 3,
         "published": 4
       },
       "sample_people": 0,
@@ -101,8 +102,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 45,
-        "excluded": 2,
-        "pending": 17,
+        "excluded": 3,
+        "pending": 16,
         "published": 149
       },
       "sample_people": 0,
@@ -139,8 +140,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 19,
-        "excluded": 5,
-        "pending": 16,
+        "excluded": 6,
+        "pending": 15,
         "published": 93
       },
       "sample_people": 0,
@@ -4758,8 +4759,8 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 207,
-      "writers": 67,
+      "essays": 208,
+      "writers": 68,
       "largest_writer_count": 30,
       "research": {
         "status": "unsearched"
@@ -4767,8 +4768,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 26,
-        "pending": 47,
-        "published": 207
+        "pending": 46,
+        "published": 208
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -6090,7 +6091,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 1062,
+      "essays": 1071,
       "writers": 242,
       "largest_writer_count": 195,
       "research": {
@@ -6099,9 +6100,9 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 510,
-        "excluded": 11,
-        "pending": 226,
-        "published": 1062,
+        "excluded": 14,
+        "pending": 215,
+        "published": 1071,
         "reference": 3
       },
       "sample_people": 0,
@@ -6294,18 +6295,18 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 563,
-      "writers": 147,
-      "largest_writer_count": 30,
+      "essays": 568,
+      "writers": 148,
+      "largest_writer_count": 31,
       "research": {
         "status": "unsearched"
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 162,
-        "excluded": 8,
-        "pending": 97,
-        "published": 563,
+        "excluded": 12,
+        "pending": 89,
+        "published": 568,
         "reference": 2
       },
       "sample_people": 0,
@@ -9591,8 +9592,8 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 9,
-      "writers": 5,
+      "essays": 10,
+      "writers": 6,
       "largest_writer_count": 3,
       "research": {
         "status": "unsearched"
@@ -9600,8 +9601,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 20,
-        "pending": 4,
-        "published": 9
+        "pending": 3,
+        "published": 10
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -10282,8 +10283,8 @@
         "https://official.idolfes.com/s/tif2024/page/lineup"
       ],
       "registered": true,
-      "essays": 4,
-      "writers": 4,
+      "essays": 5,
+      "writers": 5,
       "largest_writer_count": 1,
       "research": {
         "status": "unsearched"
@@ -10291,8 +10292,7 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 1,
-        "pending": 1,
-        "published": 4
+        "published": 5
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14183,8 +14183,8 @@
         "https://official.idolfes.com/s/tif2025/page/lineup"
       ],
       "registered": true,
-      "essays": 35,
-      "writers": 15,
+      "essays": 36,
+      "writers": 16,
       "largest_writer_count": 9,
       "research": {
         "status": "unsearched"
@@ -14193,7 +14193,7 @@
       "catalog_by_status": {
         "archive": 39,
         "pending": 6,
-        "published": 35
+        "published": 36
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14241,9 +14241,9 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 85,
+      "essays": 86,
       "writers": 41,
-      "largest_writer_count": 31,
+      "largest_writer_count": 32,
       "research": {
         "status": "unsearched"
       },
@@ -14251,8 +14251,8 @@
       "catalog_by_status": {
         "archive": 13,
         "excluded": 1,
-        "pending": 7,
-        "published": 85
+        "pending": 6,
+        "published": 86
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14272,17 +14272,17 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 94,
+      "essays": 95,
       "writers": 47,
-      "largest_writer_count": 31,
+      "largest_writer_count": 32,
       "research": {
         "status": "unsearched"
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 18,
-        "pending": 6,
-        "published": 94
+        "pending": 5,
+        "published": 95
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14679,7 +14679,7 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 39,
+      "essays": 40,
       "writers": 28,
       "largest_writer_count": 6,
       "research": {
@@ -14688,8 +14688,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 17,
-        "pending": 2,
-        "published": 39
+        "pending": 1,
+        "published": 40
       },
       "sample_people": 3,
       "people_with_essays": 3,
@@ -14745,7 +14745,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 12,
-        "pending": 16,
+        "excluded": 1,
+        "pending": 15,
         "published": 19
       },
       "sample_people": 4,
@@ -14794,7 +14795,7 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 56,
+      "essays": 57,
       "writers": 33,
       "largest_writer_count": 10,
       "research": {
@@ -14803,8 +14804,9 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 9,
-        "pending": 12,
-        "published": 56
+        "excluded": 1,
+        "pending": 10,
+        "published": 57
       },
       "sample_people": 5,
       "people_with_essays": 1,
@@ -14852,8 +14854,8 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 116,
-      "writers": 64,
+      "essays": 117,
+      "writers": 65,
       "largest_writer_count": 6,
       "research": {
         "status": "unsearched"
@@ -14861,8 +14863,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 45,
-        "pending": 5,
-        "published": 116
+        "pending": 4,
+        "published": 117
       },
       "sample_people": 6,
       "people_with_essays": 3,
@@ -14910,7 +14912,7 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 185,
+      "essays": 186,
       "writers": 90,
       "largest_writer_count": 22,
       "research": {
@@ -14919,8 +14921,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 120,
-        "pending": 18,
-        "published": 185
+        "pending": 17,
+        "published": 186
       },
       "sample_people": 6,
       "people_with_essays": 4,
@@ -14948,8 +14950,8 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 116,
-        "excluded": 3,
-        "pending": 20,
+        "excluded": 4,
+        "pending": 19,
         "published": 172
       },
       "sample_people": 9,
@@ -14999,7 +15001,7 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 134,
+      "essays": 136,
       "writers": 77,
       "largest_writer_count": 7,
       "research": {
@@ -15009,7 +15011,7 @@
       "catalog_by_status": {
         "archive": 118,
         "pending": 8,
-        "published": 134
+        "published": 136
       },
       "sample_people": 7,
       "people_with_essays": 4,
@@ -15057,8 +15059,8 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 61,
-      "writers": 37,
+      "essays": 62,
+      "writers": 38,
       "largest_writer_count": 6,
       "research": {
         "status": "unsearched"
@@ -15066,7 +15068,7 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 82,
-        "published": 61
+        "published": 62
       },
       "sample_people": 7,
       "people_with_essays": 1,

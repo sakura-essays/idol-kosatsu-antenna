@@ -8981,14 +8981,14 @@
     "bootstrap_writers_registered": 0
   },
   "public_snapshot": {
-    "published": 10423,
-    "writers_with_published_articles": 2201,
+    "published": 10477,
+    "writers_with_published_articles": 2204,
     "registered": 2351,
-    "manual_review": 8,
+    "manual_review": 1,
     "statuses": {
-      "published": 10423,
-      "excluded": 591,
-      "pending": 23186,
+      "published": 10477,
+      "excluded": 766,
+      "pending": 22957,
       "archive": 4115,
       "reference": 61
     }
@@ -8996,18 +8996,18 @@
   "person_coverage": {
     "people": 4067,
     "represented": 448,
-    "tagged_articles": 987,
-    "without_group_term_in_title": 641,
+    "tagged_articles": 988,
+    "without_group_term_in_title": 642,
     "explicit_post_career_title": 4,
     "spanning_decades": 48,
     "by_decade": {
       "2000": 51,
       "2010": 231,
-      "2020": 705
+      "2020": 706
     },
     "by_person_culture": {
       "starto": 285,
-      "hello": 150,
+      "hello": 151,
       "jp-female": 115,
       "sakamichi": 258,
       "48": 75,
@@ -9016,7 +9016,7 @@
     },
     "by_person_group_scope": {
       "men": 316,
-      "women": 562,
+      "women": 563,
       "unknown": 109
     },
     "article_count_distribution": {
@@ -9025,8 +9025,8 @@
       "2": 91,
       "3": 37,
       "4": 18,
-      "5": 13,
-      "6": 11,
+      "5": 12,
+      "6": 12,
       "7": 3,
       "8": 4,
       "9": 3,
