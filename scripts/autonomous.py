@@ -150,7 +150,8 @@ def recheck_queue(root, records, sources, candidates, discovery_state, classifie
                 and a.get('decision', {}).get('method') != 'block'
                 and a.get('reason') not in ('explicit_manual_source','管理者による保留・除外')
                 and due(a,fingerprint,now)]
-    selected = [a for a in eligible if a.get('origin') in ('rss','person') and a['status']=='pending'
+    selected = [a for a in eligible if a.get('origin') in ('rss','person','author-archive') and a['status']=='pending'
+                and not a.get('archive_review_required')
                 and a['url'] not in manual and a.get('auto_candidate') in {'pending','published'}]
     migration = [a for a in eligible if a['status'] in ('published','archive','excluded','reference')
                  and a.get('editorial',{}).get('needs_recheck',True)
@@ -305,9 +306,17 @@ def run(root, settings, *, check_limit=300):
     rechecked = recheck_queue(root,records,context_sources,candidates,discovery_state,classifier,network,fingerprint,now,check_limit,moderation)
     apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now,people=people)
     if settings.get('enabled'):
-        release_archives(records,now,settings.get('archive_daily_limit',140),settings.get('archive_author_daily_limit',5))
+        daily_limit = settings.get('archive_daily_limit', 140)
+        archive_config = read(root/'config/author-archive.json', {})
+        reserve = archive_config.get('daily_release_reserve', 0) if archive_config.get('enabled') else 0
+        # The build releases unused places after reading the archive checkpoint.
+        # RSS processes its recent items before any archive network access.
+        threshold = max(0, daily_limit - reserve)
+        release_archives(records, now, threshold, settings.get('archive_author_daily_limit', 5),
+                         archive_reserve=reserve)
         apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now,people=people)
-    pending = [a for a in records.values() if a['status']=='pending' and (a['decision']['method']=='human' or a['reason']=='explicit_manual_source')]
+    pending = [a for a in records.values() if a['status']=='pending' and (a['decision']['method']=='human' or a['reason']=='explicit_manual_source'
+               or a.get('archive_review_required'))]
     discovered['found'] = len(set(candidates)-existing_candidates-existing_profiles)
     metrics = summary(records,sources,candidates,now,discovered,previous,rechecked,taken,logs,cache,moderation)
     from editorial import RULE_VERSION

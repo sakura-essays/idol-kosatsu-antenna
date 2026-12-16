@@ -15,13 +15,22 @@ def ingest(records,items,source,*,classifier=None,fingerprint=None,now=None):
         except ValueError:continue
         if not item['title'] or not owned(u,source):continue
         old=records.get(u,{})
-        if old.get('origin') == 'person' and old.get('title') == item['title']:
+        if old.get('origin') in ('person', 'author-archive') and old.get('title') == item['title']:
             continue  # A feed excerpt must not replace a body-verified discovery.
+        if old.get('origin') == 'author-archive' and old.get('author_id') != source['id']:
+            continue
         # A changed title on a person-discovered URL must still trigger a body
         # recheck; never treat the RSS excerpt as a new person verification.
         row={**old, 'url':u, 'title':item['title'], 'author_id':source['id'],
              'published_at':old.get('published_at') or item['published_at'],
              'origin':old.get('origin','rss'), 'first_seen_at':old.get('first_seen_at') or now.isoformat()}
+        if old.get('origin') == 'author-archive':
+            # Changed input invalidates the archive's body proof and enters the
+            # ordinary RSS/body recheck. Keep the original discovery time.
+            row.pop('page_evidence', None)
+            row.pop('archive_review_required', None)
+            row.pop('archive_review_reason', None)
+            row['origin'] = 'rss'
         if classifier is None:
             row['content_warning']=fiction_guard(item['title'],item['text'])
             row['rss_evidence']=evidence(item['title'],item['text'],tax)

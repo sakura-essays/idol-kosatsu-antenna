@@ -87,21 +87,32 @@ def recheck(article, classifier, network, fingerprint, now, history=()):
     return None
 
 
-def release_archives(records, now, daily_limit=140, author_limit=5):
+def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_reserve=0):
     today = now.date().isoformat()
     released_today = [a for a in records.values() if a.get('archive_released_on') == today]
     counts = collections.Counter(a['author_id'] for a in released_today)
     remaining = max(0, daily_limit - len(released_today))
-    by_author = collections.defaultdict(list)
-    for article in sorted((a for a in records.values() if a['status'] == 'archive'),
-                          key=lambda a: timestamp(a['published_at']), reverse=True):
-        by_author[article['author_id']].append(article)
-    authors = sorted(by_author, key=lambda key: counts[key])
-    for rank in range(author_limit):
-        for author in authors:
-            if remaining == 0:
-                return
-            if counts[author] < author_limit and rank < len(by_author[author]):
-                by_author[author][rank]['archive_released_on'] = today
-                counts[author] += 1
-                remaining -= 1
+    pending = sorted((a for a in records.values() if a['status'] == 'archive' and not a.get('archive_released_on')),
+                     key=lambda a: timestamp(a['published_at']), reverse=True)
+
+    def distribute(candidates, slots):
+        by_author = collections.defaultdict(list)
+        for article in candidates:
+            by_author[article['author_id']].append(article)
+        authors = sorted(by_author, key=lambda key: counts[key])
+        initial = slots
+        for rank in range(author_limit):
+            for author in authors:
+                if not slots:
+                    return initial
+                if counts[author] < author_limit and rank < len(by_author[author]):
+                    by_author[author][rank]['archive_released_on'] = today
+                    counts[author] += 1
+                    slots -= 1
+        return initial - slots
+
+    used = sum(a.get('origin') == 'author-archive' for a in released_today)
+    reserved = min(remaining, max(0, archive_reserve - used))
+    used_reserve = distribute((a for a in pending if a.get('origin') == 'author-archive'), reserved) if reserved else 0
+    return used_reserve + distribute((a for a in pending if not a.get('archive_released_on')),
+                                     remaining - used_reserve)

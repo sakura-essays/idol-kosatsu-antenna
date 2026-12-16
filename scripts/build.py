@@ -120,7 +120,9 @@ def person_coverage(directory, articles, tax, design):
 
 
 def build():
-    records,sources,tax,people=load_catalog(include_people=True);settings=read(ROOT/'config/settings.json',{})
+    from archive_catalog import write_index
+    records,sources,tax,people,archive_import=load_catalog(include_people=True, include_archive=True)
+    settings=read(ROOT/'config/settings.json',{})
     if len({s['id'] for s in sources})!=len(sources):raise ValueError('Duplicate author ID')
     for s in sources:
         if not re.fullmatch('[a-zA-Z0-9_-]+',s['id']):raise ValueError('Unsafe author ID')
@@ -235,9 +237,16 @@ def build():
     sitemap(out,base,[(base+'/'+path,'') for path in paths]+person_urls)
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
     write(ROOT/'state/articles.json',records)
+    write_index(ROOT, records)
+    if archive_import:
+        urls = set(archive_import.pop('urls'))
+        summary = dict(collections.Counter(r['status'] for r in records if r['url'] in urls))
+        write(ROOT/'state/archive-import.json', {**archive_import, 'latest_import': summary})
+        print('Author archive import:', summary, flush=True)
     settings=read(ROOT/'config/publication.json',{})
     review=[a for a in records if a['status']=='pending' and
-            (not settings.get('autonomous') or a['decision']['method']=='human' or a.get('reason')=='explicit_manual_source')]
+            (not settings.get('autonomous') or a['decision']['method']=='human' or a.get('reason')=='explicit_manual_source'
+             or a.get('archive_review_required'))]
     write(ROOT/'state/review.json',review)
     if settings.get('autonomous'):
         status_path=ROOT/'state/status.json'

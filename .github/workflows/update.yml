@@ -65,8 +65,30 @@ jobs:
         continue-on-error: true
         timeout-minutes: 5
         run: python scripts/person_discovery.py
+      - name: Read verified archive checkpoint
+        continue-on-error: true
+        timeout-minutes: 1
+        run: |
+          if git ls-remote --exit-code origin refs/heads/author-archive-state > /dev/null; then
+            git fetch --no-tags --depth=1 origin refs/heads/author-archive-state
+            git show FETCH_HEAD:archive.sqlite.gz | gzip -dc > "$RUNNER_TEMP/author-archive.sqlite"
+            python - "$RUNNER_TEMP/author-archive.sqlite" <<'PY'
+          import sqlite3
+          import sys
+          with sqlite3.connect(sys.argv[1]) as db:
+              assert db.execute('PRAGMA quick_check').fetchone() == ('ok',)
+              for table in ('meta', 'outcomes'):
+                  assert db.execute("SELECT 1 FROM sqlite_master WHERE name=?", (table,)).fetchone()
+          PY
+            printf 'AUTHOR_ARCHIVE_DATABASE=%s/author-archive.sqlite\n' "$RUNNER_TEMP" >> "$GITHUB_ENV"
+          fi
       - name: Build public metadata only
-        run: python scripts/build.py
+        run: |
+          if ! python scripts/build.py; then
+            if [ -z "$AUTHOR_ARCHIVE_DATABASE" ]; then exit 1; fi
+            echo "::warning::Archive import or build failed; retrying with the RSS catalog"
+            env -u AUTHOR_ARCHIVE_DATABASE python scripts/build.py
+          fi
       - name: Persist cumulative metadata
         run: |
           git config user.name 'github-actions[bot]'

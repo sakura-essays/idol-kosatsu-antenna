@@ -249,6 +249,8 @@ def auto_decision(article, source, fingerprint, now):
     state = article.get('retry', {})
     if source.get('publication_mode') == 'manual' and not source.get('auto_class'):
         return 'pending', 'explicit_manual_source', ev
+    if article.get('origin') == 'author-archive' and article.get('archive_review_reason'):
+        return 'pending', article['archive_review_reason'], ev
     if not ev or ev['result'] == 'pending':
         return 'pending', state.get('cause') or (ev['reason'] if ev else 'collect_article_evidence'), ev
     # Low-frequency feeds deserve exactly the same eligibility criterion.

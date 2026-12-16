@@ -115,13 +115,16 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
         o=decisions.get(u,{})
         method='automatic'
         source=src.get(a['author_id'],{})
-        if autonomous and source and owned(u, source) and (
-                a.get('origin') == 'person' or (a.get('origin') == 'rss' and source.get('feed'))):
+        archive = a.get('origin') == 'author-archive'
+        if autonomous and source and owned(u, source, reviewed=archive) and (
+                archive or a.get('origin') == 'person' or (a.get('origin') == 'rss' and source.get('feed'))):
             status,reason,ev=auto_decision(a,source,fingerprint,now)
             a['auto_candidate']=status
-            if not o and ev and ev['result']=='published':
+            if not o and ev and (ev['result']=='published' or archive and ev['result']=='reference'):
                 a.update(ev['classification'])
             a['status'],a['reason']=status,reason
+            if archive and status != 'pending':
+                a.pop('archive_review_required', None)
             if status=='published':
                 if not valid_date(a.get('published_at')):
                     a['status'],a['reason']='pending','publication_date_unverified'
@@ -241,7 +244,8 @@ def apply(records,sources,manual,moderation,tax,*,settings=None,now=None,people=
         a['migration_cohort']='backlog' if u in backlog else 'new'
     return records
 
-def load_catalog(*, include_people=False):
+def load_catalog(*, include_people=False, include_archive=False):
+    from archive_catalog import import_outcomes
     from archive_records import apply_person_reviews, archive_batches
     from autonomous import sources_for
     from person_discovery import STATE, merge_articles
@@ -259,12 +263,18 @@ def load_catalog(*, include_people=False):
     moderation = read(ROOT/'config/moderation.json', {})
     settings = read(ROOT/'config/publication.json', {})
     manual, moderation = archive_batches(ROOT, records, sources, manual, moderation)
+    archive_import = import_outcomes(ROOT, records, sources, moderation) if include_archive else None
     apply(records, sources, manual, moderation, tax, settings=settings, people=people)
-    if added and settings.get('enabled') and settings.get('autonomous'):
+    archive_settings = read(ROOT/'config/author-archive.json', {}) if include_archive else {}
+    if (added or archive_settings.get('enabled')) and settings.get('enabled') and settings.get('autonomous'):
         now = dt.datetime.now(dt.timezone.utc)
-        release_archives(records, now, settings.get('archive_daily_limit', 140),
-                         settings.get('archive_author_daily_limit', 5))
-        apply(records, sources, manual, moderation, tax, settings=settings, now=now, people=people)
+        released = release_archives(records, now, settings.get('archive_daily_limit', 140),
+                                    settings.get('archive_author_daily_limit', 5),
+                                    archive_reserve=archive_settings.get('daily_release_reserve', 0))
+        if released:
+            apply(records, sources, manual, moderation, tax, settings=settings, now=now, people=people)
     apply_person_reviews(ROOT, records, people, tax)
     result = (list(records.values()), sources, tax)
-    return (*result, people) if include_people else result
+    if include_people:
+        result = (*result, people)
+    return (*result, archive_import) if include_archive else result

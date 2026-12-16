@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "sources_per_run": 36,
+  "pages_per_source": 2,
+  "reviews_per_run": 112,
+  "daily_candidates": 500,
+  "review_queue_limit": 450,
+  "pending_soft_limit": 60,
+  "pending_hard_limit": 120,
+  "pending_per_run": 12,
+  "daily_release_reserve": 18,
+  "refresh_days": 45,
+  "note_sitemap_refresh_days": 14,
+  "seconds_per_phase": 240,
+  "request_interval": 1.0,
+  "workers": 8
+}

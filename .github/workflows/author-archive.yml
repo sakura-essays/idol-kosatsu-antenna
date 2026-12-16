@@ -1,0 +1,87 @@
+name: Discover registered writers' archives
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/author-archive.yml']
+  schedule:
+    - cron: '13 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: 'Maximum sources this run (blank uses configuration)'
+        type: string
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: idol-author-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore durable archive progress
+        id: restore
+        run: |
+          if git ls-remote --exit-code origin refs/heads/author-archive-state; then
+            git fetch --no-tags --depth=1 origin refs/heads/author-archive-state
+            git rev-parse FETCH_HEAD > "$RUNNER_TEMP/archive-parent"
+            git show FETCH_HEAD:archive.sqlite.gz | gzip -dc > "$RUNNER_TEMP/archive.sqlite"
+          else
+            rc=$?
+            if [ "$rc" -ne 2 ]; then exit "$rc"; fi
+          fi
+      - name: Discover public archives
+        id: discover
+        continue-on-error: true
+        env:
+          SOURCE_LIMIT: ${{ inputs.sources }}
+        run: |
+          args=()
+          if [ -n "$SOURCE_LIMIT" ]; then args+=(--sources "$SOURCE_LIMIT"); fi
+          python scripts/author_archive.py --phase discover --database "$RUNNER_TEMP/archive.sqlite" \
+            --report "$RUNNER_TEMP/archive-discovery.json" "${args[@]}"
+      - name: Verify public articles against editorial rules
+        id: review
+        continue-on-error: true
+        run: |
+          if [ -f "$RUNNER_TEMP/archive.sqlite" ]; then
+            python scripts/author_archive.py --phase review --database "$RUNNER_TEMP/archive.sqlite" \
+              --report "$RUNNER_TEMP/archive-review.json"
+          fi
+      - name: Save progress on archive state branch
+        run: |
+          if [ ! -f "$RUNNER_TEMP/archive.sqlite" ]; then exit 0; fi
+          python - "$RUNNER_TEMP/archive.sqlite" <<'PY'
+          import sqlite3
+          import sys
+          with sqlite3.connect(sys.argv[1]) as db:
+              assert db.execute('PRAGMA quick_check').fetchone() == ('ok',)
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          tree=$(
+            gzip -nc "$RUNNER_TEMP/archive.sqlite" | git hash-object -w --stdin |
+              awk '{print "100644 blob " $1 "\tarchive.sqlite.gz"}'
+            for phase in discovery review; do
+              if [ -f "$RUNNER_TEMP/archive-$phase.json" ]; then
+                blob=$(git hash-object -w "$RUNNER_TEMP/archive-$phase.json")
+                printf '100644 blob %s\t%s.json\n' "$blob" "$phase"
+              fi
+            done
+          )
+          tree=$(printf '%s\n' "$tree" | git mktree)
+          parent=()
+          if [ -f "$RUNNER_TEMP/archive-parent" ]; then parent=(-p "$(cat "$RUNNER_TEMP/archive-parent")"); fi
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "Checkpoint writer archive discovery")
+          git push origin "$commit:refs/heads/author-archive-state"
+      - name: Check both archive phases
+        if: steps.discover.outcome == 'failure' || steps.review.outcome == 'failure'
+        run: exit 1
