@@ -7117,7 +7117,7 @@
     "group:hkt48": 1
   },
   "auto-a3cd137062a65a51": {
-    "pending": 5,
+    "pending": 6,
     "published": 1,
     "group:hkt48": 1,
     "archive_published": 1
@@ -7127,20 +7127,20 @@
     "group:akb48": 1
   },
   "auto-017dec188781297c": {
-    "archive": 12,
+    "archive": 16,
     "published": 5,
     "group:akb48": 5,
     "archive_published": 5
   },
   "auto-96faae2619897953": {
-    "pending": 10
+    "pending": 12
   },
   "daibudaibutsu": {
     "excluded": 1,
     "pending": 1
   },
   "auto-7b69f4fff3e803be": {
-    "pending": 5
+    "pending": 7
   },
   "aerodynamik": {
     "archive": 18,
@@ -14752,7 +14752,8 @@
     "group:kara": 1,
     "group:tvxq": 1,
     "group:super-junior": 1,
-    "group:2ne1": 1
+    "group:2ne1": 1,
+    "pending": 1
   },
   "writer-1336f94f307bdcf8": {
     "reference": 1
@@ -14919,7 +14920,8 @@
   },
   "writer-4316a8afeb1e9879": {
     "published": 1,
-    "group:backstreet-boys": 1
+    "group:backstreet-boys": 1,
+    "pending": 1
   },
   "writer-83575fedecdf1d4c": {
     "published": 1,
@@ -14978,7 +14980,7 @@
   "archive-437081f7c95990ec": {
     "published": 1,
     "group:supagirl": 1,
-    "pending": 3
+    "pending": 6
   },
   "archive-5c3f6691a5ddaf47": {
     "published": 1,
@@ -15048,7 +15050,8 @@
   },
   "archive-333dfa68ea49eff7": {
     "published": 1,
-    "group:koichi-domoto": 1
+    "group:koichi-domoto": 1,
+    "pending": 1
   },
   "archive-49142540f8c9aef4": {
     "published": 1,
@@ -16002,6 +16005,11 @@
     "group:arashi": 1
   },
   "bluebirdkyoto": {
-    "archive": 1
+    "archive": 1,
+    "pending": 1,
+    "published": 1,
+    "group:arashi": 1,
+    "group:kinki": 1,
+    "archive_published": 1
   }
 }

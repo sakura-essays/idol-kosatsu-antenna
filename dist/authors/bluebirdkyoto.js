@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9b5e488b91ce33532a45","https://note.com/bluebirdkyoto/n/n2b9692fdb141","舞台『うま』感想～井上ひさしさんの生い立ちと考え方から読む","bluebirdkyoto","2026-09-21T08:52:56+00:00",["arashi","kinki"],["matsumoto-jun"],[],["starto"],[],null,null,null,null,null,null,null,null,"B"]];
