@@ -5234,5 +5234,187 @@
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/jokerextreme/entry-12964437703.html",
+    "author_id": "auto-017dec188781297c",
+    "title": "AKB48大盛真歩が卒業発表！芸能界も引退へ",
+    "origin": "author-archive",
+    "published_at": "2026-04-28T08:00:42+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3723,
+        "sentence_count": 108,
+        "interpretation_count": 5,
+        "observation_count": 1,
+        "information_count": 10,
+        "generic_reaction_count": 8,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-17T05:42:13.259357+00:00"
+      },
+      "legacy_reason": "original_person_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "9e93b725732b2aa91329912bc2098f929475549a8cd511489416d7cf9ecec0c8",
+      "body_hash": "5f27ebbf66830675dc8fc923fccf9036dfc15bf564a1832d4a0f043c7f0dc363",
+      "body_length": 3723,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "ngt48",
+          "ske48",
+          "stu48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [
+          "p-59f87bf26e5e96019a"
+        ],
+        "song_ids": [],
+        "topic_ids": [
+          "history"
+        ]
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_information_mix_needs_confirmation",
+    "archive_review_required": true,
+    "id": "8d77138fd3b6b3ffc609",
+    "status": "pending",
+    "reason": "archive_information_mix_needs_confirmation",
+    "group_ids": [
+      "akb48",
+      "ngt48",
+      "ske48",
+      "stu48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "history"
+    ],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_information_mix_needs_confirmation",
+      "decided_at": "2026-12-17T14:00:19.220111+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12985458891.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月24日・和食の日…(No.8879)",
+    "origin": "author-archive",
+    "published_at": "2026-11-24T06:00:55+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3993,
+        "sentence_count": 228,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 19,
+        "generic_reaction_count": 4,
+        "own_analysis_count": 0,
+        "utility_count": 7,
+        "needs_recheck": false,
+        "judged_at": "2026-12-17T05:42:14.158815+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "e6a5ef4ac8d1d946f157daf022b4cbdd84277e657ebaf8d2b31d2b65d366cfdb",
+      "body_hash": "1313707e717e457be8feef687904bf7ca9b426e7d2586f7a9a7292793b6c7d54",
+      "body_length": 3993,
+      "classification": {
+        "group_ids": [
+          "ske48",
+          "title-mitei"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "7e21446311da2a602b6e",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "ske48",
+      "title-mitei"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-17T14:00:19.220762+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]
