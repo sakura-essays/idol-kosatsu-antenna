@@ -1,40 +1,40 @@
 {
-  "run_at": "2026-12-17T05:41:16.313078+00:00",
-  "last_success": "2026-12-17T05:41:16.313078+00:00",
-  "registered_sources": 2352,
+  "run_at": "2026-12-17T12:52:36.094229+00:00",
+  "last_success": "2026-12-17T12:52:36.094229+00:00",
+  "registered_sources": 2369,
   "sources": {
-    "active": 68,
-    "complete": 56,
-    "limited": 9,
-    "unavailable": 4,
-    "unstarted": 2215
+    "active": 71,
+    "complete": 62,
+    "limited": 11,
+    "unavailable": 5,
+    "unstarted": 2220
   },
   "articles": {
-    "deferred_pending": 11,
-    "excluded": 215,
-    "pending": 48,
-    "published": 39,
-    "queued": 205,
-    "recent": 36,
-    "redirect": 9,
-    "retry": 55,
-    "staged": 1728,
-    "uncertain": 7
+    "deferred_pending": 10,
+    "excluded": 260,
+    "pending": 60,
+    "published": 45,
+    "queued": 176,
+    "recent": 39,
+    "redirect": 10,
+    "retry": 72,
+    "staged": 1776,
+    "uncertain": 9
   },
-  "cumulative_discovered": 625,
-  "cumulative_unique_urls_detected": 2353,
-  "cumulative_reviewed": 356,
-  "cumulative_duplicates": 1791,
-  "approved_for_automatic_publication": 39,
-  "published_in_catalog": 17,
-  "pending_in_central_queue": 49,
-  "new_pending_budget_remaining": 12,
-  "catalog_import_cursor": 88,
+  "cumulative_discovered": 681,
+  "cumulative_unique_urls_detected": 2457,
+  "cumulative_reviewed": 423,
+  "cumulative_duplicates": 1905,
+  "approved_for_automatic_publication": 45,
+  "published_in_catalog": 31,
+  "pending_in_central_queue": 61,
+  "new_pending_budget_remaining": 2,
+  "catalog_import_cursor": 106,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 54,
-      "attempts": 54
+      "successes": 58,
+      "attempts": 58
     },
     {
       "medium": "blogger",
@@ -48,8 +48,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 50,
-      "attempts": 52
+      "successes": 58,
+      "attempts": 60
     },
     {
       "medium": "livedoor",
@@ -58,13 +58,13 @@
     },
     {
       "medium": "note",
-      "successes": 57,
-      "attempts": 57
+      "successes": 61,
+      "attempts": 61
     },
     {
       "medium": "publisher",
-      "successes": 47,
-      "attempts": 159
+      "successes": 53,
+      "attempts": 171
     },
     {
       "medium": "website",
@@ -78,6 +78,41 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-3e7eae9023bbf91e",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-17T12:52:36.094229+00:00",
+      "next": "2026-12-18T00:52:36.094229+00:00"
+    },
+    {
+      "id": "writer-e5d3df751f48e67d",
+      "medium": "publisher",
+      "error": "invalid or oversized sitemap",
+      "last": "2026-12-17T12:52:36.094229+00:00",
+      "next": "2026-12-17T18:52:36.094229+00:00"
+    },
+    {
+      "id": "writer-09e7602883f34d6d",
+      "medium": "publisher",
+      "error": "invalid or oversized sitemap",
+      "last": "2026-12-17T12:52:36.094229+00:00",
+      "next": "2027-01-31T12:52:36.094229+00:00"
+    },
+    {
+      "id": "writer-d9a141aaa788e153",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-17T12:52:36.094229+00:00",
+      "next": "2027-01-31T12:52:36.094229+00:00"
+    },
+    {
+      "id": "writer-5bf0c5c13e715415",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-17T12:52:36.094229+00:00",
+      "next": "2026-12-31T12:52:36.094229+00:00"
+    },
     {
       "id": "writer-83c47333a3cd7b28",
       "medium": "publisher",
@@ -94,20 +129,6 @@
     },
     {
       "id": "writer-2da8c46bd4ab20dc",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2026-12-17T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-3e7eae9023bbf91e",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2026-12-17T11:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-81d95ef57134c511",
       "medium": "publisher",
       "error": "HTTP 404",
       "last": "2026-12-17T05:41:16.313078+00:00",
@@ -161,89 +182,68 @@
       "error": "HTTP 404",
       "last": "2026-12-17T05:41:16.313078+00:00",
       "next": "2027-01-31T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-7948cff6fa999194",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2026-12-17T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-e7c76ac3fe4d70e3",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2027-01-31T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-68cc1f5855790419",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2027-01-31T05:41:16.313078+00:00"
     }
   ],
   "recent_article_errors": [
     {
+      "author": "writer-58eb4a591e095df3",
+      "url": "https://www.cinra.net/article/review-202012-portraitaofladyonfire_gtmnmcl",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-d6501d830ba2529b",
+      "url": "https://realsound.jp/2015/05/post-3147_2.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-121d5c552cbac497",
+      "url": "https://www.cinra.net/article/interview-2013-07-24-000000-php",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-cb5e3871955b9162",
+      "url": "https://www.cinra.net/article/202612-pillion_imgwyk",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-81d95ef57134c511",
+      "url": "https://toyokeizai.net/articles/-/949739?display=b",
+      "reason": "multiple article authors",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-6d6bc21462a341ef",
+      "url": "https://realsound.jp/2015/07/post-3779_2.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-e1db25ec7688b8a6",
+      "url": "https://www.en.gekirock.com/news/artist_index/jiemei/",
+      "reason": "canonical article mismatch outside source",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
+      "author": "writer-cf3f61e1ead9941e",
+      "url": "https://realsound.jp/2020/05/post-549170.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-17T11:41:44.672495+00:00"
+    },
+    {
       "author": "writer-cf3f61e1ead9941e",
       "url": "https://realsound.jp/2020/08/post-596533_2.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-17T03:00:40.669122+00:00"
+      "next": "2026-12-17T17:41:44.672495+00:00"
     },
     {
       "author": "writer-68315dd80b822107",
-      "url": "https://www.cinra.net/article/202604-SHOW-GO_SHARK-BURGER_imgwykcl",
+      "url": "https://www.cinra.net/article/202603_deadline_ysdkr",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-57b25f717b4954eb",
-      "url": "https://mikiki.tokyo.jp/articles/-/46791",
-      "reason": "multiple article authors",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-1336f94f307bdcf8",
-      "url": "https://shueisha.online/articles/-/201436?disp=paging&page=3",
-      "reason": "multiple article authors",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-1336f94f307bdcf8",
-      "url": "https://shueisha.online/articles/-/201436?disp=paging&page=2",
-      "reason": "multiple article authors",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-09e7602883f34d6d",
-      "url": "https://ototoy.jp/ranking/articles/weekly",
-      "reason": "unsafe article URL",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-866b3df1e798145c",
-      "url": "https://mikiki.tokyo.jp/articles/-/39633",
-      "reason": "multiple article authors",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-55d7629c06a2e112",
-      "url": "https://www.cinra.net/article/column-202012-koreanindie_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-55d7629c06a2e112",
-      "url": "https://www.cinra.net/article/column-202012-mrsnoisy_gtmnm",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-17T03:00:40.669122+00:00"
-    },
-    {
-      "author": "writer-55d7629c06a2e112",
-      "url": "https://www.cinra.net/article/column-complexbunka-oyagakanemochi02-1-php",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-17T09:00:40.669122+00:00"
+      "next": "2026-12-17T11:41:44.672495+00:00"
     }
   ],
   "note_sitemap": {
@@ -258,13 +258,13 @@
     "error": ""
   },
   "this_run": {
-    "sources_selected": 36,
-    "listing_attempts": 68,
-    "new_urls_staged": 861,
-    "duplicates": 500,
-    "listing_successes": 48,
-    "sources_attempted": 36,
-    "discovered": 125,
-    "sources_with_listing_or_sitemap": 36
+    "sources_selected": 18,
+    "listing_attempts": 28,
+    "new_urls_staged": 103,
+    "duplicates": 114,
+    "listing_successes": 22,
+    "sources_attempted": 18,
+    "discovered": 56,
+    "sources_with_listing_or_sitemap": 18
   }
 }
