@@ -24,7 +24,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-16T08:50:54.175562+00:00"
+        "judged_at": "2026-12-17T06:40:20.407854+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -4188,6 +4188,1049 @@
       "method": "automatic",
       "reason": "explicit_manual_source",
       "decided_at": "2026-12-16T21:35:48.251327+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://note.com/daibudaibutsu/n/n9448ca1139ac",
+    "author_id": "daibudaibutsu",
+    "title": "【日常】神戸を満喫。①「11月21日(土)  阪神タイガースファン感謝デーとひなくり1日目。」",
+    "origin": "author-archive",
+    "published_at": "2026-11-23T14:57:12+00:00",
+    "first_seen_at": "2026-12-16T07:43:36.710640+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 496,
+        "sentence_count": 25,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 2,
+        "generic_reaction_count": 3,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:01:01.871957+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "b32b44ea06ad3ca31bcf7ed53fa276d87ff562595d25220d0d1b3f8cfebdbc95",
+      "body_hash": "d8fba0d054e0f629ac0667eb7a8ba7994e23bc8eb4e600bf3f04c8b4af953d9d",
+      "body_length": 496,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "fandom"
+        ]
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "85de338b2c6488daff34",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "hinatazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-17T06:50:59.917070+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12985661198.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月26日・いい風呂の日／いいチームの日…(No.8881)",
+    "origin": "author-archive",
+    "published_at": "2026-11-26T04:00:54+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4192,
+        "sentence_count": 273,
+        "interpretation_count": 1,
+        "observation_count": 2,
+        "information_count": 8,
+        "generic_reaction_count": 2,
+        "own_analysis_count": 0,
+        "utility_count": 4,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:01:06.659364+00:00"
+      },
+      "legacy_reason": "promotion_without_comment",
+      "version": "eligibility-3.0",
+      "title_hash": "6abcb0dbd1d0970733b047b3ff869955949d1bcd6a1378426074931a8de1b23e",
+      "body_hash": "dbf571f42760c95ba7eb8459ed47db813130ded38308ed9a47444e15147ce783",
+      "body_length": 4192,
+      "classification": {
+        "group_ids": [
+          "sixtones"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [
+          "kyomoto-taiga"
+        ],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "fd0e785a30ec2f35f965",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "sixtones"
+    ],
+    "member_ids": [
+      "kyomoto-taiga"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-17T06:50:59.917571+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://philluminati.hatenadiary.org/entry/2021/12/31/145718",
+    "author_id": "archive-437081f7c95990ec",
+    "title": "2021年音楽大賞",
+    "origin": "author-archive",
+    "published_at": "2021-12-31T05:57:18+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 2524,
+        "sentence_count": 135,
+        "interpretation_count": 5,
+        "observation_count": 2,
+        "information_count": 4,
+        "generic_reaction_count": 5,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:01:06.168382+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "2693c130da093320ed586d04d519b5faa49aaf66d84457e7f2d50360ce9eed0c",
+      "body_hash": "f550bc539d89eb579a7f51c74548f5a9ca5efa0ced3a305b4a9dd1d120416260",
+      "body_length": 2524,
+      "classification": {
+        "group_ids": [
+          "nogizaka46",
+          "ringwanderung",
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "jp-female",
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "bd255de6f5aa182051c7",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [
+      "nogizaka46",
+      "ringwanderung",
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.917977+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/morningm-13ki/entry-12876716596.html",
+    "author_id": "auto-59b94171f6c3d3ee",
+    "title": "きらきら！",
+    "origin": "author-archive",
+    "published_at": "2024-11-28T13:00:29+00:00",
+    "first_seen_at": "2026-12-16T13:02:07.664971+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "related",
+        "eligibility": "uncertain",
+        "rule": "no_verifiable_observation_uncertain",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 149,
+        "sentence_count": 11,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 3,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-16T21:00:55.753129+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "22bd50f2a604d08c92c601f4c8541e749116a416029655160e9118e227da1124",
+      "body_hash": "c160c5c50ce20b7b9fe0f2a9a843879e25f14693bd6b0ecc4487a7dfee716563",
+      "body_length": 149,
+      "classification": {
+        "group_ids": [
+          "angerme",
+          "hello-trainees"
+        ],
+        "category_ids": [
+          "hello"
+        ],
+        "member_ids": [
+          "yokoyama-reina"
+        ],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "no_verifiable_observation_uncertain",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_required": true,
+    "id": "be13f86fe1102589d3ed",
+    "status": "pending",
+    "reason": "no_verifiable_observation_uncertain",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "no_verifiable_observation_uncertain",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "no_verifiable_observation_uncertain",
+      "decided_at": "2026-12-17T06:50:59.918374+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/38884",
+    "author_id": "writer-a635932ad49ddd56",
+    "title": "TWICEはなぜ老若男女を魅了する?　タワレコの中の人5名が語り合う、まるでビートルズで大谷翔平なNo.1グループの音楽的深さ",
+    "origin": "author-archive",
+    "published_at": "2024-08-24T03:00:00+00:00",
+    "first_seen_at": "2026-12-16T13:02:07.664971+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 7664,
+        "sentence_count": 232,
+        "interpretation_count": 27,
+        "observation_count": 12,
+        "information_count": 17,
+        "generic_reaction_count": 12,
+        "own_analysis_count": 2,
+        "utility_count": 3,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:00:56.329669+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "8f06a5da420fdc01aed737e14254768cadd2d11798dfec4b5cca5463c696d83e",
+      "body_hash": "8a239a91918d2824e00adeb4fc6e5bb3dd07d3088f21c5c380fbb020973bc646",
+      "body_length": 7664,
+      "classification": {
+        "group_ids": [
+          "twice"
+        ],
+        "category_ids": [
+          "kpop"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [
+          "twice-feel-special"
+        ],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "byline": "まつもと たくお",
+    "publisher": "mikiki.tokyo.jp",
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "7795b04f16a3ab480a55",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [
+      "twice"
+    ],
+    "member_ids": [],
+    "song_ids": [
+      "twice-feel-special"
+    ],
+    "category_ids": [
+      "kpop"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.918947+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/36873",
+    "author_id": "writer-a635932ad49ddd56",
+    "title": "今こそ知りたい奥深い〈トロット〉の世界――パク・ヒョンビン、チャン・ユンジョン、K4らが更新してきた韓国の大衆音楽の魅力",
+    "origin": "author-archive",
+    "published_at": "2024-02-24T03:00:00+00:00",
+    "first_seen_at": "2026-12-16T13:02:07.664971+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 2668,
+        "sentence_count": 60,
+        "interpretation_count": 6,
+        "observation_count": 7,
+        "information_count": 3,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:01:09.880190+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "217fbffeb4c5a5466aeed7ab5f4fa7c4c36d82cb9eb37af580a790fbd6691489",
+      "body_hash": "a7514a6c72a1870c96a3c088d0f7f1557062ced0cc6e4bd115db5b1b1acee04d",
+      "body_length": 2668,
+      "classification": {
+        "group_ids": [
+          "newjeans"
+        ],
+        "category_ids": [
+          "kpop"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "byline": "まつもと たくお",
+    "publisher": "mikiki.tokyo.jp",
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "9ae218518330210efcf9",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [
+      "newjeans"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "kpop"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.919518+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xxaffettoxx.hatenablog.com/entry/2018/09/18/203029",
+    "author_id": "archive-333dfa68ea49eff7",
+    "title": "ジャニオタが自分の結婚式を挙げた話 ～準備編～",
+    "origin": "author-archive",
+    "published_at": "2018-09-18T11:30:29+00:00",
+    "first_seen_at": "2026-12-16T13:02:07.664971+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 9553,
+        "sentence_count": 211,
+        "interpretation_count": 16,
+        "observation_count": 3,
+        "information_count": 15,
+        "generic_reaction_count": 13,
+        "own_analysis_count": 4,
+        "utility_count": 3,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:00:58.905581+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "b9542c02d5b9837dd253d14e54776562bc3a5727cb9f9c0a78caa1bff64e2c52",
+      "body_hash": "e2fef090fc90d1fc807892a74b89c61219b14d4a8845cd0ee31212dc9f302461",
+      "body_length": 9553,
+      "classification": {
+        "group_ids": [
+          "arashi",
+          "kinki",
+          "kis-my-ft2",
+          "super-eight",
+          "tokio",
+          "v6"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "de8d6ea0f6a08b72feed",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [
+      "arashi",
+      "kinki",
+      "kis-my-ft2",
+      "super-eight",
+      "tokio",
+      "v6"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.919978+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://xxaffettoxx.hatenablog.com/entry/2018/03/03/114426",
+    "author_id": "archive-333dfa68ea49eff7",
+    "title": "オタク活動と仕事の両立",
+    "origin": "author-archive",
+    "published_at": "2018-03-03T02:44:26+00:00",
+    "first_seen_at": "2026-12-16T13:02:07.664971+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 1680,
+        "sentence_count": 34,
+        "interpretation_count": 2,
+        "observation_count": 1,
+        "information_count": 6,
+        "generic_reaction_count": 2,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:01:10.699468+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "dee294d63ab185500592db3a5f616c07ec5146bd301b681c9b6ca89783a010d6",
+      "body_hash": "a38f48b538a8698f9c7eeff690b78c9f2ee7c4c85f260cd223eb191823dc2516",
+      "body_length": 1680,
+      "classification": {
+        "group_ids": [
+          "foryou",
+          "kis-my-ft2",
+          "super-eight"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "fandom"
+        ]
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "a86776309ee09a923df5",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [
+      "foryou",
+      "kis-my-ft2",
+      "super-eight"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [
+      "fandom"
+    ],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.920398+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://mikiki.tokyo.jp/articles/-/46757",
+    "author_id": "writer-6301c1bdc0b03c80",
+    "title": "KissBeeが感じる「パズル&サバイバル」の面白さとは?　メンバーがゲームのお気に入りポイントやコラボイベントの感想を語る!",
+    "origin": "author-archive",
+    "published_at": "2026-11-27T02:45:00+00:00",
+    "first_seen_at": "2026-12-16T20:59:36.481787+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "B",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 2568,
+        "sentence_count": 80,
+        "interpretation_count": 2,
+        "observation_count": 2,
+        "information_count": 1,
+        "generic_reaction_count": 17,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:00:59.734799+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "567f9ae0ca7029c8706506cade11b3506813a9b416f57a3f500e88bb6784ba18",
+      "body_hash": "44416d0791b0abd05cf0692cd43ce3d619ae0907b1818b1c46dc5d440e189642",
+      "body_length": 2568,
+      "classification": {
+        "group_ids": [],
+        "category_ids": [
+          "culture"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "member"
+        ]
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "byline": "bounce編集部",
+    "publisher": "mikiki.tokyo.jp",
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "fa935f99cef4655b2e70",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "culture"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "B",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.920957+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/palerider216/entry-12316497436.html",
+    "author_id": "archive-7db4f1efeee7d835",
+    "title": "最近のお気に入り楽曲",
+    "origin": "author-archive",
+    "published_at": "2017-10-04T01:25:18+00:00",
+    "first_seen_at": "2026-12-16T20:59:36.481787+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "related",
+        "eligibility": "uncertain",
+        "rule": "no_verifiable_observation_uncertain",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 558,
+        "sentence_count": 23,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 1,
+        "generic_reaction_count": 6,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-16T21:00:58.467655+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "b63d3bb6227d52ecfa8a93543ca10d3a319a24648225db0530f37c159a0d2b2b",
+      "body_hash": "221d31d8a9c099265aa18ad8916338ee076644ebf8c328f78af24059981cca43",
+      "body_length": 558,
+      "classification": {
+        "group_ids": [
+          "philosophy-dance"
+        ],
+        "category_ids": [
+          "jp-female"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "music"
+        ]
+      },
+      "result": "pending",
+      "reason": "no_verifiable_observation_uncertain",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_required": true,
+    "id": "1ba806d7bf56da3aa8b5",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "no_verifiable_observation_uncertain",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.921363+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/idol-showa80/entry-12759632005.html",
+    "author_id": "archive-c92d5e91f694e7d9",
+    "title": "シンセの音にゾッコンLOVE! この昭和アイドル曲のシンセの音が好き",
+    "origin": "author-archive",
+    "published_at": "2022-08-24T15:15:33+00:00",
+    "first_seen_at": "2026-12-16T20:59:36.481787+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 6739,
+        "sentence_count": 120,
+        "interpretation_count": 27,
+        "observation_count": 16,
+        "information_count": 3,
+        "generic_reaction_count": 15,
+        "own_analysis_count": 4,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-16T21:00:59.600988+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "5d48e43d8866cb092efe120c7582e03af7710948818e44e6f9cf862131ac2188",
+      "body_hash": "04216eb30dafbee9e5974a55545318059fbaed9feb39bb0439aaff9bb42529f1",
+      "body_length": 6739,
+      "classification": {
+        "group_ids": [
+          "hikaru-genji"
+        ],
+        "category_ids": [
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "explicit_manual_source",
+    "archive_review_required": true,
+    "id": "9f21039e63e8a0acea0c",
+    "status": "pending",
+    "reason": "explicit_manual_source",
+    "group_ids": [
+      "hikaru-genji"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "explicit_manual_source",
+      "decided_at": "2026-12-17T06:50:59.921839+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12985562717.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月25日・OLの日…(No.8880)",
+    "origin": "author-archive",
+    "published_at": "2026-11-25T05:30:29+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 5519,
+        "sentence_count": 321,
+        "interpretation_count": 4,
+        "observation_count": 1,
+        "information_count": 44,
+        "generic_reaction_count": 8,
+        "own_analysis_count": 0,
+        "utility_count": 9,
+        "needs_recheck": false,
+        "judged_at": "2026-12-17T05:41:57.042713+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "3a9f98239fcdeca3a416c84c8f2f3dca4694afac826dae5bdc5b2e367e327151",
+      "body_hash": "7b80a07607319fe880875b11bb0dfe1868788ac2bb0dd6b8843cb88cfe6a58e6",
+      "body_length": 5519,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46",
+          "nogizaka46",
+          "ske48",
+          "title-mitei"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female",
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "cd424bf748d2f0bc168a",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "hinatazaka46",
+      "nogizaka46",
+      "ske48",
+      "title-mitei"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-17T06:50:59.922777+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"

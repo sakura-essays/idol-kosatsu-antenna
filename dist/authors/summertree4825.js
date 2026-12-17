@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2a772119146e5f3ab27f","https://note.com/summertree4825/n/n637cb4c1bbed","コール、いる？いらない？ ―― 両方の気持ち、わかる気がするんです。だから少し、その意味を掘ってみます","summertree4825","2026-08-26T19:52:35+00:00",["candy-tune"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["08584ea19da979bf8e47","https://note.com/chie120405/n/n9e713bdad368","57才今いちばんテンションがあがることは","chie120405","2026-12-03T09:03:08+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

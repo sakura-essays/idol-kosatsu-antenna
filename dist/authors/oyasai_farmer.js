@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4052b973f0db60f5e0a6","https://note.com/oyasai_farmer/n/na3f016d1decb","好きな歌詞をかくよ","oyasai_farmer","2026-10-12T13:23:15+00:00",["fruits-zipper","kobushi","kyurushite","philosophy-dance"],[],[],["hello","jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

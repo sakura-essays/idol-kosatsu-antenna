@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["01a42f4cb3d6d887ac47","https://note.com/watolock_forever/n/na02693733dc7","追想の愛～YOASOBI 超現実 京セラドーム大阪レポ～","watolock_forever","2024-10-28T02:49:41+00:00",["fruits-zipper","not-equal-me"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"B"]];

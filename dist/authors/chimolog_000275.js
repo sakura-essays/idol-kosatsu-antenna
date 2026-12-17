@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1e2f6ffd22b65ee389fe","https://note.com/chimolog_000275/n/n16e80778428a","『「好き」と「好き」の間の日常を綴ります。はじめてのnote・自己紹介』","chimolog_000275","2026-11-21T22:07:43+00:00",["bts","da-ice","shinee","txt"],[],[],["jp-male","kpop"],[],null,null,null,null,null,null,null,null,"A"]];

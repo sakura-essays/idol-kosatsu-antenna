@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ab1584e3e909a5a9143a","https://ameblo.jp/hideame12/entry-12985395756.html","10.17幕張ギガソニわん、１推し大賞経験者と首位攻防の競演ん！（18渋谷などもん！）","auto-abde14bf370b9fb0","2026-11-23T04:48:39+00:00",["akb48","juice","ocha-norma"],["ebata-kisaki","kawashima-mifu","yonemura-kirara","kubota-nanami"],[],["48","hello"],[],null,null,null,null,null,null,null,null,"B"]];

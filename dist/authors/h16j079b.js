@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a57243bb90c454ca9e75","https://note.com/h16j079b/n/n2602be76b0f0","今の推しはIMP.です","h16j079b","2026-08-11T15:09:06+00:00",["imp"],["sato-arata"],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];
