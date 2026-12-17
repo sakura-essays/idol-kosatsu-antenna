@@ -24,7 +24,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-17T06:40:20.407854+00:00"
+        "judged_at": "2026-12-17T22:31:47.450759+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -5413,6 +5413,190 @@
       "method": "automatic",
       "reason": "archive_mixed_diary_needs_confirmation",
       "decided_at": "2026-12-17T14:00:19.220762+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/jokerextreme/entry-12964059651.html",
+    "author_id": "auto-017dec188781297c",
+    "title": "AKB48の伊藤百花＆小栗有以ペアがバラエティ出演！",
+    "origin": "author-archive",
+    "published_at": "2026-04-24T15:00:25+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3594,
+        "sentence_count": 107,
+        "interpretation_count": 12,
+        "observation_count": 1,
+        "information_count": 9,
+        "generic_reaction_count": 10,
+        "own_analysis_count": 0,
+        "utility_count": 1,
+        "needs_recheck": false,
+        "judged_at": "2026-12-17T12:54:53.081551+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "c91d8cf418d2786f65a03afe1395809c4faecc9104e97fb13fbe3ffc88c1d1dc",
+      "body_hash": "61b056c131251c07b665725af1f6d273a4333c08436ddee5cc71329e33cbbee6",
+      "body_length": 3594,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "stu48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_information_mix_needs_confirmation",
+    "archive_review_required": true,
+    "id": "b112d2afa7d36f40d428",
+    "status": "pending",
+    "reason": "archive_information_mix_needs_confirmation",
+    "group_ids": [
+      "akb48",
+      "stu48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_information_mix_needs_confirmation",
+      "decided_at": "2026-12-17T22:43:08.677645+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12985367020.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月23日・勤労感謝の日／手袋の日…(No.8878)",
+    "origin": "author-archive",
+    "published_at": "2026-11-23T06:00:43+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4315,
+        "sentence_count": 255,
+        "interpretation_count": 2,
+        "observation_count": 0,
+        "information_count": 33,
+        "generic_reaction_count": 12,
+        "own_analysis_count": 0,
+        "utility_count": 6,
+        "needs_recheck": false,
+        "judged_at": "2026-12-17T12:54:53.881940+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "f161bd687f1eaef478b3335940ad75b7689f8a016bc34837f5dd662ad30fe6f9",
+      "body_hash": "ccbd65a760239dfca06ff82af8773dfe8bb2b226a283216f4ae28922e0ea7df0",
+      "body_length": 4315,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "hinatazaka46",
+          "sakurazaka46",
+          "ske48",
+          "title-mitei"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female",
+          "sakamichi"
+        ],
+        "member_ids": [
+          "kosaka-nao"
+        ],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "fcb54cb804a66ce528fb",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "akb48",
+      "hinatazaka46",
+      "sakurazaka46",
+      "ske48",
+      "title-mitei"
+    ],
+    "member_ids": [
+      "kosaka-nao"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-17T22:43:08.678433+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"

@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[];
+window.ANTENNA.authorArticles=[["15c7c8ac71a66f719db5","https://ameblo.jp/jin-h-kaji/entry-11798944581.html","《palet、新作のチャート上位狙い六者六様の企画イベント》","sd-fc76a8a8c95dd764","2014-03-18T04:18:00+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["industry"],null,null,null,null,null,null,null,null,"A"]];

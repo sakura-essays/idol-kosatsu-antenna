@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["179ba0433b66f6022de8","https://keroppy.hatenablog.com/entry/2025/08/09/170322","LIVE：櫻坂46 「5th TOUR 2025 “Addiction”」 ／東京ドーム","keroppy","2025-08-09",["sakurazaka46"],[],[],["sakamichi"],["live"]]];
+window.ANTENNA.authorArticles=[["179ba0433b66f6022de8","https://keroppy.hatenablog.com/entry/2025/08/09/170322","LIVE：櫻坂46 「5th TOUR 2025 “Addiction”」 ／東京ドーム","keroppy","2025-08-09",["sakurazaka46"],[],[],["sakamichi"],["live"],null,null,null,null,null,null,null,null,"A"]];
