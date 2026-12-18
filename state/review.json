@@ -5970,5 +5970,173 @@
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/jokerextreme/entry-12961046426.html",
+    "author_id": "auto-017dec188781297c",
+    "title": "【感想】AKB48秋山由奈がMOSOUに出演！",
+    "origin": "author-archive",
+    "published_at": "2026-03-27T03:00:19+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "B",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3439,
+        "sentence_count": 102,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 10,
+        "generic_reaction_count": 15,
+        "own_analysis_count": 0,
+        "utility_count": 1,
+        "needs_recheck": false,
+        "judged_at": "2026-12-18T12:32:51.649718+00:00"
+      },
+      "legacy_reason": "original_person_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "16d08c7d0f8515f8c8878dc09212e9a47b6d1bdda91960a2e51ecdee3047d0f8",
+      "body_hash": "fad999fb091ae019a3ced355c2a172cfd71db203f61e76208c483774db911cda",
+      "body_length": 3439,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [
+          "p-eea3ed0eb79d1e3f96"
+        ],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_information_mix_needs_confirmation",
+    "archive_review_required": true,
+    "id": "1adc7342fcb6bf95ac3d",
+    "status": "pending",
+    "reason": "archive_information_mix_needs_confirmation",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "B",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_information_mix_needs_confirmation",
+      "decided_at": "2026-12-18T22:38:47.470475+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984812588.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月18日・雪見だいふくの日…(No.8872)",
+    "origin": "author-archive",
+    "published_at": "2026-11-18T06:15:54+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4183,
+        "sentence_count": 268,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 19,
+        "generic_reaction_count": 2,
+        "own_analysis_count": 0,
+        "utility_count": 3,
+        "needs_recheck": false,
+        "judged_at": "2026-12-18T12:32:36.277257+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "83bdced2b6448e8f86e46553e683f5ecde987b441c614dcdfd4b08535a3b3755",
+      "body_hash": "0f96392dcc041fb736aeb80d1c3efddb956e8fdadcbd1dea45d550a3e6117deb",
+      "body_length": 4183,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "1b4b1a3a81b4a50414c0",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "hinatazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-18T22:38:47.470965+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]
