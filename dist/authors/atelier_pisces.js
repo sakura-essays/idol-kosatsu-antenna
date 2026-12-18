@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b615fd1a2be0ec7455e0","https://note.com/atelier_pisces/n/nba51728dea54","最近観た演劇の感想。GINZA MIGHTY GUYや曲がれスプーンを観ました。｜eri","atelier_pisces","2026-07-17T14:08:16+00:00",["kinki"],[],[],["starto"],[],null,null,null,null,null,null,null,null,"B"]];

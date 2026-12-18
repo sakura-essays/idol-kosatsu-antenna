@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["d3bbc34e8b21315d076d","https://note.com/clear_quoll2926/n/nacc58cc6b40a","推し活の話 🌵","clear_quoll2926","2026-11-14T00:15:40+00:00",[],[],[],["culture"],[]]];
+window.ANTENNA.authorArticles=[["d3bbc34e8b21315d076d","https://note.com/clear_quoll2926/n/nacc58cc6b40a","推し活の話 🌵","clear_quoll2926","2026-11-14T00:15:40+00:00",[],[],[],["culture"],[]],["0c0b3d2029520daa365b","https://note.com/clear_quoll2926/n/n3602a53b122d","音楽の力","clear_quoll2926","2026-07-21T08:10:02+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

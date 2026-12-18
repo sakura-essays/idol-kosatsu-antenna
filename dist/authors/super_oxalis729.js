@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9510fab5256d650087fd","https://note.com/super_oxalis729/n/n283b780616eb","最近、応援してるアイドル。","super_oxalis729","2026-07-21T14:32:07+00:00",["akb48","hkt48","ngt48","nmb48","sakurazaka46","tokisen"],["aki-suda"],[],["48","jp-female","sakamichi","stapla","stardust"],[],null,null,null,null,null,null,null,null,"B"]];

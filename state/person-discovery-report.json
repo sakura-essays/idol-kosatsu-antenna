@@ -1,10 +1,11 @@
 {
   "new_article_candidates": 8,
   "checked": 44,
-  "last_run": "2026-12-17T06:49:35.246820+00:00",
+  "new_continuous_writers": 3,
+  "last_run": "2026-12-18T06:06:58.676853+00:00",
   "people": 4268,
-  "searched_people": 65,
-  "unsearched_people": 4203,
+  "searched_people": 67,
+  "unsearched_people": 4201,
   "groups_in_taxonomy": 400,
   "groups_with_people": 229,
   "roster_coverage": {
@@ -239,10 +240,10 @@
     "mesemoa": 1
   },
   "statuses_cumulative": {
-    "published": 107,
-    "excluded": 381,
-    "pending": 743,
-    "duplicate": 64,
+    "published": 118,
+    "excluded": 394,
+    "pending": 726,
+    "duplicate": 65,
     "closed": 3,
     "reference": 1
   },
@@ -287,7 +288,7 @@
     {
       "name": "shiraco｜20年PM・構造で読む仕事と人生",
       "url": "https://note.com/quiet_emu2080",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "ひかり",
@@ -412,7 +413,7 @@
     {
       "name": "ロボっち",
       "url": "https://ameblo.jp/robosite001",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "モトカー",
@@ -442,7 +443,7 @@
     {
       "name": "はらぺこロドリゲス",
       "url": "https://ameblo.jp/ryanryan1975",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "kloi",
@@ -615,13 +616,13 @@
       "continuous": false
     }
   ],
-  "person_articles_added": 1,
+  "person_articles_added": 0,
   "archive_articles_added": 3,
   "article_examples": [
     {
-      "url": "https://mezamashi.media/articles/-/370076",
-      "title": "=LOVE髙松瞳 夢の東京ドーム公演決定時の心境明かす「食らいついたから今がある」活動のターニングポイントや“今は叶わない”やりたいことも",
-      "published_at": "2026-11-09T08:01:00+00:00",
+      "url": "https://note.com/sonkami/n/n2a22ad60030d",
+      "title": "#85 忍者のように陰の努力で強くなるー稲熊ひなの楽しみな成長物語",
+      "published_at": "2026-03-09T04:05:01+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -632,136 +633,22 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 1596,
-          "sentence_count": 37,
-          "interpretation_count": 9,
-          "observation_count": 3,
-          "information_count": 9,
-          "generic_reaction_count": 3,
+          "body_length": 962,
+          "sentence_count": 28,
+          "interpretation_count": 2,
+          "observation_count": 0,
+          "information_count": 0,
+          "generic_reaction_count": 6,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-17T06:50:20.379714+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "6d0f1fc45576ce7900f16ceaf0b59ff231cd9671c71d59477fab182de21f3b05",
-        "body_hash": "609897ae251c42b65123eea2921f496d37714cfc2926312d611c2acd6ac13a65",
-        "body_length": 1596,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "mezamashi.media",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-archive",
-      "discovery_people": []
-    },
-    {
-      "url": "https://mezamashi.media/articles/-/367334",
-      "title": "=LOVE髙松瞳 6年越し“伏線回収”に喜び！佐々木舞香と今年中にやりたいこと「今のグループになっていない」指原莉乃との印象的なやりとりも明かす",
-      "published_at": "2026-11-09T08:00:00+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1884,
-          "sentence_count": 57,
-          "interpretation_count": 1,
-          "observation_count": 1,
-          "information_count": 7,
-          "generic_reaction_count": 4,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-17T06:50:19.735433+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "f0ec3395f6edcec80fd314cdd6f62899e991de39c20c9308f63c098858604883",
-        "body_hash": "276210f6672470d3056a7ba287a19e0e2fb913470811c1e1e344d1a2cd3445a3",
-        "body_length": 1884,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "mezamashi.media",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-archive",
-      "discovery_people": []
-    },
-    {
-      "url": "https://mezamashi.media/articles/-/370111",
-      "title": "サカイJr.＆ケンケンはモナキの“混ぜるな危険”！？『めざど』の原稿生読みを自画自賛し、腕立て伏せ挑戦には「お見苦しいものを…」",
-      "published_at": "2026-11-07T01:00:00+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1810,
-          "sentence_count": 39,
-          "interpretation_count": 5,
-          "observation_count": 1,
-          "information_count": 3,
-          "generic_reaction_count": 2,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-17T06:50:21.703363+00:00"
+          "judged_at": "2026-12-18T06:07:37.888811+00:00"
         },
         "legacy_reason": "unrelated_topic",
         "version": "eligibility-3.0",
-        "title_hash": "88b29219325f8dd82606aaf35afa99ed67c5ecd5d7f9ed59e66420b784bafc76",
-        "body_hash": "88179083de3c98f0357f9ae5ced13e8865a014907506c44f78b159ba4ca7414f",
-        "body_length": 1810,
+        "title_hash": "3b070a4afa793389507ebe4613be56b5565df9f4f803497bedfa0026cefc76e3",
+        "body_hash": "7cbfec0bb62425cb6231641476d097317e341d15f6dc460bfc438922b0eeef99",
+        "body_length": 962,
         "classification": {
           "group_ids": [],
           "category_ids": [
@@ -780,72 +667,15 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "mezamashi.media",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-archive",
+      "profile": "note.com/sonkami",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
       "discovery_people": []
     },
     {
-      "url": "https://note.com/pinkfukuming/n/n84f568ee1721",
-      "title": "早見優「女のハートは右にある」💘熱いキッスで生意気な唇をふさいでほしい",
-      "published_at": "2026-12-10T06:58:51+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 2533,
-          "sentence_count": 65,
-          "interpretation_count": 6,
-          "observation_count": 2,
-          "information_count": 1,
-          "generic_reaction_count": 7,
-          "own_analysis_count": 1,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-17T06:50:19.354375+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "d925aace89795f8fd14b6bf70d6ab29563a2ec1e2d527cf5cf208d71d46f35a8",
-        "body_hash": "e7947d197d96746f3ce47b0d5eb9850f5ad6db3335fa0229f49173a26997e953",
-        "body_length": 2533,
-        "classification": {
-          "group_ids": [],
-          "category_ids": [
-            "culture"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "hayami-yu"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [],
-      "profile": "note.com/pinkfukuming",
-      "first_seen_at": "2026-12-16T08:17:44.653024+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "hayami-yu"
-      ]
-    },
-    {
-      "url": "https://note.com/sonkami/n/n9a4e3f089881",
-      "title": "#18 4期生リレーブログ3週目を終わってその言葉から振り返ってみる：稲熊ひな編",
-      "published_at": "2025-07-05T11:19:53+00:00",
+      "url": "https://note.com/sonkami/n/n54fd6c7cfdaf",
+      "title": "#173 四期生ライブ day2レポートーー四期生にAddiction！",
+      "published_at": "2026-06-05T09:09:51+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -856,22 +686,22 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 2147,
-          "sentence_count": 63,
-          "interpretation_count": 12,
-          "observation_count": 2,
-          "information_count": 2,
-          "generic_reaction_count": 4,
-          "own_analysis_count": 0,
-          "utility_count": 0,
+          "body_length": 6034,
+          "sentence_count": 225,
+          "interpretation_count": 16,
+          "observation_count": 12,
+          "information_count": 4,
+          "generic_reaction_count": 27,
+          "own_analysis_count": 3,
+          "utility_count": 1,
           "needs_recheck": false,
-          "judged_at": "2026-12-17T06:50:31.387495+00:00"
+          "judged_at": "2026-12-18T06:07:38.618164+00:00"
         },
-        "legacy_reason": "original_person_commentary",
+        "legacy_reason": "insufficient_context",
         "version": "eligibility-3.0",
-        "title_hash": "e90902ce17ab943d428bc3a2090b54411df0b6dbba883e433c1575ae32caf4e9",
-        "body_hash": "3f51f56e5b13177e3fcd2e0bbb85a1e044a34a15500c2187dea9ac03d040b295",
-        "body_length": 2147,
+        "title_hash": "8520e31fec0412061d35d7d60b41d7ec2b19b1347ddc6ac0e3786dd574c60836",
+        "body_hash": "c415f4c553a58fc13061bc10caab75e6a4b0c889fb57313d043a11eb5971459c",
+        "body_length": 6034,
         "classification": {
           "group_ids": [
             "sakurazaka46"
@@ -880,9 +710,7 @@
             "sakamichi"
           ],
           "member_ids": [],
-          "person_ids": [
-            "p-7e3aad077324d59b58"
-          ],
+          "person_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -900,42 +728,571 @@
       "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
       "discovery_channel": "article-link",
       "discovery_people": []
-    }
-  ],
-  "new_writer_profiles": [
+    },
     {
-      "name": "ピンクのふくみん🩷ピンクのパワポの人",
-      "url": "https://note.com/pinkfukuming"
+      "url": "https://ameblo.jp/robosite001/entry-12987502222.html",
+      "title": "モーニング娘26 小田さくら 卒業 横浜アリーナ 野中美希 井上春華 安田美結",
+      "published_at": "2026-12-14T13:34:11+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 2323,
+          "sentence_count": 130,
+          "interpretation_count": 2,
+          "observation_count": 6,
+          "information_count": 8,
+          "generic_reaction_count": 4,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:39.348355+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "4747baf5e238f1405e2b33d009024d6d0702b776e8550e4a7cce21f2ec65904b",
+        "body_hash": "fd587bdb0ca5f03b5565b7519d7dcbdb03ae8564b33fddb642c20575d0942784",
+        "body_length": 2323,
+        "classification": {
+          "group_ids": [],
+          "category_ids": [
+            "culture"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [],
+      "profile": "ameblo.jp/robosite001",
+      "first_seen_at": "2026-12-14T15:07:47.560331+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/sonkami/n/nbb9345666285",
+      "title": "#133 四期生一周年おめでとうーー彼女達のブログで語られた言葉達。",
+      "published_at": "2026-04-26T01:37:25+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 10533,
+          "sentence_count": 363,
+          "interpretation_count": 61,
+          "observation_count": 26,
+          "information_count": 10,
+          "generic_reaction_count": 25,
+          "own_analysis_count": 4,
+          "utility_count": 9,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:39.329346+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "c5b44d2f0ad268d54cd19d46121323e504bd71243a8f1b7d4ab50e82c4a45a0d",
+        "body_hash": "afd5a4e2044107871c053d0111e89ccc0bdde468b04c8f9c489c66c15fcb0a2d",
+        "body_length": 10533,
+        "classification": {
+          "group_ids": [
+            "sakurazaka46"
+          ],
+          "category_ids": [
+            "sakamichi"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sakurazaka46"
+      ],
+      "profile": "note.com/sonkami",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/robosite001/entry-12987380806.html",
+      "title": "モーニング娘26　渋谷　ポスター　野中美希　小田さくら　井上春華　安田美結",
+      "published_at": "2026-12-13T08:33:42+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "B",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "specific_observation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 957,
+          "sentence_count": 64,
+          "interpretation_count": 0,
+          "observation_count": 1,
+          "information_count": 4,
+          "generic_reaction_count": 0,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:39.727550+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "057c59f4af0bfbcf6c2f4cd36e2e2e8415ec45a800485acf6dc153100b3ee68f",
+        "body_hash": "dab13d94023a2efeb3b5519324c5a80205e32b46b850bbf1e63a064978a624f3",
+        "body_length": 957,
+        "classification": {
+          "group_ids": [
+            "rosy-chronicle"
+          ],
+          "category_ids": [
+            "hello"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "specific_observation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "rosy-chronicle"
+      ],
+      "profile": "ameblo.jp/robosite001",
+      "first_seen_at": "2026-12-14T15:07:47.560331+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/sonkami/n/nb60879dd1273",
+      "title": "#74 櫻坂46 四期生 個人PV公開②ー子供との接し方に学ぶ",
+      "published_at": "2026-02-25T21:43:27+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 1837,
+          "sentence_count": 70,
+          "interpretation_count": 6,
+          "observation_count": 1,
+          "information_count": 3,
+          "generic_reaction_count": 4,
+          "own_analysis_count": 1,
+          "utility_count": 2,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:39.790766+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "8341571ce962a9d806be0ec4f7d2120169f4c3e8a8e0fd1bd3b777db48fd9f5b",
+        "body_hash": "a83a9ba6246641b4e451f22df4fcf3749ee89b0ee511ea90b1b4928029526fce",
+        "body_length": 1837,
+        "classification": {
+          "group_ids": [
+            "sakurazaka46"
+          ],
+          "category_ids": [
+            "sakamichi"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sakurazaka46"
+      ],
+      "profile": "note.com/sonkami",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/sonkami/n/n559c7d60d790",
+      "title": "#16 そこさく、4期生初登場回～キーマンは中川？～",
+      "published_at": "2025-06-30T10:46:51+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 1467,
+          "sentence_count": 42,
+          "interpretation_count": 4,
+          "observation_count": 3,
+          "information_count": 0,
+          "generic_reaction_count": 5,
+          "own_analysis_count": 2,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:41.036580+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "bf7dd88fda0de88380518e4e4f2a9414e04c3a634063dae74cf716f77ff5dcf8",
+        "body_hash": "2ec7b362798d65ce34aa85bc0687061e421c9cf5e1b15018d7ab5fd1df162776",
+        "body_length": 1467,
+        "classification": {
+          "group_ids": [
+            "sakura-gakuin"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sakura-gakuin"
+      ],
+      "profile": "note.com/sonkami",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/lively_fennel526/n/n8621894683e8",
+      "title": "村井優は、普通なのか",
+      "published_at": "2026-08-29T22:22:19+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 2298,
+          "sentence_count": 122,
+          "interpretation_count": 16,
+          "observation_count": 13,
+          "information_count": 1,
+          "generic_reaction_count": 0,
+          "own_analysis_count": 1,
+          "utility_count": 2,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:41.784734+00:00"
+        },
+        "legacy_reason": "original_person_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "cf8223df530a914c01a71b397ddcbb7603e595e43cef2ec616b51ea002699921",
+        "body_hash": "71ef350d35385231bacd93c26ac2b87aff5fb805da3be4cf9b2c5a4801d3ce36",
+        "body_length": 2298,
+        "classification": {
+          "group_ids": [
+            "sakurazaka46"
+          ],
+          "category_ids": [
+            "sakamichi"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "p-de6d400665db2de4e9"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sakurazaka46"
+      ],
+      "profile": "note.com/lively_fennel526",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/ryanryan1975/entry-12987700166.html",
+      "title": "12/11 ライブジム第85弾＠渋谷VIDENT",
+      "published_at": "2026-12-16T23:14:29+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "B",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "specific_observation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 2069,
+          "sentence_count": 110,
+          "interpretation_count": 0,
+          "observation_count": 1,
+          "information_count": 14,
+          "generic_reaction_count": 1,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:42.698269+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "b9facabb1ecca69220020d6b7692fbcc5f0de69a727a87e502426bab221f9f56",
+        "body_hash": "0a5493b0d33759e55a57ea211efefa805fc4f58183bc515b31198f3ef3a3b83a",
+        "body_length": 2069,
+        "classification": {
+          "group_ids": [
+            "akb48"
+          ],
+          "category_ids": [
+            "48"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "specific_observation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "akb48"
+      ],
+      "profile": "ameblo.jp/ryanryan1975",
+      "first_seen_at": "2026-12-17T06:49:35.246820+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/quiet_emu2080/n/n9343382ad9e2",
+      "title": "=LOVEの8年間から考える、長く続くチームのつくり方——指原莉乃のプロデュースをPM視点で読む",
+      "published_at": "2026-03-17T13:48:58+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 3289,
+          "sentence_count": 99,
+          "interpretation_count": 22,
+          "observation_count": 4,
+          "information_count": 9,
+          "generic_reaction_count": 0,
+          "own_analysis_count": 0,
+          "utility_count": 2,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:43.063872+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "88c1a543e3e8d5e41a1d2fc101b12c80a80235fd81ce3ade4c09ca661c35afc7",
+        "body_hash": "6a5f77cbd422c8379c3931f85ebf1ed39346acc9f238c4d526b23f3ae9ad1226",
+        "body_length": 3289,
+        "classification": {
+          "group_ids": [
+            "equal-love",
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "equal-love",
+        "not-equal-me"
+      ],
+      "profile": "note.com/quiet_emu2080",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/quiet_emu2080/n/n6f7b6c4c7c67",
+      "title": "PMPおじさんが、指原莉乃から学んだマネジメント論——そして=LOVEが国立競技場に辿り着いた理由",
+      "published_at": "2026-03-11T09:02:13+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 3955,
+          "sentence_count": 116,
+          "interpretation_count": 15,
+          "observation_count": 4,
+          "information_count": 4,
+          "generic_reaction_count": 2,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-18T06:07:43.669150+00:00"
+        },
+        "legacy_reason": "original_person_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "8b4429ddd98891f0268e977d6ebd9da407fc7536c8a60566bc6bc2a6fcccb5c6",
+        "body_hash": "292fd19ee21d13f556be042e66f88b3160701f1034272e50af827ef1efde546c",
+        "body_length": 3955,
+        "classification": {
+          "group_ids": [
+            "akb48",
+            "equal-love",
+            "hkt48",
+            "nearly-joy",
+            "not-equal-me"
+          ],
+          "category_ids": [
+            "48",
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "p-511b1a9d3fcda005de"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "akb48",
+        "equal-love",
+        "hkt48",
+        "nearly-joy",
+        "not-equal-me"
+      ],
+      "profile": "note.com/quiet_emu2080",
+      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
+      "discovery_channel": "article-link",
+      "discovery_people": []
     }
   ],
-  "new_writers": 1,
+  "new_writer_profiles": [],
+  "new_writers": 0,
   "errors": {
-    "roster:HTTP 404": 8,
-    "note-person:ValueError": 1,
-    "writer-archive:ValueError": 1
+    "roster:ValueError": 2,
+    "roster:HTTP 404": 1,
+    "writer-archive:ValueError": 1,
+    "article-link:ValueError": 14
   },
-  "error_count": 10,
+  "error_count": 18,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 65
+      "links": 94
     },
     "ameba-person": {
       "requests": 2,
-      "links": 54
+      "links": 60
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 4
+      "links": 2
+    },
+    "hatena-group": {
+      "requests": 1
     }
   },
   "groups_found": {
+    "sakurazaka46": 4,
+    "rosy-chronicle": 1,
+    "sakura-gakuin": 1,
+    "akb48": 2,
     "equal-love": 2,
-    "sakurazaka46": 1
+    "not-equal-me": 2,
+    "hkt48": 1,
+    "nearly-joy": 1
   },
   "media_found": {
-    "blog": 3,
-    "note": 2
+    "note": 8,
+    "ameba": 3
   },
-  "last_success": "2026-12-17T06:49:35.246820+00:00"
+  "last_success": "2026-12-18T06:06:58.676853+00:00"
 }

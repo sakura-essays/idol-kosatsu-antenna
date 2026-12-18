@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1c257d48de2347ba8828","https://note.com/honest_toucan743/n/ne6cc9da057f3","紅白の出演者が決まったね","honest_toucan743","2026-11-14T12:05:13+00:00",["ebidan","milk"],["jinto-yoshida"],[],["ebidan","jp-male","stardust"],[],null,null,null,null,null,null,null,null,"A"]];
