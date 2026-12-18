@@ -1,40 +1,40 @@
 {
-  "run_at": "2026-12-17T21:59:00.284846+00:00",
-  "last_success": "2026-12-17T21:59:00.284846+00:00",
+  "run_at": "2026-12-18T05:08:56.288617+00:00",
+  "last_success": "2026-12-18T05:08:56.288617+00:00",
   "registered_sources": 2369,
   "sources": {
-    "active": 76,
-    "complete": 64,
-    "limited": 14,
+    "active": 83,
+    "complete": 68,
+    "limited": 15,
     "unavailable": 7,
-    "unstarted": 2208
+    "unstarted": 2196
   },
   "articles": {
-    "deferred_pending": 18,
-    "excluded": 309,
-    "pending": 62,
-    "published": 47,
-    "queued": 148,
+    "deferred_pending": 29,
+    "excluded": 357,
+    "pending": 64,
+    "published": 54,
+    "queued": 120,
     "recent": 39,
     "redirect": 10,
-    "retry": 94,
-    "staged": 2033,
+    "retry": 110,
+    "staged": 2291,
     "uncertain": 10
   },
-  "cumulative_discovered": 737,
-  "cumulative_unique_urls_detected": 2770,
-  "cumulative_reviewed": 485,
-  "cumulative_duplicates": 2089,
-  "approved_for_automatic_publication": 47,
-  "published_in_catalog": 32,
-  "pending_in_central_queue": 63,
+  "cumulative_discovered": 793,
+  "cumulative_unique_urls_detected": 3084,
+  "cumulative_reviewed": 553,
+  "cumulative_duplicates": 2244,
+  "approved_for_automatic_publication": 54,
+  "published_in_catalog": 35,
+  "pending_in_central_queue": 65,
   "new_pending_budget_remaining": 2,
-  "catalog_import_cursor": 110,
+  "catalog_import_cursor": 119,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 60,
-      "attempts": 60
+      "successes": 62,
+      "attempts": 62
     },
     {
       "medium": "blogger",
@@ -43,13 +43,13 @@
     },
     {
       "medium": "fc2",
-      "successes": 4,
-      "attempts": 6
+      "successes": 8,
+      "attempts": 12
     },
     {
       "medium": "hatena",
-      "successes": 72,
-      "attempts": 74
+      "successes": 82,
+      "attempts": 84
     },
     {
       "medium": "livedoor",
@@ -58,13 +58,13 @@
     },
     {
       "medium": "note",
-      "successes": 66,
-      "attempts": 66
+      "successes": 74,
+      "attempts": 74
     },
     {
       "medium": "publisher",
-      "successes": 57,
-      "attempts": 181
+      "successes": 62,
+      "attempts": 190
     },
     {
       "medium": "website",
@@ -78,6 +78,48 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-2ab3214552f6922a",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-18T05:08:56.288617+00:00",
+      "next": "2027-02-01T05:08:56.288617+00:00"
+    },
+    {
+      "id": "writer-20d79ba54510fee0",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-18T05:08:56.288617+00:00",
+      "next": "2027-02-01T05:08:56.288617+00:00"
+    },
+    {
+      "id": "writer-3e7eae9023bbf91e",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-18T05:08:56.288617+00:00",
+      "next": "2027-02-01T05:08:56.288617+00:00"
+    },
+    {
+      "id": "writer-03509f7566449556",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-18T05:08:56.288617+00:00",
+      "next": "2027-02-01T05:08:56.288617+00:00"
+    },
+    {
+      "id": "archive-88e34e6f4d9953f0",
+      "medium": "fc2",
+      "error": "cross-publisher redirect",
+      "last": "2026-12-18T05:08:56.288617+00:00",
+      "next": "2026-12-18T05:08:56.288617+00:00"
+    },
+    {
+      "id": "archive-b10dfa3105d99443",
+      "medium": "fc2",
+      "error": "cross-publisher redirect",
+      "last": "2026-12-18T05:08:56.288617+00:00",
+      "next": "2026-12-18T05:08:56.288617+00:00"
+    },
     {
       "id": "writer-8dabf5b0c7c6e451",
       "medium": "publisher",
@@ -105,13 +147,6 @@
       "error": "HTTP 404",
       "last": "2026-12-17T21:59:00.284846+00:00",
       "next": "2027-01-31T21:59:00.284846+00:00"
-    },
-    {
-      "id": "writer-3e7eae9023bbf91e",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-17T12:52:36.094229+00:00",
-      "next": "2026-12-18T00:52:36.094229+00:00"
     },
     {
       "id": "writer-e5d3df751f48e67d",
@@ -147,44 +182,15 @@
       "error": "HTTP 404",
       "last": "2026-12-17T05:41:16.313078+00:00",
       "next": "2027-01-31T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-6e271b050202b554",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2027-01-31T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-2da8c46bd4ab20dc",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2026-12-17T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-e37760f5f13b87eb",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2027-01-31T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-d6501d830ba2529b",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2027-01-31T05:41:16.313078+00:00"
-    },
-    {
-      "id": "writer-58eb4a591e095df3",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-17T05:41:16.313078+00:00",
-      "next": "2027-01-31T05:41:16.313078+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-58eb4a591e095df3",
+      "url": "https://www.cinra.net/article/column-202012-bts_gtmnmcl",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-18T03:59:13.044851+00:00"
+    },
     {
       "author": "writer-58eb4a591e095df3",
       "url": "https://www.cinra.net/article/review-202012-portraitaofladyonfire_gtmnmcl",
@@ -193,9 +199,15 @@
     },
     {
       "author": "writer-d6501d830ba2529b",
+      "url": "https://realsound.jp/2015/05/post-3147_4.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-18T03:59:13.044851+00:00"
+    },
+    {
+      "author": "writer-d6501d830ba2529b",
       "url": "https://realsound.jp/2015/05/post-3147_3.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-17T18:54:40.285741+00:00"
+      "next": "2026-12-18T09:59:13.044851+00:00"
     },
     {
       "author": "writer-d6501d830ba2529b",
@@ -205,9 +217,15 @@
     },
     {
       "author": "writer-121d5c552cbac497",
+      "url": "https://www.cinra.net/article/interview-2012-05-22-000000-php",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-18T03:59:13.044851+00:00"
+    },
+    {
+      "author": "writer-121d5c552cbac497",
       "url": "https://www.cinra.net/article/column-bis-php",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-17T18:54:40.285741+00:00"
+      "next": "2026-12-18T09:59:13.044851+00:00"
     },
     {
       "author": "writer-121d5c552cbac497",
@@ -217,33 +235,15 @@
     },
     {
       "author": "writer-cb5e3871955b9162",
-      "url": "https://www.cinra.net/article/202611-minetaro_imgwykcl",
+      "url": "https://www.cinra.net/article/202608-cill-classic-concert_imgwykcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-17T18:54:40.285741+00:00"
+      "next": "2026-12-18T03:59:13.044851+00:00"
     },
     {
       "author": "writer-cb5e3871955b9162",
-      "url": "https://www.cinra.net/article/202612-pillion_imgwyk",
+      "url": "https://www.cinra.net/article/202611-minetaro_imgwykcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-18T00:54:40.285741+00:00"
-    },
-    {
-      "author": "writer-81d95ef57134c511",
-      "url": "https://toyokeizai.net/articles/-/949739?display=b",
-      "reason": "multiple article authors",
-      "next": "2026-12-18T00:54:40.285741+00:00"
-    },
-    {
-      "author": "writer-6e271b050202b554",
-      "url": "https://bunshun.jp/articles/-/62826",
-      "reason": "multiple article authors",
-      "next": "2026-12-17T18:54:40.285741+00:00"
-    },
-    {
-      "author": "writer-6d6bc21462a341ef",
-      "url": "https://realsound.jp/2014/08/post-1044.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-17T18:54:40.285741+00:00"
+      "next": "2026-12-18T09:59:13.044851+00:00"
     }
   ],
   "note_sitemap": {
@@ -259,10 +259,10 @@
   },
   "this_run": {
     "sources_selected": 18,
-    "listing_attempts": 33,
-    "new_urls_staged": 313,
-    "listing_successes": 26,
-    "duplicates": 184,
+    "listing_attempts": 35,
+    "listing_successes": 29,
+    "new_urls_staged": 314,
+    "duplicates": 155,
     "sources_attempted": 18,
     "discovered": 56,
     "sources_with_listing_or_sitemap": 18
