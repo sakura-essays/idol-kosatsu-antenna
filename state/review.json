@@ -24,7 +24,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-17T22:31:47.450759+00:00"
+        "judged_at": "2026-12-18T13:24:54.963646+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -5785,6 +5785,188 @@
       "method": "automatic",
       "reason": "archive_mixed_diary_needs_confirmation",
       "decided_at": "2026-12-18T06:08:09.783655+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12985030689.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月20日・ピザの日…(No.8874)",
+    "origin": "author-archive",
+    "published_at": "2026-11-20T06:45:21+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4254,
+        "sentence_count": 242,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 15,
+        "generic_reaction_count": 8,
+        "own_analysis_count": 0,
+        "utility_count": 8,
+        "needs_recheck": false,
+        "judged_at": "2026-12-18T05:09:22.598104+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "81325d5555480c159b9ba6d928a6f75a992b15ae2fcab0a3a9ed31445901d604",
+      "body_hash": "6d1d7d934d7b0120133ce5af859265bc5be5c100dc4c0bcb6dbc3d630f28bf37",
+      "body_length": 4254,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46",
+          "news",
+          "ske48",
+          "title-mitei"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female",
+          "sakamichi",
+          "starto"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "035871432823484d6fd4",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "hinatazaka46",
+      "news",
+      "ske48",
+      "title-mitei"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female",
+      "sakamichi",
+      "starto"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-18T13:35:19.824852+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984920248.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月19日・鉄道電化の日…(No.8873)",
+    "origin": "author-archive",
+    "published_at": "2026-11-19T07:00:27+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4592,
+        "sentence_count": 255,
+        "interpretation_count": 4,
+        "observation_count": 4,
+        "information_count": 19,
+        "generic_reaction_count": 3,
+        "own_analysis_count": 0,
+        "utility_count": 12,
+        "needs_recheck": false,
+        "judged_at": "2026-12-18T05:09:36.400641+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "abe66e8aa0d7e27eca61e73dd494be3e6b4f8ee6c0f9e750a165c943f890fae5",
+      "body_hash": "bd66c1c53c704cf56a43bac503093499a924569f500d5f6a7541a5e83e729f2c",
+      "body_length": 4592,
+      "classification": {
+        "group_ids": [
+          "ske48",
+          "title-mitei"
+        ],
+        "category_ids": [
+          "48",
+          "jp-female"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "0e6864c39d4d4191d3c1",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "ske48",
+      "title-mitei"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "jp-female"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-18T13:35:19.825284+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
