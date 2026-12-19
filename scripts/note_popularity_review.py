@@ -34,7 +34,9 @@ DISCOVERY = 'note-popular-tag'
 NO_ARTICLE = re.compile(r'^(?:チケット(?:譲ります|求めています)|(?:出演・?配信|イベント開催)のお知らせ|販売開始のお知らせ|(?:グッズ|写真集)購入報告)$')
 UTILITY_OR_ALLEGATION = re.compile(
     r'どれを選ぶ|どこで買[うえ]|(?:通常盤|初回盤|特典).{0,8}(?:比較|違い|選び方)|'
-    r'購入ガイド|セトリ一覧|全公演セトリ|告発|加害|暴露|名誉毀損|真相|いじめ|熱愛|不倫')
+    r'購入ガイド|セトリ一覧|全公演セトリ|告発|加害|暴露|名誉毀損|真相|いじめ|熱愛|不倫|'
+    r'ファン絶賛[「『]|DVD.{0,25}Blu-ray.{0,45}紹介')
+OFF_SCOPE_TITLE = re.compile(r'エール占い|(?:リーヴァイ[・･ ]スタッブス|Levi Stubbs).{0,15}Four Tops',re.I)
 CUES = re.compile(r'考察|批評|分析|比較|なぜ|理由|歴史|選抜|変化|歌唱|歌声|歌詞|ダンス|振付|演技|楽曲|演出|再生数|売上|キャリア|構造|表現|ライブ|公演')
 
 
@@ -42,9 +44,10 @@ def explicit_archive_groups(title, body, tags, scope):
     if not DOMAIN.search(title + body[:650]):
         return set()
     tag_names = {norm(tag) for tag in tags}
-    return {g['id'] for g in scope if len(norm(g['name'])) >= 3
-            and match(g['name'], title)
-            and (norm(g['name']) in tag_names or match(g['name'], body[:650]))}
+    return {g['id'] for g in scope
+            if any(len(norm(name)) >= 4 and match(name,title)
+                   and (norm(name) in tag_names or match(name,body[:650]))
+                   for name in [g['name'], *g.get('aliases', [])])}
 
 
 def examine(task, source, classifier, fingerprint, works, archive_groups, network, stamp):
@@ -68,7 +71,7 @@ def examine(task, source, classifier, fingerprint, works, archive_groups, networ
         return 'hold', 'publication date differs between public article and listing', None
     if not body or not page.available:
         return 'hold', 'full public body unavailable', None
-    if (UNSUITABLE.search(' '.join((title, author, site or '')))
+    if (OFF_SCOPE_TITLE.search(title) or UNSUITABLE.search(' '.join((title, author, site or '')))
             or RUMOUR.search(title + '\n' + body[:900]) or news_reprint(body)):
         return 'excluded', 'non_editorial_or_rumour', None
 

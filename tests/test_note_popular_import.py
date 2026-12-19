@@ -8,7 +8,7 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scripts'))
 from autopublication import VERSION
 from editorial import RULE_VERSION
-from note_popular_import import import_popular, popular_sources
+from note_popular_import import import_popular, popular_sources, revise_previous
 from publication import digest, taxonomy_hash
 
 
@@ -49,3 +49,21 @@ class NotePopularImportTests(unittest.TestCase):
             self.assertEqual(records[approved['url']]['archive_released_on'],date)
             self.assertTrue(records[pending['url']]['archive_review_required'])
             self.assertEqual(import_popular(root,records,[source],moderation,taxonomy,settings,now), {})
+
+    def test_revisions_only_change_matching_popular_batch_records(self):
+        today = dt.datetime.now(dt.timezone.utc).date()
+        taxonomy = {'groups':[{'id':'correct','category_id':'jp-female'}], 'members':[], 'songs':[]}
+        fingerprint = taxonomy_hash(taxonomy)
+        title = 'ライブで聴いた声'
+        url = 'https://note.com/writer/n/n000000000001'
+        ev = {'version':VERSION,'taxonomy_hash':fingerprint,'title_hash':digest(title),'body_hash':'abc',
+              'classification':{'group_ids':['old'], 'category_ids':['culture']}}
+        row = {'url':url,'title':title,'page_evidence':ev,'discovery_channel':'note-popular-tag'}
+        revision = {'url':url,'title':title,'body_hash':'abc','group_ids':['correct']}
+        records = {url:row}
+        moderation = {'articles':{url:{'status':'pending'}}}
+        self.assertFalse(revise_previous(records,moderation,[revision],taxonomy,fingerprint,today))
+        self.assertFalse(revise_previous(records,{},[{**revision,'body_hash':'stale'}],taxonomy,fingerprint,today))
+        self.assertEqual(revise_previous(records,{},[revision],taxonomy,fingerprint,today), {'revised':1})
+        self.assertEqual(ev['classification']['group_ids'],['correct'])
+        self.assertEqual(ev['classification']['category_ids'],['jp-female'])

@@ -3981,6 +3981,35 @@
       "kind": "group",
       "search_only": true,
       "archive_only": true
+    },
+    {
+      "id": "onephony",
+      "name": "Onephony",
+      "aliases": [
+        "ワンフォニー"
+      ],
+      "category_id": "jp-female",
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true,
+      "sources": [
+        "https://onephony.com/"
+      ]
+    },
+    {
+      "id": "lyrical-school",
+      "name": "lyrical school",
+      "aliases": [
+        "リリスク",
+        "リリカルスクール"
+      ],
+      "category_id": "jp-female",
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true,
+      "sources": [
+        "https://lyricalschool.com/profile/"
+      ]
     }
   ],
   "members": [

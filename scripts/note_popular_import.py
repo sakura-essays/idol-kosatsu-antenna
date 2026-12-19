@@ -20,6 +20,37 @@ def popular_sources(root):
         yield from batch_rows(path).get('sources', ())
 
 
+def revise_previous(records, moderation, revisions, taxonomy, fingerprint, approved_date):
+    decisions = moderation.setdefault('articles', {})
+    categories = {g['id']:g['category_id'] for g in taxonomy['groups']}
+    counts = collections.Counter()
+    for revision in revisions:
+        url = canonical(revision['url'])
+        old = records.get(url)
+        if (not old or old.get('discovery_channel') != 'note-popular-tag'
+                or old.get('title') != revision['title'] or url in decisions):
+            continue
+        ev = current(old,'page_evidence',fingerprint)
+        if not ev or ev.get('body_hash') != revision['body_hash']:
+            continue
+        if revision.get('status') in ('pending','excluded'):
+            decisions[url] = {'status':revision['status'], 'reviewed_title':old['title'],
+                              'reviewed_at':approved_date.isoformat()}
+        else:
+            groups = revision['group_ids']
+            if not groups or not set(groups) <= categories.keys():
+                raise ValueError(f'Invalid corrected group classification for {url}')
+            ev['classification']['group_ids'] = groups
+            ev['classification']['category_ids'] = sorted({categories[g] for g in groups})
+            ev['classification']['song_ids'] = [ident for ident in ev['classification'].get('song_ids', [])
+                if any(song['id'] == ident and song['group_id'] in groups for song in taxonomy['songs'])]
+            ev['classification']['member_ids'] = [ident for ident in ev['classification'].get('member_ids', [])
+                if any(member['id'] == ident and set(member['group_ids']).intersection(groups)
+                       for member in taxonomy['members'])]
+        counts['revised'] += 1
+    return counts
+
+
 def import_popular(root, records, sources, moderation, taxonomy, settings, now):
     paths = batch_paths(root/'config/note-popular')
     if not paths or not settings.get('enabled') or not settings.get('autonomous'):
@@ -38,6 +69,7 @@ def import_popular(root, records, sources, moderation, taxonomy, settings, now):
         approved_date = dt.date.fromisoformat(batch['date'])
         if approved_date > now.astimezone(dt.timezone(dt.timedelta(hours=9))).date():
             raise ValueError(f'Invalid release date in {path}')
+        counts.update(revise_previous(records,moderation,batch.get('revisions',[]),taxonomy,fingerprint,approved_date))
         for status in ('approved','pending'):
             for row in batch.get(status,[]):
                 url = canonical(row['url'])
