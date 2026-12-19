@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 1,
-      "B": 31,
-      "C": 58
+      "B": 38,
+      "C": 75
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1
@@ -18,18 +18,18 @@
       ],
       "B": [
         {
-          "id": 4055,
-          "title": "1440 森ハヤシと中元すず香",
+          "id": 4119,
+          "title": "【乃木坂46シングル選抜発表エピソード#14】14th”ハルジオンが咲く頃”～乃木坂46の”聖母”深川麻衣の卒業記念センター～",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4043,
-          "title": "写真集「さくら学院 中元すず香 2013年3月 卒業」の謎",
+          "id": 4102,
+          "title": "秋元康は16thシングルで櫻坂46に何を歌わせるのか――無茶を承知で予想してみる",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4022,
-          "title": "2014/1/3 Hello! Project 2014 WINTER / 勝田里奈さんと自己承認について",
+          "id": 4101,
+          "title": "秋元康の凄さは、「この曲を、この人たちに、この瞬間に渡す力」なのかもしれない",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -53,41 +53,41 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T11:54:46.501921+00:00",
-  "last_success": "2026-12-19T11:54:46.501921+00:00",
+  "run_at": "2026-12-19T14:33:51.443702+00:00",
+  "last_success": "2026-12-19T14:33:51.443702+00:00",
   "registered_sources": 2401,
   "sources": {
-    "active": 121,
+    "active": 131,
     "complete": 85,
-    "limited": 26,
+    "limited": 28,
     "unavailable": 13,
-    "unstarted": 2156
+    "unstarted": 2144
   },
   "articles": {
-    "deferred_pending": 100,
-    "excluded": 633,
-    "pending": 78,
-    "published": 79,
-    "recent": 42,
+    "deferred_pending": 109,
+    "excluded": 644,
+    "pending": 80,
+    "published": 81,
+    "recent": 44,
     "redirect": 11,
-    "retry": 163,
-    "staged": 2928,
-    "uncertain": 23
+    "retry": 191,
+    "staged": 2934,
+    "uncertain": 25
   },
-  "cumulative_discovered": 1129,
-  "cumulative_unique_urls_detected": 4057,
-  "cumulative_reviewed": 955,
-  "cumulative_duplicates": 3376,
-  "approved_for_automatic_publication": 79,
-  "published_in_catalog": 69,
-  "pending_in_central_queue": 82,
+  "cumulative_discovered": 1185,
+  "cumulative_unique_urls_detected": 4119,
+  "cumulative_reviewed": 983,
+  "cumulative_duplicates": 3665,
+  "approved_for_automatic_publication": 81,
+  "published_in_catalog": 71,
+  "pending_in_central_queue": 84,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 153,
+  "catalog_import_cursor": 158,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 74,
-      "attempts": 74
+      "successes": 78,
+      "attempts": 78
     },
     {
       "medium": "blogger",
@@ -101,8 +101,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 141,
-      "attempts": 150
+      "successes": 155,
+      "attempts": 168
     },
     {
       "medium": "livedoor",
@@ -111,13 +111,13 @@
     },
     {
       "medium": "note",
-      "successes": 113,
-      "attempts": 113
+      "successes": 121,
+      "attempts": 121
     },
     {
       "medium": "publisher",
       "successes": 87,
-      "attempts": 271
+      "attempts": 277
     },
     {
       "medium": "website",
@@ -131,6 +131,41 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "hello-bc096dde88705a0e",
+      "medium": "hatena",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T14:33:51.443702+00:00",
+      "next": "2026-12-19T20:33:51.443702+00:00"
+    },
+    {
+      "id": "hello-1f9068581b2304ac",
+      "medium": "hatena",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T14:33:51.443702+00:00",
+      "next": "2026-12-19T20:33:51.443702+00:00"
+    },
+    {
+      "id": "writer-5e10aea7bec22ab4",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T14:33:51.443702+00:00",
+      "next": "2026-12-20T02:33:51.443702+00:00"
+    },
+    {
+      "id": "writer-3798d266e04d8cad",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T14:33:51.443702+00:00",
+      "next": "2026-12-19T20:33:51.443702+00:00"
+    },
+    {
+      "id": "writer-1c2d8b546c17e963",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T14:33:51.443702+00:00",
+      "next": "2026-12-19T20:33:51.443702+00:00"
+    },
     {
       "id": "writer-4cf1452ec75ae6f2",
       "medium": "publisher",
@@ -167,13 +202,6 @@
       "next": "2027-02-02T06:04:04.614754+00:00"
     },
     {
-      "id": "writer-5e10aea7bec22ab4",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T06:04:04.614754+00:00",
-      "next": "2026-12-19T12:04:04.614754+00:00"
-    },
-    {
       "id": "writer-405839775ee19dec",
       "medium": "publisher",
       "error": "HTTP 404",
@@ -207,66 +235,50 @@
       "error": "HTTP 404",
       "last": "2026-12-19T05:57:48.030259+00:00",
       "next": "2027-02-02T05:57:48.030259+00:00"
-    },
-    {
-      "id": "writer-b02143d5b6c67b87",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2027-02-02T05:57:48.030259+00:00"
-    },
-    {
-      "id": "auto-533466c2fe9d0daf",
-      "medium": "fc2",
-      "error": "HTTP 403",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2026-12-19T05:57:48.030259+00:00"
-    },
-    {
-      "id": "writer-7e88ffcc0ffaeccf",
-      "medium": "publisher",
-      "error": "HTTP 403",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2027-01-02T05:57:48.030259+00:00"
-    },
-    {
-      "id": "writer-686e8139799b973e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2027-02-02T05:57:48.030259+00:00"
     }
   ],
   "recent_article_errors": [
     {
+      "author": "8823film",
+      "url": "https://note.com/8823film/n/n0fc27b457e86",
+      "reason": "original title, publication date or public body unavailable",
+      "next": "2026-12-19T20:33:51.443702+00:00"
+    },
+    {
       "author": "writer-2fac9748aef611ba",
       "url": "https://realsound.jp/2015/02/post-2443.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T12:04:15.759391+00:00"
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-20T02:33:51.443702+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/06/post-213225.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T11:58:02.637903+00:00"
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-20T02:33:51.443702+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/07/post-220200.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T11:58:02.637903+00:00"
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-20T02:33:51.443702+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/09/post-245149.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T11:58:02.637903+00:00"
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-20T02:33:51.443702+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2019/07/post-385965.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T11:58:02.637903+00:00"
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-20T02:33:51.443702+00:00"
+    },
+    {
+      "author": "writer-58eb4a591e095df3",
+      "url": "https://www.cinra.net/article/column-202006-miu404_gtmnmcl",
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-19T20:33:51.443702+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
@@ -285,18 +297,6 @@
       "url": "https://www.cinra.net/article/interview-202011-shiomiuemura_gtmnm",
       "reason": "publisher byline unavailable",
       "next": "2026-12-20T11:54:46.501921+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202011-40yearoldversion_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-20T11:54:46.501921+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202012-bts_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-20T04:59:40.736826+00:00"
     }
   ],
   "note_sitemap": {
@@ -311,18 +311,25 @@
     "error": ""
   },
   "this_run": {
+    "sources_selected": 18,
+    "listing_attempts": 36,
+    "duplicates": 289,
+    "listing_successes": 26,
+    "new_urls_staged": 62,
+    "sources_attempted": 18,
+    "discovered": 56,
+    "metadata_person_candidates": 8,
     "central_person_candidates": 0,
     "pending": 2,
-    "unavailable": 36,
-    "reviewed": 64,
-    "excluded": 48,
-    "person_C": 29,
-    "published": 3,
+    "unavailable": 53,
+    "reviewed": 28,
     "deferred_pending": 11,
-    "person_B": 5,
+    "person_B": 7,
     "recent": 2,
-    "person_A": 1,
-    "person_auto_approved": 1,
-    "sources_with_listing_or_sitemap": 0
+    "excluded": 11,
+    "person_C": 17,
+    "uncertain": 2,
+    "published": 2,
+    "sources_with_listing_or_sitemap": 18
   }
 }
