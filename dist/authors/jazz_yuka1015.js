@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ef5044298c9c88308f00","https://note.com/jazz_yuka1015/n/n9b7987d4aeb1","平野紫耀の、余白と色気で魅せる「低重心HIPHOP」以来の衝撃をENHYPEN・NI-KIに覚えた話","jazz_yuka1015","2026-12-13T17:20:59+00:00",["enhypen","king-prince","sho-hirano"],["hirano-sho"],[],["jp-male","kpop","starto"],[],null,null,null,null,null,null,null,null,"A"]];

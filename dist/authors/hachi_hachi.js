@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4115bd6e5fbc52006919","https://note.com/hachi_hachi/n/na39414a6996b","Veteranという夢","hachi_hachi","2018-07-04T22:15:51+00:00",["junior","kansai-junior","super-eight"],[],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

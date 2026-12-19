@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["31836d719547929ac9ab","https://note.com/famous_chimp9549/n/n186643d8f1bb","乃木坂46に歌唱力とかパフォーマンス力は求めていない","famous_chimp9549","2026-04-06T06:45:04+00:00",["nogizaka46"],[],[],["sakamichi"],["performance"],null,null,null,null,null,null,null,null,"A"]];

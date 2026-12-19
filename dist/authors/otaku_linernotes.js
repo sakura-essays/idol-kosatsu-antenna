@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["01501f8b72529f0a1974","https://note.com/otaku_linernotes/n/ncb9f3f799410","【知らないヲタ多すぎw】モーニング娘。'26牧野真莉愛卒業記念曲「あっと驚く未来がやってくる!」","otaku_linernotes","2026-07-01T14:50:27+00:00",["hello-project","morning"],["makino-maria","tsunku"],[],["hello"],["history"],null,null,null,null,null,null,null,null,"A"]];

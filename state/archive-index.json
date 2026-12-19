@@ -1351,7 +1351,7 @@
     "group:tokisen": 1,
     "group:ebidan": 1,
     "group:hp-shuffle": 1,
-    "pending": 9,
+    "pending": 10,
     "group:angerme": 2,
     "group:heike-michiyo": 1,
     "archive": 2,
@@ -1417,7 +1417,7 @@
     "person:inoue-haruka": 1,
     "person_published": 2,
     "group:hello-project": 7,
-    "pending": 12,
+    "pending": 13,
     "group:key-to-lit": 6,
     "group:angerme": 5,
     "group:kinki": 1,
@@ -1575,7 +1575,7 @@
     "pending": 10
   },
   "koyanagi_aki": {
-    "published": 28,
+    "published": 29,
     "group:ebichu": 1,
     "group:hello-project": 15,
     "group:momoclo": 1,
@@ -1604,7 +1604,9 @@
     "excluded": 1,
     "group:tvxq": 1,
     "person:fukuda-kanon": 1,
-    "group:kirarin": 1
+    "group:kirarin": 1,
+    "group:tackey-tsubasa": 1,
+    "archive_published": 1
   },
   "bati_pad": {
     "published": 1,
@@ -1635,12 +1637,14 @@
     "group:seventeen": 1
   },
   "clean_nerine445": {
-    "published": 13,
+    "published": 14,
     "pending": 23,
     "excluded": 7,
     "group:kasumisou-stella": 1,
     "group:ringwanderung": 1,
-    "group:yosugala": 1
+    "group:yosugala": 1,
+    "group:title-mitei": 1,
+    "archive_published": 1
   },
   "mumujj2026": {
     "published": 4,
@@ -2350,7 +2354,7 @@
     "group:kasumisou-stella": 3,
     "group:rosy-chronicle": 1,
     "group:appare": 1,
-    "pending": 20,
+    "pending": 22,
     "group:takaneko": 1,
     "group:dramatic-record": 1,
     "group:tohoku": 1,
@@ -2805,13 +2809,15 @@
     "pending": 2
   },
   "sora_ao_i": {
-    "published": 20,
-    "group:number-i": 20,
+    "published": 21,
+    "group:number-i": 21,
     "reference": 1,
     "pending": 7,
     "group:arashi": 1,
     "group:ebidan": 1,
-    "group:milk": 1
+    "group:milk": 1,
+    "group:king-prince": 1,
+    "archive_published": 1
   },
   "shirokyan_fave": {
     "published": 3,
@@ -10218,15 +10224,17 @@
   },
   "s_four_octaves": {
     "pending": 20,
-    "published": 8,
-    "group:hikaru-genji": 1,
+    "published": 9,
+    "group:hikaru-genji": 2,
     "group:otokogumi": 2,
     "person:sawada-kenji": 1,
     "person_published": 1,
     "group:winds": 2,
     "group:smap": 1,
     "group:shonentai": 2,
-    "reference": 1
+    "reference": 1,
+    "group:atsuhiko-sato": 1,
+    "archive_published": 1
   },
   "sa_nadistv6": {
     "pending": 27,
@@ -11798,10 +11806,12 @@
     "group:bzai": 1
   },
   "yoka1128": {
-    "published": 1,
+    "published": 2,
     "group:kat-tun": 1,
     "group:key-to-lit": 1,
-    "group:smap": 1
+    "group:smap": 1,
+    "group:bisyonen": 1,
+    "archive_published": 1
   },
   "yuno___mi": {
     "published": 1,
@@ -12186,7 +12196,7 @@
     "archive": 2
   },
   "timelmitei": {
-    "pending": 23,
+    "pending": 24,
     "published": 12,
     "group:20th-century": 1,
     "group:ilife": 3,
@@ -13571,19 +13581,21 @@
   },
   "sd-29e5bfd7dd781958": {
     "pending": 16,
-    "published": 9,
-    "group:3b-junior": 5,
+    "published": 10,
+    "group:3b-junior": 6,
     "group:arashi": 1,
-    "group:amefurasshi": 5,
+    "group:amefurasshi": 6,
     "group:lumiunion": 2,
     "group:momoclo": 1,
-    "group:stardust-promotion": 2,
+    "group:stardust-promotion": 3,
     "group:stu48": 1,
     "group:hachimitsu-rocket": 1,
     "person:p-02e068553afeee50bd": 1,
     "person_published": 2,
     "person:yuzuki-ichikawa": 1,
-    "archive": 1
+    "archive": 1,
+    "group:ebi-okinawa": 1,
+    "archive_published": 1
   },
   "sd-29ea2abe3328422f": {
     "pending": 27,
@@ -15094,7 +15106,7 @@
     "archive": 4
   },
   "sd-f87946d8c9627b50": {
-    "pending": 22,
+    "pending": 23,
     "published": 8,
     "group:ringwanderung": 2,
     "group:title-mitei": 1,
@@ -15383,15 +15395,28 @@
     "group:milk": 1
   },
   "sd-0b267c6c79f16f0a": {
-    "published": 1,
+    "published": 2,
     "group:blackpink": 1,
     "group:kep1er": 1,
-    "group:kyurushite": 1,
+    "group:kyurushite": 2,
     "group:ocha-norma": 1,
     "group:takaneko": 1,
     "group:task-have-fun": 1,
     "group:tohoku": 1,
-    "group:tokisen": 1
+    "group:tokisen": 1,
+    "group:airattic": 1,
+    "group:beyooooonds": 1,
+    "group:dialogue-plus": 1,
+    "group:gidle": 1,
+    "group:girls2": 1,
+    "group:me-i": 1,
+    "group:perfume": 1,
+    "group:ukka": 1,
+    "group:xg": 1,
+    "group:yurumerumo": 1,
+    "person:p-e72feae57fdf465a3d": 1,
+    "person_published": 1,
+    "archive_published": 1
   },
   "sd-1ba3064331a9c8b5": {
     "published": 1,
@@ -17798,7 +17823,7 @@
     "archive": 2
   },
   "pa9ti": {
-    "pending": 24,
+    "pending": 25,
     "published": 4,
     "group:colorful-scream": 1,
     "group:osaka-shinsho": 1,
@@ -18263,7 +18288,8 @@
   },
   "cmr2tf": {
     "published": 1,
-    "group:dialogue-plus": 1
+    "group:dialogue-plus": 1,
+    "pending": 2
   },
   "haru_plus1": {
     "published": 1,
@@ -18361,7 +18387,8 @@
     "group:strobe-glitter": 1,
     "group:glim-assembler": 1,
     "person:idol-person-89703d37c58264": 1,
-    "person_published": 1
+    "person_published": 1,
+    "pending": 1
   },
   "kitaguni223": {
     "published": 1,
@@ -19175,7 +19202,7 @@
     "archive": 3
   },
   "jenerate": {
-    "pending": 25,
+    "pending": 26,
     "published": 1,
     "group:takoyaki-rainbow": 1
   },
@@ -19294,7 +19321,8 @@
   },
   "13weekslaterep": {
     "published": 1,
-    "group:pink-lady": 1
+    "group:pink-lady": 1,
+    "pending": 1
   },
   "461u": {
     "published": 1,
@@ -19396,26 +19424,27 @@
     "group:berryz": 2
   },
   "gravel_saint_": {
-    "published": 1,
-    "group:pink-lady": 1
+    "published": 2,
+    "group:pink-lady": 1,
+    "group:four-tops": 1,
+    "archive_published": 1
   },
   "oriyo_no_note": {
     "published": 1,
     "group:onyanko-club": 1
   },
   "2ch3ch": {
-    "published": 1,
+    "published": 2,
     "group:foryou": 1,
     "group:junior": 1,
     "group:snowman": 1,
-    "archive_published": 1,
-    "pending": 1
+    "archive_published": 2,
+    "pending": 1,
+    "group:ebidan": 1,
+    "group:milk": 1
   },
   "abema_times": {
-    "published": 1,
-    "group:candy-tune": 1,
-    "group:cutie-street": 1,
-    "archive_published": 1
+    "excluded": 1
   },
   "ahko77p69600": {
     "published": 1,
@@ -19432,9 +19461,7 @@
     "archive_published": 1
   },
   "calm_ixora2006": {
-    "published": 1,
-    "group:four-tops": 1,
-    "archive_published": 1
+    "excluded": 1
   },
   "career_358": {
     "published": 1,
@@ -19443,14 +19470,14 @@
   },
   "chika_idol": {
     "published": 1,
-    "group:fruits-zipper": 1,
-    "group:kasumisou-stella": 1,
+    "group:onephony": 1,
     "archive_published": 1
   },
   "chinamaruko": {
     "published": 1,
     "group:hikaru-genji": 1,
-    "archive_published": 1
+    "archive_published": 1,
+    "pending": 1
   },
   "cosmic_blues": {
     "published": 1,
@@ -19476,6 +19503,7 @@
   },
   "kojiharada1965": {
     "published": 1,
+    "group:lyrical-school": 1,
     "group:philosophy-dance": 1,
     "archive_published": 1
   },
@@ -19514,8 +19542,190 @@
   "wakabakunootoko": {
     "published": 1,
     "group:fruits-zipper": 1,
+    "group:illit": 1,
     "person:p-69c23fcaa3836e5806": 1,
     "person_published": 1,
+    "archive_published": 1
+  },
+  "2021_me": {
+    "published": 1,
+    "group:hikaru-genji": 1,
+    "archive_published": 1
+  },
+  "56felicidade": {
+    "published": 1,
+    "group:class-seven": 1,
+    "group:hideaki-takizawa": 1,
+    "group:imp": 1,
+    "group:number-i": 1,
+    "group:v6": 1,
+    "archive_published": 1
+  },
+  "actoli": {
+    "published": 1,
+    "group:tsuyoshi-domoto": 1,
+    "archive_published": 1
+  },
+  "chieuranai": {
+    "published": 1,
+    "group:tsuyoshi-domoto": 1,
+    "archive_published": 1
+  },
+  "dai_sk_ft2": {
+    "published": 1,
+    "group:arashi": 1,
+    "group:bad-jr": 1,
+    "group:junior": 1,
+    "group:kansai-junior": 1,
+    "group:kat-tun": 1,
+    "group:kinki": 1,
+    "group:snowman": 1,
+    "group:super-eight": 1,
+    "group:west": 1,
+    "archive_published": 1
+  },
+  "digtracks_com": {
+    "published": 1,
+    "group:snsd": 1,
+    "archive_published": 1
+  },
+  "famous_chimp9549": {
+    "published": 1,
+    "group:nogizaka46": 1,
+    "archive_published": 1
+  },
+  "gentz113": {
+    "published": 1,
+    "group:miyamoto-karin": 1,
+    "group:mline": 1,
+    "group:ogata-risa": 1,
+    "group:sato-masaki": 1,
+    "group:tsubaki": 1,
+    "archive_published": 1
+  },
+  "great_whale8553": {
+    "published": 1,
+    "group:hello-project": 1,
+    "archive_published": 1
+  },
+  "hachi_hachi": {
+    "published": 1,
+    "group:junior": 1,
+    "group:kansai-junior": 1,
+    "group:super-eight": 1,
+    "archive_published": 1
+  },
+  "higashijujo_know": {
+    "published": 1,
+    "group:berryz": 1,
+    "group:goto-maki": 1,
+    "group:hello-project": 1,
+    "archive_published": 1
+  },
+  "holy_hippo8092": {
+    "published": 1,
+    "group:number-i": 1,
+    "group:yuta-jinguji": 1,
+    "person:jinguji-yuta": 1,
+    "person_published": 1,
+    "archive_published": 1
+  },
+  "hy_fnc": {
+    "published": 1,
+    "group:niziu": 1,
+    "person:roster-niziu-f2cb982b8c48": 1,
+    "person_published": 1,
+    "archive_published": 1
+  },
+  "jazz_yuka1015": {
+    "published": 1,
+    "group:enhypen": 1,
+    "group:king-prince": 1,
+    "group:sho-hirano": 1,
+    "archive_published": 1
+  },
+  "luckypara": {
+    "published": 1,
+    "group:wink": 1,
+    "archive_published": 1
+  },
+  "lush_kudu3527": {
+    "published": 1,
+    "group:hikaru-genji": 1,
+    "archive_published": 1
+  },
+  "nack878717": {
+    "published": 1,
+    "group:niziu": 1,
+    "person:roster-niziu-f2cb982b8c48": 1,
+    "person_published": 1,
+    "archive_published": 1
+  },
+  "nekuracharo": {
+    "published": 1,
+    "group:goto-maki": 1,
+    "group:matsuura-aya": 1,
+    "group:smap": 1,
+    "archive_published": 1
+  },
+  "okeiko_st": {
+    "published": 1,
+    "group:sixtones": 1,
+    "archive_published": 1
+  },
+  "otaku_linernotes": {
+    "published": 1,
+    "group:hello-project": 1,
+    "group:morning": 1,
+    "archive_published": 1
+  },
+  "pure_fish1705": {
+    "published": 1,
+    "group:otokogumi": 1,
+    "person:narita-shoji": 1,
+    "person_published": 1,
+    "archive_published": 1
+  },
+  "record_danshi": {
+    "published": 1,
+    "group:kinki": 1,
+    "group:tsuyoshi-domoto": 1,
+    "archive_published": 1
+  },
+  "sakura_lab_media": {
+    "published": 1,
+    "group:hello-project": 1,
+    "archive_published": 1
+  },
+  "so_musica": {
+    "published": 1,
+    "group:angerme": 1,
+    "group:beyooooonds": 1,
+    "group:hello-project": 1,
+    "group:ogata-risa": 1,
+    "group:tsubaki": 1,
+    "archive_published": 1
+  },
+  "technobo": {
+    "published": 1,
+    "group:kep1er": 1,
+    "group:niziu": 1,
+    "group:sakurazaka46": 1,
+    "archive_published": 1
+  },
+  "tsuchiyacircuit": {
+    "published": 1,
+    "group:four-tops": 1,
+    "archive_published": 1
+  },
+  "tsuki72": {
+    "published": 1,
+    "group:cu-mete": 1,
+    "archive_published": 1
+  },
+  "wam_shiroishi": {
+    "published": 1,
+    "group:backstreet-boys": 1,
     "archive_published": 1
   }
 }

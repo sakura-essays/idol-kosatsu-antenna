@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["12026299ed54cc6d5bce","https://note.com/record_danshi/n/n1b60feb1c142","レコード男子│音楽番組で見つけた堂本剛の「現在」｜.ENDRECHERI.とは何者なのか","record_danshi","2026-08-04T03:18:44+00:00",["kinki","tsuyoshi-domoto"],["domoto-tsuyoshi"],[],["jp-male","starto"],["media"],null,null,null,null,null,null,null,null,"A"]];

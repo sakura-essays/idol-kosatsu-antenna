@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1406af23d4c2515294ac","https://note.com/holy_hippo8092/n/n13f47d1d93bd","Number_i神宮寺勇太くんのお誕生日。TLのお祝いムードに、朝から元気をもらった話","holy_hippo8092","2026-10-30T02:11:26+00:00",["number-i","yuta-jinguji"],["jinguji-yuta"],[],["jp-male"],["member"],null,null,null,["jinguji-yuta"],null,null,null,null,"A"]];

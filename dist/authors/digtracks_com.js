@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4ab6c37d87b2ee2f5bea","https://note.com/digtracks_com/n/n8da9b1555015","大物アーティストの曲作りを生業としていたシンガーが70'sテイストの新曲をドロップ！ Victoria Monét - Coastin' (2021)","digtracks_com","2021-08-23T06:31:11+00:00",["snsd"],[],[],["kpop"],["music"],null,null,null,null,null,null,null,null,"A"]];

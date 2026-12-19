@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d5513b29fec4a4d6a750","https://note.com/tsuki72/n/n04fb1083450a","【ライブレポート】2025.01.25『“Check it!!” byライブナタリー』@ duo MUSIC EXCHANGE","tsuki72","2026-01-25T15:20:05+00:00",["cu-mete"],[],[],["jp-female"],["live"],null,null,null,null,null,null,null,null,"B"]];

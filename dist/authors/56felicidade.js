@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e928128812b47579cbba","https://note.com/56felicidade/n/nc1742b22ca30","滝沢秀明社長の責任感に感服","56felicidade","2025-04-26T02:37:36+00:00",["class-seven","hideaki-takizawa","imp","number-i","v6"],["miyake-ken"],[],["jp-male","starto"],[],null,null,null,null,null,null,null,null,"A"]];

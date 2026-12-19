@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0670feea7d9127960cc0","https://note.com/nekuracharo/n/n8da3735bf69e","平成の紅白歌合戦を軽く考察したい〜2000年代後半編〜","nekuracharo","2020-05-31T13:25:52+00:00",["goto-maki","matsuura-aya","smap"],["matsuura-aya","nakai-masahiro","kimura-takuya","goto-maki"],[],["hello","jp-female","starto"],[],null,null,null,null,null,null,null,null,"A"]];

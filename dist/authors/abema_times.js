@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["f3972e19a09a4b002505","https://note.com/abema_times/n/n698f1a961c2d","『今日好き』メンバー22人が人気アーティストとダンスで夢の共演——恋だけじゃない、10代の「一生懸命」【30時間限界突破フェス】","abema_times","2026-04-03T04:24:04+00:00",["candy-tune","cutie-street"],[],[],["jp-female"],["member","performance"],null,null,null,null,null,null,null,null,"A"]];
+window.ANTENNA.authorArticles=[];

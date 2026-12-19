@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8156f69a662806c9645e","https://note.com/sakura_lab_media/n/n8eb63829dbd7","全曲サブスク解禁。ハロプロの「少し暗くて、歌詞がいい」切な曲10選","sakura_lab_media","2026-03-22T07:19:20+00:00",["hello-project"],["tsunku"],[],["hello"],["music"],null,null,null,null,null,null,null,null,"A"]];

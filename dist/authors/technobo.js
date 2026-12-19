@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3116ca5cea49459a1cca","https://note.com/technobo/n/necd359f40338","NiziUとKep1erにみるアイドルと言う夢の行き先","technobo","2022-01-11T06:59:15+00:00",["kep1er","niziu","sakurazaka46"],[],[],["jp-female","kpop","sakamichi"],[],null,null,null,null,null,null,null,null,"A"]];
