@@ -24,6 +24,7 @@ from retry import archive_daily_budget, due, recheck, release_archives
 
 def sources_for(root, person_state=None):
     from person_discovery import STATE, merge_sources
+    from note_popular_import import popular_sources
 
     sources = read(root/'config/sources.json', [])
     ids = {s['id'] for s in sources}
@@ -32,6 +33,7 @@ def sources_for(root, person_state=None):
                 if s['id'] not in ids and profile_key(s['url']) not in keys]
     archival = read(root/'config/archival-sources.json', [])
     merge_sources(sources, {profile_key(s['url']): s for s in archival})
+    merge_sources(sources, {profile_key(s['url']): s for s in popular_sources(root)})
     if person_state is None:
         person_state = read(root/STATE, {})
     merge_sources(sources, person_state.get('writers', {}))

@@ -266,6 +266,10 @@ def load_catalog(*, include_people=False, include_archive=False):
     moderation = read(ROOT/'config/moderation.json', {})
     settings = read(ROOT/'config/publication.json', {})
     manual, moderation = archive_batches(ROOT, records, sources, manual, moderation)
+    from note_popular_import import import_popular
+    popular = import_popular(ROOT, records, sources, moderation, tax, settings, dt.datetime.now(dt.timezone.utc))
+    if popular:
+        print("Note popular-tag import:", popular, flush=True)
     archive_import = import_outcomes(ROOT, records, sources, moderation) if include_archive else None
     from person_sweep import apply_sweep, repair_sweep
     sweep = apply_sweep(ROOT, records, sources, moderation, tax, people, settings)
