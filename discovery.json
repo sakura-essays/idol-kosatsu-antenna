@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 2,
-      "B": 43,
-      "C": 154
+      "B": 52,
+      "C": 177
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1
@@ -23,18 +23,18 @@
       ],
       "B": [
         {
-          "id": 4361,
-          "title": "【ライブレポ】2026/10/3（土）渋谷O-WEST・かすみ草とステラ比賀ハル卒業式雑感",
+          "id": 4905,
+          "title": "目黒蓮主演映画「わたしの幸せな結婚」 斜めな感想",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4271,
-          "title": "『青』／ 太田夢莉",
+          "id": 4899,
+          "title": "渡辺翔太・森本慎太郎「Dream Boys」観劇記 9/17昼公演",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4150,
-          "title": "果てなき夢を。（岡田有希子さんを偲んで）",
+          "id": 4890,
+          "title": "Snow Man ５大ドームライブ抽選と目黒蓮・アイドルの結婚願望発言について",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -58,42 +58,41 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T16:57:00.861880+00:00",
-  "last_success": "2026-12-19T16:57:00.861880+00:00",
+  "run_at": "2026-12-19T21:11:01.687025+00:00",
+  "last_success": "2026-12-19T21:11:01.687025+00:00",
   "registered_sources": 2432,
   "sources": {
-    "active": 156,
-    "complete": 98,
-    "limited": 36,
-    "unavailable": 15,
-    "unstarted": 2127
+    "active": 164,
+    "complete": 99,
+    "limited": 38,
+    "unavailable": 16,
+    "unstarted": 2115
   },
   "articles": {
-    "deferred_pending": 132,
-    "excluded": 730,
-    "pending": 86,
-    "published": 88,
-    "queued": 52,
+    "deferred_pending": 147,
+    "excluded": 755,
+    "pending": 88,
+    "published": 90,
     "recent": 44,
     "redirect": 11,
-    "retry": 233,
-    "staged": 3566,
-    "uncertain": 29
+    "retry": 239,
+    "staged": 3810,
+    "uncertain": 31
   },
   "cumulative_discovered": 1405,
-  "cumulative_unique_urls_detected": 4971,
-  "cumulative_reviewed": 1109,
-  "cumulative_duplicates": 4066,
-  "approved_for_automatic_publication": 88,
+  "cumulative_unique_urls_detected": 5215,
+  "cumulative_reviewed": 1155,
+  "cumulative_duplicates": 4176,
+  "approved_for_automatic_publication": 90,
   "published_in_catalog": 73,
-  "pending_in_central_queue": 90,
+  "pending_in_central_queue": 92,
   "new_pending_budget_remaining": 2,
   "catalog_import_cursor": 175,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 110,
-      "attempts": 110
+      "successes": 118,
+      "attempts": 118
     },
     {
       "medium": "blogger",
@@ -107,23 +106,23 @@
     },
     {
       "medium": "hatena",
-      "successes": 194,
-      "attempts": 207
+      "successes": 208,
+      "attempts": 221
     },
     {
       "medium": "livedoor",
-      "successes": 2,
-      "attempts": 2
+      "successes": 4,
+      "attempts": 4
     },
     {
       "medium": "note",
-      "successes": 142,
-      "attempts": 142
+      "successes": 148,
+      "attempts": 148
     },
     {
       "medium": "publisher",
       "successes": 95,
-      "attempts": 306
+      "attempts": 309
     },
     {
       "medium": "website",
@@ -137,6 +136,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-c83b352a88c1acf9",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T21:11:01.687025+00:00",
+      "next": "2026-12-20T09:11:01.687025+00:00"
+    },
+    {
+      "id": "writer-ae071a71b8349488",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T21:11:01.687025+00:00",
+      "next": "2027-01-02T21:11:01.687025+00:00"
+    },
     {
       "id": "starto-eb13a9a728aa7c8e",
       "medium": "website",
@@ -227,20 +240,6 @@
       "error": "HTTP 404",
       "last": "2026-12-19T14:44:27.948070+00:00",
       "next": "2027-02-02T14:44:27.948070+00:00"
-    },
-    {
-      "id": "writer-c83b352a88c1acf9",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2026-12-19T20:44:27.948070+00:00"
-    },
-    {
-      "id": "writer-376be9deba78c537",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2027-02-02T14:44:27.948070+00:00"
     }
   ],
   "recent_article_errors": [
@@ -318,13 +317,13 @@
   },
   "this_run": {
     "sources_selected": 18,
-    "listing_attempts": 35,
-    "duplicates": 105,
-    "listing_successes": 31,
-    "new_urls_staged": 249,
+    "listing_attempts": 33,
+    "new_urls_staged": 244,
+    "listing_successes": 30,
+    "duplicates": 110,
     "sources_attempted": 18,
-    "discovered": 52,
-    "metadata_person_candidates": 10,
+    "discovered": 0,
+    "metadata_person_candidates": 0,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 18
   }
