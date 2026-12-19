@@ -267,6 +267,10 @@ def load_catalog(*, include_people=False, include_archive=False):
     settings = read(ROOT/'config/publication.json', {})
     manual, moderation = archive_batches(ROOT, records, sources, manual, moderation)
     archive_import = import_outcomes(ROOT, records, sources, moderation) if include_archive else None
+    from person_sweep import apply_sweep, repair_sweep
+    sweep = apply_sweep(ROOT, records, sources, moderation, tax, people, settings)
+    if sweep:
+        print("Person coverage sweep:", sweep, flush=True)
     apply(records, sources, manual, moderation, tax, settings=settings, people=people)
     archive_settings = read(ROOT/'config/author-archive.json', {}) if include_archive else {}
     if (added or archive_import or archive_settings.get('enabled')) and settings.get('enabled') and settings.get('autonomous'):
@@ -276,6 +280,9 @@ def load_catalog(*, include_people=False, include_archive=False):
                                     archive_limit=archive_settings.get('daily_release_limit'))
         if released:
             apply(records, sources, manual, moderation, tax, settings=settings, now=now, people=people)
+    repaired = repair_sweep(ROOT, records, people, moderation, tax)
+    if repaired:
+        print("Person coverage tag repairs:", repaired, flush=True)
     apply_person_reviews(ROOT, records, people, tax)
     result = (list(records.values()), sources, tax)
     if include_people:

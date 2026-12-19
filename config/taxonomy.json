@@ -3961,6 +3961,26 @@
       "category_id": "jp-female",
       "search_only": true,
       "archive_only": true
+    },
+    {
+      "id": "illit",
+      "name": "ILLIT",
+      "category_id": "kpop",
+      "aliases": [
+        "アイリット"
+      ],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
+    },
+    {
+      "id": "max",
+      "name": "MAX",
+      "category_id": "jp-female",
+      "aliases": [],
+      "kind": "group",
+      "search_only": true,
+      "archive_only": true
     }
   ],
   "members": [
