@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["11d46ff5f10006a1fb6c","https://ameblo.jp/9438kiyomi/entry-12703013381.html","やさしい悪魔　by キャンディーズ","auto-0b95cdf684b9a139","2021-10-10T09:18:23+00:00",["candies"],[],["work-candies-4a062babe9"],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

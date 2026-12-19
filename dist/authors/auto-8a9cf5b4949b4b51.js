@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["37603df87ff8098df067","https://ameblo.jp/kiyomi60net/entry-12667380489.html","阿久悠ワールドと井上忠夫さん［下］／「60年代通信」きまぐれ日記・その14","auto-8a9cf5b4949b4b51","2021-04-13T14:58:57+00:00",["four-leaves","shibugakitai"],["kita-koji","egi-toshio"],[],["starto"],[],null,null,null,null,null,null,null,null,"B"]];

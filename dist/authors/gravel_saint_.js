@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["837e1551e943bd67e666","https://note.com/gravel_saint_/n/n55c7d7f72336","怪物よりも怖いのは、人間なのかもしれない。ピンク・レディー「モンスター」","gravel_saint_","2026-12-09T21:37:04+00:00",["pink-lady"],[],["work-pink-lady-b6bf7aaac1"],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

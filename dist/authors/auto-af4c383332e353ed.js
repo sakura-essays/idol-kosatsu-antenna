@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["71677ec794ea4ad999ac","https://mcnang.hatenablog.com/entry/2025/01/03/152123","Berryz工房ほぼ全曲レビュー『1st 超ベリーズ』","auto-af4c383332e353ed","2025-01-03T06:21:23+00:00",["berryz"],["abe-natsumi","ishikawa-rika","kumai-yurina","ishimura-maiha","miyoshi-erika","okada-yui","tsunku"],[],["hello"],[],null,null,null,null,null,null,null,null,"A"]];

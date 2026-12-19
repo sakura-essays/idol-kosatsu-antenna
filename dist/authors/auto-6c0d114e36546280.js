@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["43fd28bec7b01ff8c9c3","https://kataritai-y00.hatenablog.com/entry/2021/06/09/183212","ロックが似合うぜ、Berryz工房","auto-6c0d114e36546280","2021-06-09T09:32:12+00:00",["berryz"],["tsunku"],[],["hello"],[],null,null,null,null,null,null,null,null,"A"]];

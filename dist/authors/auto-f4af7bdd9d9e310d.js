@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c867c142b7cba224935a","https://ameblo.jp/buruwo/entry-11997944420.html","世界一長い『Rice & Snow』感想文","auto-f4af7bdd9d9e310d","2015-03-14T14:36:18+00:00",["negicco"],[],["work-negicco-rice-snow"],["jp-female"],[],null,null,null,null,null,null,null,null,"B"]];
