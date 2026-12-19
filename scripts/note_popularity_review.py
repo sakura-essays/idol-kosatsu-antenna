@@ -36,7 +36,9 @@ UTILITY_OR_ALLEGATION = re.compile(
     r'どれを選ぶ|どこで買[うえ]|(?:通常盤|初回盤|特典).{0,8}(?:比較|違い|選び方)|'
     r'購入ガイド|セトリ一覧|全公演セトリ|告発|加害|暴露|名誉毀損|真相|いじめ|熱愛|不倫|'
     r'ファン絶賛[「『]|DVD.{0,25}Blu-ray.{0,45}紹介')
-OFF_SCOPE_TITLE = re.compile(r'エール占い|(?:リーヴァイ[・･ ]スタッブス|Levi Stubbs).{0,15}Four Tops',re.I)
+OFF_SCOPE_TITLE = re.compile(r'エール占い|^【中学英語で楽しむ洋楽】|(?:リーヴァイ[・･ ]スタッブス|Levi Stubbs).{0,15}Four Tops',re.I)
+MOTOWN_FOUR_TOPS = re.compile(r'モータウン|Motown|Holland.Do[zj]ier.Holland|リーヴァイ|Levi Stubbs',re.I)
+DOMESTIC_FOUR_TOPS = re.compile(r'山下智久|生田斗真|風間俊介|長谷川純|ジャニーズ|STARTO',re.I)
 CUES = re.compile(r'考察|批評|分析|比較|なぜ|理由|歴史|選抜|変化|歌唱|歌声|歌詞|ダンス|振付|演技|楽曲|演出|再生数|売上|キャリア|構造|表現|ライブ|公演')
 
 
@@ -86,6 +88,12 @@ def examine(task, source, classifier, fingerprint, works, archive_groups, networ
     ids = ev['classification']
     ids['person_ids'] = focus['person_ids']
     ids['topic_ids'] = sorted(set(ids['topic_ids']) | set(focus['topic_ids']))
+    if ('four-tops' in ids['group_ids'] and MOTOWN_FOUR_TOPS.search(title + body)
+            and not DOMESTIC_FOUR_TOPS.search(title + body)):
+        ids['group_ids'].remove('four-tops')
+        if not ids['group_ids'] and not ids['person_ids']:
+            return 'excluded', 'motown_group_same_name', None
+        ids['category_ids'] = sorted({classifier.groups[g] for g in ids['group_ids']})
     intro_groups = classifier.subjects(body[:650])
     named = title_groups | intro_groups | scope
     if named and set(ids['group_ids']).intersection(named):
