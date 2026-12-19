@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 2,
-      "B": 43,
-      "C": 154
+      "B": 52,
+      "C": 177
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1
@@ -23,18 +23,18 @@
       ],
       "B": [
         {
-          "id": 4361,
-          "title": "【ライブレポ】2026/10/3（土）渋谷O-WEST・かすみ草とステラ比賀ハル卒業式雑感",
+          "id": 4905,
+          "title": "目黒蓮主演映画「わたしの幸せな結婚」 斜めな感想",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4271,
-          "title": "『青』／ 太田夢莉",
+          "id": 4899,
+          "title": "渡辺翔太・森本慎太郎「Dream Boys」観劇記 9/17昼公演",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4150,
-          "title": "果てなき夢を。（岡田有希子さんを偲んで）",
+          "id": 4890,
+          "title": "Snow Man ５大ドームライブ抽選と目黒蓮・アイドルの結婚願望発言について",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -58,41 +58,41 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T15:16:17.757404+00:00",
-  "last_success": "2026-12-19T15:16:17.757404+00:00",
+  "run_at": "2026-12-19T16:57:13.899300+00:00",
+  "last_success": "2026-12-19T16:57:13.899300+00:00",
   "registered_sources": 2432,
   "sources": {
-    "active": 148,
-    "complete": 95,
+    "active": 156,
+    "complete": 98,
     "limited": 36,
-    "unavailable": 14,
-    "unstarted": 2139
+    "unavailable": 15,
+    "unstarted": 2127
   },
   "articles": {
-    "deferred_pending": 132,
-    "excluded": 730,
-    "pending": 86,
-    "published": 88,
+    "deferred_pending": 147,
+    "excluded": 755,
+    "pending": 88,
+    "published": 90,
     "recent": 44,
     "redirect": 11,
-    "retry": 233,
-    "staged": 3369,
-    "uncertain": 29
+    "retry": 239,
+    "staged": 3566,
+    "uncertain": 31
   },
-  "cumulative_discovered": 1353,
-  "cumulative_unique_urls_detected": 4722,
-  "cumulative_reviewed": 1109,
-  "cumulative_duplicates": 3961,
-  "approved_for_automatic_publication": 88,
-  "published_in_catalog": 71,
-  "pending_in_central_queue": 90,
+  "cumulative_discovered": 1405,
+  "cumulative_unique_urls_detected": 4971,
+  "cumulative_reviewed": 1155,
+  "cumulative_duplicates": 4066,
+  "approved_for_automatic_publication": 90,
+  "published_in_catalog": 73,
+  "pending_in_central_queue": 92,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 165,
+  "catalog_import_cursor": 175,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 102,
-      "attempts": 102
+      "successes": 110,
+      "attempts": 110
     },
     {
       "medium": "blogger",
@@ -101,33 +101,33 @@
     },
     {
       "medium": "fc2",
-      "successes": 13,
-      "attempts": 20
+      "successes": 14,
+      "attempts": 22
     },
     {
       "medium": "hatena",
-      "successes": 182,
-      "attempts": 195
+      "successes": 194,
+      "attempts": 207
     },
     {
       "medium": "livedoor",
-      "successes": 0,
-      "attempts": 0
+      "successes": 2,
+      "attempts": 2
     },
     {
       "medium": "note",
-      "successes": 135,
-      "attempts": 135
+      "successes": 142,
+      "attempts": 142
     },
     {
       "medium": "publisher",
-      "successes": 94,
-      "attempts": 304
+      "successes": 95,
+      "attempts": 306
     },
     {
       "medium": "website",
       "successes": 0,
-      "attempts": 6
+      "attempts": 8
     },
     {
       "medium": "wordpress",
@@ -136,6 +136,27 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "starto-eb13a9a728aa7c8e",
+      "medium": "website",
+      "error": "HTTP 403",
+      "last": "2026-12-19T16:57:00.861880+00:00",
+      "next": "2027-01-02T16:57:00.861880+00:00"
+    },
+    {
+      "id": "writer-c6a9c0a56561648f",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T16:57:00.861880+00:00",
+      "next": "2027-02-02T16:57:00.861880+00:00"
+    },
+    {
+      "id": "auto-bdbf26dd52b6a832",
+      "medium": "fc2",
+      "error": "cross-publisher redirect",
+      "last": "2026-12-19T16:57:00.861880+00:00",
+      "next": "2026-12-19T16:57:00.861880+00:00"
+    },
     {
       "id": "writer-53f45d6dcee29fce",
       "medium": "publisher",
@@ -219,27 +240,6 @@
       "error": "HTTP 404",
       "last": "2026-12-19T14:44:27.948070+00:00",
       "next": "2027-02-02T14:44:27.948070+00:00"
-    },
-    {
-      "id": "archive-15fec23192e491d7",
-      "medium": "website",
-      "error": "HTTP 403",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2027-01-02T14:44:27.948070+00:00"
-    },
-    {
-      "id": "writer-b8051864ecdcd06b",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2026-12-20T02:44:27.948070+00:00"
-    },
-    {
-      "id": "writer-8e66194f9e130ec5",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2027-02-02T14:44:27.948070+00:00"
     }
   ],
   "recent_article_errors": [
@@ -316,14 +316,17 @@
     "error": ""
   },
   "this_run": {
-    "central_person_candidates": 0,
+    "central_person_candidates": 1,
+    "central_reviewed": 1,
+    "central_person_B": 1,
     "pending": 2,
-    "reviewed": 48,
-    "excluded": 38,
-    "unavailable": 8,
-    "person_C": 26,
-    "deferred_pending": 6,
+    "reviewed": 46,
+    "deferred_pending": 17,
+    "person_B": 8,
+    "excluded": 25,
+    "person_C": 23,
     "uncertain": 2,
+    "unavailable": 6,
     "published": 2,
     "sources_with_listing_or_sitemap": 0
   }

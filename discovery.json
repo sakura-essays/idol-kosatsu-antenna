@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 2,
       "B": 43,
-      "C": 128
+      "C": 154
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1
@@ -58,42 +58,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T15:16:04.693014+00:00",
-  "last_success": "2026-12-19T15:16:04.693014+00:00",
+  "run_at": "2026-12-19T16:57:00.861880+00:00",
+  "last_success": "2026-12-19T16:57:00.861880+00:00",
   "registered_sources": 2432,
   "sources": {
-    "active": 148,
-    "complete": 95,
+    "active": 156,
+    "complete": 98,
     "limited": 36,
-    "unavailable": 14,
-    "unstarted": 2139
+    "unavailable": 15,
+    "unstarted": 2127
   },
   "articles": {
-    "deferred_pending": 128,
-    "excluded": 692,
-    "pending": 84,
-    "published": 86,
-    "queued": 56,
+    "deferred_pending": 132,
+    "excluded": 730,
+    "pending": 86,
+    "published": 88,
+    "queued": 52,
     "recent": 44,
     "redirect": 11,
-    "retry": 225,
-    "staged": 3369,
-    "uncertain": 27
+    "retry": 233,
+    "staged": 3566,
+    "uncertain": 29
   },
-  "cumulative_discovered": 1353,
-  "cumulative_unique_urls_detected": 4722,
-  "cumulative_reviewed": 1061,
-  "cumulative_duplicates": 3961,
-  "approved_for_automatic_publication": 86,
-  "published_in_catalog": 71,
-  "pending_in_central_queue": 88,
+  "cumulative_discovered": 1405,
+  "cumulative_unique_urls_detected": 4971,
+  "cumulative_reviewed": 1109,
+  "cumulative_duplicates": 4066,
+  "approved_for_automatic_publication": 88,
+  "published_in_catalog": 73,
+  "pending_in_central_queue": 90,
   "new_pending_budget_remaining": 2,
-  "catalog_import_cursor": 165,
+  "catalog_import_cursor": 175,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 102,
-      "attempts": 102
+      "successes": 110,
+      "attempts": 110
     },
     {
       "medium": "blogger",
@@ -102,33 +102,33 @@
     },
     {
       "medium": "fc2",
-      "successes": 13,
-      "attempts": 20
+      "successes": 14,
+      "attempts": 22
     },
     {
       "medium": "hatena",
-      "successes": 182,
-      "attempts": 195
+      "successes": 194,
+      "attempts": 207
     },
     {
       "medium": "livedoor",
-      "successes": 0,
-      "attempts": 0
+      "successes": 2,
+      "attempts": 2
     },
     {
       "medium": "note",
-      "successes": 135,
-      "attempts": 135
+      "successes": 142,
+      "attempts": 142
     },
     {
       "medium": "publisher",
-      "successes": 94,
-      "attempts": 304
+      "successes": 95,
+      "attempts": 306
     },
     {
       "medium": "website",
       "successes": 0,
-      "attempts": 6
+      "attempts": 8
     },
     {
       "medium": "wordpress",
@@ -137,6 +137,27 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "starto-eb13a9a728aa7c8e",
+      "medium": "website",
+      "error": "HTTP 403",
+      "last": "2026-12-19T16:57:00.861880+00:00",
+      "next": "2027-01-02T16:57:00.861880+00:00"
+    },
+    {
+      "id": "writer-c6a9c0a56561648f",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T16:57:00.861880+00:00",
+      "next": "2027-02-02T16:57:00.861880+00:00"
+    },
+    {
+      "id": "auto-bdbf26dd52b6a832",
+      "medium": "fc2",
+      "error": "cross-publisher redirect",
+      "last": "2026-12-19T16:57:00.861880+00:00",
+      "next": "2026-12-19T16:57:00.861880+00:00"
+    },
     {
       "id": "writer-53f45d6dcee29fce",
       "medium": "publisher",
@@ -220,30 +241,21 @@
       "error": "HTTP 404",
       "last": "2026-12-19T14:44:27.948070+00:00",
       "next": "2027-02-02T14:44:27.948070+00:00"
-    },
-    {
-      "id": "archive-15fec23192e491d7",
-      "medium": "website",
-      "error": "HTTP 403",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2027-01-02T14:44:27.948070+00:00"
-    },
-    {
-      "id": "writer-b8051864ecdcd06b",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2026-12-20T02:44:27.948070+00:00"
-    },
-    {
-      "id": "writer-8e66194f9e130ec5",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2027-02-02T14:44:27.948070+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-53badcf2b539f9c5",
+      "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T21:16:17.757404+00:00"
+    },
+    {
+      "author": "writer-53badcf2b539f9c5",
+      "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T21:16:17.757404+00:00"
+    },
     {
       "author": "8823film",
       "url": "https://note.com/8823film/n/n0fc27b457e86",
@@ -291,18 +303,6 @@
       "url": "https://yama0507.hatenadiary.org/entry/20150117/1422196463",
       "reason": "[Errno -3] Temporary failure in name resolution",
       "next": "2026-12-19T21:10:31.857967+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/report-202005-shogekijoaid_gtmnmcl",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-19T21:10:31.857967+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202006-miu404_gtmnmcl",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-19T20:33:51.443702+00:00"
     }
   ],
   "note_sitemap": {
@@ -318,13 +318,13 @@
   },
   "this_run": {
     "sources_selected": 18,
-    "listing_attempts": 32,
-    "new_urls_staged": 283,
-    "listing_successes": 28,
-    "duplicates": 120,
+    "listing_attempts": 35,
+    "duplicates": 105,
+    "listing_successes": 31,
+    "new_urls_staged": 249,
     "sources_attempted": 18,
-    "discovered": 56,
-    "metadata_person_candidates": 12,
+    "discovered": 52,
+    "metadata_person_candidates": 10,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 18
   }
