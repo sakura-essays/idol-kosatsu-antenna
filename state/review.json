@@ -1,5 +1,93 @@
 [
   {
+    "url": "https://note.com/bobbi_martin/n/n14cb82442c3b",
+    "title": "AKB48と劇場公演についてのあれこれ〜二十歳の地図〜②",
+    "author_id": "bobbi_martin",
+    "published_at": "2026-04-15T18:22:25+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-11-25T04:29:46.282858+00:00",
+    "auto_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "related",
+        "eligibility": "uncertain",
+        "rule": "incomplete_content_requires_recheck",
+        "confidence": "low",
+        "body_status": "rss_excerpt",
+        "body_length": 7,
+        "sentence_count": 1,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-19T21:44:24.984719+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "7b3aa967dbc1ebc0f8e05fefdfc743c6be6c0c5b5d07c711f266a2f23e265015",
+      "body_hash": "daa5457cbe2cd319ae9d2c9639bc57e0d69453a0d6ed9aa746f82f8966c79cda",
+      "body_length": 8,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": []
+      },
+      "result": "pending",
+      "reason": "incomplete_content_requires_recheck",
+      "origin": "rss",
+      "truncated": true,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "id": "f16d6ee2ea9f6575a1d5",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-19T21:50:18.211522+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "incomplete_content_requires_recheck",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "pre_editorial_status": {
+      "status": "archive",
+      "reason": "historical_release_budget",
+      "method": "automatic"
+    },
+    "archive_released_on": "2026-12-16",
+    "site_added_at": "2026-12-16T07:56:57.174351+00:00",
+    "title_changed": true
+  },
+  {
     "url": "https://note.com/matobanaoki/n/n5ad2bc35b162",
     "title": "【櫻坂46】沼が深すぎる…！圧倒的知性と野心を隠し持つ「大園玲」の魅力に迫る",
     "author_id": "matobanaoki",
@@ -24,7 +112,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-19T12:52:59.017978+00:00"
+        "judged_at": "2026-12-19T21:47:00.074563+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -66,7 +154,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-19T13:00:14.239360+00:00",
+      "decided_at": "2026-12-19T21:53:56.175164+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -156,7 +244,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-19T12:54:27.380981+00:00"
+        "judged_at": "2026-12-19T21:49:38.650217+00:00"
       },
       "legacy_reason": "original_person_commentary",
       "version": "eligibility-3.0",
@@ -212,7 +300,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-19T13:00:21.821913+00:00",
+      "decided_at": "2026-12-19T21:54:02.675580+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -257,7 +345,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-19T06:12:24.805615+00:00"
+        "judged_at": "2026-12-19T21:43:00.809263+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -346,7 +434,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-19T06:15:12.699577+00:00"
+        "judged_at": "2026-12-19T21:46:03.374828+00:00"
       },
       "legacy_reason": "insufficient_context",
       "version": "eligibility-3.0",
@@ -386,7 +474,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-19T13:00:34.615841+00:00",
+      "decided_at": "2026-12-19T21:54:13.771420+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -7968,6 +8056,358 @@
       "method": "automatic",
       "reason": "archive_subject_needs_confirmation",
       "decided_at": "2026-12-19T15:19:08.102170+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/youyouikouyo/entry-12983810840.html",
+    "author_id": "auto-a3cd137062a65a51",
+    "title": "【HKT解説】HKT48栗原紗英ちゃんがポケモンだったら？【ポケモン解説】",
+    "origin": "author-archive",
+    "published_at": "2026-11-06T22:08:04+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 767,
+        "sentence_count": 48,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T11:55:17.499966+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "1decece0ce9426b95d345b32e9b658b025c64f85ba9c9ed7818893abcb9145e4",
+      "body_hash": "1ce54c94dbedf8d3b255dc80090fc3f20edca52639466828699eb8020a3481f1",
+      "body_length": 767,
+      "classification": {
+        "group_ids": [
+          "hkt48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "B",
+        "person_ids": [],
+        "candidates": [
+          "p-9864d224879de3ecd7"
+        ],
+        "reason": "person_centrality_or_quality_uncertain",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "1ce54c94dbedf8d3b255dc80090fc3f20edca52639466828699eb8020a3481f1",
+        "full_public_body_hash": "1ce54c94dbedf8d3b255dc80090fc3f20edca52639466828699eb8020a3481f1"
+      }
+    },
+    "archive_review_reason": "archive_person_focus_needs_confirmation",
+    "archive_review_required": true,
+    "id": "49dec4f57402a5dcd9a3",
+    "status": "pending",
+    "reason": "archive_person_focus_needs_confirmation",
+    "group_ids": [
+      "hkt48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_person_focus_needs_confirmation",
+      "decided_at": "2026-12-19T21:54:17.121199+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/kana-ko-1117/entry-12985486157.html",
+    "author_id": "auto-7b69f4fff3e803be",
+    "title": "乃木坂モバメ  11/15(日)14:07～22:30",
+    "origin": "author-archive",
+    "published_at": "2026-11-24T01:56:28+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 1452,
+        "sentence_count": 128,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 6,
+        "generic_reaction_count": 11,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-19T05:00:07.252395+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "c73fee52974b6abe38a6304b4a9ea4094fccd7eed7a865da6e0f2d54c0ca851e",
+      "body_hash": "d25b6a622fe1e2b7b7b88ea1d26fd346b979a766f80378448a5449469e394522",
+      "body_length": 1452,
+      "classification": {
+        "group_ids": [
+          "nogizaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_required": true,
+    "id": "3a8e814cc7378aaa094f",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T21:54:17.121728+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/kana-ko-1117/entry-12985471170.html",
+    "author_id": "auto-7b69f4fff3e803be",
+    "title": "乃木坂モバメ  11/14(土)12:40～21:52",
+    "origin": "author-archive",
+    "published_at": "2026-11-23T23:33:57+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 1082,
+        "sentence_count": 95,
+        "interpretation_count": 0,
+        "observation_count": 1,
+        "information_count": 4,
+        "generic_reaction_count": 11,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-19T05:58:33.638845+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "7045b1c0d0094d3a9adfa51da014ef074a1b8eb158ccf2b4ae2cc317d4f7c677",
+      "body_hash": "7b450ccccd7e915f7ebd37e1391d0822fb414669daab47c991752db78bfeaa15",
+      "body_length": 1082,
+      "classification": {
+        "group_ids": [
+          "nogizaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "C",
+        "person_ids": [],
+        "candidates": [],
+        "reason": "no_established_person_subject",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "7b450ccccd7e915f7ebd37e1391d0822fb414669daab47c991752db78bfeaa15",
+        "full_public_body_hash": "7b450ccccd7e915f7ebd37e1391d0822fb414669daab47c991752db78bfeaa15"
+      }
+    },
+    "archive_review_required": true,
+    "id": "929279e66732e9dfcf18",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T21:54:17.123323+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/kana-ko-1117/entry-12985268589.html",
+    "author_id": "auto-7b69f4fff3e803be",
+    "title": "乃木坂モバメ  11/13(金)14:03～22:24",
+    "origin": "author-archive",
+    "published_at": "2026-11-21T23:58:57+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 1661,
+        "sentence_count": 129,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 3,
+        "generic_reaction_count": 21,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-19T11:55:18.122581+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "321dcbae151e54ce6ed7935ce8052a2e9a5e2bd6078d3f46c02f0fe72903ff3f",
+      "body_hash": "7dda57c46f134321545c5a5199d77bae7870ac505238613fec950a8a5c3416ff",
+      "body_length": 1661,
+      "classification": {
+        "group_ids": [
+          "nogizaka46"
+        ],
+        "category_ids": [
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "C",
+        "person_ids": [],
+        "candidates": [],
+        "reason": "no_established_person_subject",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "7dda57c46f134321545c5a5199d77bae7870ac505238613fec950a8a5c3416ff",
+        "full_public_body_hash": "7dda57c46f134321545c5a5199d77bae7870ac505238613fec950a8a5c3416ff"
+      }
+    },
+    "archive_review_required": true,
+    "id": "d610c4e98d4d6ee7469f",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T21:54:17.123827+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
