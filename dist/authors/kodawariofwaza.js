@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c444e788bf5419311ec6","https://note.com/kodawariofwaza/n/nff12abf4aa73","高見文寧さんと出会ってからの2年","kodawariofwaza","2025-12-18T15:33:28+00:00",["ive","izone"],[],[],["kpop"],["member"],null,null,null,["takami-ayane"],null,null,null,null,"A"]];
