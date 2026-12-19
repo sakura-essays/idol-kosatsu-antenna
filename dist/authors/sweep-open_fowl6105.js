@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["11765d2abbecaf832cf5","https://note.com/open_fowl6105/n/n6a63272fd25e","BTSのボーカルの凄みとは【Tiny desk (Home)concert】","sweep-open_fowl6105","2026-10-26",["bts"],[],[],["kpop"],["member","performance"],null,null,null,["roster-bts-092e39f521da","roster-bts-7f3cee14f1af","roster-bts-de5a6f78116e","roster-bts-ecbdedf765f1"]]];
