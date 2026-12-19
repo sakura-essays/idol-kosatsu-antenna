@@ -1,39 +1,84 @@
 {
-  "run_at": "2026-12-19T04:59:40.736826+00:00",
-  "last_success": "2026-12-19T04:59:40.736826+00:00",
+  "person_focus": {
+    "cumulative": {
+      "B": 22,
+      "C": 17
+    },
+    "approved_people": {},
+    "audit_sample": {
+      "A": [],
+      "B": [
+        {
+          "id": 3719,
+          "title": "A.B.C-Z 塚田僚一「1人で動物園に行って自分を動物に当てはめたくなるプレイリスト」",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 3707,
+          "title": "梶山朝日くんのはなし",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 3699,
+          "title": "文字で読むフィジカル A.B.C-Z・塚田僚一連載「裏えびブロ」のススメ",
+          "classification": "person_centrality_or_quality_uncertain"
+        }
+      ],
+      "C": [
+        {
+          "id": 1320,
+          "title": "海賊船の中に潜入！（パルケエスパーニャ）",
+          "classification": "non_commentary_or_reference"
+        },
+        {
+          "id": 1259,
+          "title": "昭和歌謡・アイドルソングでめぐる、心の旅",
+          "classification": "no_established_person_subject"
+        },
+        {
+          "id": 1239,
+          "title": "今年も一応投票しました～",
+          "classification": "no_established_person_subject"
+        }
+      ]
+    },
+    "ai_reviews": 0
+  },
+  "run_at": "2026-12-19T05:58:02.637903+00:00",
+  "last_success": "2026-12-19T05:58:02.637903+00:00",
   "registered_sources": 2383,
   "sources": {
-    "active": 103,
-    "complete": 76,
-    "limited": 20,
-    "unavailable": 10,
-    "unstarted": 2174
+    "active": 106,
+    "complete": 80,
+    "limited": 23,
+    "unavailable": 12,
+    "unstarted": 2162
   },
   "articles": {
-    "deferred_pending": 65,
-    "excluded": 519,
-    "pending": 72,
-    "published": 74,
+    "deferred_pending": 87,
+    "excluded": 539,
+    "pending": 74,
+    "published": 75,
     "recent": 39,
-    "redirect": 10,
-    "retry": 160,
-    "staged": 2551,
-    "uncertain": 22
+    "redirect": 11,
+    "retry": 169,
+    "staged": 2741,
+    "uncertain": 23
   },
-  "cumulative_discovered": 961,
-  "cumulative_unique_urls_detected": 3512,
-  "cumulative_reviewed": 791,
-  "cumulative_duplicates": 2692,
-  "approved_for_automatic_publication": 74,
+  "cumulative_discovered": 1017,
+  "cumulative_unique_urls_detected": 3758,
+  "cumulative_reviewed": 837,
+  "cumulative_duplicates": 2824,
+  "approved_for_automatic_publication": 75,
   "published_in_catalog": 53,
-  "pending_in_central_queue": 73,
+  "pending_in_central_queue": 75,
   "new_pending_budget_remaining": 0,
   "catalog_import_cursor": 142,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 64,
-      "attempts": 64
+      "successes": 66,
+      "attempts": 66
     },
     {
       "medium": "blogger",
@@ -43,12 +88,12 @@
     {
       "medium": "fc2",
       "successes": 13,
-      "attempts": 18
+      "attempts": 20
     },
     {
       "medium": "hatena",
-      "successes": 103,
-      "attempts": 112
+      "successes": 113,
+      "attempts": 122
     },
     {
       "medium": "livedoor",
@@ -57,13 +102,13 @@
     },
     {
       "medium": "note",
-      "successes": 93,
-      "attempts": 93
+      "successes": 99,
+      "attempts": 99
     },
     {
       "medium": "publisher",
-      "successes": 75,
-      "attempts": 238
+      "successes": 81,
+      "attempts": 252
     },
     {
       "medium": "website",
@@ -77,6 +122,55 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-a60419020e4e659e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2027-02-02T05:57:48.030259+00:00"
+    },
+    {
+      "id": "writer-8c2ba6e07babea48",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2027-02-02T05:57:48.030259+00:00"
+    },
+    {
+      "id": "writer-b02143d5b6c67b87",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2027-02-02T05:57:48.030259+00:00"
+    },
+    {
+      "id": "auto-533466c2fe9d0daf",
+      "medium": "fc2",
+      "error": "HTTP 403",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2026-12-19T05:57:48.030259+00:00"
+    },
+    {
+      "id": "writer-7e88ffcc0ffaeccf",
+      "medium": "publisher",
+      "error": "HTTP 403",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2027-01-02T05:57:48.030259+00:00"
+    },
+    {
+      "id": "writer-686e8139799b973e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2027-02-02T05:57:48.030259+00:00"
+    },
+    {
+      "id": "writer-e68733580a4f3e36",
+      "medium": "publisher",
+      "error": "HTTP 403",
+      "last": "2026-12-19T05:57:48.030259+00:00",
+      "next": "2027-01-02T05:57:48.030259+00:00"
+    },
     {
       "id": "writer-a9004c3e4d3e9e8d",
       "medium": "publisher",
@@ -132,58 +226,33 @@
       "error": "HTTP 404",
       "last": "2026-12-19T04:59:05.402239+00:00",
       "next": "2027-02-02T04:59:05.402239+00:00"
-    },
-    {
-      "id": "archive-f9eecba5e50eb168",
-      "medium": "hatena",
-      "error": "The read operation timed out",
-      "last": "2026-12-19T04:59:05.402239+00:00",
-      "next": "2026-12-19T10:59:05.402239+00:00"
-    },
-    {
-      "id": "archive-c4e8bdb2ba8c2f7c",
-      "medium": "hatena",
-      "error": "The read operation timed out",
-      "last": "2026-12-19T04:59:05.402239+00:00",
-      "next": "2026-12-19T04:59:05.402239+00:00"
-    },
-    {
-      "id": "arashi-d2994e341da8ac69",
-      "medium": "hatena",
-      "error": "The read operation timed out",
-      "last": "2026-12-19T04:59:05.402239+00:00",
-      "next": "2026-12-19T04:59:05.402239+00:00"
-    },
-    {
-      "id": "writer-7e035649d0299fb9",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-18T21:53:12.540711+00:00",
-      "next": "2027-02-01T21:53:12.540711+00:00"
-    },
-    {
-      "id": "writer-367e9b65ae252e5c",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-18T21:53:12.540711+00:00",
-      "next": "2027-02-01T21:53:12.540711+00:00"
-    },
-    {
-      "id": "writer-4a4d9ef92dcd96cf",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-18T21:53:12.540711+00:00",
-      "next": "2027-02-01T21:53:12.540711+00:00"
-    },
-    {
-      "id": "writer-9e8c51f57c3f5e86",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-18T21:53:12.540711+00:00",
-      "next": "2026-12-19T03:53:12.540711+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-a60419020e4e659e",
+      "url": "https://realsound.jp/2018/06/post-213225.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T11:58:02.637903+00:00"
+    },
+    {
+      "author": "writer-a60419020e4e659e",
+      "url": "https://realsound.jp/2018/07/post-220200.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T11:58:02.637903+00:00"
+    },
+    {
+      "author": "writer-a60419020e4e659e",
+      "url": "https://realsound.jp/2018/09/post-245149.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T11:58:02.637903+00:00"
+    },
+    {
+      "author": "writer-a60419020e4e659e",
+      "url": "https://realsound.jp/2019/07/post-385965.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T11:58:02.637903+00:00"
+    },
     {
       "author": "archive-99771184763a407c",
       "url": "https://kabuthomme.hatenablog.com/entry/2015/07/06/015138",
@@ -219,30 +288,6 @@
       "url": "https://www.cinra.net/article/interview-202011-shiomiuemura_gtmnm",
       "reason": "publisher byline unavailable",
       "next": "2026-12-19T09:53:25.415796+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202011-40yearoldversion_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T09:53:25.415796+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202012-bts_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-20T04:59:40.736826+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/review-202012-portraitaofladyonfire_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T05:09:10.676803+00:00"
-    },
-    {
-      "author": "writer-d6501d830ba2529b",
-      "url": "https://realsound.jp/2014/07/post-944.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T16:59:40.736826+00:00"
     }
   ],
   "note_sitemap": {
@@ -257,12 +302,20 @@
     "error": ""
   },
   "this_run": {
+    "central_person_candidates": 5,
+    "central_reviewed": 5,
+    "central_person_B": 5,
     "pending": 2,
-    "unavailable": 75,
-    "reviewed": 37,
-    "excluded": 28,
-    "published": 3,
-    "deferred_pending": 6,
+    "unavailable": 34,
+    "reviewed": 46,
+    "excluded": 20,
+    "deferred_pending": 24,
+    "person_B": 17,
+    "duplicates": 1,
+    "redirect": 1,
+    "person_C": 17,
+    "published": 1,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
