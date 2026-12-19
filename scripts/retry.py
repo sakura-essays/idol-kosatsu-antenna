@@ -97,6 +97,11 @@ def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_l
 
     def distribute(candidates, slots):
         by_author = collections.defaultdict(list)
+        # Prioritize verified person essays *only* within the writer archive's
+        # existing release budget; ordinary RSS ordering is unchanged.
+        candidates = list(candidates)
+        if candidates and all(a.get('origin') == 'author-archive' for a in candidates):
+            candidates.sort(key=lambda a: a.get('page_evidence', {}).get('person_focus', {}).get('label') != 'A')
         for article in candidates:
             by_author[article['author_id']].append(article)
         authors = sorted(by_author, key=lambda key: counts[key])

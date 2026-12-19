@@ -27,6 +27,9 @@ def write_index(root, records):
         stats[row['author_id']][row['status']] += 1
         if row['status'] == 'published':
             stats[row['author_id']].update('group:' + group for group in row['group_ids'])
+            stats[row['author_id']].update('person:' + ident for ident in row.get('person_ids', ()))
+            if row.get('person_ids'):
+                stats[row['author_id']]['person_published'] += 1
             if row.get('origin') == 'author-archive':
                 stats[row['author_id']]['archive_published'] += 1
     data = b''.join(sorted(set(keys)))
@@ -69,6 +72,9 @@ class CatalogIndex:
             stats[row['author_id']][row['status']] += 1
             if row['status'] == 'published':
                 stats[row['author_id']].update('group:' + group for group in row['group_ids'])
+                stats[row['author_id']].update('person:' + ident for ident in row.get('person_ids', ()))
+                if row.get('person_ids'):
+                    stats[row['author_id']]['person_published'] += 1
                 if row.get('origin') == 'author-archive':
                     stats[row['author_id']]['archive_published'] += 1
         self.stats = dict(stats)
@@ -120,9 +126,30 @@ def import_outcomes(root, records, sources, moderation):
             url, ident = row['url'], row['author_id']
             source = allowed.get(ident)
             # RSS and editor records may have been created while the archive ran.
-            if url in protected or url in records or not source or not owned(url, source, reviewed=True):
+            if url in protected or not source or not owned(url, source, reviewed=True):
                 continue
-            records[url] = row
+            upgrade = row.pop('pending_upgrade', None)
+            if upgrade is not None:
+                old = records.get(url, {})
+                if (old.get('status') != 'pending' or old.get('author_id') != ident
+                        or old.get('origin') != 'author-archive'
+                        or old.get('decision', {}).get('method') != 'automatic'
+                        or old.get('title') != row.get('title')
+                        or old.get('reason') != upgrade.get('reason')
+                        or old.get('page_evidence', {}).get('body_hash') != upgrade.get('body_hash')
+                        or row.get('page_evidence', {}).get('person_focus', {}).get('label') != 'A'
+                        or row.get('page_evidence', {}).get('result') != 'published'
+                        or (source.get('publication_mode') == 'manual' and not source.get('auto_class'))):
+                    continue
+                old['page_evidence'] = row['page_evidence']
+                old['published_at'] = row['published_at']
+                old.pop('archive_review_reason', None)
+                old.pop('archive_review_required', None)
+                old.pop('retry', None)
+            elif url in records:
+                continue
+            else:
+                records[url] = row
             imported.append(url)
     if not imported and cursor == stamp.get('cursor', 0):
         return None

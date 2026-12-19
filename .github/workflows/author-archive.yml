@@ -2,7 +2,7 @@ name: Discover registered writers' archives
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/author-archive.yml']
+    paths: ['.github/workflows/author-archive.yml', 'scripts/author_archive.py', 'scripts/archive_person_focus.py']
   schedule:
     - cron: '13 */6 * * *'
   workflow_dispatch:

@@ -15,6 +15,7 @@ from urllib.parse import urlsplit
 
 from archive_backfill import themes
 from archive_catalog import CatalogIndex
+from archive_person_focus import VERSION as FOCUS_VERSION, assess as person_assess, hint as person_hint
 from archive_routes import NOTE_INDEX, NOTE_MAP, article_link, listing, medium, publisher_source, seeds, sitemap, source_label
 from article_page import Page
 from autonomous import sources_for
@@ -123,13 +124,16 @@ def priority(source, progress, stats, group_counts, now):
     new = bool(registered and (now - registered).days < 14)
     counts = stats.get(source['id'], {})
     published = counts.get('published', 0)
-    total = sum(v for k, v in counts.items() if not k.startswith(('group:', 'archive_')))
+    total = sum(v for k, v in counts.items() if not k.startswith(('group:', 'archive_', 'person:', 'person_')))
     groups = source.get('groups') or [k[6:] for k in counts if k.startswith('group:')]
     rarity = min((group_counts[g] for g in groups), default=100)
+    person_count = counts.get('person_published', 0)
+    candidates = counts.get('person_candidates', 0)
+    person_rarity = min((group_counts.get(key, 0) for key in counts if key.startswith('person:')), default=100)
     # After due waiting turns, resume an older writer before a newer batch can
     # monopolize slots. The launch group still starts with untouched sources.
     overdue = (now - (timestamp(progress['next']) or now)).days
-    return (overdue < 14, bool(progress['started']), not new, min(published, 25),
+    return (overdue < 14, -overdue if overdue >= 14 else 0, not bool(person_count), -min(person_count, 10), -min(candidates, 15), person_rarity, bool(progress['started']), not new, min(published, 25),
             -(published + 1) / (total + 4), rarity, progress['last'] or '', source['id'])
 
 
@@ -186,6 +190,17 @@ def verify(task, source, network, classifier, fingerprint, now):
                                  origin='page', truncated=not page.available)
     evidence['taxonomy_hash'] = fingerprint
     evidence['classification']['topic_ids'] = themes(title)
+    focus = person_assess(classifier, title, body, tags, evidence)
+    evidence['person_focus'] = focus
+    evidence['classification']['person_ids'] = focus['person_ids']
+    evidence['classification']['topic_ids'] = sorted(set(evidence['classification']['topic_ids']) | set(focus['topic_ids']))
+    if focus['label'] == 'A' and not evidence['classification']['group_ids']:
+        memberships = [set(classifier.people.people[i]['memberships']) & classifier.groups.keys()
+                       for i in focus['person_ids']]
+        if memberships and all(len(g) == 1 for g in memberships):
+            groups = sorted(set().union(*memberships))
+            evidence['classification']['group_ids'] = groups
+            evidence['classification']['category_ids'] = sorted({classifier.groups[g] for g in groups})
     result, reason = evidence['result'], evidence['reason']
     record = {'url': task['url'], 'author_id': source['id'], 'title': title, 'origin': 'author-archive',
               'published_at': published, 'first_seen_at': task['found'], 'page_evidence': evidence}
@@ -195,6 +210,8 @@ def verify(task, source, network, classifier, fingerprint, now):
         raise ValueError('full public body unavailable')
     if result == 'published':
         conflict = publication_conflict(title, evidence)
+        if not conflict and focus['label'] == 'B':
+            conflict = 'archive_person_focus_needs_confirmation'
         if source.get('publication_mode') == 'manual' and not source.get('auto_class'):
             conflict = 'explicit_manual_source'
         if conflict:
@@ -264,6 +281,22 @@ class Archive:
             for key, value in counts.items():
                 if key.startswith('group:'):
                     self.groups[key[6:]] += value
+        self.person_counts = collections.Counter()
+        for counts in self.index.stats.values():
+            for key, value in counts.items():
+                if key.startswith('person:'):
+                    self.person_counts[key[7:]] += value
+                    self.groups[key] += value
+        tax = read(self.root / 'config/taxonomy.json', {})
+        self.classifier = Classifier(tax, load_people(self.root, tax))
+        self.fingerprint = taxonomy_hash(tax)
+        cols = {r['name'] for r in self.db.execute('PRAGMA table_info(articles)')}
+        with self.db:
+            for name, typ in [('person_hint', 'INTEGER'), ('person_focus', 'TEXT'),
+                              ('central_checked', 'TEXT'), ('central_next', 'TEXT')]:
+                if name not in cols:
+                    self.db.execute(f'ALTER TABLE articles ADD COLUMN {name} {typ}')
+            self.db.execute('CREATE INDEX IF NOT EXISTS archive_person_hint ON articles(stage, person_hint, id)')
         self.pending = len(read(root / 'state/review.json', [])) + self.scalar(
             "SELECT count(*) FROM outcomes WHERE stage='pending'")
         self.pending_budget = self.pressure()
@@ -299,16 +332,18 @@ class Archive:
                 duplicates += 1
                 continue
             dated = row.get('published_at')
+            score, _ = person_hint(self.classifier, row.get('title'), row.get('description'),
+                                   row.get('tags', ()), self.person_counts)
             seen = self.db.execute(
-                'INSERT OR IGNORE INTO articles (url,author,title,published,found) VALUES (?,?,?,?,?)',
-                (url, ident, row.get('title'), dated, self.stamp)).rowcount
+                'INSERT OR IGNORE INTO articles (url,author,title,published,found,person_hint) VALUES (?,?,?,?,?,?)',
+                (url, ident, row.get('title'), dated, self.stamp, score)).rowcount
             if seen:
                 self.counters['new_urls_staged'] += 1
             else:
                 duplicates += 1
                 if row.get('title'):
-                    self.db.execute('UPDATE articles SET title=coalesce(title,?) WHERE url=? AND title IS NULL',
-                                    (row['title'], url))
+                    self.db.execute("UPDATE articles SET title=coalesce(title,?),person_hint=max(coalesce(person_hint,0),?) WHERE url=? AND stage IN ('staged','queued','retry')",
+                                    (row['title'], score, url))
             if dated:
                 self.oldest(ident, dated, url)
         if duplicates:
@@ -382,6 +417,8 @@ class Archive:
     def scan(self, pool, limit):
         due = list(self.db.execute('SELECT s.* FROM sources s JOIN selected a USING(id) WHERE s.next<=?',
                                    (self.stamp,)))
+        for ident, n in self.db.execute("SELECT author,count(*) FROM articles WHERE person_hint>0 AND stage IN ('staged','queued','retry') GROUP BY author"):
+            self.index.stats.setdefault(ident,{})['person_candidates'] = n
         due.sort(key=lambda p: priority(self.sources[p['id']], p, self.index.stats, self.groups, self.now))
         # Reserve some slots for continuing cursors and some for new writers.
         ongoing = [p for p in due if p['status'] == 'active']
@@ -481,6 +518,33 @@ class Archive:
         self.counters['note_sitemap_sources'] = len(grouped)
         self.counters['note_sitemap_owned_urls'] = sum(map(len, grouped.values()))
 
+    def refresh_hints(self):
+        # One-time migration of the existing frontier, never reads article bodies.
+        rows = self.db.execute("SELECT id,title FROM articles WHERE person_hint IS NULL AND stage IN ('staged','queued','retry')").fetchall()
+        with self.db:
+            self.db.executemany('UPDATE articles SET person_hint=? WHERE id=?',
+                ((person_hint(self.classifier, r['title'], rarity=self.person_counts)[0], r['id']) for r in rows))
+
+    def staged_selection(self, room):
+        choices = []
+        chosen = set()
+        for focused, slots in ((True, room - room//4), (False, room)):
+            sql = """
+                SELECT id FROM (
+                  SELECT a.id, a.person_hint, row_number() OVER
+                    (PARTITION BY a.author ORDER BY a.person_hint DESC,a.id) AS rank
+                  FROM articles a JOIN selected s ON s.id=a.author
+                  WHERE a.stage='staged' AND (?=0 OR a.person_hint>0)
+                ) ORDER BY rank, person_hint DESC,id LIMIT ?
+            """
+            if not focused:
+                sql = sql.replace('a.person_hint DESC,a.id', 'a.id').replace('rank, person_hint DESC,id','rank,id')
+            for row in self.db.execute(sql, (int(focused), slots)):
+                if row['id'] not in chosen and len(choices) < room:
+                    choices.append(row['id'])
+                    chosen.add(row['id'])
+        return choices
+
     def admit(self):
         count = self.scalar('SELECT count(*) FROM articles WHERE admitted>=?', (self.stamp[:10],))
         waiting = self.scalar("SELECT count(*) FROM articles WHERE stage='queued'")
@@ -489,17 +553,13 @@ class Archive:
         if self.initial_pending >= self.cfg['pending_soft_limit']:
             room = min(room, self.cfg['reviews_per_run'] // (4 if self.pending_budget == 0 else 2))
         with self.db:
-            self.db.execute("""
-                WITH ranked AS (
-                    SELECT a.id, row_number() OVER (PARTITION BY a.author ORDER BY a.id) AS rank
-                    FROM articles a JOIN selected s ON s.id=a.author WHERE a.stage='staged'
-                )
-                UPDATE articles SET stage='queued',admitted=? WHERE id IN (
-                    SELECT id FROM ranked ORDER BY rank,id LIMIT ?
-                )
-                """, (self.stamp, room))
-            # SQLite reports -1 for updates with a CTE.
-            self.counters['discovered'] = self.scalar('SELECT changes()')
+            ids = self.staged_selection(room)
+            self.db.executemany("UPDATE articles SET stage='queued',admitted=? WHERE id=?",
+                                ((self.stamp, ident) for ident in ids))
+            self.counters['discovered'] = len(ids)
+            self.counters['metadata_person_candidates'] = sum(
+                self.scalar('SELECT person_hint FROM articles WHERE id=?',(i,)) > 0 for i in ids)
+
 
     def finish_review(self, task, answer, error):
         with self.db:
@@ -516,12 +576,20 @@ class Archive:
                 self.enqueue(ident, [{'url': redirect}])
             if record:
                 self.oldest(ident, record['published_at'], url)
+                self.db.execute('UPDATE articles SET title=?,published=? WHERE id=?',
+                                (record['title'], record['published_at'], task['id']))
             self.counters['reviewed'] += stage not in {'duplicate', 'redirect'}
             self.counters[stage] += 1
             if stage == 'pending' and self.pending_budget <= 0:
                 stage = 'deferred_pending'
                 self.counters['pending'] -= 1
                 self.counters['deferred_pending'] += 1
+            focus = (record or {}).get('page_evidence', {}).get('person_focus')
+            if focus:
+                self.counters['person_' + focus['label']] += 1
+                self.db.execute('UPDATE articles SET person_focus=? WHERE id=?', (encoded(focus), task['id']))
+                if stage == 'published' and focus['label'] == 'A':
+                    self.counters['person_auto_approved'] += 1
             payload = encoded(record) if record else None
             self.db.execute('UPDATE articles SET stage=?,checked=?,attempts=attempts+1,reason=?,payload=? WHERE id=?',
                             (stage, self.stamp, reason, payload if stage == 'deferred_pending' else None, task['id']))
@@ -531,6 +599,75 @@ class Archive:
                     self.pending_budget -= 1
                     self.pending += 1
 
+    def review_central(self, pool, limit):
+        """Recheck a small, unmoderated slice of the existing manual queue once
+        under the new focus rule. Never override human/manual-source holds."""
+        candidates = []
+        for a in read(self.root/'state/review.json', []):
+            if (a.get('origin') != 'author-archive' or a.get('status') != 'pending'
+                    or a.get('decision', {}).get('method') != 'automatic'
+                    or a['url'] in self.protected or a['author_id'] not in self.sources
+                    or (self.selected and a['author_id'] not in self.selected)):
+                continue
+            source = self.sources[a['author_id']]
+            if source.get('publication_mode') == 'manual' and not source.get('auto_class'):
+                continue
+            ev = a.get('page_evidence', {})
+            if ev.get('person_focus', {}).get('version') == FOCUS_VERSION:
+                continue
+            score, ids = person_hint(self.classifier, a.get('title'), rarity=self.person_counts)
+            ids = set(ids) | set(ev.get('classification', {}).get('person_ids', ()))
+            if not ids:
+                continue
+            key = encoded([FOCUS_VERSION, a['title'], ev.get('body_hash'), a.get('reason')])
+            old = self.db.execute('SELECT central_checked,central_next FROM articles WHERE url=?',
+                                  (a['url'],)).fetchone()
+            if old and (old['central_checked'] == key or (old['central_next'] or '') > self.stamp):
+                continue
+            candidates.append((min(self.person_counts[i] for i in ids), -score, a['url'], a, key))
+        candidates.sort(key=lambda row: row[:3])
+        self.counters['central_person_candidates'] = len(candidates)
+
+        def check(item):
+            _, _, url, a, key = item
+            task = {'url': url, 'title': a['title'], 'found': a.get('first_seen_at', self.stamp)}
+            try:
+                return verify(task, self.sources[a['author_id']], self.network, self.classifier,
+                              self.fingerprint, self.now), None
+            except (OSError, ValueError) as exc:
+                return None, exc
+
+        taken = 0
+        batch = candidates[:limit]
+        for (_, _, url, a, key), (answer, error) in zip(batch, pool.map(check, batch)):
+            if isinstance(error, Deferred):
+                continue
+            taken += 1
+            with self.db:
+                self.db.execute("INSERT OR IGNORE INTO articles(url,author,title,published,found,stage) VALUES (?,?,?,?,?,'pending')",
+                                (url,a['author_id'],a['title'],a.get('published_at'),self.stamp))
+                if error:
+                    self.db.execute('UPDATE articles SET central_next=? WHERE url=?',
+                                    (retry_after(error,self.now,3),url))
+                    self.counters['central_unavailable'] += 1
+                    continue
+                stage, reason, record, _ = answer
+                focus = (record or {}).get('page_evidence', {}).get('person_focus', {})
+                self.db.execute('UPDATE articles SET central_checked=?,central_next=NULL,person_focus=coalesce(?,person_focus) WHERE url=?',
+                                (key,encoded(focus) if focus else None,url))
+                self.counters['central_reviewed'] += 1
+                if focus:
+                    self.counters['central_person_' + focus['label']] += 1
+                if stage == 'published' and focus.get('label') == 'A' and record['title'] == a['title']:
+                    record['pending_upgrade'] = {'body_hash': a.get('page_evidence', {}).get('body_hash'),
+                                                 'reason': a.get('reason')}
+                    self.db.execute('INSERT INTO outcomes(stage,payload) VALUES (?,?)',
+                                    ('pending_upgrade',encoded(record)))
+                    self.db.execute("UPDATE articles SET stage='published',reason=?,checked=? WHERE url=?",
+                                    (reason,self.stamp,url))
+                    self.counters['central_person_auto_approved'] += 1
+        return taken
+
     def review(self, pool):
         # Retry debt gets a reserved share. New URLs still receive review even
         # when a publisher's formerly available pages fail for weeks.
@@ -539,6 +676,9 @@ class Archive:
             return
         if self.pending_budget == 0:
             limit = max(1, limit // 2)
+        limit -= self.review_central(pool, min(8, limit//5))
+        if limit <= 0:
+            return
         with self.db:
             if self.pending_budget:
                 deferred = list(self.db.execute(
@@ -551,12 +691,21 @@ class Archive:
                     self.pending_budget -= 1
                     self.counters['pending'] += 1
         def due(stage, slots):
-            return list(self.db.execute("""
+            # Reserve a quarter for FIFO, even with a large person queue.
+            rows = list(self.db.execute("""
                 SELECT * FROM (
                     SELECT a.*, row_number() OVER (PARTITION BY a.author ORDER BY a.next,a.id) AS rank
                     FROM articles a JOIN selected s ON s.id=a.author WHERE stage=? AND next<=?
                 ) ORDER BY rank,next,id LIMIT ?
                 """, (stage, self.stamp, slots)))
+            focused = list(self.db.execute("""
+                SELECT * FROM (
+                    SELECT a.*, row_number() OVER (PARTITION BY a.author ORDER BY a.person_hint DESC,a.next,a.id) AS rank
+                    FROM articles a JOIN selected s ON s.id=a.author WHERE stage=? AND next<=? AND person_hint>0
+                ) ORDER BY rank, person_hint DESC,next,id LIMIT ?
+                """, (stage,self.stamp,slots - slots//4)))
+            ids = {f['id'] for f in focused}
+            return (focused + [r for r in rows if r['id'] not in ids])[:slots]
         retries = due('retry', max(1, limit // 4))
         queue = due('queued', limit - len(retries))
         if len(retries) + len(queue) < limit:
@@ -564,9 +713,8 @@ class Archive:
         tasks = retries + queue
         if not tasks:
             return
-        tax = read(self.root / 'config/taxonomy.json', {})
-        fingerprint = taxonomy_hash(tax)
-        classifier = Classifier(tax, load_people(self.root, tax))
+        fingerprint = self.fingerprint
+        classifier = self.classifier
 
         def assess(task):
             if task['url'] in self.index or task['url'] in self.protected:
@@ -591,7 +739,17 @@ class Archive:
         recent_article_errors = [dict(row) for row in self.db.execute(
             "SELECT author,url,reason,next FROM articles WHERE stage='retry' ORDER BY id DESC LIMIT 10")]
         self.counters['sources_with_listing_or_sitemap'] = len(self.touched)
-        return {'run_at': self.stamp, 'last_success': self.get('last_success'),
+        focus_counts = dict(self.db.execute("SELECT json_extract(person_focus,'$.label'),count(*) FROM articles WHERE person_focus IS NOT NULL GROUP BY 1"))
+        focus_people = collections.Counter()
+        for (payload,) in self.db.execute("SELECT person_focus FROM articles WHERE json_extract(person_focus,'$.label')='A' AND stage='published'"):
+            focus_people.update(json.loads(payload).get('person_ids', ()))
+        audit = {}
+        for label in ('A','B','C'):
+            audit[label] = [{'id': r['id'], 'title': r['title'], 'classification': json.loads(r['person_focus'])['reason']}
+                            for r in self.db.execute("SELECT id,title,person_focus FROM articles WHERE json_extract(person_focus,'$.label')=? ORDER BY id DESC LIMIT 3",(label,))]
+        return {'person_focus': {'cumulative': focus_counts, 'approved_people': dict(focus_people.most_common(20)),
+                                 'audit_sample': audit, 'ai_reviews': 0},
+                'run_at': self.stamp, 'last_success': self.get('last_success'),
                 'registered_sources': len(self.sources), 'sources': source_counts, 'articles': stages,
                 'cumulative_discovered': self.scalar('SELECT count(*) FROM articles WHERE admitted IS NOT NULL'),
                 'cumulative_unique_urls_detected': self.scalar('SELECT count(*) FROM articles'),
@@ -608,6 +766,7 @@ class Archive:
                 'this_run': dict(self.counters)}
 
     def run(self, phase, source_limit):
+        self.refresh_hints()
         with ThreadPoolExecutor(max_workers=self.cfg['workers']) as pool:
             if phase in {'all', 'discover'}:
                 waiting = self.scalar("SELECT count(*) FROM articles WHERE stage='queued'")

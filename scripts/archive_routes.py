@@ -97,16 +97,34 @@ def article_link(url, source):
 class ListingPage(Page):
     def __init__(self, url, data):
         self.next_links = []
+        self.link_titles = {}
+        self.anchor = None
         super().__init__(url, data)
 
     def handle_starttag(self, tag, attrs):
         super().handle_starttag(tag, attrs)
         values = dict(attrs)
+        if tag == 'a' and values.get('href'):
+            self.anchor = (urljoin(self.url, values['href']), [])
         if tag in ('a', 'link') and values.get('href'):
             rel = (values.get('rel') or '').lower().split()
             marker = ' '.join((values.get('id') or '', values.get('class') or ''))
             if 'next' in rel or re.search(r'pager-next|blog-pager-older-link|next-page|pagination-next', marker):
                 self.next_links.append(urljoin(self.url, values['href']))
+
+    def handle_data(self, data):
+        super().handle_data(data)
+        if self.anchor:
+            self.anchor[1].append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self.anchor:
+            href, parts = self.anchor
+            title = ' '.join(''.join(parts).split())[:300]
+            if title and title not in {'過去記事','続きを読む','記事','こちら','詳細','Read more'} and len(title) > len(self.link_titles.get(href, '')):
+                self.link_titles[href] = title
+            self.anchor = None
+        super().handle_endtag(tag)
 
 
 def sitemap(data):
@@ -149,7 +167,7 @@ def listing(source, url, network):
         try:
             target = canonical(href)
             if within_site(target, source):
-                links[target] = None
+                links[target] = page.link_titles.get(href) or links.get(target)
         except ValueError:
             continue
     next_links = []
@@ -173,7 +191,7 @@ def listing(source, url, network):
                 raise
             items, total, ended = [], None, False
         return items, list(dict.fromkeys([*next_links, *columns])), not ended
-    items = [{'url': u} for u in links if article_link(u, source)]
+    items = [{'url': u, **({'title': links[u]} if links[u] else {})} for u in links if article_link(u, source)]
     dirs = []
     for target in links:
         parts = urlsplit(target)

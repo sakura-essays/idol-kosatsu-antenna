@@ -241,6 +241,57 @@ class AuthorArchiveTests(unittest.TestCase):
         self.assertIn('archive_released_on', discovered)
         self.assertNotIn('archive_released_on', more_rss)
 
+    def test_person_focus_titleless_comparison_and_generic_reaction(self):
+        from archive_person_focus import assess as focus, hint
+        from autopublication import Classifier
+        classifier = Classifier(self.tax)
+        def judge(title, body):
+            ev = classifier.assess(title, body, origin='page')
+            return focus(classifier, title, body, (), ev)
+        good = judge('ステージを見返して', 'AKB48の前田敦子の視線が一拍遅れる。前田敦子の歌声は抑えた発声で余韻が残る。')
+        self.assertEqual(good['label'], 'A')
+        self.assertTrue(good['person_ids'])
+        bad = judge('前田敦子の誕生日おめでとう', '前田敦子が大好き。AKB48最高。可愛い。')
+        self.assertEqual(bad['label'], 'C')
+        self.assertFalse(bad['person_ids'])
+        self.assertGreater(hint(classifier, '前田敦子の歌唱について')[0], 0)
+        self.assertEqual(hint(classifier, '前田敦子の出演情報')[0], 0)
+
+    def test_person_priority_keeps_unknown_title_fifo_reserve(self):
+        worker = self.archive(self.note)
+        worker.cfg['daily_candidates'] = 16
+        for i in range(8):
+            worker.enqueue('note', [{'url': NOTE+'/n/n'+str(i), 'title':
+                           None if i < 4 else '前田敦子の歌唱について'}])
+        worker.refresh_hints()
+        worker.admit()
+        queued = list(worker.db.execute("SELECT title FROM articles WHERE stage='queued'"))
+        self.assertEqual(len(queued), 4)
+        self.assertEqual(sum(bool(r['title']) for r in queued), 3)
+        self.assertEqual(worker.counters['metadata_person_candidates'], 3)
+
+    def test_central_pending_upgrade_is_bounded_and_race_safe(self):
+        url = NOTE+'/n/n123'
+        self.network.routes[url] = document(url, '前田敦子の歌唱について', POSITIVE)
+        pending = {'url':url,'author_id':'note','title':'前田敦子の歌唱について',
+                   'published_at':DATE,'origin':'author-archive','status':'pending',
+                   'decision':{'method':'automatic'},'reason':'no_verifiable_observation_uncertain',
+                   'archive_review_required':True,'archive_review_reason':'no_verifiable_observation_uncertain'}
+        write(self.root/'state/review.json',[pending])
+        worker = self.archive(self.note)
+        result = worker.run('review', 1)
+        self.assertEqual(result['this_run']['central_person_auto_approved'], 1)
+        worker.run('review', 1)
+        self.assertEqual(self.network.requested.count(url), 1)
+        with patch.dict('os.environ', {'AUTHOR_ARCHIVE_DATABASE':str(self.database)}):
+            changed = {url:dict(pending,status='published')}
+            self.assertEqual(import_outcomes(self.root,changed,[self.note],{})['urls'],[])
+            records = {url:dict(pending)}
+            self.assertEqual(import_outcomes(self.root,records,[self.note],{})['urls'],[url])
+        self.assertNotIn('archive_review_reason',records[url])
+        apply(records,[self.note],[],{},self.tax,settings=self.settings,now=NOW)
+        self.assertEqual(records[url]['status'],'archive')
+
     def test_dated_news_reprint_requires_independent_writing(self):
         report = '短い前置き\n《元記事の見出し》\n' + ('開催日時と出演者一覧を発表した。' * 10)
         credit = '\n（2014/3/19-06:01 スポーツ報知）'

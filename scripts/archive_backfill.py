@@ -91,6 +91,8 @@ def note_list(data, source):
                 continue
             found[url] = {
                 'url': url, 'title': title, 'published_at': date(info.get('publishedAt')),
+                'description': next((fields[k][:1000] for k in ('description','excerpt','lead')
+                                     if isinstance(fields.get(k), str)), ''),
             }
     if not sizes and not found:
         raise ValueError('public note listing unavailable')

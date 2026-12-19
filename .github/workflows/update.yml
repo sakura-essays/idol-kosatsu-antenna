@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: '43 */6 * * *'
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Discover registered writers' archives"]
+    types: [completed]
+    branches: [main]
 permissions:
   contents: write
   pages: write
@@ -15,6 +19,9 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    # Scheduled archives are imported by the normal :43 run. For an explicit
+    # archive launch, import after its checkpoint is actually saved.
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'workflow_dispatch'))
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment:
@@ -54,14 +61,14 @@ jobs:
           print(f"new_feeds={'yes' if new_feeds else 'no'}")
           PY
       - name: Collect feeds, discover authors and recheck articles
-        if: github.event_name != 'push' || steps.migration.outputs.needed == 'yes' || steps.migration.outputs.new_feeds == 'yes'
+        if: (github.event_name != 'push' && github.event_name != 'workflow_run') || steps.migration.outputs.needed == 'yes' || steps.migration.outputs.new_feeds == 'yes'
         run: python scripts/collect.py
       - name: Check person discovery state
         id: person_discovery
         run: |
           PYTHONPATH=scripts python -c 'from pathlib import Path; from feed import read; from person_articles import RULE_VERSION; from person_discovery import STATE; print("needed="+("yes" if read(Path(STATE), {}).get("rule_version") != RULE_VERSION else "no"))' >> "$GITHUB_OUTPUT"
       - name: Discover articles by person name and follow writer archives
-        if: github.event_name != 'push' || steps.person_discovery.outputs.needed == 'yes'
+        if: (github.event_name != 'push' && github.event_name != 'workflow_run') || steps.person_discovery.outputs.needed == 'yes'
         continue-on-error: true
         timeout-minutes: 5
         run: python scripts/person_discovery.py
