@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[];
+window.ANTENNA.authorArticles=[["b03d01350d5f15693fa0","https://note.com/matchjpn_0303/n/n2c17498b843e","【Book】アイドル文化は、日本の宝である。: 推し活とウェルビーイングを考える","matchjpn_0303","2026-12-12T10:16:18+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

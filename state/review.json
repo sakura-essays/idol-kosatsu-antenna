@@ -6138,5 +6138,339 @@
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984717467.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月17日・将棋の日…(No.8871)",
+    "origin": "author-archive",
+    "published_at": "2026-11-17T03:30:46+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 3923,
+        "sentence_count": 242,
+        "interpretation_count": 1,
+        "observation_count": 0,
+        "information_count": 14,
+        "generic_reaction_count": 10,
+        "own_analysis_count": 0,
+        "utility_count": 2,
+        "needs_recheck": true,
+        "judged_at": "2026-12-18T12:32:52.204244+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "eb1a97d5d1a4e83c73413d019fb9409e4e3987faabca4a1e734c6cc274eda3b9",
+      "body_hash": "355d52cbbdbd2b5bc1c6179f691996b91f5b99d69a98d15c66dbe0ad3265e302",
+      "body_length": 3923,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_required": true,
+    "id": "2d7696c35e94ee7e6996",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T06:00:17.881341+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984551901.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月16日・自然薯の日…(No.8870)",
+    "origin": "author-archive",
+    "published_at": "2026-11-16T02:30:48+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3911,
+        "sentence_count": 243,
+        "interpretation_count": 3,
+        "observation_count": 1,
+        "information_count": 26,
+        "generic_reaction_count": 7,
+        "own_analysis_count": 0,
+        "utility_count": 4,
+        "needs_recheck": false,
+        "judged_at": "2026-12-18T21:53:44.333161+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "69eabf20fdc5eea5b987f78937af111d507e1fd0dd98b2aab7e534f189975cc0",
+      "body_hash": "fd1c23b0e5ca0940fdc1131d8bbe6ca7a5d7b8ecd8ac0f56ad0f32da423fa02f",
+      "body_length": 3911,
+      "classification": {
+        "group_ids": [
+          "nmb48",
+          "ske48",
+          "stu48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "6bd7fb3d3aa244c38856",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "nmb48",
+      "ske48",
+      "stu48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-19T06:00:17.881857+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984541641.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月15日・きものの日…(No.8869)",
+    "origin": "author-archive",
+    "published_at": "2026-11-15T05:45:46+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 5070,
+        "sentence_count": 299,
+        "interpretation_count": 6,
+        "observation_count": 5,
+        "information_count": 16,
+        "generic_reaction_count": 7,
+        "own_analysis_count": 0,
+        "utility_count": 7,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T05:00:01.886428+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "7ca64cc7c61d26df7f344d928e226d9d0ce0efee06123186657eca6ecec684bf",
+      "body_hash": "6ee0adf23d4caadd8a111232c17562738ef3687957d3eaa4da7cb62dba44d535",
+      "body_length": 5070,
+      "classification": {
+        "group_ids": [
+          "hinatazaka46",
+          "nmb48"
+        ],
+        "category_ids": [
+          "48",
+          "sakamichi"
+        ],
+        "member_ids": [
+          "kosaka-nao"
+        ],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "69c632c39046c1ac0fc2",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "hinatazaka46",
+      "nmb48"
+    ],
+    "member_ids": [
+      "kosaka-nao"
+    ],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-19T06:00:17.884045+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/youyouikouyo/entry-12984675963.html",
+    "author_id": "auto-a3cd137062a65a51",
+    "title": "ミスドのポケモンドーナツ食べてきた！",
+    "origin": "author-archive",
+    "published_at": "2026-11-16T06:38:55+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 223,
+        "sentence_count": 13,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-17T21:59:27.903342+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "950447f3ec4c4f3be5cfdcb295fd408c06dfb7cf5678aec826899a3ce1c52bfe",
+      "body_hash": "c6939edf248081bf968360a236c65320179c614ec13b75d8e44e6ea362b888a5",
+      "body_length": 223,
+      "classification": {
+        "group_ids": [
+          "hkt48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_required": true,
+    "id": "9ae716758b22116dee7a",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T06:00:17.884539+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]
