@@ -7402,5 +7402,194 @@
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/jokerextreme/entry-12958388324.html",
+    "author_id": "auto-017dec188781297c",
+    "title": "【なぜ？】STU48福田朱里の「お弁当ポスト」がバズる！",
+    "origin": "author-archive",
+    "published_at": "2026-03-02T08:30:30+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3393,
+        "sentence_count": 92,
+        "interpretation_count": 10,
+        "observation_count": 1,
+        "information_count": 3,
+        "generic_reaction_count": 13,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T14:34:32.908347+00:00"
+      },
+      "legacy_reason": "original_person_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "7a6a1c57159831b5d5ecf7ed04e3d1f58817104e57c9cd0bde474aeb0f455083",
+      "body_hash": "bdb84bcc39b95d4af7ffebe785447b3e9e37a71be368b544b004f09a75bd156f",
+      "body_length": 3393,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "klp48",
+          "stu48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "B",
+        "person_ids": [],
+        "candidates": [
+          "p-a94a84e62cc538e034"
+        ],
+        "reason": "person_centrality_or_quality_uncertain",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "bdb84bcc39b95d4af7ffebe785447b3e9e37a71be368b544b004f09a75bd156f",
+        "full_public_body_hash": "bdb84bcc39b95d4af7ffebe785447b3e9e37a71be368b544b004f09a75bd156f"
+      }
+    },
+    "archive_review_reason": "archive_person_focus_needs_confirmation",
+    "archive_review_required": true,
+    "id": "25b08389743d66237011",
+    "status": "pending",
+    "reason": "archive_person_focus_needs_confirmation",
+    "group_ids": [
+      "akb48",
+      "klp48",
+      "stu48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_person_focus_needs_confirmation",
+      "decided_at": "2026-12-19T14:48:09.342376+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984171317.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月11日・鮭の日…(No.8865)",
+    "origin": "author-archive",
+    "published_at": "2026-11-11T04:00:43+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 3397,
+        "sentence_count": 211,
+        "interpretation_count": 1,
+        "observation_count": 1,
+        "information_count": 15,
+        "generic_reaction_count": 3,
+        "own_analysis_count": 0,
+        "utility_count": 3,
+        "needs_recheck": true,
+        "judged_at": "2026-12-19T14:34:32.774629+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "9c2ff1a4db37ecfb4fda90f379dce2924964046a56bac1c66df1213c9af2e568",
+      "body_hash": "b47cc6f71112491df67964b2b3f6b00a1db486bf78bf8f0b8311f096445358e3",
+      "body_length": 3397,
+      "classification": {
+        "group_ids": [
+          "stu48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "C",
+        "person_ids": [],
+        "candidates": [],
+        "reason": "no_established_person_subject",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "b47cc6f71112491df67964b2b3f6b00a1db486bf78bf8f0b8311f096445358e3",
+        "full_public_body_hash": "b47cc6f71112491df67964b2b3f6b00a1db486bf78bf8f0b8311f096445358e3"
+      }
+    },
+    "archive_review_required": true,
+    "id": "21847498a430bf60e519",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T14:48:09.343059+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]
