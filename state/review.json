@@ -24,7 +24,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-19T06:16:18.306086+00:00"
+        "judged_at": "2026-12-19T12:52:59.017978+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -66,7 +66,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-19T11:48:37.430859+00:00",
+      "decided_at": "2026-12-19T13:00:14.239360+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -156,7 +156,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-19T06:11:09.855578+00:00"
+        "judged_at": "2026-12-19T12:54:27.380981+00:00"
       },
       "legacy_reason": "original_person_commentary",
       "version": "eligibility-3.0",
@@ -212,7 +212,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-19T11:48:47.008994+00:00",
+      "decided_at": "2026-12-19T13:00:21.821913+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -386,7 +386,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-19T11:49:03.451520+00:00",
+      "decided_at": "2026-12-19T13:00:34.615841+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -7032,6 +7032,204 @@
       "method": "automatic",
       "reason": "archive_mixed_diary_needs_confirmation",
       "decided_at": "2026-12-19T06:07:58.544884+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/jokerextreme/entry-12959547250.html",
+    "author_id": "auto-017dec188781297c",
+    "title": "AKB48がバズリズムで伊藤百花センター新曲を披露！",
+    "origin": "author-archive",
+    "published_at": "2026-03-12T22:00:29+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 3174,
+        "sentence_count": 99,
+        "interpretation_count": 9,
+        "observation_count": 2,
+        "information_count": 3,
+        "generic_reaction_count": 14,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T06:04:49.650688+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "d2480369eb1ff671bd8ea12ecf3245662e87567c7211a5881c57fb872645049f",
+      "body_hash": "fd1f3854420eef18d249fea7d881106eed68970808095ca17a2410a21ff5c608",
+      "body_length": 3174,
+      "classification": {
+        "group_ids": [
+          "akb48",
+          "stu48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "member",
+          "music"
+        ]
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "B",
+        "person_ids": [],
+        "candidates": [
+          "p-e155bc076a2fecfaaa"
+        ],
+        "reason": "person_centrality_or_quality_uncertain",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "fd1f3854420eef18d249fea7d881106eed68970808095ca17a2410a21ff5c608",
+        "full_public_body_hash": "fd1f3854420eef18d249fea7d881106eed68970808095ca17a2410a21ff5c608"
+      }
+    },
+    "archive_review_reason": "archive_person_focus_needs_confirmation",
+    "archive_review_required": true,
+    "id": "03bfd447d53f12e0643a",
+    "status": "pending",
+    "reason": "archive_person_focus_needs_confirmation",
+    "group_ids": [
+      "akb48",
+      "stu48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "member",
+      "music"
+    ],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_person_focus_needs_confirmation",
+      "decided_at": "2026-12-19T13:00:38.429329+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984342722.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月13日・チーかまの日…(No.8867)",
+    "origin": "author-archive",
+    "published_at": "2026-11-13T04:00:38+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4594,
+        "sentence_count": 289,
+        "interpretation_count": 3,
+        "observation_count": 1,
+        "information_count": 14,
+        "generic_reaction_count": 5,
+        "own_analysis_count": 0,
+        "utility_count": 6,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T06:04:50.557022+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "626c1b7c049a60bfac3b5cf97787c10ccba60d31103d88ff1e93647a06e4201b",
+      "body_hash": "7b4baaa9e4e875d4534669e4f56f7bfddd3078ac8bc7c0c1a0d014537672b281",
+      "body_length": 4594,
+      "classification": {
+        "group_ids": [
+          "hkt48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "C",
+        "person_ids": [],
+        "candidates": [],
+        "reason": "no_established_person_subject",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "7b4baaa9e4e875d4534669e4f56f7bfddd3078ac8bc7c0c1a0d014537672b281",
+        "full_public_body_hash": "7b4baaa9e4e875d4534669e4f56f7bfddd3078ac8bc7c0c1a0d014537672b281"
+      }
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "6597ede17244d487496a",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "hkt48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-19T13:00:38.430006+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
