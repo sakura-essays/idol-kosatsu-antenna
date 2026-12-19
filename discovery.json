@@ -53,41 +53,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T14:33:51.443702+00:00",
-  "last_success": "2026-12-19T14:33:51.443702+00:00",
-  "registered_sources": 2401,
+  "run_at": "2026-12-19T14:44:27.948070+00:00",
+  "last_success": "2026-12-19T14:44:27.948070+00:00",
+  "registered_sources": 2419,
   "sources": {
-    "active": 131,
-    "complete": 85,
-    "limited": 28,
-    "unavailable": 13,
-    "unstarted": 2144
+    "active": 135,
+    "complete": 90,
+    "limited": 30,
+    "unavailable": 14,
+    "unstarted": 2150
   },
   "articles": {
     "deferred_pending": 109,
     "excluded": 644,
     "pending": 80,
     "published": 81,
+    "queued": 56,
     "recent": 44,
     "redirect": 11,
     "retry": 191,
-    "staged": 2934,
+    "staged": 3057,
     "uncertain": 25
   },
-  "cumulative_discovered": 1185,
-  "cumulative_unique_urls_detected": 4119,
+  "cumulative_discovered": 1241,
+  "cumulative_unique_urls_detected": 4298,
   "cumulative_reviewed": 983,
-  "cumulative_duplicates": 3665,
+  "cumulative_duplicates": 3775,
   "approved_for_automatic_publication": 81,
   "published_in_catalog": 71,
   "pending_in_central_queue": 84,
-  "new_pending_budget_remaining": 0,
+  "new_pending_budget_remaining": 2,
   "catalog_import_cursor": 158,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 78,
-      "attempts": 78
+      "successes": 86,
+      "attempts": 86
     },
     {
       "medium": "blogger",
@@ -101,8 +102,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 155,
-      "attempts": 168
+      "successes": 161,
+      "attempts": 174
     },
     {
       "medium": "livedoor",
@@ -111,18 +112,18 @@
     },
     {
       "medium": "note",
-      "successes": 121,
-      "attempts": 121
+      "successes": 126,
+      "attempts": 126
     },
     {
       "medium": "publisher",
-      "successes": 87,
-      "attempts": 277
+      "successes": 90,
+      "attempts": 288
     },
     {
       "medium": "website",
       "successes": 0,
-      "attempts": 2
+      "attempts": 4
     },
     {
       "medium": "wordpress",
@@ -131,6 +132,55 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-d83b77746dd62dea",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2027-02-02T14:44:27.948070+00:00"
+    },
+    {
+      "id": "writer-c83b352a88c1acf9",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2026-12-19T20:44:27.948070+00:00"
+    },
+    {
+      "id": "writer-376be9deba78c537",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2027-02-02T14:44:27.948070+00:00"
+    },
+    {
+      "id": "archive-15fec23192e491d7",
+      "medium": "website",
+      "error": "HTTP 403",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2027-01-02T14:44:27.948070+00:00"
+    },
+    {
+      "id": "writer-b8051864ecdcd06b",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2026-12-20T02:44:27.948070+00:00"
+    },
+    {
+      "id": "writer-8e66194f9e130ec5",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2027-02-02T14:44:27.948070+00:00"
+    },
+    {
+      "id": "writer-462df2fc6aafe950",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T14:44:27.948070+00:00",
+      "next": "2026-12-20T02:44:27.948070+00:00"
+    },
     {
       "id": "hello-bc096dde88705a0e",
       "medium": "hatena",
@@ -186,55 +236,6 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-19T11:54:33.790971+00:00",
       "next": "2026-12-19T17:54:33.790971+00:00"
-    },
-    {
-      "id": "writer-6e6b7b4c6c9544a7",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T11:54:33.790971+00:00",
-      "next": "2026-12-19T17:54:33.790971+00:00"
-    },
-    {
-      "id": "writer-da1f64dd34a11700",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T06:04:04.614754+00:00",
-      "next": "2027-02-02T06:04:04.614754+00:00"
-    },
-    {
-      "id": "writer-405839775ee19dec",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T06:04:04.614754+00:00",
-      "next": "2027-02-02T06:04:04.614754+00:00"
-    },
-    {
-      "id": "writer-2fac9748aef611ba",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T06:04:04.614754+00:00",
-      "next": "2027-02-02T06:04:04.614754+00:00"
-    },
-    {
-      "id": "writer-ae071a71b8349488",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T06:04:04.614754+00:00",
-      "next": "2026-12-19T18:04:04.614754+00:00"
-    },
-    {
-      "id": "writer-a60419020e4e659e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2027-02-02T05:57:48.030259+00:00"
-    },
-    {
-      "id": "writer-8c2ba6e07babea48",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2027-02-02T05:57:48.030259+00:00"
     }
   ],
   "recent_article_errors": [
@@ -312,24 +313,13 @@
   },
   "this_run": {
     "sources_selected": 18,
-    "listing_attempts": 36,
-    "duplicates": 289,
-    "listing_successes": 26,
-    "new_urls_staged": 62,
+    "listing_attempts": 32,
+    "duplicates": 110,
+    "listing_successes": 22,
+    "new_urls_staged": 179,
     "sources_attempted": 18,
     "discovered": 56,
-    "metadata_person_candidates": 8,
-    "central_person_candidates": 0,
-    "pending": 2,
-    "unavailable": 53,
-    "reviewed": 28,
-    "deferred_pending": 11,
-    "person_B": 7,
-    "recent": 2,
-    "excluded": 11,
-    "person_C": 17,
-    "uncertain": 2,
-    "published": 2,
+    "metadata_person_candidates": 13,
     "sources_with_listing_or_sitemap": 18
   }
 }
