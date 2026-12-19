@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8c9d68d04a1c0d6fe048","https://note.com/romance_rocket_/n/ncceaf1b74002","世界のロマンスロケット歌詞比較","romance_rocket_","2023-10-25T15:09:39+00:00",["akb48","jkt48","ske48","snh48"],[],[],["48","overseas"],[],null,null,null,null,null,null,null,null,"A"]];

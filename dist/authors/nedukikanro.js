@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5aa1c8f82a4adb084e15","https://note.com/nedukikanro/n/nd76ad7dcbef8","ニアジョイ(≒JOY)　2nd『初恋シンデレラ』 MV感想","nedukikanro","2024-10-05T08:10:51+00:00",["equal-love","nearly-joy"],[],[],["jp-female"],["music"]]];

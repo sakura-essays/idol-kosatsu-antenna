@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f803807ecfda31b7254b","https://note.com/dakupee/n/nfe908419984c","ライブレポ＠BE:FIRST Masterplan 2024年4月21日京セラドーム","dakupee","2024-08-06T22:42:55+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

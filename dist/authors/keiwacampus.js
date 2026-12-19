@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a8765c6b7f5bdef09f04","https://note.com/keiwacampus/n/nddf1f4f01b93","「時の流れに身をまかせ」を現代風にアレンジ:SNH48 7SENSES「我只在乎你」｜敬和キャンパスレポ","keiwacampus","2022-05-10T14:22:39+00:00",["snh48"],[],[],["overseas"],[],null,null,null,null,null,null,null,null,"B"]];

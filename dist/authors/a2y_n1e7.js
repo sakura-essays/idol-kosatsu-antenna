@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6e4ca16acb64fd27eceb","https://note.com/a2y_n1e7/n/n76069bd38b2a","音楽と高見文寧と僕","a2y_n1e7","2025-12-17T19:46:08+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

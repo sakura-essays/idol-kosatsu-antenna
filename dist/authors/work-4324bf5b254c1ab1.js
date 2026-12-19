@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4266c036d9db5cdf6719","https://japanesepoplyrics.hatenablog.com/entry/2019/09/02/211606","ピンク・レディー「ＵＦＯ」・・・〈それでもいいわ〉という生存戦略","work-4324bf5b254c1ab1","2019-09-02",["pink-lady"],[],["work-pink-lady-ufo"],["jp-female"],["music","performance"]]];

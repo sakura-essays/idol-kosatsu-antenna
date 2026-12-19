@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["798f84a5a51b35657cc4","https://note.com/candy_owl6889/n/n4909b2ca500a","BESTYの母をROCK IN JAPAN FES 2025に連れて行きました。","candy_owl6889","2025-10-17T01:24:33+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];

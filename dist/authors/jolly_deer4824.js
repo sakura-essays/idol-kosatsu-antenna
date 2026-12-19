@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7cb6565764febc74cb28","https://note.com/jolly_deer4824/n/n82517882d391","高見文寧さんのモアナ2エンドソング　奥行きを与える声とは","jolly_deer4824","2026-02-05T09:58:29+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

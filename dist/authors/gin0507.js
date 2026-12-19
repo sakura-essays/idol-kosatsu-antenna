@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e217e0f516e322650424","https://note.com/gin0507/n/n1e1276c03514","BE:FIRST 1st One Man Tour “BE:1” 2022-2023　12月6日 東京参戦感想！","gin0507","2022-12-06T16:41:48+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

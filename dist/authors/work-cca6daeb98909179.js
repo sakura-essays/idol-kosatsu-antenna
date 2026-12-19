@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d64d3e6731d94e5e0999","https://japanesepops.hatenablog.com/entry/024_SPEED","義務教育と大人の恋愛","work-cca6daeb98909179","2019-07-31",["speed"],[],["work-speed-steady"],["jp-female"],["music","performance","history"]]];

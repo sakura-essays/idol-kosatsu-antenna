@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e424addd200d935ccea9","https://tabunsakatsu.hatenablog.com/entry/2020/11/29/213826","光GENJI 初期シングル楽曲における「イ」の母音 ――「STAR LIGHT」から「太陽がいっぱい」まで","auto-aa1cf9ec3da1bd4d","2020-11-29T12:38:26+00:00",["hikaru-genji"],[],["work-hikaru-genji-star-light"],["starto"],["music"],null,null,null,null,null,null,null,null,"A"]];

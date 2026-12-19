@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["21b6900c49d55faa3ca9","https://ameblo.jp/king-purinn/entry-12953780860.html","ランドリンの平野紫耀くんの広告に癒される","auto-3967954e295d4b80","2026-01-18T06:00:53+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

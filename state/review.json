@@ -7233,5 +7233,174 @@
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984256932.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月12日・「四季」の日…(No.8866)",
+    "origin": "author-archive",
+    "published_at": "2026-11-12T05:30:23+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "uncertain",
+        "eligibility": "uncertain",
+        "rule": "subject_not_established",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 3668,
+        "sentence_count": 234,
+        "interpretation_count": 2,
+        "observation_count": 1,
+        "information_count": 23,
+        "generic_reaction_count": 10,
+        "own_analysis_count": 0,
+        "utility_count": 4,
+        "needs_recheck": true,
+        "judged_at": "2026-12-19T11:55:16.622882+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "7901f9ae9d3ff77987faaa35ada07c529b4985b7674f1dbb3212edc1091781ab",
+      "body_hash": "aba0dfc7471e95a712bca2c73059903a8c88ad7e2855fe46db78ebc2b11768d5",
+      "body_length": 3668,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "pending",
+      "reason": "subject_not_established",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "C",
+        "person_ids": [],
+        "candidates": [],
+        "reason": "no_established_person_subject",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "aba0dfc7471e95a712bca2c73059903a8c88ad7e2855fe46db78ebc2b11768d5",
+        "full_public_body_hash": "aba0dfc7471e95a712bca2c73059903a8c88ad7e2855fe46db78ebc2b11768d5"
+      }
+    },
+    "archive_review_required": true,
+    "id": "859b63205839ee0488f6",
+    "status": "pending",
+    "reason": "subject_not_established",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "subject_not_established",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "subject_not_established",
+      "decided_at": "2026-12-19T14:45:27.964259+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/youyouikouyo/entry-12984564234.html",
+    "author_id": "auto-a3cd137062a65a51",
+    "title": "日曜お昼の流浪の番組マシュガのお時間です！今回はオールマイティ梁瀬鈴雅回！",
+    "origin": "author-archive",
+    "published_at": "2026-11-15T04:45:33+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "E",
+        "relevance": "related",
+        "eligibility": "uncertain",
+        "rule": "no_verifiable_observation_uncertain",
+        "confidence": "low",
+        "body_status": "public_body",
+        "body_length": 381,
+        "sentence_count": 21,
+        "interpretation_count": 0,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-18T05:09:23.213356+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "bc798f716fe7394d0a77e2561f17180afcdbd9c081113592d5816b5ff70bad21",
+      "body_hash": "488f4e867026e6da3328a02d8dae959a3e38f42f29e801a2bae921b2140a080e",
+      "body_length": 381,
+      "classification": {
+        "group_ids": [
+          "hkt48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "media"
+        ]
+      },
+      "result": "pending",
+      "reason": "no_verifiable_observation_uncertain",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "archive_review_required": true,
+    "id": "190a662153898e520bad",
+    "status": "pending",
+    "reason": "no_verifiable_observation_uncertain",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "E",
+      "rule": "no_verifiable_observation_uncertain",
+      "body_status": "public_body",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "no_verifiable_observation_uncertain",
+      "decided_at": "2026-12-19T14:45:27.964986+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]

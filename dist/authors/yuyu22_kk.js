@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["f5bcca31cc606b0c7772","https://note.com/yuyu22_kk/n/ndb5cc842d896","多言語×アイドルオタク。48グループの海外支店について語らせてほしい。","yuyu22_kk","2026-01-11T07:50:08+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

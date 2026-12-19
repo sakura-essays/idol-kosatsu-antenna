@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["06baafb56fba74263e70","https://note.com/9_aya/n/n315ee696ae5a","monologue(创造营2021)","9_aya","2021-12-26T10:52:41+00:00",["jo1"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

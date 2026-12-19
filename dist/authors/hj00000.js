@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["84d9c834d58539d85722","https://note.com/hj00000/n/n799d5091bda0","アイドル楽曲大賞2025に投票しました","hj00000","2025-12-04T13:56:56+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

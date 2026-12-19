@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["057a21b6221dc593e742","https://note.com/noble_bear168/n/nedb430185c24","『仮面舞踏会』と『君だけに』","noble_bear168","2025-02-25T16:51:11+00:00",["shonentai"],[],["work-shonentai-205ebffa52","work-shonentai-3bf4329b2c"],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d8318608c2aedc2cff41","https://note.com/yuta_k_number_i/n/n36441d99ea28","歌詞で見るNumber_iの想い","yuta_k_number_i","2025-05-11T12:18:24+00:00",["number-i"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];

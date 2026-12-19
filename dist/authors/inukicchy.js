@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0c70c5d9ec24ea98ffb5","https://note.com/inukicchy/n/n8f9467ee8a6d","届け！新潟・古町から日本全国へ！至極のアイドルポップス 「ファルセット」/ RYUTist","inukicchy","2020-07-26T07:08:39+00:00",["arashi","buono","c-ute","momoclo","negicco","ryutist","sakura-gakuin"],[],[],["hello","jp-female","stapla","stardust","starto"],[],null,null,null,null,null,null,null,null,"A"]];

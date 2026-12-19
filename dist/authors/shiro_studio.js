@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["99af2cea36751a0da93b","https://note.com/shiro_studio/n/n00c5801f48e3","光GENJIはバブルの世に愛を伝える「キリスト」だった説。","shiro_studio","2019-10-09T00:46:56+00:00",["hikaru-genji"],[],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

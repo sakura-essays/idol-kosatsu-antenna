@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cc5a584b6afff8d2f9f0","https://note.com/13weekslaterep/n/n938095c5575f","ピンク・レディーの強烈すぎる「変な」名曲たちレビュー","13weekslaterep","2025-10-24T19:44:20+00:00",["pink-lady"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

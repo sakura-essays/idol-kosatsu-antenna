@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1e532f09bb2c4e96d9a5","https://closedeyevisuals.hatenablog.com/entry/2022/12/30/225527","【2022年・下半期ベストアルバム】","auto-c75a580226416dc7","2022-12-30T13:55:27+00:00",["ryutist"],[],[],["jp-female"],["music"],null,null,null,null,null,null,null,null,"A"]];

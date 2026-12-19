@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["14e7cae24fc0a9242d2a","https://note.com/chobico914/n/n58b89033112d","遂に推しが来日公演をした話とそれに伴うオタ活奮闘記②","chobico914","2023-12-13T09:33:44+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a78a1e256725026ce8d5","https://note.com/lionote22/n/n4d9da2fad415","シャチの中で一番好きな“アルバム”かもなって話。TEAM SHACHI『笑う門には服着る』ライナーノーツ","lionote22","2024-02-26T14:57:55+00:00",["festive","fruits-zipper","team-shachi"],["honoka-akimoto"],[],["jp-female","stapla","stardust"],["music"]]];
