@@ -6472,5 +6472,205 @@
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/jokerextreme/entry-12960037746.html",
+    "author_id": "auto-017dec188781297c",
+    "title": "AKB48新センター伊藤百花がサンジャポ単独出演！",
+    "origin": "author-archive",
+    "published_at": "2026-03-17T09:00:07+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 2690,
+        "sentence_count": 82,
+        "interpretation_count": 5,
+        "observation_count": 1,
+        "information_count": 6,
+        "generic_reaction_count": 16,
+        "own_analysis_count": 1,
+        "utility_count": 1,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T05:58:30.839138+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "423cc4e19c55f9fb3a2ef441cc68de6be8c6156fceb93f80f7e74a69613e9a03",
+      "body_hash": "0a283e91ca72244ed7299ab3da2e828329536e4613a5e6b2cd2c6ff59031778b",
+      "body_length": 2690,
+      "classification": {
+        "group_ids": [
+          "akb48"
+        ],
+        "category_ids": [
+          "48"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": [
+          "member"
+        ]
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "B",
+        "person_ids": [],
+        "candidates": [
+          "p-e155bc076a2fecfaaa"
+        ],
+        "reason": "person_centrality_or_quality_uncertain",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "0a283e91ca72244ed7299ab3da2e828329536e4613a5e6b2cd2c6ff59031778b",
+        "full_public_body_hash": "0a283e91ca72244ed7299ab3da2e828329536e4613a5e6b2cd2c6ff59031778b"
+      }
+    },
+    "archive_review_reason": "archive_person_focus_needs_confirmation",
+    "archive_review_required": true,
+    "id": "3b759a8e6f33505ad735",
+    "status": "pending",
+    "reason": "archive_person_focus_needs_confirmation",
+    "group_ids": [
+      "akb48"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48"
+    ],
+    "topic_ids": [
+      "member"
+    ],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_person_focus_needs_confirmation",
+      "decided_at": "2026-12-19T06:07:58.544074+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
+  },
+  {
+    "url": "https://ameblo.jp/bobby-kay/entry-12984436410.html",
+    "author_id": "auto-96faae2619897953",
+    "title": "11月14日・いい石の日…(No.8868)",
+    "origin": "author-archive",
+    "published_at": "2026-11-14T04:30:30+00:00",
+    "first_seen_at": "2026-12-16T07:51:11.163163+00:00",
+    "page_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "B",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "specific_observation",
+        "confidence": "high",
+        "body_status": "public_body",
+        "body_length": 4174,
+        "sentence_count": 258,
+        "interpretation_count": 0,
+        "observation_count": 1,
+        "information_count": 26,
+        "generic_reaction_count": 4,
+        "own_analysis_count": 0,
+        "utility_count": 6,
+        "needs_recheck": false,
+        "judged_at": "2026-12-19T05:58:32.113182+00:00"
+      },
+      "legacy_reason": "insufficient_context",
+      "version": "eligibility-3.0",
+      "title_hash": "64154afa763edf7096e6d63b5a392e645f01a7e1a6537b8532e4ade99205c0a9",
+      "body_hash": "4fc25d2684028f43a6ee965edf1999a202535eeadc5fea0379b25bc3bc62cf41",
+      "body_length": 4174,
+      "classification": {
+        "group_ids": [
+          "nmb48",
+          "nogizaka46",
+          "sakurazaka46"
+        ],
+        "category_ids": [
+          "48",
+          "sakamichi"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": [],
+        "topic_ids": []
+      },
+      "result": "published",
+      "reason": "specific_observation",
+      "origin": "page",
+      "truncated": false,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+      "person_focus": {
+        "version": 1,
+        "label": "C",
+        "person_ids": [],
+        "candidates": [],
+        "reason": "no_established_person_subject",
+        "topic_ids": [],
+        "evidence_count": 0,
+        "body_hash": "4fc25d2684028f43a6ee965edf1999a202535eeadc5fea0379b25bc3bc62cf41",
+        "full_public_body_hash": "4fc25d2684028f43a6ee965edf1999a202535eeadc5fea0379b25bc3bc62cf41"
+      }
+    },
+    "archive_review_reason": "archive_mixed_diary_needs_confirmation",
+    "archive_review_required": true,
+    "id": "44942d09b7337702f210",
+    "status": "pending",
+    "reason": "archive_mixed_diary_needs_confirmation",
+    "group_ids": [
+      "nmb48",
+      "nogizaka46",
+      "sakurazaka46"
+    ],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [
+      "48",
+      "sakamichi"
+    ],
+    "topic_ids": [],
+    "auto_candidate": "pending",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "B",
+      "rule": "specific_observation",
+      "body_status": "public_body",
+      "needs_recheck": false,
+      "legacy_visible": false
+    },
+    "decision": {
+      "result": "pending",
+      "method": "automatic",
+      "reason": "archive_mixed_diary_needs_confirmation",
+      "decided_at": "2026-12-19T06:07:58.544884+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new"
   }
 ]
