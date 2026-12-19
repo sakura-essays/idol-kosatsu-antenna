@@ -257,6 +257,30 @@ class AuthorArchiveTests(unittest.TestCase):
         self.assertGreater(hint(classifier, '前田敦子の歌唱について')[0], 0)
         self.assertEqual(hint(classifier, '前田敦子の出演情報')[0], 0)
 
+    def test_person_focus_title_anchored_surname_and_transcript(self):
+        from archive_person_focus import assess as focus
+        from autopublication import Classifier
+        c = Classifier(self.tax)
+        title = '前田敦子の表現について'
+        body = 'AKB48で前田さんの歌声が揺れる。前田さんの表情が変わる理由は視線の動きだと思う。前田さんの発言にも変化がある。'
+        ev = c.assess(title,body,origin='page')
+        self.assertEqual(focus(c,title,body,(),ev)['label'],'A')
+        transcript = 'ラジオのコメントを文字起こししました。'+body
+        ev = c.assess(title,transcript,origin='page')
+        self.assertEqual(focus(c,title,transcript,(),ev)['label'],'C')
+
+    def test_person_archive_duplicate_body_without_duplicate_url(self):
+        worker = self.archive(self.note)
+        first, second = NOTE+'/n/n123', NOTE+'/n/n456'
+        body = POSITIVE * 5
+        for url in (first,second):
+            self.network.routes[url] = document(url,'前田敦子の歌唱について',body)
+            worker.enqueue('note',[{'url':url}])
+        worker.admit()
+        report = worker.run('review',1)
+        self.assertEqual(report['this_run']['body_duplicates'],1)
+        self.assertEqual(report['articles']['published'],1)
+
     def test_person_priority_keeps_unknown_title_fifo_reserve(self):
         worker = self.archive(self.note)
         worker.cfg['daily_candidates'] = 16

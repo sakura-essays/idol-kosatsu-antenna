@@ -297,6 +297,16 @@ class Archive:
                 if name not in cols:
                     self.db.execute(f'ALTER TABLE articles ADD COLUMN {name} {typ}')
             self.db.execute('CREATE INDEX IF NOT EXISTS archive_person_hint ON articles(stage, person_hint, id)')
+        # Compact AI spot-review history is bound to the machine body hash;
+        # it never changes the general editorial result or administrator hold.
+        with self.db:
+            for url, audit in cfg.get('person_focus_audits', {}).items():
+                row = self.db.execute('SELECT person_focus FROM articles WHERE url=?',(url,)).fetchone()
+                if row and row['person_focus']:
+                    focus = json.loads(row['person_focus'])
+                    if focus.get('full_public_body_hash') == audit.get('machine_body_hash') and not focus.get('ai_audit'):
+                        focus['ai_audit'] = {k:audit[k] for k in ('label','reason','checked_at','scope')}
+                        self.db.execute('UPDATE articles SET person_focus=? WHERE url=?',(encoded(focus),url))
         self.pending = len(read(root / 'state/review.json', [])) + self.scalar(
             "SELECT count(*) FROM outcomes WHERE stage='pending'")
         self.pending_budget = self.pressure()
@@ -578,6 +588,14 @@ class Archive:
                 self.oldest(ident, record['published_at'], url)
                 self.db.execute('UPDATE articles SET title=?,published=? WHERE id=?',
                                 (record['title'], record['published_at'], task['id']))
+            ev = (record or {}).get('page_evidence', {})
+            digest = ev.get('body_hash')
+            if stage == 'published' and digest and ev.get('body_length', 0) >= 120:
+                same = self.scalar("SELECT count(*) FROM articles WHERE author=? AND id<>? AND stage='published' AND json_extract(person_focus,'$.body_hash')=?",
+                                   (ident, task['id'], digest))
+                if same or self.index.has_body(ident, digest):
+                    stage, reason = 'duplicate', 'same_author_identical_public_body'
+                    self.counters['body_duplicates'] += 1
             self.counters['reviewed'] += stage not in {'duplicate', 'redirect'}
             self.counters[stage] += 1
             if stage == 'pending' and self.pending_budget <= 0:
@@ -746,7 +764,7 @@ class Archive:
         audit = {}
         for label in ('A','B','C'):
             audit[label] = [{'id': r['id'], 'title': r['title'], 'classification': json.loads(r['person_focus'])['reason']}
-                            for r in self.db.execute("SELECT id,title,person_focus FROM articles WHERE json_extract(person_focus,'$.label')=? ORDER BY id DESC LIMIT 3",(label,))]
+                            for r in self.db.execute("SELECT id,title,person_focus FROM articles WHERE json_extract(person_focus,'$.label')=? AND json_extract(person_focus,'$.ai_audit') IS NULL ORDER BY id DESC LIMIT 3",(label,))]
         return {'person_focus': {'cumulative': focus_counts, 'approved_people': dict(focus_people.most_common(20)),
                                  'audit_sample': audit, 'ai_reviews': 0},
                 'run_at': self.stamp, 'last_success': self.get('last_success'),

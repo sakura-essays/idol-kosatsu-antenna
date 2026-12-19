@@ -13,5 +13,83 @@
   "note_sitemap_refresh_days": 14,
   "seconds_per_phase": 240,
   "request_interval": 1.0,
-  "workers": 8
+  "workers": 8,
+  "person_focus_audits": {
+    "https://ameblo.jp/jokerextreme/entry-12964059651.html": {
+      "article_id": 213,
+      "label": "C",
+      "machine_body_hash": "61b056c131251c07b665725af1f6d273a4333c08436ddee5cc71329e33cbbee6",
+      "person_ids": [
+        "p-e155bc076a2fecfaaa",
+        "p-fe73f943a92c936526"
+      ],
+      "reason": "関連段落は番組の反応・出演予定中心で、人物固有の比較分析は確認できず。",
+      "checked_at": "2026-12-19T06:02:25.253689+00:00",
+      "scope": "related_paragraphs_only"
+    },
+    "https://ameblo.jp/jokerextreme/entry-12961046426.html": {
+      "article_id": 220,
+      "label": "C",
+      "machine_body_hash": "fad999fb091ae019a3ced355c2a172cfd71db203f61e76208c483774db911cda",
+      "person_ids": [
+        "p-eea3ed0eb79d1e3f96"
+      ],
+      "reason": "スポーツ特番の結果・発言紹介、応援の感想が中心。人物論としての具体的分析は確認できず。",
+      "checked_at": "2026-12-19T06:02:25.253723+00:00",
+      "scope": "related_paragraphs_only"
+    },
+    "https://ameblo.jp/karen0925/entry-12400610006.html": {
+      "article_id": 3643,
+      "label": "B",
+      "machine_body_hash": "6daccd1d384e8e2911844b5478d443ab8ef71f71c7e2acb7eb9ef16d3fb86598",
+      "person_ids": [
+        "sakurai-sho"
+      ],
+      "reason": "確認した関連段落はプロフィール・好意中心。後半を確認できていないため保留。",
+      "checked_at": "2026-12-19T06:02:25.253771+00:00",
+      "scope": "related_paragraphs_only"
+    },
+    "https://note.com/pinkfukuming/n/n1a7334432889": {
+      "article_id": 2396,
+      "label": "C",
+      "machine_body_hash": "49c9ab7f2db18106a2c134c74aab9e3ad33a4eab762a2aeeb169c50b8b66fff6",
+      "person_ids": [
+        "matsuda-seiko"
+      ],
+      "reason": "楽曲構成・転調・制作意図の考察が中心。歌手の人物・表現論としては承認しない。一般考察は別判定。",
+      "checked_at": "2026-12-19T06:02:25.253808+00:00",
+      "scope": "related_paragraphs_only"
+    },
+    "https://akeras.hatenablog.com/entry/2017/12/18/132210": {
+      "article_id": 3719,
+      "label": "C",
+      "machine_body_hash": "1127670912e05a3f66349944a77e613e106face1ae16db784324498d2eed3563",
+      "person_ids": [
+        "tsukada-ryoichi"
+      ],
+      "reason": "ラジオコメントの文字起こしを明示。人物に関する独立考察ではない。",
+      "checked_at": "2026-12-19T06:02:25.253824+00:00",
+      "scope": "related_paragraphs_only"
+    },
+    "https://ameblo.jp/karen0925/entry-12366935848.html": {
+      "article_id": 3646,
+      "label": "B",
+      "machine_body_hash": "bd1f4c47a1a2acafcdf911f16ddf9780f1ceae823c1fb87ed12c5d2e2292c9ad",
+      "person_ids": [
+        "p-dd3f51666918e49a83"
+      ],
+      "reason": "確認範囲ではファンになった経緯と外見・イベント感想中心。後半未確認につき保留。",
+      "checked_at": "2026-12-19T06:02:25.253853+00:00",
+      "scope": "related_paragraphs_only"
+    },
+    "https://ameblo.jp/idol-showa80/entry-12731831439.html": {
+      "article_id": 1259,
+      "label": "C",
+      "machine_body_hash": "a45bd13c4b1032b638e07961ce4bb986c4145c174e5acfe212ac4e476d05aa3d",
+      "person_ids": [],
+      "reason": "旅の記憶と複数の楽曲を関連付ける選曲記事。人物を中心とする考察ではない。",
+      "checked_at": "2026-12-19T06:02:40.913683+00:00",
+      "scope": "related_paragraphs_only"
+    }
+  }
 }

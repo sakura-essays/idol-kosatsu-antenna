@@ -16,6 +16,17 @@ def url_digest(url):
     return hashlib.sha256(url.encode('utf-8')).digest()
 
 
+def body_key(author, body_hash):
+    return 'body:v1:' + author + ':' + body_hash
+
+
+def record_body_key(row):
+    ev = row.get('page_evidence', {})
+    if row.get('status') == 'published' and ev.get('body_hash') and ev.get('body_length', 0) >= 120:
+        return body_key(row['author_id'], ev['body_hash'])
+    return None
+
+
 def write_index(root, records):
     """The regular build already has the catalog in memory."""
     path = root / 'state/archive-index.bin'
@@ -24,6 +35,8 @@ def write_index(root, records):
     keys = []
     for row in records:
         keys.append(url_digest(row['url']))
+        if key := record_body_key(row):
+            keys.append(url_digest(key))
         stats[row['author_id']][row['status']] += 1
         if row['status'] == 'published':
             stats[row['author_id']].update('group:' + group for group in row['group_ids'])
@@ -69,6 +82,8 @@ class CatalogIndex:
         stats = collections.defaultdict(collections.Counter)
         for row in rows:
             self.fallback.add(url_digest(canonical(row['url'])))
+            if key := record_body_key(row):
+                self.fallback.add(url_digest(key))
             stats[row['author_id']][row['status']] += 1
             if row['status'] == 'published':
                 stats[row['author_id']].update('group:' + group for group in row['group_ids'])
@@ -95,6 +110,9 @@ class CatalogIndex:
             else:
                 hi = mid
         return False
+
+    def has_body(self, author, body_hash):
+        return bool(body_hash and body_key(author, body_hash) in self)
 
     def close(self):
         if self.mapping is not None:
