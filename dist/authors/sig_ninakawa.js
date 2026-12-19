@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1e3744ed606a05e7800c","https://note.com/sig_ninakawa/n/n5d282b7ed902","ノクチルの新たな一歩！ベイビーレイズJAPANトリビュートライブをレポート","sig_ninakawa","2023-11-04T16:24:50+00:00",["shinee"],[],[],["kpop"],["live"],null,null,null,null,null,null,null,null,"B"]];

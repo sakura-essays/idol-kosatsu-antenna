@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["38ad5b588b65b56c0e71","https://note.com/kirakirakirai/n/n1e20dbd2036c","自称楽曲派オタクが選ぶアイドル神曲23選","kirakirakirai","2026-02-12T08:12:27+00:00",["ebichu"],[],[],["jp-female","stapla","stardust"],["fandom","music"],null,null,null,null,null,null,null,null,"A"]];

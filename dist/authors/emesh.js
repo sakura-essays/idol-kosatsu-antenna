@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2b259d765e7477c3846b","https://note.com/emesh/n/n6cc64ae56881","WHITE SCORPIONの楽曲についての反証と問題点について","emesh","2025-05-03T07:16:27+00:00",["hello-project","white-scorpion"],[],[],["hello","jp-female"],["music"],null,null,null,null,null,null,null,null,"A"]];

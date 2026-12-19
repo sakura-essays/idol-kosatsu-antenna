@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["2c4d5943905698519edc","https://note.com/tsuchiyacircuit/n/nd45ef6f5f160","Reach Out I’ll Be There 歌詞と対訳","tsuchiyacircuit","2026-04-11T16:09:04+00:00",["four-tops"],[],[],["starto"],["music"],null,null,null,null,null,null,null,null,"A"]];
+window.ANTENNA.authorArticles=[];

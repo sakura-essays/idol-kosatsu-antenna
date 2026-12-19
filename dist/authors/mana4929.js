@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e394cb9deb07a849487f","https://note.com/mana4929/n/n11798266a89b","嵐は、最後まで嵐だった――ラストライブ「We are ARASHI」で5人が届けてくれたもの","mana4929","2026-11-20T12:57:38+00:00",["arashi"],["ohno-satoshi","sakurai-sho","matsumoto-jun"],[],["starto"],["live"],null,null,null,null,null,null,null,null,"A"]];

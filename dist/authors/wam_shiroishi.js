@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["5917bbac83086a3606e7","https://note.com/wam_shiroishi/n/nee1b43587481","【中学英語で楽しむ洋楽】バックストリート・ボーイズ『I Want It That Way』がリスニング初心者に最強な理由！","wam_shiroishi","2026-12-07T03:21:15+00:00",["backstreet-boys"],[],[],["overseas"],[],null,null,null,null,null,null,null,null,"A"]];
+window.ANTENNA.authorArticles=[];
