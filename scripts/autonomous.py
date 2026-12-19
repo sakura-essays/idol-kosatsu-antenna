@@ -19,7 +19,7 @@ from feed import canonical, parse, read, write
 from network import Deferred, PublicNetwork
 from people import SUBJECT_RULE, load_people
 from publication import taxonomy_hash
-from retry import due, recheck, release_archives
+from retry import archive_daily_budget, due, recheck, release_archives
 
 
 def sources_for(root, person_state=None):
@@ -306,7 +306,7 @@ def run(root, settings, *, check_limit=300):
     rechecked = recheck_queue(root,records,context_sources,candidates,discovery_state,classifier,network,fingerprint,now,check_limit,moderation)
     apply(records,sources,manual,moderation,taxonomy,settings=settings,now=now,people=people)
     if settings.get('enabled'):
-        daily_limit = settings.get('archive_daily_limit', 140)
+        daily_limit = archive_daily_budget(settings, now)
         archive_config = read(root/'config/author-archive.json', {})
         archive_limit = archive_config.get('daily_release_limit', 0)
         release_archives(records, now, daily_limit, settings.get('archive_author_daily_limit', 5),

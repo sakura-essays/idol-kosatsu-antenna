@@ -121,6 +121,7 @@ def person_coverage(directory, articles, tax, design):
 
 def build():
     from archive_catalog import write_index
+    from work_catalog import WorkCatalog
     records,sources,tax,people,archive_import=load_catalog(include_people=True, include_archive=True)
     settings=read(ROOT/'config/settings.json',{})
     if len({s['id'] for s in sources})!=len(sources):raise ValueError('Duplicate author ID')
@@ -132,6 +133,12 @@ def build():
         | ({'editorial_class':record['editorial']['class']} if record.get('editorial',{}).get('class') in ('A','B') else {})
         for record in records if record['status'] == 'published'
     ]
+    works = WorkCatalog(read(ROOT/'config/works.json', []), tax)
+    for article in articles:
+        matches = works.for_article(article)
+        if matches:
+            article['song_ids'] = sorted(set(article['song_ids']) | set(matches))
+    public_taxonomy = {**tax, 'songs': [*tax['songs'], *works.rows]}
     articles.sort(key=lambda article: article['published_at'], reverse=True)
     groups={g['id']:g['name'] for g in tax['groups']}
     by_author=collections.defaultdict(list)
@@ -195,7 +202,7 @@ def build():
     for person in directory:
         if person['id'] in active:
             person['page'] = True
-    data=dict(articles=compact_articles(articles[:300]),authors=authors,taxonomy=tax,settings=settings,
+    data=dict(articles=compact_articles(articles[:300]),authors=authors,taxonomy=public_taxonomy,settings=settings,
               people=directory,personGroups={group:group_anchor(group) for group in in_groups},
               pickups=picks[:6],visual=design,articleCount=len(articles),
               parts=parts,eras=eras,topicCounts=topic_counts,

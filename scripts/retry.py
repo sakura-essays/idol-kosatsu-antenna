@@ -1,11 +1,12 @@
 """Bounded article rechecks and gradual historical releases."""
 import collections
 import datetime as dt
+import re
 from urllib.error import HTTPError
 
 from article_page import Page
 from autopublication import VERSION, current, timestamp
-from catalog import valid_date
+from catalog import norm, valid_date
 from feed import canonical
 from network import Deferred, RobotsDenied
 from people import SUBJECT_RULE
@@ -87,6 +88,14 @@ def recheck(article, classifier, network, fingerprint, now, history=()):
     return None
 
 
+def archive_daily_budget(settings, now):
+    budget = settings.get('archive_daily_limit', 140)
+    boost = settings.get('archive_release_boost', {})
+    if boost.get('date') == now.date().isoformat():
+        budget += boost.get('additional_slots', 0)
+    return budget
+
+
 def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_limit=None):
     today = now.date().isoformat()
     released_today = [a for a in records.values() if a.get('archive_released_on') == today]
@@ -94,26 +103,55 @@ def release_archives(records, now, daily_limit=140, author_limit=5, *, archive_l
     remaining = max(0, daily_limit - len(released_today))
     pending = sorted((a for a in records.values() if a['status'] == 'archive' and not a.get('archive_released_on')),
                      key=lambda a: timestamp(a['published_at']), reverse=True)
+    public = [a for a in records.values() if a['status'] == 'published']
+    groups = collections.Counter(g for a in public for g in a.get('group_ids', ()))
+    writers = collections.Counter(a['author_id'] for a in public)
+    titles = {(a['author_id'], a['published_at'][:10], norm(a['title']))
+              for a in public if a.get('title') and a.get('published_at')}
+    bodies = {(a['author_id'], value) for a in public
+              if (value := a.get('page_evidence', {}).get('body_hash'))}
+
+    def coverage_priority(article):
+        article_groups = article.get('group_ids', ())
+        # An incidental mention of a small group should not lift a heavily
+        # covered group to the front of the queue.
+        group_count = max((groups[g] for g in article_groups), default=100)
+        era = 0 if article['published_at'] < '2010' else 1 if article['published_at'] < '2020' else 2
+        music = bool(article.get('song_ids')) or bool(re.search(
+            r'歌詞|編曲|作曲|歌唱|声質|振付|振り付け|アルバム|楽曲|カップリング|MV',
+            article.get('title', ''), re.I))
+        return (group_count >= 40, era, not music, group_count, writers[article['author_id']])
 
     def distribute(candidates, slots):
-        by_author = collections.defaultdict(list)
-        # Prioritize verified person essays *only* within the writer archive's
-        # existing release budget; ordinary RSS ordering is unchanged.
-        candidates = list(candidates)
+        by_author = collections.defaultdict(collections.deque)
+        candidates = sorted(candidates, key=coverage_priority)
         if candidates and all(a.get('origin') == 'author-archive' for a in candidates):
             candidates.sort(key=lambda a: a.get('page_evidence', {}).get('person_focus', {}).get('label') != 'A')
         for article in candidates:
             by_author[article['author_id']].append(article)
         authors = sorted(by_author, key=lambda key: counts[key])
         initial = slots
-        for rank in range(author_limit):
+        for _ in range(author_limit):
             for author in authors:
                 if not slots:
                     return initial
-                if counts[author] < author_limit and rank < len(by_author[author]):
-                    by_author[author][rank]['archive_released_on'] = today
+                bucket = by_author[author]
+                if counts[author] >= author_limit:
+                    continue
+                while bucket:
+                    article = bucket.popleft()
+                    title = (author, article['published_at'][:10], norm(article['title'])) if article.get('title') else None
+                    body = article.get('page_evidence', {}).get('body_hash')
+                    if title in titles or (body and (author, body) in bodies):
+                        continue
+                    if title:
+                        titles.add(title)
+                    if body:
+                        bodies.add((author, body))
+                    article['archive_released_on'] = today
                     counts[author] += 1
                     slots -= 1
+                    break
         return initial - slots
 
     if archive_limit is None:

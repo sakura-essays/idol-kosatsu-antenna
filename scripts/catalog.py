@@ -253,7 +253,7 @@ def load_catalog(*, include_people=False, include_archive=False):
     from autonomous import sources_for
     from person_discovery import STATE, merge_articles
     from publication import taxonomy_hash
-    from retry import release_archives
+    from retry import archive_daily_budget, release_archives
     from people import load_people
 
     person_state = read(ROOT/STATE, {})
@@ -275,7 +275,7 @@ def load_catalog(*, include_people=False, include_archive=False):
     archive_settings = read(ROOT/'config/author-archive.json', {}) if include_archive else {}
     if (added or archive_import or archive_settings.get('enabled')) and settings.get('enabled') and settings.get('autonomous'):
         now = dt.datetime.now(dt.timezone.utc)
-        released = release_archives(records, now, settings.get('archive_daily_limit', 140),
+        released = release_archives(records, now, archive_daily_budget(settings, now),
                                     settings.get('archive_author_daily_limit', 5),
                                     archive_limit=archive_settings.get('daily_release_limit'))
         if released:

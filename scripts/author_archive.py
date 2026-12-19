@@ -133,8 +133,11 @@ def priority(source, progress, stats, group_counts, now):
     # After due waiting turns, resume an older writer before a newer batch can
     # monopolize slots. The launch group still starts with untouched sources.
     overdue = (now - (timestamp(progress['next']) or now)).days
-    return (overdue < 14, -overdue if overdue >= 14 else 0, not bool(person_count), -min(person_count, 10), -min(candidates, 15), person_rarity, bool(progress['started']), not new, min(published, 25),
-            -(published + 1) / (total + 4), rarity, progress['last'] or '', source['id'])
+    return (overdue < 14, -overdue if overdue >= 14 else 0,
+            bool(progress['started']), rarity >= 40, published > 3,
+            not bool(person_count), -min(person_count, 10), -min(candidates, 15), person_rarity,
+            not new, min(published, 25), -(published + 1) / (total + 4), rarity,
+            progress['last'] or '', source['id'])
 
 
 def publication_conflict(title, evidence):
