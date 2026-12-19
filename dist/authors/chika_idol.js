@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c198bb95a2c1f17e2619","https://note.com/chika_idol/n/n8b7d6448f8a0","【地下アイドルライブレポート】新たな歌姫が誕生した「Onephony橘彩音生誕祭2025」","chika_idol","2025-01-30T15:34:24+00:00",["fruits-zipper","kasumisou-stella"],[],[],["jp-female"],["live"],null,null,null,null,null,null,null,null,"B"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5491c83df69eb71fa387","https://note.com/chinamaruko/n/n036186b8fdd0","【忘備録】佐藤寛之＆山本淳一Billboard Live 2026 〜Thanks〜 Special Guest 内海光司","chinamaruko","2026-05-17T13:49:39+00:00",["hikaru-genji"],["uchiumi-koji","sato-hiroki","yamamoto-junichi"],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

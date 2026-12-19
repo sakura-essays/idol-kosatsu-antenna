@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e55ebbdd07b9835e89a4","https://note.com/calm_ixora2006/n/n30dcb3341516","ラジオから絶え間なく流れていた声── リーヴァイ・スタッブスとFour Topsの1965～66年","calm_ixora2006","2026-09-29T12:40:34+00:00",["four-tops"],[],[],["starto"],["media"],null,null,null,null,null,null,null,null,"A"]];

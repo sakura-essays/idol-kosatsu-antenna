@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["efe4ec076bf11e964e3b","https://note.com/kaztkkaztkkaz/n/nf5a41a5587c0","アイドル楽曲大賞2024に投票してました","kaztkkaztkkaz","2025-01-18T05:32:41+00:00",["batten","festive","philosophy-dance"],["miyu-yanagi"],[],["jp-female","stapla","stardust"],["music"],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["054351959e4986166092","https://note.com/summerverano/n/nb65ec9f24612","ドルオタとしてはにわかでも、ダンスについてはいっちょ前にうんちくを垂れたい。","summerverano","2026-12-17T05:14:59+00:00",["shonentai","sixtones","travis-japan"],[],[],["starto"],["performance"],null,null,null,null,null,null,null,null,"A"]];

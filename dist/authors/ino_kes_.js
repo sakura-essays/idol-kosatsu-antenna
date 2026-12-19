@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8580f276f45772282a7e","https://note.com/ino_kes_/n/nc3ce657c384c","「アイドル楽曲大賞2024」に投票した曲。","ino_kes_","2024-12-28T00:51:40+00:00",["me-i"],[],[],["jp-female"],["music"],null,null,null,null,null,null,null,null,"A"]];

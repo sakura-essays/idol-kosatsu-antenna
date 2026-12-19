@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["3487fd8e623f4732b608","https://note.com/cosmic_blues/n/ne261d64a4ff8","今お薦めしたい、少年隊の楽曲BEST５（2/18加筆）2021年版","cosmic_blues","2025-11-19T15:53:38+00:00",["shonentai"],[],[],["starto"],["music"],null,null,null,null,null,null,null,null,"A"]];

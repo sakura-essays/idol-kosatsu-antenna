@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["97d439912fb21e0b3bf1","https://note.com/nice_fennel5693/n/n077866afe9b1","『5 - 嵐という時間 -』考察｜是枝裕和が撮る終わりと松本潤の編集","nice_fennel5693","2026-12-14T11:32:44+00:00",["arashi"],["matsumoto-jun"],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

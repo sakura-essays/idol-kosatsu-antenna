@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["dc8ac1e0298d44acb519","https://note.com/bright_deer422/n/nf9b6be72b7e6","春のスターダストスペシャルライブ in 城島高原パーク2026.05.02","bright_deer422","2026-05-04T07:19:53+00:00",["batten","ebi-fukuoka","momoclo"],["reni-takagi"],[],["ebidan","jp-female","jp-male","stapla","stardust"],["live"],null,null,null,null,null,null,null,null,"A"]];
