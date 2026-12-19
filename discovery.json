@@ -1,15 +1,20 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 1,
-      "B": 38,
-      "C": 75
+      "A": 2,
+      "B": 43,
+      "C": 128
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 4378,
+          "title": "「盛れミ新規」が死ぬ前に見る夢｜宮本佳林 5周年記念LIVE TOUR 2026 広島公演",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 225,
           "title": "【率直な感想】愛しのAKB48白鳥沙怜ちゃん（15）卒業発表…",
@@ -18,77 +23,76 @@
       ],
       "B": [
         {
-          "id": 4119,
-          "title": "【乃木坂46シングル選抜発表エピソード#14】14th”ハルジオンが咲く頃”～乃木坂46の”聖母”深川麻衣の卒業記念センター～",
+          "id": 4361,
+          "title": "【ライブレポ】2026/10/3（土）渋谷O-WEST・かすみ草とステラ比賀ハル卒業式雑感",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4102,
-          "title": "秋元康は16thシングルで櫻坂46に何を歌わせるのか――無茶を承知で予想してみる",
+          "id": 4271,
+          "title": "『青』／ 太田夢莉",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4101,
-          "title": "秋元康の凄さは、「この曲を、この人たちに、この瞬間に渡す力」なのかもしれない",
+          "id": 4150,
+          "title": "果てなき夢を。（岡田有希子さんを偲んで）",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 4180,
+          "title": "藤吉夏鈴が映画初出演にして初主演だそうです。櫻坂からまた一人スターが誕生して…",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 3771,
           "title": "【AKB48】本田仁美が『あんロケ』に本格カムバック！岡田奈々と共演！",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 2278,
-          "title": "ジャン・ルノワールあるいは山田尚子（あるいは三好一郎）",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 2189,
-          "title": "お台場学園2008文化祭 アイドリング!!!ライブステージ",
-          "classification": "non_commentary_or_reference"
+          "id": 2391,
+          "title": "いまさら自己紹介🌸ピンク好きで、ゲイだけど結婚して21年で、お笑いとアイドル歌謡を愛している人です",
+          "classification": "no_established_person_subject"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T14:44:27.948070+00:00",
-  "last_success": "2026-12-19T14:44:27.948070+00:00",
+  "run_at": "2026-12-19T15:10:31.857967+00:00",
+  "last_success": "2026-12-19T15:10:31.857967+00:00",
   "registered_sources": 2419,
   "sources": {
-    "active": 135,
-    "complete": 90,
-    "limited": 30,
+    "active": 143,
+    "complete": 91,
+    "limited": 33,
     "unavailable": 14,
-    "unstarted": 2150
+    "unstarted": 2138
   },
   "articles": {
-    "deferred_pending": 109,
-    "excluded": 644,
-    "pending": 80,
-    "published": 81,
-    "queued": 56,
+    "deferred_pending": 128,
+    "excluded": 692,
+    "pending": 84,
+    "published": 86,
     "recent": 44,
     "redirect": 11,
-    "retry": 191,
-    "staged": 3057,
-    "uncertain": 25
+    "retry": 225,
+    "staged": 3142,
+    "uncertain": 27
   },
-  "cumulative_discovered": 1241,
-  "cumulative_unique_urls_detected": 4298,
-  "cumulative_reviewed": 983,
-  "cumulative_duplicates": 3775,
-  "approved_for_automatic_publication": 81,
+  "cumulative_discovered": 1297,
+  "cumulative_unique_urls_detected": 4439,
+  "cumulative_reviewed": 1061,
+  "cumulative_duplicates": 3841,
+  "approved_for_automatic_publication": 86,
   "published_in_catalog": 71,
-  "pending_in_central_queue": 84,
-  "new_pending_budget_remaining": 2,
-  "catalog_import_cursor": 158,
+  "pending_in_central_queue": 88,
+  "new_pending_budget_remaining": 0,
+  "catalog_import_cursor": 165,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 86,
-      "attempts": 86
+      "successes": 94,
+      "attempts": 94
     },
     {
       "medium": "blogger",
@@ -102,8 +106,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 161,
-      "attempts": 174
+      "successes": 170,
+      "attempts": 183
     },
     {
       "medium": "livedoor",
@@ -112,18 +116,18 @@
     },
     {
       "medium": "note",
-      "successes": 126,
-      "attempts": 126
+      "successes": 131,
+      "attempts": 131
     },
     {
       "medium": "publisher",
       "successes": 90,
-      "attempts": 288
+      "attempts": 296
     },
     {
       "medium": "website",
       "successes": 0,
-      "attempts": 4
+      "attempts": 6
     },
     {
       "medium": "wordpress",
@@ -132,6 +136,41 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-8f2941dbca48989e",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T15:10:31.857967+00:00",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
+      "id": "writer-5df0d106235eaecb",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T15:10:31.857967+00:00",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
+      "id": "writer-9281539c01ca82ef",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T15:10:31.857967+00:00",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
+      "id": "work-be230436452d8250",
+      "medium": "publisher",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T15:10:31.857967+00:00",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
+      "id": "work-f50271212ae57de4",
+      "medium": "website",
+      "error": "[Errno -3] Temporary failure in name resolution",
+      "last": "2026-12-19T15:10:31.857967+00:00",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
     {
       "id": "writer-d83b77746dd62dea",
       "medium": "publisher",
@@ -201,41 +240,6 @@
       "error": "[Errno -3] Temporary failure in name resolution",
       "last": "2026-12-19T14:33:51.443702+00:00",
       "next": "2026-12-20T02:33:51.443702+00:00"
-    },
-    {
-      "id": "writer-3798d266e04d8cad",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-19T14:33:51.443702+00:00",
-      "next": "2026-12-19T20:33:51.443702+00:00"
-    },
-    {
-      "id": "writer-1c2d8b546c17e963",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-19T14:33:51.443702+00:00",
-      "next": "2026-12-19T20:33:51.443702+00:00"
-    },
-    {
-      "id": "writer-4cf1452ec75ae6f2",
-      "medium": "publisher",
-      "error": "HTTP 403",
-      "last": "2026-12-19T11:54:33.790971+00:00",
-      "next": "2027-01-02T11:54:33.790971+00:00"
-    },
-    {
-      "id": "writer-03b40aa1fc6daebf",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T11:54:33.790971+00:00",
-      "next": "2027-02-02T11:54:33.790971+00:00"
-    },
-    {
-      "id": "writer-1d5c7cedbc1c01e4",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T11:54:33.790971+00:00",
-      "next": "2026-12-19T17:54:33.790971+00:00"
     }
   ],
   "recent_article_errors": [
@@ -276,28 +280,28 @@
       "next": "2026-12-20T02:33:51.443702+00:00"
     },
     {
+      "author": "archive-c4e8bdb2ba8c2f7c",
+      "url": "https://kichinosuke.hatenadiary.org/entry/20080505/virus",
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
+      "author": "archive-55d352171422da34",
+      "url": "https://yama0507.hatenadiary.org/entry/20150117/1422196463",
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
+      "author": "writer-58eb4a591e095df3",
+      "url": "https://www.cinra.net/article/report-202005-shogekijoaid_gtmnmcl",
+      "reason": "[Errno -3] Temporary failure in name resolution",
+      "next": "2026-12-19T21:10:31.857967+00:00"
+    },
+    {
       "author": "writer-58eb4a591e095df3",
       "url": "https://www.cinra.net/article/column-202006-miu404_gtmnmcl",
       "reason": "[Errno -3] Temporary failure in name resolution",
       "next": "2026-12-19T20:33:51.443702+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202009-hokenkyoshiahneunyoung_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T23:54:46.501921+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/report-202010-permanents_gtmnm",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T16:59:40.736826+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/interview-202011-shiomiuemura_gtmnm",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-20T11:54:46.501921+00:00"
     }
   ],
   "note_sitemap": {
@@ -314,12 +318,26 @@
   "this_run": {
     "sources_selected": 18,
     "listing_attempts": 32,
-    "duplicates": 110,
+    "duplicates": 66,
     "listing_successes": 22,
-    "new_urls_staged": 179,
+    "new_urls_staged": 141,
     "sources_attempted": 18,
     "discovered": 56,
-    "metadata_person_candidates": 13,
+    "metadata_person_candidates": 2,
+    "metadata_work_candidates": 0,
+    "central_person_candidates": 1,
+    "central_reviewed": 1,
+    "central_person_B": 1,
+    "pending": 2,
+    "reviewed": 29,
+    "deferred_pending": 10,
+    "person_B": 1,
+    "person_A": 1,
+    "excluded": 14,
+    "person_C": 26,
+    "published": 4,
+    "unavailable": 27,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 18
   }
 }
