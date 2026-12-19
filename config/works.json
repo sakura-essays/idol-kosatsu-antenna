@@ -552,7 +552,9 @@
     "id": "work-otokogumi-daybreak",
     "name": "DAYBREAK",
     "group_id": "otokogumi",
-    "aliases": [],
+    "aliases": [
+      "DAY BREAK"
+    ],
     "quoted_only": true,
     "source": "https://www.110107.com/s/oto/page/otokogumi_hit?ima=0525"
   },
@@ -671,5 +673,132 @@
     "group_id": "tokyo-performance-doll",
     "aliases": [],
     "source": "https://www.sonymusic.co.jp/artist/tpd/discography/buy/MHCL-1375"
+  },
+  {
+    "id": "work-negicco-rice-snow",
+    "name": "Rice&Snow",
+    "group_id": "negicco",
+    "aliases": [
+      "Rice & Snow"
+    ],
+    "source": "https://negicco.net/discography/detail/4425/",
+    "kind": "album"
+  },
+  {
+    "id": "work-berryz-4th",
+    "name": "4th 愛のなんちゃら指数",
+    "group_id": "berryz",
+    "aliases": [
+      "愛のなんちゃら指数"
+    ],
+    "source": "https://helloproject.com/release/1863/",
+    "kind": "album"
+  },
+  {
+    "id": "work-berryz-second",
+    "name": "第②成長記",
+    "group_id": "berryz",
+    "aliases": [
+      "第2成長記"
+    ],
+    "source": "https://helloproject.com/release/1849/",
+    "kind": "album"
+  },
+  {
+    "id": "work-berryz-7th",
+    "name": "⑦ Berryz タイムス",
+    "group_id": "berryz",
+    "aliases": [
+      "(7) Berryz タイムス"
+    ],
+    "source": "https://helloproject.com/release/1928/",
+    "kind": "album"
+  },
+  {
+    "id": "work-berryz-best-vol2",
+    "name": "Berryz工房 スッペシャル ベスト Vol.2",
+    "group_id": "berryz",
+    "aliases": [
+      "スッペシャル ベスト Vol.2"
+    ],
+    "source": "https://helloproject.com/release/6/",
+    "kind": "album"
+  },
+  {
+    "id": "work-berryz-special-generation",
+    "name": "スッペシャル ジェネレーション",
+    "group_id": "berryz",
+    "aliases": [
+      "スッペシャル ジェネレ〜ション",
+      "スッペシャルジェネレーション"
+    ],
+    "source": "https://helloproject.com/release/1849/",
+    "kind": "song"
+  },
+  {
+    "id": "work-berryz-nancyu",
+    "name": "なんちゅう恋をやってるぅ YOU KNOW？",
+    "group_id": "berryz",
+    "aliases": [],
+    "source": "https://helloproject.com/release/1849/",
+    "kind": "song"
+  },
+  {
+    "id": "work-berryz-jubaku",
+    "name": "恋の呪縛",
+    "group_id": "berryz",
+    "aliases": [],
+    "source": "https://helloproject.com/release/1849/",
+    "kind": "song"
+  },
+  {
+    "id": "work-berryz-very-beauty",
+    "name": "VERY BEAUTY",
+    "group_id": "berryz",
+    "aliases": [],
+    "source": "https://helloproject.com/release/1863/",
+    "kind": "song"
+  },
+  {
+    "id": "work-tokyo-girls-style-kodou",
+    "name": "鼓動の秘密",
+    "group_id": "tokyo-girls-style",
+    "aliases": [],
+    "source": "https://bluebirdsnest.avex.jp/album/detail/1409/",
+    "kind": "album"
+  },
+  {
+    "id": "work-tokyo-girls-style-limited",
+    "name": "Limited addiction",
+    "group_id": "tokyo-girls-style",
+    "aliases": [],
+    "source": "https://bluebirdsnest.avex.jp/album/detail/1455/",
+    "kind": "song"
+  },
+  {
+    "id": "work-dempagumi-wwdd",
+    "name": "WWDD",
+    "group_id": "dempagumi-inc",
+    "aliases": [],
+    "source": "https://www.toysfactory.co.jp/sp/artist/dempagumi/disco/1212",
+    "kind": "album",
+    "quoted_only": true
+  },
+  {
+    "id": "work-dempagumi-sakura",
+    "name": "サクラあっぱれーしょん",
+    "group_id": "dempagumi-inc",
+    "aliases": [],
+    "source": "https://store.toysfactory.co.jp/products/tfcc-86505",
+    "kind": "song"
+  },
+  {
+    "id": "work-speed-rise",
+    "name": "RISE",
+    "group_id": "speed",
+    "aliases": [],
+    "source": "https://avex.jp/speed/profile/",
+    "kind": "album",
+    "quoted_only": true
   }
 ]

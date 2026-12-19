@@ -13,7 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scripts'))
 
 from archive_catalog import CatalogIndex, import_outcomes, write_index
 from archive_routes import NOTE_INDEX, listing, sitemap
-from author_archive import Archive, news_reprint
+from author_archive import Archive, news_reprint, verify
 from catalog import apply
 from collect import ingest
 from feed import ROOT, read, write
@@ -73,6 +73,28 @@ class AuthorArchiveTests(unittest.TestCase):
         worker = Archive(self.root, self.database, self.cfg, now=NOW+dt.timedelta(days=day), network=self.network)
         self.addCleanup(worker.close)
         return worker
+
+    def test_historical_work_requires_performer_and_preserves_editorial_gate(self):
+        write(self.root/'config/works.json', [
+            {'id': 'speed-steady', 'name': 'STEADY', 'group_id': 'speed', 'quoted_only': True},
+        ])
+        worker = self.archive(self.hatena)
+        essay = HATENA+'/entry/2015/01/02/001'
+        notice = HATENA+'/entry/2015/01/02/002'
+        unrelated = HATENA+'/entry/2015/01/02/003'
+        self.network.routes.update({
+            essay: document(essay, 'SPEED「STEADY」の歌唱', 'SPEEDの「STEADY」では歌声が一拍遅れる。だから歌唱の余韻が強く残ると思う。'),
+            notice: document(notice, 'SPEED「STEADY」発売情報', '発売日は12月10日です。予約受付は公式サイト。販売価格は1000円です。'),
+            unrelated: document(unrelated, '「STEADY」のランニングフォーム', '運動のテンポが一定になると、足音が変わると感じる。'),
+        })
+        cases = {essay: 'published', notice: 'excluded', unrelated: 'excluded'}
+        for url, expected in cases.items():
+            stage, _, record, _ = verify({'url': url, 'title': None, 'found': DATE}, self.hatena,
+                                       self.network, worker.classifier, worker.fingerprint, NOW,
+                                       works=worker.works)
+            self.assertEqual(stage, expected, url)
+            if url == essay:
+                self.assertEqual(record['page_evidence']['classification']['group_ids'], ['speed'])
 
     def test_note_public_sitemap_beyond_rss_and_new_registration(self):
         articles = NOTE+'/n/n123', NOTE+'/n/n456'

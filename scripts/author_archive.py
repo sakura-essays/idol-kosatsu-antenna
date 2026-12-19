@@ -28,6 +28,7 @@ from network import Deferred, PublicNetwork, RobotsDenied, publisher
 from people import load_people
 from person_articles import entry_metadata, json_objects
 from publication import taxonomy_hash
+from work_catalog import WorkCatalog
 
 GUIDE = re.compile(r'アクセス|会場への行き方|購入方法|予約方法|チケットの狙い方|当日の流れ')
 DIARY = re.compile(r'^(?:\d{1,2}月\d{1,2}日[・：:、]|【日常】)')
@@ -159,7 +160,7 @@ def publication_conflict(title, evidence):
     return None
 
 
-def verify(task, source, network, classifier, fingerprint, now):
+def verify(task, source, network, classifier, fingerprint, now, *, works=None):
     raw, _ = network.get(task['url'])
     page = Page(task['url'], raw, exclude_quotations=True)
     title, author, body, published, tags, _ = entry_metadata(page, raw, task['title'] or '')
@@ -189,8 +190,9 @@ def verify(task, source, network, classifier, fingerprint, now):
         return 'recent', 'outside_archive_window', None, None
     if news_reprint(body):
         return 'excluded', 'dated_news_reprint_without_independent_text', None, None
+    scope = works.archive_subjects(title, body, classifier.subjects(title)) if works else set()
     evidence = classifier.assess(title, body, tags, source.get('groups', ()),
-                                 origin='page', truncated=not page.available)
+                                 origin='page', truncated=not page.available, archive_subjects=scope)
     evidence['taxonomy_hash'] = fingerprint
     evidence['classification']['topic_ids'] = themes(title)
     focus = person_assess(classifier, title, body, tags, evidence)
@@ -292,11 +294,13 @@ class Archive:
                     self.groups[key] += value
         tax = read(self.root / 'config/taxonomy.json', {})
         self.classifier = Classifier(tax, load_people(self.root, tax))
+        self.works = WorkCatalog(read(self.root / 'config/works.json', []), tax)
+        self.work_fingerprint = taxonomy_hash({'songs': self.works.rows})
         self.fingerprint = taxonomy_hash(tax)
         cols = {r['name'] for r in self.db.execute('PRAGMA table_info(articles)')}
         with self.db:
             for name, typ in [('person_hint', 'INTEGER'), ('person_focus', 'TEXT'),
-                              ('central_checked', 'TEXT'), ('central_next', 'TEXT')]:
+                              ('central_checked', 'TEXT'), ('central_next', 'TEXT'), ('work_hint', 'INTEGER')]:
                 if name not in cols:
                     self.db.execute(f'ALTER TABLE articles ADD COLUMN {name} {typ}')
             self.db.execute('CREATE INDEX IF NOT EXISTS archive_person_hint ON articles(stage, person_hint, id)')
@@ -347,16 +351,17 @@ class Archive:
             dated = row.get('published_at')
             score, _ = person_hint(self.classifier, row.get('title'), row.get('description'),
                                    row.get('tags', ()), self.person_counts)
+            work = self.work_hint(ident, row.get('title'))
             seen = self.db.execute(
-                'INSERT OR IGNORE INTO articles (url,author,title,published,found,person_hint) VALUES (?,?,?,?,?,?)',
-                (url, ident, row.get('title'), dated, self.stamp, score)).rowcount
+                'INSERT OR IGNORE INTO articles (url,author,title,published,found,person_hint,work_hint) VALUES (?,?,?,?,?,?,?)',
+                (url, ident, row.get('title'), dated, self.stamp, score, work)).rowcount
             if seen:
                 self.counters['new_urls_staged'] += 1
             else:
                 duplicates += 1
                 if row.get('title'):
-                    self.db.execute("UPDATE articles SET title=coalesce(title,?),person_hint=max(coalesce(person_hint,0),?) WHERE url=? AND stage IN ('staged','queued','retry')",
-                                    (row['title'], score, url))
+                    self.db.execute("UPDATE articles SET title=coalesce(title,?),person_hint=max(coalesce(person_hint,0),?),work_hint=max(coalesce(work_hint,0),?) WHERE url=? AND stage IN ('staged','queued','retry')",
+                                    (row['title'], score, work, url))
             if dated:
                 self.oldest(ident, dated, url)
         if duplicates:
@@ -531,17 +536,33 @@ class Archive:
         self.counters['note_sitemap_sources'] = len(grouped)
         self.counters['note_sitemap_owned_urls'] = sum(map(len, grouped.values()))
 
+    def work_hint(self, ident, title):
+        source_groups = self.sources.get(ident, {}).get('groups', ())
+        return int(bool(title and self.works.title_candidates(title, source_groups)))
+
     def refresh_hints(self):
         # One-time migration of the existing frontier, never reads article bodies.
         rows = self.db.execute("SELECT id,title FROM articles WHERE person_hint IS NULL AND stage IN ('staged','queued','retry')").fetchall()
         with self.db:
             self.db.executemany('UPDATE articles SET person_hint=? WHERE id=?',
                 ((person_hint(self.classifier, r['title'], rarity=self.person_counts)[0], r['id']) for r in rows))
+            work_rows = self.db.execute("""
+                SELECT id,author,title FROM articles
+                WHERE stage IN ('staged','queued','retry') AND (work_hint IS NULL OR ?)
+                """, (self.get('work_fingerprint') != self.work_fingerprint,)).fetchall()
+            self.db.executemany('UPDATE articles SET work_hint=? WHERE id=?',
+                ((self.work_hint(row['author'], row['title']), row['id']) for row in work_rows))
+            self.set('work_fingerprint', self.work_fingerprint)
 
     def staged_selection(self, room):
         choices = []
         chosen = set()
-        for focused, slots in ((True, room - room//4), (False, room)):
+        for field in ('work_hint', 'person_hint', None):
+            slots = room
+            if field == 'work_hint':
+                slots = room//4
+            elif field == 'person_hint':
+                slots = room - room//4 - len(choices)
             sql = """
                 SELECT id FROM (
                   SELECT a.id, a.person_hint, row_number() OVER
@@ -550,9 +571,11 @@ class Archive:
                   WHERE a.stage='staged' AND (?=0 OR a.person_hint>0)
                 ) ORDER BY rank, person_hint DESC,id LIMIT ?
             """
-            if not focused:
+            if field is None:
                 sql = sql.replace('a.person_hint DESC,a.id', 'a.id').replace('rank, person_hint DESC,id','rank,id')
-            for row in self.db.execute(sql, (int(focused), slots)):
+            else:
+                sql = sql.replace('person_hint', field)
+            for row in self.db.execute(sql, (int(field is not None), slots)):
                 if row['id'] not in chosen and len(choices) < room:
                     choices.append(row['id'])
                     chosen.add(row['id'])
@@ -572,6 +595,8 @@ class Archive:
             self.counters['discovered'] = len(ids)
             self.counters['metadata_person_candidates'] = sum(
                 self.scalar('SELECT person_hint FROM articles WHERE id=?',(i,)) > 0 for i in ids)
+            self.counters['metadata_work_candidates'] = sum(
+                self.scalar('SELECT work_hint FROM articles WHERE id=?', (i,)) == 1 for i in ids)
 
 
     def finish_review(self, task, answer, error):
@@ -654,7 +679,7 @@ class Archive:
             task = {'url': url, 'title': a['title'], 'found': a.get('first_seen_at', self.stamp)}
             try:
                 return verify(task, self.sources[a['author_id']], self.network, self.classifier,
-                              self.fingerprint, self.now), None
+                              self.fingerprint, self.now, works=self.works), None
             except (OSError, ValueError) as exc:
                 return None, exc
 
@@ -712,21 +737,24 @@ class Archive:
                     self.pending_budget -= 1
                     self.counters['pending'] += 1
         def due(stage, slots):
-            # Reserve a quarter for FIFO, even with a large person queue.
+            # Keep a general share even when person and work queues are both full.
             rows = list(self.db.execute("""
                 SELECT * FROM (
                     SELECT a.*, row_number() OVER (PARTITION BY a.author ORDER BY a.next,a.id) AS rank
                     FROM articles a JOIN selected s ON s.id=a.author WHERE stage=? AND next<=?
                 ) ORDER BY rank,next,id LIMIT ?
                 """, (stage, self.stamp, slots)))
-            focused = list(self.db.execute("""
+            focused_sql = """
                 SELECT * FROM (
                     SELECT a.*, row_number() OVER (PARTITION BY a.author ORDER BY a.person_hint DESC,a.next,a.id) AS rank
                     FROM articles a JOIN selected s ON s.id=a.author WHERE stage=? AND next<=? AND person_hint>0
                 ) ORDER BY rank, person_hint DESC,next,id LIMIT ?
-                """, (stage,self.stamp,slots - slots//4)))
-            ids = {f['id'] for f in focused}
-            return (focused + [r for r in rows if r['id'] not in ids])[:slots]
+                """
+            works = self.db.execute(focused_sql.replace('person_hint', 'work_hint'),
+                                    (stage, self.stamp, slots//4)).fetchall()
+            people = self.db.execute(focused_sql, (stage, self.stamp, slots - slots//4 - len(works)))
+            selected = list({row['id']: row for row in (*works, *people, *rows)}.values())
+            return selected[:slots]
         retries = due('retry', max(1, limit // 4))
         queue = due('queued', limit - len(retries))
         if len(retries) + len(queue) < limit:
@@ -741,7 +769,8 @@ class Archive:
             if task['url'] in self.index or task['url'] in self.protected:
                 return ('duplicate', 'already_in_catalog_or_moderated', None, None), None
             try:
-                return verify(task, self.sources[task['author']], self.network, classifier, fingerprint, self.now), None
+                return verify(task, self.sources[task['author']], self.network, classifier,
+                              fingerprint, self.now, works=self.works), None
             except (ValueError, OSError) as exc:
                 return None, exc
 

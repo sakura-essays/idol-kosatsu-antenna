@@ -14,6 +14,13 @@ class WorkCatalog:
         self.groups = collections.defaultdict(list)
         self.reviewed = collections.defaultdict(list)
         group_ids = {row['id'] for row in taxonomy['groups']}
+        work_groups = {row['group_id'] for row in rows}
+        self.group_names = {
+            group['id']: (group['name'], *group.get('aliases', ()))
+            for group in taxonomy['groups'] if group['id'] in work_groups
+        }
+        self.historical = {group['id'] for group in taxonomy['groups']
+                           if group.get('archive_only') and group.get('search_only')}
         ids = {row['id'] for row in taxonomy['songs']}
         for row in rows:
             if row['id'] in ids or row['group_id'] not in group_ids:
@@ -43,3 +50,18 @@ class WorkCatalog:
         groups = article['group_ids']
         reviewed = {row['id'] for row in self.reviewed.get(article['url'], ()) if row['group_id'] in groups}
         return reviewed.union(self.for_title(article['title'], groups))
+
+    def title_candidates(self, title, source_groups=()):
+        named = {ident for ident, names in self.group_names.items()
+                 if any(match(name, title) for name in names)}
+        return self.for_title(title, named or source_groups)
+
+    def archive_subjects(self, title, body, current_groups):
+        """Require both an identified performer and a catalogued work."""
+        lead = title + '\n' + body[:600]
+        groups = {
+            ident for ident in self.historical.intersection(self.group_names)
+            if any(match(name, title if current_groups else lead) for name in self.group_names[ident])
+            and self.for_title(lead, (ident,))
+        }
+        return groups if len(groups) == 1 else set()

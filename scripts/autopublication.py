@@ -78,19 +78,22 @@ class Classifier:
     def subjects(self, value):
         return _match(value, self.aliases, contextual=True)
 
-    def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False):
-        return self._assess(title, text, tags, history, origin=origin, truncated=truncated, editorial=True)
+    def assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False,
+               archive_subjects=()):
+        return self._assess(title, text, tags, history, origin=origin, truncated=truncated,
+                            editorial=True, archive_subjects=archive_subjects)
 
     def assess_legacy(self, title, text, tags=(), history=(), *, origin='rss', truncated=False):
         return self._assess(title, text, tags, history, origin=origin, truncated=truncated, editorial=False)
 
-    def _assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False, editorial=True):
+    def _assess(self, title, text, tags=(), history=(), *, origin='rss', truncated=False, editorial=True,
+                archive_subjects=()):
         title = title.strip()
         text = '\n'.join(line.strip() for line in text.splitlines() if not NOISE.fullmatch(line))
         text = text[:45_000]
         body = [s.strip() for s in re.split(r'[。！？\n]+|(?<=[.!?])\s+', text) if len(s.strip()) > 3]
         tags = ' '.join(tags)
-        title_groups = self.subjects(title)
+        title_groups = self.subjects(title) | set(archive_subjects)
         tag_groups = self.subjects(tags)
         section_groups = [self.subjects(section) for section in body]
         inferred_context = tag_groups | set().union(*section_groups[:4])
