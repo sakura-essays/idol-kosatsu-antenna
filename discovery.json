@@ -1,30 +1,35 @@
 {
   "person_focus": {
     "cumulative": {
-      "B": 22,
-      "C": 17
+      "B": 26,
+      "C": 29
     },
     "approved_people": {},
     "audit_sample": {
       "A": [],
       "B": [
         {
-          "id": 3707,
-          "title": "梶山朝日くんのはなし",
+          "id": 3776,
+          "title": "【STU48】岡田奈々、グループ兼任解除へ…【夏ツアー2021に参加！】",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 3699,
-          "title": "文字で読むフィジカル A.B.C-Z・塚田僚一連載「裏えびブロ」のススメ",
+          "id": 3773,
+          "title": "【HKT48】矢吹奈子がチアリーダー部のエースに！連ドラ初出演【顔だけ先生】",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 3659,
-          "title": "【2016.12.24】34歳の相葉雅紀くんへ。",
+          "id": 3767,
+          "title": "【超特大朗報】AKB48小栗有以が写真集発売！【初水着】",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 3771,
+          "title": "【AKB48】本田仁美が『あんロケ』に本格カムバック！岡田奈々と共演！",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 1320,
           "title": "海賊船の中に潜入！（パルケエスパーニャ）",
@@ -34,52 +39,47 @@
           "id": 1239,
           "title": "今年も一応投票しました～",
           "classification": "no_established_person_subject"
-        },
-        {
-          "id": 1153,
-          "title": "タワレコのアナログ専門店TOWER VINYLで売れる中古レコードは?　洋楽名盤やシティポップ人気など5年間のランキング100枚から考える",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T06:04:04.614754+00:00",
-  "last_success": "2026-12-19T06:04:04.614754+00:00",
-  "registered_sources": 2383,
+  "run_at": "2026-12-19T11:54:33.790971+00:00",
+  "last_success": "2026-12-19T11:54:33.790971+00:00",
+  "registered_sources": 2401,
   "sources": {
-    "active": 113,
-    "complete": 84,
-    "limited": 24,
-    "unavailable": 12,
-    "unstarted": 2150
+    "active": 121,
+    "complete": 85,
+    "limited": 26,
+    "unavailable": 13,
+    "unstarted": 2156
   },
   "articles": {
-    "deferred_pending": 87,
-    "excluded": 539,
-    "pending": 74,
-    "published": 75,
+    "deferred_pending": 91,
+    "excluded": 585,
+    "pending": 76,
+    "published": 76,
     "queued": 56,
-    "recent": 39,
+    "recent": 40,
     "redirect": 11,
-    "retry": 169,
-    "staged": 2868,
+    "retry": 171,
+    "staged": 2928,
     "uncertain": 23
   },
-  "cumulative_discovered": 1073,
-  "cumulative_unique_urls_detected": 3941,
-  "cumulative_reviewed": 837,
-  "cumulative_duplicates": 3167,
-  "approved_for_automatic_publication": 75,
-  "published_in_catalog": 63,
-  "pending_in_central_queue": 75,
+  "cumulative_discovered": 1129,
+  "cumulative_unique_urls_detected": 4057,
+  "cumulative_reviewed": 891,
+  "cumulative_duplicates": 3376,
+  "approved_for_automatic_publication": 76,
+  "published_in_catalog": 69,
+  "pending_in_central_queue": 80,
   "new_pending_budget_remaining": 2,
-  "catalog_import_cursor": 150,
+  "catalog_import_cursor": 153,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 72,
-      "attempts": 72
+      "successes": 74,
+      "attempts": 74
     },
     {
       "medium": "blogger",
@@ -93,8 +93,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 123,
-      "attempts": 132
+      "successes": 141,
+      "attempts": 150
     },
     {
       "medium": "livedoor",
@@ -103,13 +103,13 @@
     },
     {
       "medium": "note",
-      "successes": 107,
-      "attempts": 107
+      "successes": 113,
+      "attempts": 113
     },
     {
       "medium": "publisher",
-      "successes": 86,
-      "attempts": 263
+      "successes": 87,
+      "attempts": 271
     },
     {
       "medium": "website",
@@ -123,6 +123,34 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-4cf1452ec75ae6f2",
+      "medium": "publisher",
+      "error": "HTTP 403",
+      "last": "2026-12-19T11:54:33.790971+00:00",
+      "next": "2027-01-02T11:54:33.790971+00:00"
+    },
+    {
+      "id": "writer-03b40aa1fc6daebf",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-19T11:54:33.790971+00:00",
+      "next": "2027-02-02T11:54:33.790971+00:00"
+    },
+    {
+      "id": "writer-1d5c7cedbc1c01e4",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T11:54:33.790971+00:00",
+      "next": "2026-12-19T17:54:33.790971+00:00"
+    },
+    {
+      "id": "writer-6e6b7b4c6c9544a7",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-19T11:54:33.790971+00:00",
+      "next": "2026-12-19T17:54:33.790971+00:00"
+    },
     {
       "id": "writer-da1f64dd34a11700",
       "medium": "publisher",
@@ -199,37 +227,15 @@
       "error": "HTTP 404",
       "last": "2026-12-19T05:57:48.030259+00:00",
       "next": "2027-02-02T05:57:48.030259+00:00"
-    },
-    {
-      "id": "writer-e68733580a4f3e36",
-      "medium": "publisher",
-      "error": "HTTP 403",
-      "last": "2026-12-19T05:57:48.030259+00:00",
-      "next": "2027-01-02T05:57:48.030259+00:00"
-    },
-    {
-      "id": "writer-a9004c3e4d3e9e8d",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T04:59:05.402239+00:00",
-      "next": "2027-02-02T04:59:05.402239+00:00"
-    },
-    {
-      "id": "writer-b824f32f5622b594",
-      "medium": "publisher",
-      "error": "invalid or oversized sitemap",
-      "last": "2026-12-19T04:59:05.402239+00:00",
-      "next": "2026-12-19T10:59:05.402239+00:00"
-    },
-    {
-      "id": "writer-efafe906b95e186a",
-      "medium": "publisher",
-      "error": "Incomplete HTTP response",
-      "last": "2026-12-19T04:59:05.402239+00:00",
-      "next": "2026-12-19T10:59:05.402239+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-2fac9748aef611ba",
+      "url": "https://realsound.jp/2015/02/post-2443.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-19T12:04:15.759391+00:00"
+    },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/06/post-213225.html",
@@ -283,12 +289,6 @@
       "url": "https://www.cinra.net/article/report-202010-permanents_gtmnm",
       "reason": "publisher byline unavailable",
       "next": "2026-12-19T16:59:40.736826+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/interview-202011-shiomiuemura_gtmnm",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-19T09:53:25.415796+00:00"
     }
   ],
   "note_sitemap": {
@@ -304,13 +304,13 @@
   },
   "this_run": {
     "sources_selected": 18,
-    "listing_attempts": 35,
-    "new_urls_staged": 183,
-    "listing_successes": 29,
-    "duplicates": 343,
+    "listing_attempts": 34,
+    "listing_successes": 27,
+    "new_urls_staged": 116,
+    "duplicates": 209,
     "sources_attempted": 18,
     "discovered": 56,
-    "metadata_person_candidates": 42,
+    "metadata_person_candidates": 27,
     "sources_with_listing_or_sitemap": 18
   }
 }
