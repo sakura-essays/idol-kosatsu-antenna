@@ -44,6 +44,16 @@ def apply_sweep(root, records, sources, moderation, tax, people, settings):
     fingerprint = taxonomy_hash(tax)
     now = datetime.now(timezone.utc)
     result = Counter()
+    # Targeted sample audit: hold only the exact titles reviewed. Existing
+    # moderator decisions always take precedence; no global thresholds change.
+    decisions = moderation.setdefault('articles', {})
+    for row in batch.get('hold', []):
+        url = canonical(row['url'])
+        article = records.get(url)
+        if article and article['title'] == row['title'] and url not in decisions:
+            decisions[url] = {'status': 'pending', 'reviewed_title': article['title'],
+                              'reviewed_at': row['verified_at']}
+            result['sample_holds'] += 1
     known = {}
     for u, a in records.items():
         if a.get('status') == 'published':
