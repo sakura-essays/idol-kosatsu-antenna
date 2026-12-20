@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["16c9882621beeca393f2","https://note.com/kakyk/n/n49ecfb12ecb7","黎鮫ワナ生誕祭のセトリとAMNESIS","kakyk","2025-11-10",["jiemei"],[],[],["jp-female"],["live","member","music"],null,null,null,["idol-person-11609abbd28ff1"]]];
+window.ANTENNA.authorArticles=[["16c9882621beeca393f2","https://note.com/kakyk/n/n49ecfb12ecb7","黎鮫ワナ生誕祭のセトリとAMNESIS","kakyk","2025-11-10",["jiemei"],[],[],["jp-female"],["live","member","music"],null,null,null,["idol-person-11609abbd28ff1"],null,null,null,null,"A"]];

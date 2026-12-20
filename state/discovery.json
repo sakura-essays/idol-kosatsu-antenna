@@ -3041,18 +3041,6 @@
   },
   "day": "2026-12-20",
   "dynamic_indexes": {
-    "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%BC%E3%82%BAWEST?mode=new": {
-      "url": "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%BC%E3%82%BAWEST?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "ジャニーズWEST"
-    },
-    "https://note.com/tag/Travis%20Japan?mode=new": {
-      "url": "https://note.com/tag/Travis%20Japan?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "Travis Japan"
-    },
     "https://note.com/tag/%E6%84%9B%E3%81%97%E3%81%AE%E3%82%AD%E3%83%83%E3%82%BA?mode=new": {
       "url": "https://note.com/tag/%E6%84%9B%E3%81%97%E3%81%AE%E3%82%AD%E3%83%83%E3%82%BA?mode=new",
       "family": "hello",
@@ -3175,7 +3163,7 @@
     },
     "https://note.com/tag/K-POP?mode=new": {
       "url": "https://note.com/tag/K-POP?mode=new",
-      "family": "culture",
+      "family": "kpop",
       "channel": "note-related-tag",
       "term": "K-POP"
     },
@@ -3940,6 +3928,18 @@
       "family": "auditions",
       "channel": "note-related-tag",
       "term": "ライブビューイング"
+    },
+    "https://note.com/tag/%E3%82%AE%E3%82%BF%E3%83%BC?mode=new": {
+      "url": "https://note.com/tag/%E3%82%AE%E3%82%BF%E3%83%BC?mode=new",
+      "family": "jp-male",
+      "channel": "note-related-tag",
+      "term": "ギター"
+    },
+    "https://note.com/tag/%E9%9F%B3%E6%A5%BD%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC?mode=new": {
+      "url": "https://note.com/tag/%E9%9F%B3%E6%A5%BD%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "音楽レビュー"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "published_catalog_size": 12862,
+  "published_catalog_size": 12893,
   "groups": [
     {
       "id": "bnk48",
@@ -93,18 +93,18 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 195,
-      "writers": 60,
+      "essays": 197,
+      "writers": 61,
       "largest_writer_count": 34,
       "research": {
         "status": "unsearched"
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 30,
+        "archive": 31,
         "excluded": 5,
         "pending": 23,
-        "published": 195
+        "published": 197
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -131,18 +131,18 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 122,
+      "essays": 124,
       "writers": 25,
-      "largest_writer_count": 31,
+      "largest_writer_count": 33,
       "research": {
         "status": "unsearched"
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 19,
-        "excluded": 14,
+        "archive": 20,
+        "excluded": 15,
         "pending": 18,
-        "published": 122
+        "published": 124
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -427,7 +427,7 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 39,
-        "excluded": 5,
+        "excluded": 6,
         "pending": 14,
         "published": 220
       },
@@ -451,8 +451,8 @@
         "バリボ"
       ],
       "registered": true,
-      "essays": 3,
-      "writers": 3,
+      "essays": 2,
+      "writers": 2,
       "largest_writer_count": 1,
       "research": {
         "status": "reviewed",
@@ -469,9 +469,11 @@
         ],
         "issues": []
       },
-      "accepted_urls_missing": [],
+      "accepted_urls_missing": [
+        "https://note.com/hnmtbk945/n/n070ba0d7bd97"
+      ],
       "catalog_by_status": {
-        "published": 3
+        "published": 2
       },
       "sample_people": 7,
       "people_with_essays": 7,
@@ -4759,7 +4761,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 248,
+      "essays": 250,
       "writers": 83,
       "largest_writer_count": 30,
       "research": {
@@ -4770,7 +4772,7 @@
         "archive": 28,
         "excluded": 9,
         "pending": 36,
-        "published": 248
+        "published": 250
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -5210,7 +5212,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 194,
+      "essays": 195,
       "writers": 65,
       "largest_writer_count": 30,
       "research": {
@@ -5220,8 +5222,8 @@
       "catalog_by_status": {
         "archive": 25,
         "excluded": 10,
-        "pending": 21,
-        "published": 194
+        "pending": 20,
+        "published": 195
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -6098,18 +6100,18 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 1247,
-      "writers": 274,
+      "essays": 1250,
+      "writers": 273,
       "largest_writer_count": 196,
       "research": {
         "status": "unsearched"
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 399,
-        "excluded": 24,
+        "archive": 401,
+        "excluded": 26,
         "pending": 197,
-        "published": 1247,
+        "published": 1250,
         "reference": 4
       },
       "sample_people": 0,
@@ -6229,8 +6231,8 @@
         "DIALOGUE＋"
       ],
       "registered": true,
-      "essays": 3,
-      "writers": 3,
+      "essays": 1,
+      "writers": 1,
       "largest_writer_count": 1,
       "research": {
         "status": "reviewed",
@@ -6245,9 +6247,12 @@
         ],
         "issues": []
       },
-      "accepted_urls_missing": [],
+      "accepted_urls_missing": [
+        "https://note.com/cmr2tf/n/n84386842d9c7",
+        "https://note.com/haru_plus1/n/nb302c82cd21d"
+      ],
       "catalog_by_status": {
-        "published": 3
+        "published": 1
       },
       "sample_people": 8,
       "people_with_essays": 0,
@@ -6302,7 +6307,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 744,
+      "essays": 748,
       "writers": 192,
       "largest_writer_count": 38,
       "research": {
@@ -6312,8 +6317,8 @@
       "catalog_by_status": {
         "archive": 129,
         "excluded": 29,
-        "pending": 67,
-        "published": 744,
+        "pending": 69,
+        "published": 748,
         "reference": 2
       },
       "sample_people": 0,
@@ -6839,9 +6844,9 @@
         "ラッキーラッキー"
       ],
       "registered": true,
-      "essays": 1,
-      "writers": 1,
-      "largest_writer_count": 1,
+      "essays": 0,
+      "writers": 0,
+      "largest_writer_count": 0,
       "research": {
         "status": "reviewed",
         "checked_on": "2026-12-16",
@@ -6853,13 +6858,12 @@
         ],
         "issues": []
       },
-      "accepted_urls_missing": [],
-      "catalog_by_status": {
-        "published": 1
-      },
+      "accepted_urls_missing": [
+        "https://note.com/fujimarl/n/n09095f5c7622"
+      ],
+      "catalog_by_status": {},
       "sample_people": 1,
-      "people_with_essays": 1,
-      "person_coverage_gap": false
+      "people_with_essays": 0
     },
     {
       "id": "psychic-fever",
@@ -9577,7 +9581,7 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 5,
+        "archive": 6,
         "published": 10
       },
       "sample_people": 0,
@@ -9786,8 +9790,8 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 17,
-      "writers": 7,
+      "essays": 18,
+      "writers": 8,
       "largest_writer_count": 6,
       "research": {
         "status": "unsearched"
@@ -9796,7 +9800,7 @@
       "catalog_by_status": {
         "archive": 2,
         "pending": 1,
-        "published": 17
+        "published": 18
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -9845,9 +9849,9 @@
         "https://www.idolfes.com/2020/lineup/"
       ],
       "registered": true,
-      "essays": 318,
+      "essays": 320,
       "writers": 141,
-      "largest_writer_count": 26,
+      "largest_writer_count": 27,
       "research": {
         "status": "unsearched"
       },
@@ -9856,7 +9860,7 @@
         "archive": 174,
         "excluded": 6,
         "pending": 22,
-        "published": 318,
+        "published": 320,
         "reference": 2
       },
       "sample_people": 0,
@@ -10253,8 +10257,8 @@
         "https://harmoe.jp/profile/"
       ],
       "registered": true,
-      "essays": 2,
-      "writers": 2,
+      "essays": 1,
+      "writers": 1,
       "largest_writer_count": 1,
       "research": {
         "status": "reviewed",
@@ -10269,9 +10273,11 @@
         ],
         "issues": []
       },
-      "accepted_urls_missing": [],
+      "accepted_urls_missing": [
+        "https://note.com/amazing_nikuzusi/n/na18992bd4ca3"
+      ],
       "catalog_by_status": {
-        "published": 2
+        "published": 1
       },
       "sample_people": 2,
       "people_with_essays": 2,
@@ -10635,8 +10641,8 @@
         "https://bmsg.tokyo/artist/"
       ],
       "registered": true,
-      "essays": 29,
-      "writers": 19,
+      "essays": 30,
+      "writers": 20,
       "largest_writer_count": 6,
       "research": {
         "status": "unsearched"
@@ -10645,7 +10651,7 @@
       "catalog_by_status": {
         "archive": 5,
         "pending": 4,
-        "published": 29
+        "published": 30
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -10857,7 +10863,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 112,
+      "essays": 114,
       "writers": 49,
       "largest_writer_count": 14,
       "research": {
@@ -10868,7 +10874,7 @@
         "archive": 16,
         "excluded": 3,
         "pending": 5,
-        "published": 112
+        "published": 114
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14251,7 +14257,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 95,
+      "essays": 96,
       "writers": 45,
       "largest_writer_count": 35,
       "research": {
@@ -14260,9 +14266,9 @@
       "accepted_urls_missing": [],
       "catalog_by_status": {
         "archive": 19,
-        "excluded": 1,
+        "excluded": 2,
         "pending": 7,
-        "published": 95
+        "published": 96
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14313,7 +14319,7 @@
         "https://official.idolfes.com/s/tif2026/page/lineup"
       ],
       "registered": true,
-      "essays": 32,
+      "essays": 33,
       "writers": 26,
       "largest_writer_count": 3,
       "research": {
@@ -14323,7 +14329,7 @@
       "catalog_by_status": {
         "archive": 5,
         "pending": 4,
-        "published": 32
+        "published": 33
       },
       "sample_people": 0,
       "people_with_essays": 0
@@ -14430,9 +14436,9 @@
         "https://atjam.jp/expo2025/lineup"
       ],
       "registered": true,
-      "essays": 1,
-      "writers": 1,
-      "largest_writer_count": 1,
+      "essays": 0,
+      "writers": 0,
+      "largest_writer_count": 0,
       "research": {
         "status": "reviewed",
         "checked_on": "2026-12-16",
@@ -14444,10 +14450,10 @@
         ],
         "issues": []
       },
-      "accepted_urls_missing": [],
-      "catalog_by_status": {
-        "published": 1
-      },
+      "accepted_urls_missing": [
+        "https://note.com/arachifgx/n/n38adaaec6617"
+      ],
+      "catalog_by_status": {},
       "sample_people": 0,
       "people_with_essays": 0
     },
@@ -14727,7 +14733,7 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 68,
+        "archive": 69,
         "published": 126
       },
       "sample_people": 4,
@@ -14845,7 +14851,7 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 68,
+        "archive": 69,
         "published": 95
       },
       "sample_people": 2,
@@ -14873,7 +14879,7 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 40,
+        "archive": 41,
         "excluded": 1,
         "pending": 6,
         "published": 130
@@ -14925,7 +14931,7 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 218,
+      "essays": 219,
       "writers": 104,
       "largest_writer_count": 25,
       "research": {
@@ -14933,10 +14939,10 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 108,
-        "excluded": 5,
+        "archive": 109,
+        "excluded": 6,
         "pending": 11,
-        "published": 218
+        "published": 219
       },
       "sample_people": 6,
       "people_with_essays": 4,
@@ -14955,18 +14961,18 @@
         "https://starto.jp/s/p/search/artist?data=talent"
       ],
       "registered": true,
-      "essays": 214,
-      "writers": 96,
-      "largest_writer_count": 26,
+      "essays": 215,
+      "writers": 97,
+      "largest_writer_count": 27,
       "research": {
         "status": "unsearched"
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 100,
+        "archive": 101,
         "excluded": 9,
-        "pending": 14,
-        "published": 214
+        "pending": 15,
+        "published": 215
       },
       "sample_people": 9,
       "people_with_essays": 8,
@@ -15053,7 +15059,7 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 70,
+        "archive": 71,
         "pending": 2,
         "published": 103,
         "reference": 1
@@ -15083,8 +15089,8 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 70,
-        "pending": 2,
+        "archive": 71,
+        "pending": 3,
         "published": 79
       },
       "sample_people": 7,
@@ -15112,7 +15118,7 @@
       },
       "accepted_urls_missing": [],
       "catalog_by_status": {
-        "archive": 21,
+        "archive": 22,
         "pending": 2,
         "published": 40
       },
@@ -16743,9 +16749,9 @@
       "scope": "women",
       "activity": "former",
       "registered": true,
-      "essays": 1,
-      "writers": 1,
-      "largest_writer_count": 1,
+      "essays": 0,
+      "writers": 0,
+      "largest_writer_count": 0,
       "research": {
         "status": "reviewed",
         "checked_on": "2026-12-16",
@@ -16757,7 +16763,9 @@
         ],
         "issues": []
       },
-      "accepted_urls_missing": []
+      "accepted_urls_missing": [
+        "https://note.com/fujimarl/n/n09095f5c7622"
+      ]
     },
     {
       "id": "idol-person-d1a5e42edde267",
@@ -20257,6 +20265,7 @@
     "bugvel",
     "enjin",
     "inuwasi",
+    "lucky2",
     "utage",
     "yume-neon",
     "f5ve",
@@ -20388,10 +20397,12 @@
     "wankonyanko",
     "xy-idol",
     "maison-b",
+    "unsea",
     "hakoniwa-musume",
     "supagirl",
     "up-up-girls",
     "colorful-scream",
+    "dialogue-plus",
     "hello-youth",
     "kaika",
     "mesemoa",
@@ -20400,11 +20411,12 @@
     "osaka-shunkashuto",
     "ray-idol",
     "sandal-telephone",
+    "ballistik-boyz",
     "dramatic-record",
     "eisei-karatea",
     "glim-assembler",
+    "harmoe",
     "kawaii-ivory",
-    "lucky2",
     "octpath",
     "osaka-shinsho",
     "pacchi",
@@ -20423,7 +20435,6 @@
     "tagright",
     "tjbb",
     "tonalia",
-    "unsea",
     "wolf-howl-harmony"
   ],
   "person_queue": [
@@ -20465,6 +20476,7 @@
     "idol-person-d1a5e42edde267",
     "idol-person-f9d3a2d5ee55fa",
     "idol-person-0b40dcb4d08198",
+    "idol-person-747d8837cfd4e5",
     "hara-yoshitaka",
     "hashimoto-ryosuke",
     "idol-person-0d83e41bc9239c",
@@ -20558,7 +20570,6 @@
     "idol-person-0288f5948c458f",
     "idol-person-11609abbd28ff1",
     "idol-person-303a642ff25309",
-    "idol-person-747d8837cfd4e5",
     "idol-person-a7b0a55019c0e5",
     "idol-person-e8aa02801e6fd4",
     "arioka-daiki",
@@ -20603,7 +20614,7 @@
       "total": {
         "population": 542,
         "registered": 143,
-        "represented": 141,
+        "represented": 139,
         "research": {
           "partial": 8,
           "reviewed": 54,
@@ -20624,7 +20635,7 @@
         "2020–2022": {
           "population": 139,
           "registered": 33,
-          "represented": 32,
+          "represented": 31,
           "research": {
             "partial": 6,
             "reviewed": 18,
@@ -20634,7 +20645,7 @@
         "2023–2026": {
           "population": 186,
           "registered": 58,
-          "represented": 57,
+          "represented": 56,
           "research": {
             "partial": 1,
             "reviewed": 19,
@@ -20733,7 +20744,7 @@
         "ldh": {
           "population": 13,
           "registered": 7,
-          "represented": 7,
+          "represented": 6,
           "research": {
             "reviewed": 7,
             "unsearched": 6
@@ -20760,7 +20771,7 @@
         "live-women": {
           "population": 65,
           "registered": 61,
-          "represented": 61,
+          "represented": 60,
           "research": {
             "partial": 1,
             "reviewed": 12,
@@ -20857,7 +20868,7 @@
         "women": {
           "population": 204,
           "registered": 101,
-          "represented": 101,
+          "represented": 99,
           "research": {
             "partial": 3,
             "reviewed": 38,
@@ -20869,7 +20880,7 @@
         "active": {
           "population": 86,
           "registered": 67,
-          "represented": 66,
+          "represented": 64,
           "research": {
             "partial": 3,
             "reviewed": 39,
@@ -20910,7 +20921,7 @@
       "total": {
         "population": 198,
         "registered": 115,
-        "represented": 79,
+        "represented": 78,
         "research": {
           "partial": 6,
           "reviewed": 29,
@@ -20931,7 +20942,7 @@
         "2020–2022": {
           "population": 24,
           "registered": 7,
-          "represented": 7,
+          "represented": 6,
           "research": {
             "partial": 1,
             "reviewed": 7,
@@ -20999,7 +21010,7 @@
         "ldh": {
           "population": 32,
           "registered": 10,
-          "represented": 10,
+          "represented": 9,
           "research": {
             "reviewed": 10,
             "unsearched": 22
@@ -21075,7 +21086,7 @@
         "women": {
           "population": 61,
           "registered": 22,
-          "represented": 16,
+          "represented": 15,
           "research": {
             "partial": 4,
             "reviewed": 15,
@@ -21087,7 +21098,7 @@
         "former": {
           "population": 11,
           "registered": 10,
-          "represented": 4,
+          "represented": 3,
           "research": {
             "reviewed": 3,
             "unsearched": 8

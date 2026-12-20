@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["5d6343d49e0f6f787095","https://note.com/dearainbow/n/n20d90d600730","美味しい曖昧はよいぞ。よかったぞ。よくなるぞ。","dearainbow","2026-02-22",["oishii-aimai"],[],[],["jp-female"],["live","music","performance"]]];
+window.ANTENNA.authorArticles=[["5d6343d49e0f6f787095","https://note.com/dearainbow/n/n20d90d600730","美味しい曖昧はよいぞ。よかったぞ。よくなるぞ。","dearainbow","2026-02-22",["oishii-aimai"],[],[],["jp-female"],["live","music","performance"],null,null,null,null,null,null,null,null,"A"]];
