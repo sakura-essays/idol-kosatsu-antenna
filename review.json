@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 6,
-      "B": 71,
-      "C": 243
+      "B": 74,
+      "C": 255
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1,
@@ -67,32 +67,32 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-20T12:00:32.588792+00:00",
-  "last_success": "2026-12-20T12:00:32.588792+00:00",
+  "run_at": "2026-12-20T17:13:38.640138+00:00",
+  "last_success": "2026-12-20T17:13:38.640138+00:00",
   "registered_sources": 2504,
   "sources": {
-    "active": 174,
-    "complete": 101,
-    "limited": 41,
+    "active": 178,
+    "complete": 102,
+    "limited": 42,
     "unavailable": 19,
-    "unstarted": 2169
+    "unstarted": 2163
   },
   "articles": {
-    "deferred_pending": 177,
-    "excluded": 835,
+    "deferred_pending": 185,
+    "excluded": 850,
     "pending": 91,
-    "published": 96,
+    "published": 98,
     "recent": 44,
     "redirect": 11,
-    "retry": 202,
-    "staged": 4176,
-    "uncertain": 33
+    "retry": 204,
+    "staged": 4281,
+    "uncertain": 34
   },
-  "cumulative_discovered": 1489,
-  "cumulative_unique_urls_detected": 5665,
-  "cumulative_reviewed": 1276,
-  "cumulative_duplicates": 4291,
-  "approved_for_automatic_publication": 96,
+  "cumulative_discovered": 1517,
+  "cumulative_unique_urls_detected": 5798,
+  "cumulative_reviewed": 1302,
+  "cumulative_duplicates": 4366,
+  "approved_for_automatic_publication": 98,
   "published_in_catalog": 163,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
@@ -100,8 +100,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 130,
-      "attempts": 130
+      "successes": 134,
+      "attempts": 134
     },
     {
       "medium": "blogger",
@@ -115,8 +115,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 228,
-      "attempts": 241
+      "successes": 234,
+      "attempts": 247
     },
     {
       "medium": "livedoor",
@@ -125,18 +125,18 @@
     },
     {
       "medium": "note",
-      "successes": 157,
-      "attempts": 157
+      "successes": 160,
+      "attempts": 160
     },
     {
       "medium": "publisher",
-      "successes": 95,
-      "attempts": 316
+      "successes": 96,
+      "attempts": 318
     },
     {
       "medium": "website",
-      "successes": 0,
-      "attempts": 8
+      "successes": 2,
+      "attempts": 10
     },
     {
       "medium": "wordpress",
@@ -145,6 +145,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-fa9b14e0f8601e37",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-20T17:13:28.185470+00:00",
+      "next": "2027-02-03T17:13:28.185470+00:00"
+    },
     {
       "id": "auto-2f026d846db3efe5",
       "medium": "livedoor",
@@ -242,13 +249,6 @@
       "error": "[Errno -3] Temporary failure in name resolution",
       "last": "2026-12-19T15:10:31.857967+00:00",
       "next": "2026-12-19T21:10:31.857967+00:00"
-    },
-    {
-      "id": "writer-5df0d106235eaecb",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-19T15:10:31.857967+00:00",
-      "next": "2026-12-19T21:10:31.857967+00:00"
     }
   ],
   "recent_article_errors": [
@@ -256,13 +256,13 @@
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-20T16:49:29.257546+00:00"
+      "next": "2026-12-21T17:13:38.640138+00:00"
     },
     {
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-20T16:49:29.257546+00:00"
+      "next": "2026-12-21T17:13:38.640138+00:00"
     },
     {
       "author": "8823film",
@@ -310,7 +310,7 @@
       "author": "writer-58eb4a591e095df3",
       "url": "https://www.cinra.net/article/report-202005-shogekijoaid_gtmnmcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-20T09:11:17.924220+00:00"
+      "next": "2026-12-21T17:13:38.640138+00:00"
     }
   ],
   "note_sitemap": {
@@ -326,13 +326,15 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 31,
-    "reviewed": 25,
+    "unavailable": 30,
+    "reviewed": 26,
+    "excluded": 15,
+    "person_C": 12,
+    "published": 2,
     "pending": 0,
-    "deferred_pending": 7,
-    "person_B": 2,
-    "excluded": 18,
-    "person_C": 19,
+    "deferred_pending": 8,
+    "person_B": 3,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }

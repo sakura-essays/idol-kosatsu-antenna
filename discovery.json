@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 6,
-      "B": 69,
-      "C": 224
+      "B": 71,
+      "C": 243
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1,
@@ -32,22 +32,27 @@
       ],
       "B": [
         {
+          "id": 5657,
+          "title": "宮田俊哉「境界のメロディ」読書記録",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 5637,
+          "title": "Kis-My-Ft2ライブツアー2026「fan IS......」感想 / 今年も二階堂高嗣は大天才",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 5465,
           "title": "梅田えりかさん19歳に",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 5462,
-          "title": "熊井友理奈さん17歳に",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 5392,
-          "title": "BiSHの「beautifulさ」。リンリンにとって美とはなにか。",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 5620,
+          "title": "高木紗友希社長",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 5469,
           "title": "柴田あゆみに関するお知らせ",
@@ -57,42 +62,37 @@
           "id": 5402,
           "title": "BiSHの「オーケストラ」。夜空とは孤独な宇宙のことではないだろうか。",
           "classification": "no_established_person_subject"
-        },
-        {
-          "id": 5387,
-          "title": "森高千里の歌詞は味わい深い",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-20T12:00:26.096179+00:00",
-  "last_success": "2026-12-20T12:00:26.096179+00:00",
+  "run_at": "2026-12-20T17:13:28.185470+00:00",
+  "last_success": "2026-12-20T17:13:28.185470+00:00",
   "registered_sources": 2504,
   "sources": {
-    "active": 174,
-    "complete": 101,
-    "limited": 41,
+    "active": 178,
+    "complete": 102,
+    "limited": 42,
     "unavailable": 19,
-    "unstarted": 2169
+    "unstarted": 2163
   },
   "articles": {
-    "deferred_pending": 170,
-    "excluded": 817,
+    "deferred_pending": 177,
+    "excluded": 835,
     "pending": 91,
     "published": 96,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 199,
-    "staged": 4176,
+    "retry": 202,
+    "staged": 4281,
     "uncertain": 33
   },
-  "cumulative_discovered": 1489,
-  "cumulative_unique_urls_detected": 5665,
-  "cumulative_reviewed": 1251,
-  "cumulative_duplicates": 4291,
+  "cumulative_discovered": 1517,
+  "cumulative_unique_urls_detected": 5798,
+  "cumulative_reviewed": 1276,
+  "cumulative_duplicates": 4366,
   "approved_for_automatic_publication": 96,
   "published_in_catalog": 163,
   "pending_in_central_queue": 120,
@@ -101,8 +101,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 130,
-      "attempts": 130
+      "successes": 134,
+      "attempts": 134
     },
     {
       "medium": "blogger",
@@ -116,8 +116,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 228,
-      "attempts": 241
+      "successes": 234,
+      "attempts": 247
     },
     {
       "medium": "livedoor",
@@ -126,18 +126,18 @@
     },
     {
       "medium": "note",
-      "successes": 157,
-      "attempts": 157
+      "successes": 160,
+      "attempts": 160
     },
     {
       "medium": "publisher",
-      "successes": 95,
-      "attempts": 316
+      "successes": 96,
+      "attempts": 318
     },
     {
       "medium": "website",
-      "successes": 0,
-      "attempts": 8
+      "successes": 2,
+      "attempts": 10
     },
     {
       "medium": "wordpress",
@@ -146,6 +146,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-fa9b14e0f8601e37",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-20T17:13:28.185470+00:00",
+      "next": "2027-02-03T17:13:28.185470+00:00"
+    },
     {
       "id": "auto-2f026d846db3efe5",
       "medium": "livedoor",
@@ -243,13 +250,6 @@
       "error": "[Errno -3] Temporary failure in name resolution",
       "last": "2026-12-19T15:10:31.857967+00:00",
       "next": "2026-12-19T21:10:31.857967+00:00"
-    },
-    {
-      "id": "writer-5df0d106235eaecb",
-      "medium": "publisher",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-19T15:10:31.857967+00:00",
-      "next": "2026-12-19T21:10:31.857967+00:00"
     }
   ],
   "recent_article_errors": [
@@ -269,7 +269,7 @@
       "author": "8823film",
       "url": "https://note.com/8823film/n/n0fc27b457e86",
       "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-20T09:11:17.924220+00:00"
+      "next": "2026-12-21T12:00:32.588792+00:00"
     },
     {
       "author": "writer-2fac9748aef611ba",
@@ -327,13 +327,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 18,
-    "new_urls_staged": 147,
-    "listing_successes": 12,
-    "duplicates": 23,
+    "listing_attempts": 17,
+    "duplicates": 75,
+    "listing_successes": 16,
+    "new_urls_staged": 133,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 3,
+    "metadata_person_candidates": 5,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
