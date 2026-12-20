@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a2150296b16e5cfc25ba","https://note.com/kazuyami77/n/nf873cef0ac4a","オタク文化は全国民に広がることを想定したものではなかった？～市場拡大と古参・新規ファンの対立が生まれる理由～","kazuyami77","2026-12-13T12:19:23+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

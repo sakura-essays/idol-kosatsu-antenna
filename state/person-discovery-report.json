@@ -1,19 +1,18 @@
 {
   "new_article_candidates": 8,
   "checked": 44,
-  "new_continuous_writers": 1,
-  "last_run": "2026-12-19T06:21:48.375410+00:00",
-  "people": 4268,
-  "searched_people": 69,
-  "unsearched_people": 4199,
-  "groups_in_taxonomy": 400,
-  "groups_with_people": 229,
+  "last_run": "2026-12-20T05:53:11.472204+00:00",
+  "people": 4371,
+  "searched_people": 71,
+  "unsearched_people": 4300,
+  "groups_in_taxonomy": 404,
+  "groups_with_people": 245,
   "roster_coverage": {
     "akb48": 418,
     "sixtones": 6,
     "angerme": 26,
     "hello-project": 10,
-    "me-i": 1,
+    "me-i": 7,
     "hkt48": 122,
     "matsuura-aya": 1,
     "nogizaka46": 101,
@@ -32,6 +31,7 @@
     "ocha-norma": 12,
     "rosy-chronicle": 11,
     "stu48": 97,
+    "le-sserafim": 5,
     "ske48": 236,
     "nmb48": 215,
     "fruits-zipper": 7,
@@ -221,6 +221,7 @@
     "octpath": 9,
     "ion-idol": 2,
     "pacchi": 4,
+    "lyrical-school": 1,
     "hiromi-go": 1,
     "toma-ikuta": 1,
     "shunsuke-kazama": 1,
@@ -237,17 +238,31 @@
     "kinopo": 1,
     "psychic-fever": 1,
     "harmoe": 2,
-    "mesemoa": 1
+    "mesemoa": 1,
+    "be-first": 7,
+    "mazzel": 8,
+    "dxteen": 6,
+    "issue": 4,
+    "niziu": 9,
+    "twice": 9,
+    "ive": 6,
+    "aespa": 4,
+    "illit": 5,
+    "bts": 7,
+    "seventeen": 13,
+    "stray-kids": 8,
+    "speed": 4,
+    "max": 4
   },
   "statuses_cumulative": {
-    "published": 133,
-    "excluded": 400,
-    "pending": 711,
-    "duplicate": 67,
+    "published": 135,
+    "excluded": 418,
+    "pending": 698,
+    "duplicate": 68,
     "closed": 3,
     "reference": 1
   },
-  "archives_pending": 76,
+  "archives_pending": 77,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -614,186 +629,20 @@
       "name": "ピンクのふくみん🩷ピンクのパワポの人",
       "url": "https://note.com/pinkfukuming",
       "continuous": false
+    },
+    {
+      "name": "釣ール",
+      "url": "https://note.com/dororich_30v",
+      "continuous": false
     }
   ],
-  "person_articles_added": 0,
-  "archive_articles_added": 15,
+  "person_articles_added": 1,
+  "archive_articles_added": 1,
   "article_examples": [
     {
-      "url": "https://note.com/sonkami/n/n5343d1e28136",
-      "title": "#243 「大好き」が人を動かした。二人の高校生から始まった「眠れない夜チャレンジ」",
-      "published_at": "2026-10-23T14:25:45+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 2080,
-          "sentence_count": 76,
-          "interpretation_count": 5,
-          "observation_count": 2,
-          "information_count": 3,
-          "generic_reaction_count": 4,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:32.675938+00:00"
-        },
-        "legacy_reason": "insufficient_context",
-        "version": "eligibility-3.0",
-        "title_hash": "21dd9b8abc40ee3426965b06d3293ebe0d96d9d3bde61450b558036b93bff28f",
-        "body_hash": "e3fda7bc8a17beb5fc29f2fa64dcf00f5b03578ea7b15e6392853694d307f200",
-        "body_length": 2080,
-        "classification": {
-          "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/sonkami",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/sonkami/n/nc96602d5a601",
-      "title": "#241 三期生が本音で対話した時間の意味ーータックマンモデルと“普遍の変化のサイクル”で考えるチームの成長",
-      "published_at": "2026-10-20T23:33:00+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 8735,
-          "sentence_count": 293,
-          "interpretation_count": 37,
-          "observation_count": 17,
-          "information_count": 1,
-          "generic_reaction_count": 7,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:33.369428+00:00"
-        },
-        "legacy_reason": "insufficient_context",
-        "version": "eligibility-3.0",
-        "title_hash": "cff89599661afd5b7bf5f37c5b5ff4c95a6c2e58d7286ddd0c48dba244df2c9c",
-        "body_hash": "713cc799c1a563a18ba760b971c8687a6f4a720a3041d07ce8c43ec27e6676bb",
-        "body_length": 8735,
-        "classification": {
-          "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/sonkami",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/sonkami/n/n110f5308eceb",
-      "title": "#240「夏の近道」Dance Practice――3年半の時が生んだ、11人の笑顔と成長と関係性",
-      "published_at": "2026-10-19T15:15:17+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 9651,
-          "sentence_count": 277,
-          "interpretation_count": 54,
-          "observation_count": 34,
-          "information_count": 2,
-          "generic_reaction_count": 10,
-          "own_analysis_count": 2,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:34.174638+00:00"
-        },
-        "legacy_reason": "insufficient_context",
-        "version": "eligibility-3.0",
-        "title_hash": "a8b7d64e32f68f0f0c37c753a585b3f1a14593e585f4f36c6f6820ee21ae5174",
-        "body_hash": "ee0c31cd62ed9538b0a84acdf10edcec9ef5784fa927172e5ad49fe0ca82e163",
-        "body_length": 9651,
-        "classification": {
-          "group_ids": [
-            "sakurazaka46"
-          ],
-          "category_ids": [
-            "sakamichi"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sakurazaka46"
-      ],
-      "profile": "note.com/sonkami",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/sonkami/n/ncab9e4e9ffa8",
-      "title": "#239 オンラインミーグリレポ――四期生ドキュメンタリーの“あの時”を本人たちに聞いてみた",
-      "published_at": "2026-10-18T09:17:09+00:00",
+      "url": "https://note.com/dororich_30v/n/n457914f4e8c3",
+      "title": "姫乃たまさん著｢とりあたまちゃん｣読了と感想",
+      "published_at": "2026-12-11T17:39:46+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -804,29 +653,31 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 4563,
-          "sentence_count": 210,
-          "interpretation_count": 14,
-          "observation_count": 4,
-          "information_count": 14,
-          "generic_reaction_count": 9,
+          "body_length": 778,
+          "sentence_count": 11,
+          "interpretation_count": 3,
+          "observation_count": 2,
+          "information_count": 0,
+          "generic_reaction_count": 2,
           "own_analysis_count": 0,
-          "utility_count": 0,
+          "utility_count": 1,
           "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:34.655509+00:00"
+          "judged_at": "2026-12-20T05:53:46.340674+00:00"
         },
-        "legacy_reason": "original_idol_commentary",
+        "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "eaf2dd3574d37aa7569589162dcc1c002f7080b6b72022b8e442f1e1000bea7d",
-        "body_hash": "84572099e711d90c607c82ef437b30d3cf70c81cd911ce501b2cd8f48f83e79a",
-        "body_length": 4563,
+        "title_hash": "e995c4db2edbe0352a3f94047bfb47cda4c5e4c7655339d4a9e1fce3dc8e8a55",
+        "body_hash": "73fa4c5c979e462958c6b9bb2299f67f8ff84c684b309ff1aec5c58f0a44936c",
+        "body_length": 778,
         "classification": {
           "group_ids": [],
           "category_ids": [
             "culture"
           ],
           "member_ids": [],
-          "person_ids": [],
+          "person_ids": [
+            "historical-1aa366a09ad34b76"
+          ],
           "song_ids": []
         },
         "result": "published",
@@ -838,15 +689,17 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "note.com/sonkami",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
+      "profile": "note.com/dororich_30v",
+      "first_seen_at": "2026-12-20T05:53:11.472204+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "historical-1aa366a09ad34b76"
+      ]
     },
     {
-      "url": "https://note.com/yuko1017/n/nb56bc4122113",
-      "title": "小さなリーダー・山本杏奈が導く、＝LOVE東京ドームへの軌跡",
-      "published_at": "2026-11-18T14:16:07+00:00",
+      "url": "https://note.com/idol_information/n/naddaf97c3547",
+      "title": "【CANDY TUNE】福山梨乃にガチ恋してしまう理由とは？圧倒的ハイスペック才女と沼るファン心理を徹底分析",
+      "published_at": "2026-11-13T16:21:44+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -857,611 +710,22 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 1295,
-          "sentence_count": 37,
-          "interpretation_count": 8,
-          "observation_count": 5,
-          "information_count": 2,
-          "generic_reaction_count": 4,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:35.147032+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "01bd20640fcdc5e366ea66da521f5713561261dbe18a18621dce994bb5cf24e8",
-        "body_hash": "8ae9cfba384bec60507efdeafefbc3b8b2fa700b045e67b7e2ec9d3a46fbe4f1",
-        "body_length": 1295,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-e69e1a8570179da82d"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "note.com/yuko1017",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yuko1017/n/n73b4c2db841b",
-      "title": "9年間の愛が、紅白の舞台へ。＝LOVEが歩んできた軌跡",
-      "published_at": "2026-11-14T14:40:13+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 2644,
-          "sentence_count": 78,
-          "interpretation_count": 14,
-          "observation_count": 13,
-          "information_count": 5,
-          "generic_reaction_count": 12,
-          "own_analysis_count": 1,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:35.812072+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "b050b904d4c2134a13114438fbdc37cbd789a0a2534bf5ed3c710b737502f7c0",
-        "body_hash": "73f6b4701e567c35ced70413f69b3108ba6ca9ac545e2847d1d6a5aee5f4463a",
-        "body_length": 2644,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "note.com/yuko1017",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yuko1017/n/nf86efd771467",
-      "title": "＝LOVEの原点にして太陽。元祖センター・髙松瞳の魅力とは？",
-      "published_at": "2026-11-10T10:06:30+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 3017,
-          "sentence_count": 105,
-          "interpretation_count": 16,
-          "observation_count": 5,
-          "information_count": 3,
-          "generic_reaction_count": 5,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:37.090159+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "cfaef8a286293c5ab6558331981387c1496e5ec77b93131e3a113ba8546d719e",
-        "body_hash": "5521eeb1c80b78c4628ce22ec508362674f02313a04209d48165cea8700996f2",
-        "body_length": 3017,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-de938ab1c31ad3c5e0"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "note.com/yuko1017",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yuko1017/n/n5a0b8dd9288f",
-      "title": "『かわいいだけじゃ終わらない。「とくべチュ、して」が大ヒットした本当の理由』",
-      "published_at": "2026-11-06T09:10:06+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 7368,
-          "sentence_count": 256,
-          "interpretation_count": 59,
-          "observation_count": 12,
-          "information_count": 6,
-          "generic_reaction_count": 18,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:37.235373+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "8a6686105e7d858bc5f03bfe26438249ba91ae33cca7abb5c06fb0cc0ee1c327",
-        "body_hash": "0ad20e61e4762a92e094ddb0a2e38c2d1ea522ca921457fa0c2aab159e649216",
-        "body_length": 7368,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "note.com/yuko1017",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yuko1017/n/n7c6c496918aa",
-      "title": "野口衣織という沼。なぜ彼女は、たった数秒で人の心を奪うのか。",
-      "published_at": "2026-11-04T11:44:17+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 2821,
-          "sentence_count": 124,
-          "interpretation_count": 20,
-          "observation_count": 5,
-          "information_count": 0,
-          "generic_reaction_count": 17,
-          "own_analysis_count": 1,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:37.809573+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "822d28245af9f0cc690545d5f28a7e75149cae74a81fb17cd88a8da429b7b258",
-        "body_hash": "4e46e814d73e2f1ca8baac2923c4ce84074f2dfde958195eca6e7aa0b7d1f98d",
-        "body_length": 2821,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-6ec30b3b4521662c94"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "note.com/yuko1017",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yuko1017/n/n74d4df2da577",
-      "title": "「推し」ができた日、何気ない毎日が特別になった。｜＝LOVEと野口衣織",
-      "published_at": "2026-11-03T04:13:03+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1365,
-          "sentence_count": 65,
-          "interpretation_count": 9,
-          "observation_count": 2,
-          "information_count": 0,
-          "generic_reaction_count": 11,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:38.343864+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "8223357e623c69adfb15f2e6834aa1a1b4484929674ff3ab62a032aff7c4377d",
-        "body_hash": "01a30a4827bbecd4f331fba1c0dcb134542d68f7d1e85ef86d60609101e0bfb8",
-        "body_length": 1365,
-        "classification": {
-          "group_ids": [
-            "equal-love"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-6ec30b3b4521662c94"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love"
-      ],
-      "profile": "note.com/yuko1017",
-      "first_seen_at": "2026-11-30T08:11:57.936338+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/idol_information/n/n2de2b457437f",
-      "title": "【CANDY TUNE】宮野静にガチ恋してしまう理由とは？圧倒的歌唱力とクールビューティーな魅力が沼るファン心理を徹底分析",
-      "published_at": "2026-11-17T07:47:36+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 3979,
-          "sentence_count": 64,
-          "interpretation_count": 15,
-          "observation_count": 15,
-          "information_count": 0,
-          "generic_reaction_count": 3,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:41.058122+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "79c589eddac45e53e85dad7c4566d04b2e1a3386f0533c3794e7a48d29b30f48",
-        "body_hash": "7f1a3da9ed10805bf42d55466cd113ac46460ee35bcd656b555110fac32729d9",
-        "body_length": 3979,
-        "classification": {
-          "group_ids": [
-            "candy-tune"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-0cd130d4dd6e722974"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "candy-tune"
-      ],
-      "profile": "note.com/idol_information",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/idol_information/n/n951763bc51e7",
-      "title": "【CANDY TUNE】村川緋杏にガチ恋してしまう理由とは？圧倒的華やかさと天性の愛嬌が沼るファン心理を徹底分析",
-      "published_at": "2026-11-15T20:51:02+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 4032,
-          "sentence_count": 64,
-          "interpretation_count": 12,
-          "observation_count": 13,
-          "information_count": 0,
-          "generic_reaction_count": 4,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:41.676044+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "8dbbf0572eb88390efe8a1fdb4b388c5b5bb2c5e11b7d89d8ea73c4f681bd29d",
-        "body_hash": "7890bb637b7d39eb3379918d3e0e9f3893adff8c120af02f272bbe7717b3277c",
-        "body_length": 4032,
-        "classification": {
-          "group_ids": [
-            "candy-tune",
-            "hkt48"
-          ],
-          "category_ids": [
-            "48",
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-a2bc13980a001140d0"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "candy-tune",
-        "hkt48"
-      ],
-      "profile": "note.com/idol_information",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/idol_information/n/nfc27bc0f8a66",
-      "title": "【CANDY TUNE】小川奈々子にガチ恋してしまう理由とは？圧倒的透明感とフィギュア経験が生む沼るファン心理を徹底分析",
-      "published_at": "2026-11-15T20:36:14+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 3930,
-          "sentence_count": 63,
-          "interpretation_count": 13,
-          "observation_count": 11,
-          "information_count": 0,
-          "generic_reaction_count": 2,
-          "own_analysis_count": 1,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:42.356380+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "8b90a4302e436ce350193be36421f3b0abc0684790e79ad5b3a105ee5a4f78f5",
-        "body_hash": "d52f9826b3a3d696eb6e7310411a072129a126f836521e145e76bb54ced2513e",
-        "body_length": 3930,
-        "classification": {
-          "group_ids": [
-            "candy-tune"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-5050328621e2709033"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "candy-tune"
-      ],
-      "profile": "note.com/idol_information",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/idol_information/n/ne8af092cb4e4",
-      "title": "【CANDY TUNE】立花琴未にガチ恋してしまう理由とは？圧倒的透明感と天然愛されキャラが沼るファン心理を徹底分析",
-      "published_at": "2026-11-14T20:11:50+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 4079,
-          "sentence_count": 64,
-          "interpretation_count": 14,
+          "body_length": 4005,
+          "sentence_count": 62,
+          "interpretation_count": 17,
           "observation_count": 8,
           "information_count": 0,
-          "generic_reaction_count": 3,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:43.085247+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "bd9936c977f47a784a729768e9a2a6291b16f96ba6d0136664dfb0b4f6e41f39",
-        "body_hash": "e5664f4d245ee5ce4e2450afb3460b8bff29738e18e8b4a565f36cc3c510803a",
-        "body_length": 4079,
-        "classification": {
-          "group_ids": [
-            "candy-tune"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-3980604c3bbe863594"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "candy-tune"
-      ],
-      "profile": "note.com/idol_information",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/idol_information/n/n2ae48139fa32",
-      "title": "【CANDY TUNE】南なつにガチ恋してしまう理由とは？圧倒的太陽オーラと沼るファン心理を徹底分析",
-      "published_at": "2026-11-14T19:58:30+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 3964,
-          "sentence_count": 62,
-          "interpretation_count": 11,
-          "observation_count": 12,
-          "information_count": 0,
           "generic_reaction_count": 2,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-19T06:22:43.654114+00:00"
+          "judged_at": "2026-12-20T05:53:48.299724+00:00"
         },
         "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "c88dbe958c80c3bc7e1b3ddeee807f29a365789f41271f9c9f1d29d5c927323d",
-        "body_hash": "dc349ed02195fb4084e8b90a3ab8f4109cd54a1045899e6014496a065d024156",
-        "body_length": 3964,
+        "title_hash": "8aa5f07c02b2b7aa736c1ded25286e8826e20c934d1e29c863daf0a71a2c1e9f",
+        "body_hash": "8de9325e443d63c50ce0ac155cb708e23260e9c7ceeae8141547216509789ccb",
+        "body_length": 4005,
         "classification": {
           "group_ids": [
             "candy-tune"
@@ -1471,7 +735,7 @@
           ],
           "member_ids": [],
           "person_ids": [
-            "p-fb1485cb0079ec8216"
+            "p-e41b981a3d474e4f68"
           ],
           "song_ids": []
         },
@@ -1492,39 +756,37 @@
       "discovery_people": []
     }
   ],
-  "new_writer_profiles": [],
-  "new_writers": 0,
+  "new_writer_profiles": [
+    {
+      "name": "釣ール",
+      "url": "https://note.com/dororich_30v"
+    }
+  ],
+  "new_writers": 1,
   "errors": {
-    "roster:ValueError": 1,
-    "roster:HTTP 404": 7,
-    "article-link:ValueError": 21
+    "roster:HTTP 404": 1,
+    "article-link:ValueError": 19
   },
-  "error_count": 29,
+  "error_count": 20,
   "search_channels": {
     "note-person": {
       "requests": 2,
-      "links": 95
+      "links": 67
     },
     "ameba-person": {
       "requests": 2,
-      "links": 60
+      "links": 57
     },
     "hatena-bookmark-person": {
       "requests": 1,
-      "links": 21
-    },
-    "hatena-group": {
-      "requests": 1
+      "links": 8
     }
   },
   "groups_found": {
-    "sakurazaka46": 3,
-    "equal-love": 6,
-    "candy-tune": 5,
-    "hkt48": 1
+    "candy-tune": 1
   },
   "media_found": {
-    "note": 15
+    "note": 2
   },
-  "last_success": "2026-12-19T06:21:48.375410+00:00"
+  "last_success": "2026-12-20T05:53:11.472204+00:00"
 }

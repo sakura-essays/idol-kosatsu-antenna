@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[];
+window.ANTENNA.authorArticles=[["64c1f240a91671be8e0a","https://japanesepoplyrics.hatenablog.com/entry/2021/08/31/203700","中森明菜と80年代アイドルたちの口唇期","work-4324bf5b254c1ab1","2021-08-31T11:37:00+00:00",[],[],[],["culture"],["member","music"],null,null,null,["nakamori-akina"],null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e8e0125bb399a9b19f19","https://note.com/e1even/n/nad7e0dd6ea80","ROCK IN JAPAN FES. 2024 BE:FIRSTレポ","e1even","2024-08-04T00:18:34+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b79ddddeef70ce64bb82","https://note.com/ddshinonone221/n/nbce97699ee9f","STEADY → REVOLUTIONに参戦した感想","ddshinonone221","2026-08-23T13:08:43+00:00",["sweet-steady"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"B"]];

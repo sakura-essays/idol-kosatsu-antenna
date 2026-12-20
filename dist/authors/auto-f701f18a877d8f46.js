@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["b86fde06d61bf6ad6f76","https://ameblo.jp/lava55/entry-12987743955.html","河相郁人（39）契約解除！重大なコンプライアンス違反？","auto-f701f18a877d8f46","2026-12-17T12:55:57+00:00",["kis-my-ft2","news","smap","snowman","timelesz","tokio"],["inomata-shuto"],[],["starto"],[],null,null,null,null,null,null,null,null,"B"]];
