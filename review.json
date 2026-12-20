@@ -1,98 +1,107 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 2,
-      "B": 52,
-      "C": 198
+      "A": 6,
+      "B": 69,
+      "C": 224
     },
     "approved_people": {
-      "p-162b485302459a1e9f": 1
+      "p-162b485302459a1e9f": 1,
+      "nakamori-akina": 1,
+      "p-8d24062570ce576202": 1,
+      "matsuura-aya": 1,
+      "narita-shoji": 1
     },
     "audit_sample": {
       "A": [
         {
-          "id": 4378,
-          "title": "「盛れミ新規」が死ぬ前に見る夢｜宮本佳林 5周年記念LIVE TOUR 2026 広島公演",
+          "id": 5514,
+          "title": "松浦亜弥ファンクラブイベント2008 ＠横浜BLITZ（2008.7.13 Sun）",
           "classification": "attributed_concrete_person_analysis"
         },
         {
-          "id": 225,
-          "title": "【率直な感想】愛しのAKB48白鳥沙怜ちゃん（15）卒業発表…",
+          "id": 5311,
+          "title": "【2026年9月第1週】に押さえておきたいアイドル界隈最新トピック 「iLiFE!」Kアリワンマン超大成功,安平アイドルフェスが神,イコラブ連続炎上,「SKE48」相川暖花がモナキコラボで優勝,「iluxion」月嶋あやトンボ顔芸,旅館閉館Task have Fun,サマスピさん,シザーハンズ習字,他",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
+          "id": 5297,
+          "title": "「大事なのはHUMANITY」──アルバムの奥に埋もれた成田昭次の三曲",
           "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 4905,
-          "title": "目黒蓮主演映画「わたしの幸せな結婚」 斜めな感想",
+          "id": 5465,
+          "title": "梅田えりかさん19歳に",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4899,
-          "title": "渡辺翔太・森本慎太郎「Dream Boys」観劇記 9/17昼公演",
+          "id": 5462,
+          "title": "熊井友理奈さん17歳に",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 4890,
-          "title": "Snow Man ５大ドームライブ抽選と目黒蓮・アイドルの結婚願望発言について",
+          "id": 5392,
+          "title": "BiSHの「beautifulさ」。リンリンにとって美とはなにか。",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
         {
-          "id": 4180,
-          "title": "藤吉夏鈴が映画初出演にして初主演だそうです。櫻坂からまた一人スターが誕生して…",
+          "id": 5469,
+          "title": "柴田あゆみに関するお知らせ",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 3771,
-          "title": "【AKB48】本田仁美が『あんロケ』に本格カムバック！岡田奈々と共演！",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 2391,
-          "title": "いまさら自己紹介🌸ピンク好きで、ゲイだけど結婚して21年で、お笑いとアイドル歌謡を愛している人です",
+          "id": 5402,
+          "title": "BiSHの「オーケストラ」。夜空とは孤独な宇宙のことではないだろうか。",
           "classification": "no_established_person_subject"
+        },
+        {
+          "id": 5387,
+          "title": "森高千里の歌詞は味わい深い",
+          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-19T21:11:17.924220+00:00",
-  "last_success": "2026-12-19T21:11:17.924220+00:00",
-  "registered_sources": 2432,
+  "run_at": "2026-12-20T04:49:29.257546+00:00",
+  "last_success": "2026-12-20T04:49:29.257546+00:00",
+  "registered_sources": 2489,
   "sources": {
-    "active": 164,
-    "complete": 99,
-    "limited": 38,
-    "unavailable": 16,
-    "unstarted": 2115
+    "active": 170,
+    "complete": 101,
+    "limited": 40,
+    "unavailable": 18,
+    "unstarted": 2160
   },
   "articles": {
-    "deferred_pending": 148,
-    "excluded": 794,
-    "pending": 90,
-    "published": 90,
+    "deferred_pending": 170,
+    "excluded": 817,
+    "pending": 91,
+    "published": 96,
     "recent": 44,
     "redirect": 11,
-    "retry": 197,
-    "staged": 3810,
-    "uncertain": 31
+    "retry": 199,
+    "staged": 4057,
+    "uncertain": 33
   },
-  "cumulative_discovered": 1405,
-  "cumulative_unique_urls_detected": 5215,
-  "cumulative_reviewed": 1197,
-  "cumulative_duplicates": 4176,
-  "approved_for_automatic_publication": 90,
-  "published_in_catalog": 73,
-  "pending_in_central_queue": 94,
+  "cumulative_discovered": 1461,
+  "cumulative_unique_urls_detected": 5518,
+  "cumulative_reviewed": 1251,
+  "cumulative_duplicates": 4268,
+  "approved_for_automatic_publication": 96,
+  "published_in_catalog": 145,
+  "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 175,
+  "catalog_import_cursor": 181,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 118,
-      "attempts": 118
+      "successes": 126,
+      "attempts": 126
     },
     {
       "medium": "blogger",
@@ -106,8 +115,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 208,
-      "attempts": 221
+      "successes": 224,
+      "attempts": 237
     },
     {
       "medium": "livedoor",
@@ -116,13 +125,13 @@
     },
     {
       "medium": "note",
-      "successes": 148,
-      "attempts": 148
+      "successes": 153,
+      "attempts": 153
     },
     {
       "medium": "publisher",
       "successes": 95,
-      "attempts": 309
+      "attempts": 312
     },
     {
       "medium": "website",
@@ -136,6 +145,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-b8051864ecdcd06b",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-20T04:49:14.139689+00:00",
+      "next": "2027-01-03T04:49:14.139689+00:00"
+    },
+    {
+      "id": "writer-462df2fc6aafe950",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-20T04:49:14.139689+00:00",
+      "next": "2027-01-03T04:49:14.139689+00:00"
+    },
     {
       "id": "writer-c83b352a88c1acf9",
       "medium": "publisher",
@@ -226,20 +249,6 @@
       "error": "[Errno -3] Temporary failure in name resolution",
       "last": "2026-12-19T15:10:31.857967+00:00",
       "next": "2026-12-19T21:10:31.857967+00:00"
-    },
-    {
-      "id": "work-f50271212ae57de4",
-      "medium": "website",
-      "error": "[Errno -3] Temporary failure in name resolution",
-      "last": "2026-12-19T15:10:31.857967+00:00",
-      "next": "2026-12-19T21:10:31.857967+00:00"
-    },
-    {
-      "id": "writer-d83b77746dd62dea",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T14:44:27.948070+00:00",
-      "next": "2027-02-02T14:44:27.948070+00:00"
     }
   ],
   "recent_article_errors": [
@@ -247,13 +256,13 @@
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-19T21:16:17.757404+00:00"
+      "next": "2026-12-20T16:49:29.257546+00:00"
     },
     {
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-19T21:16:17.757404+00:00"
+      "next": "2026-12-20T16:49:29.257546+00:00"
     },
     {
       "author": "8823film",
@@ -264,38 +273,38 @@
     {
       "author": "writer-2fac9748aef611ba",
       "url": "https://realsound.jp/2015/02/post-2443.html",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-20T02:33:51.443702+00:00"
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-21T04:49:29.257546+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/06/post-213225.html",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-20T02:33:51.443702+00:00"
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-21T04:49:29.257546+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/07/post-220200.html",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-20T02:33:51.443702+00:00"
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-21T04:49:29.257546+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/09/post-245149.html",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-20T02:33:51.443702+00:00"
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-21T04:49:29.257546+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2019/07/post-385965.html",
-      "reason": "[Errno -3] Temporary failure in name resolution",
-      "next": "2026-12-20T02:33:51.443702+00:00"
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-21T04:49:29.257546+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
       "url": "https://www.cinra.net/article/column-202004-engekishien_gtmnmcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-19T21:16:17.757404+00:00"
+      "next": "2026-12-20T16:49:29.257546+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
@@ -317,12 +326,17 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "pending": 2,
-    "unavailable": 45,
-    "reviewed": 42,
-    "excluded": 39,
-    "deferred_pending": 3,
-    "person_C": 21,
+    "pending": 1,
+    "unavailable": 46,
+    "reviewed": 54,
+    "uncertain": 2,
+    "published": 6,
+    "person_C": 26,
+    "deferred_pending": 23,
+    "person_B": 17,
+    "excluded": 23,
+    "person_A": 4,
+    "person_auto_approved": 4,
     "sources_with_listing_or_sitemap": 0
   }
 }
