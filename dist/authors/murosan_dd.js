@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["033ded242a7316346852","https://note.com/murosan_dd/n/ndca0b9eec232","「君」の名前が呼べる幸せ","murosan_dd","2026-08-08T11:08:11+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

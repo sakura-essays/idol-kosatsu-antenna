@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["58d56350cfa2e46744cd","https://note.com/iiiiiiiiinu0114/n/n41a37b3fb596","EXOを10年以上好きな私が、今もEXOを好きな理由","iiiiiiiiinu0114","2026-10-19T14:09:18+00:00",["da-ice","exo"],[],[],["jp-male","kpop"],[],null,null,null,null,null,null,null,null,"A"]];

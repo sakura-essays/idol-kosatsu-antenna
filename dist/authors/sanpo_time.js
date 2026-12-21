@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["2d0cdf14027a6cb8dafd","https://note.com/sanpo_time/n/n4b91a38b9eec","i-dleのMonoが好きって話","sanpo_time","2026-04-05T03:15:46+00:00",["gidle"],[],[],["kpop"],[],null,null,null,null,null,null,null,null,"A"]];

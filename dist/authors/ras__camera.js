@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["ad1d749ee56ce586bc23","https://note.com/ras__camera/n/n942e42192537","楽曲派におすすめの地下アイドルKolokolの歌唱力が最強すぎる","ras__camera","2025-11-04",["kolokol"],[],[],["jp-female"],["live","performance"]]];
+window.ANTENNA.authorArticles=[["ad1d749ee56ce586bc23","https://note.com/ras__camera/n/n942e42192537","楽曲派におすすめの地下アイドルKolokolの歌唱力が最強すぎる","ras__camera","2025-11-04",["kolokol"],[],[],["jp-female"],["live","performance"],null,null,null,null,null,null,null,null,"A"]];

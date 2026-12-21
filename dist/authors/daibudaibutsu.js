@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a656182ba0a2a69001b0","https://note.com/daibudaibutsu/n/n172b754871b0","2025年の思い出「日向坂46『MONSTER GROOVE』大阪公演に行きました。」","daibudaibutsu","2026-04-09T14:58:40+00:00",["hinatazaka46"],["kanemura-miku"],[],["sakamichi"],["live"],null,null,null,null,null,null,null,null,"A"]];
