@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 6,
       "B": 76,
-      "C": 270
+      "C": 286
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1,
@@ -67,42 +67,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-21T05:23:40.908375+00:00",
-  "last_success": "2026-12-21T05:23:40.908375+00:00",
-  "registered_sources": 2504,
+  "run_at": "2026-12-21T14:58:06.646548+00:00",
+  "last_success": "2026-12-21T14:58:06.646548+00:00",
+  "registered_sources": 2515,
   "sources": {
-    "active": 184,
+    "active": 188,
     "complete": 106,
-    "limited": 44,
+    "limited": 46,
     "unavailable": 19,
-    "unstarted": 2151
+    "unstarted": 2156
   },
   "articles": {
-    "deferred_pending": 189,
-    "excluded": 866,
+    "deferred_pending": 192,
+    "excluded": 887,
     "pending": 91,
-    "published": 102,
+    "published": 103,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 206,
-    "staged": 4381,
-    "uncertain": 36
+    "retry": 208,
+    "staged": 4473,
+    "uncertain": 37
   },
-  "cumulative_discovered": 1573,
-  "cumulative_unique_urls_detected": 5954,
-  "cumulative_reviewed": 1328,
-  "cumulative_duplicates": 4547,
-  "approved_for_automatic_publication": 102,
-  "published_in_catalog": 163,
+  "cumulative_discovered": 1601,
+  "cumulative_unique_urls_detected": 6074,
+  "cumulative_reviewed": 1354,
+  "cumulative_duplicates": 4603,
+  "approved_for_automatic_publication": 103,
+  "published_in_catalog": 174,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 194,
+  "catalog_import_cursor": 195,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 142,
-      "attempts": 142
+      "successes": 146,
+      "attempts": 146
     },
     {
       "medium": "blogger",
@@ -116,8 +116,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 248,
-      "attempts": 261
+      "successes": 258,
+      "attempts": 271
     },
     {
       "medium": "livedoor",
@@ -126,8 +126,8 @@
     },
     {
       "medium": "note",
-      "successes": 165,
-      "attempts": 165
+      "successes": 167,
+      "attempts": 167
     },
     {
       "medium": "publisher",
@@ -275,31 +275,31 @@
       "author": "writer-2fac9748aef611ba",
       "url": "https://realsound.jp/2015/02/post-2443.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/06/post-213225.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/07/post-220200.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/09/post-245149.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2019/07/post-385965.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
@@ -328,12 +328,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 16,
-    "new_urls_staged": 51,
-    "duplicates": 101,
-    "listing_successes": 15,
+    "new_urls_staged": 120,
+    "duplicates": 56,
+    "listing_successes": 16,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 2,
+    "metadata_person_candidates": 21,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }

@@ -1,107 +1,109 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 6,
-      "B": 76,
-      "C": 286
+      "A": 8,
+      "B": 92,
+      "C": 295
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1,
       "nakamori-akina": 1,
       "p-8d24062570ce576202": 1,
       "matsuura-aya": 1,
-      "narita-shoji": 1
+      "narita-shoji": 1,
+      "p-1969c9eefe7a561e12": 1,
+      "kanazawa-tomoko": 1
     },
     "audit_sample": {
       "A": [
         {
+          "id": 6042,
+          "title": "金澤朋子さんの子宮内膜症の経過をまとめてみました。",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
+          "id": 6027,
+          "title": "ナギサワカリン／広瀬彩海 ツーマンライブ『Rainy baby blue－雨に打たれて帰るわ－』in 渋谷LOFT9（6/6）",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
           "id": 5514,
           "title": "松浦亜弥ファンクラブイベント2008 ＠横浜BLITZ（2008.7.13 Sun）",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 5311,
-          "title": "【2026年9月第1週】に押さえておきたいアイドル界隈最新トピック 「iLiFE!」Kアリワンマン超大成功,安平アイドルフェスが神,イコラブ連続炎上,「SKE48」相川暖花がモナキコラボで優勝,「iluxion」月嶋あやトンボ顔芸,旅館閉館Task have Fun,サマスピさん,シザーハンズ習字,他",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 5297,
-          "title": "「大事なのはHUMANITY」──アルバムの奥に埋もれた成田昭次の三曲",
           "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 5883,
-          "title": "戸塚祥太、その非都会的美形という特異について（「熱海殺人事件」感想に代えて）",
+          "id": 6068,
+          "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、三澤紗千香、寺門仁美／「HAPPY! STYLE Communication Circuit 008」(その2)",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 5657,
-          "title": "宮田俊哉「境界のメロディ」読書記録",
+          "id": 6067,
+          "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、三澤紗千香、寺門仁美／「HAPPY! STYLE Communication Circuit 008」(その3)",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 5637,
-          "title": "Kis-My-Ft2ライブツアー2026「fan IS......」感想 / 今年も二階堂高嗣は大天才",
+          "id": 6064,
+          "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、寺門仁美、岩嶋雅奈未／「ハピスタ新年会2012」(その2)",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
         {
-          "id": 5620,
-          "title": "高木紗友希社長",
+          "id": 6069,
+          "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、三澤紗千香、寺門仁美／「HAPPY! STYLE Communication Circuit 008」",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 5469,
-          "title": "柴田あゆみに関するお知らせ",
+          "id": 6063,
+          "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、寺門仁美、岩嶋雅奈未／「ハピスタ新年会2012」",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 5402,
-          "title": "BiSHの「オーケストラ」。夜空とは孤独な宇宙のことではないだろうか。",
-          "classification": "no_established_person_subject"
+          "id": 6043,
+          "title": "金澤朋子さんビジュアルフォトブック『tomorrow』好きなとこ書いてみた。",
+          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-21T05:23:47.545752+00:00",
-  "last_success": "2026-12-21T05:23:47.545752+00:00",
-  "registered_sources": 2504,
+  "run_at": "2026-12-21T14:58:13.139139+00:00",
+  "last_success": "2026-12-21T14:58:13.139139+00:00",
+  "registered_sources": 2515,
   "sources": {
-    "active": 184,
+    "active": 188,
     "complete": 106,
-    "limited": 44,
+    "limited": 46,
     "unavailable": 19,
-    "unstarted": 2151
+    "unstarted": 2156
   },
   "articles": {
-    "deferred_pending": 192,
-    "excluded": 887,
+    "deferred_pending": 209,
+    "excluded": 896,
     "pending": 91,
-    "published": 103,
+    "published": 105,
     "recent": 44,
     "redirect": 11,
     "retry": 208,
-    "staged": 4381,
+    "staged": 4473,
     "uncertain": 37
   },
-  "cumulative_discovered": 1573,
-  "cumulative_unique_urls_detected": 5954,
-  "cumulative_reviewed": 1354,
-  "cumulative_duplicates": 4547,
-  "approved_for_automatic_publication": 103,
-  "published_in_catalog": 163,
+  "cumulative_discovered": 1601,
+  "cumulative_unique_urls_detected": 6074,
+  "cumulative_reviewed": 1382,
+  "cumulative_duplicates": 4603,
+  "approved_for_automatic_publication": 105,
+  "published_in_catalog": 174,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 194,
+  "catalog_import_cursor": 195,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 142,
-      "attempts": 142
+      "successes": 146,
+      "attempts": 146
     },
     {
       "medium": "blogger",
@@ -115,8 +117,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 248,
-      "attempts": 261
+      "successes": 258,
+      "attempts": 271
     },
     {
       "medium": "livedoor",
@@ -125,8 +127,8 @@
     },
     {
       "medium": "note",
-      "successes": 165,
-      "attempts": 165
+      "successes": 167,
+      "attempts": 167
     },
     {
       "medium": "publisher",
@@ -268,7 +270,7 @@
       "author": "8823film",
       "url": "https://note.com/8823film/n/n0fc27b457e86",
       "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-21T12:00:32.588792+00:00"
+      "next": "2026-12-23T14:58:13.139139+00:00"
     },
     {
       "author": "writer-2fac9748aef611ba",
@@ -326,14 +328,16 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 30,
-    "reviewed": 26,
-    "excluded": 21,
-    "person_C": 16,
+    "unavailable": 28,
+    "reviewed": 28,
     "pending": 0,
-    "deferred_pending": 3,
-    "uncertain": 1,
-    "published": 1,
+    "deferred_pending": 17,
+    "person_B": 16,
+    "excluded": 9,
+    "person_C": 9,
+    "published": 2,
+    "person_A": 2,
+    "person_auto_approved": 2,
     "sources_with_listing_or_sitemap": 0
   }
 }
