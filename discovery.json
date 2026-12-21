@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 6,
-      "B": 74,
-      "C": 255
+      "B": 76,
+      "C": 270
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1,
@@ -32,6 +32,11 @@
       ],
       "B": [
         {
+          "id": 5883,
+          "title": "戸塚祥太、その非都会的美形という特異について（「熱海殺人事件」感想に代えて）",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 5657,
           "title": "宮田俊哉「境界のメロディ」読書記録",
           "classification": "person_centrality_or_quality_uncertain"
@@ -39,11 +44,6 @@
         {
           "id": 5637,
           "title": "Kis-My-Ft2ライブツアー2026「fan IS......」感想 / 今年も二階堂高嗣は大天才",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 5465,
-          "title": "梅田えりかさん19歳に",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -67,42 +67,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-20T21:29:25.873709+00:00",
-  "last_success": "2026-12-20T21:29:25.873709+00:00",
+  "run_at": "2026-12-21T05:23:40.908375+00:00",
+  "last_success": "2026-12-21T05:23:40.908375+00:00",
   "registered_sources": 2504,
   "sources": {
-    "active": 181,
-    "complete": 104,
-    "limited": 43,
+    "active": 184,
+    "complete": 106,
+    "limited": 44,
     "unavailable": 19,
-    "unstarted": 2157
+    "unstarted": 2151
   },
   "articles": {
-    "deferred_pending": 185,
-    "excluded": 850,
+    "deferred_pending": 189,
+    "excluded": 866,
     "pending": 91,
-    "published": 98,
+    "published": 102,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 204,
-    "staged": 4358,
-    "uncertain": 34
+    "retry": 206,
+    "staged": 4381,
+    "uncertain": 36
   },
-  "cumulative_discovered": 1545,
-  "cumulative_unique_urls_detected": 5903,
-  "cumulative_reviewed": 1302,
-  "cumulative_duplicates": 4446,
-  "approved_for_automatic_publication": 98,
+  "cumulative_discovered": 1573,
+  "cumulative_unique_urls_detected": 5954,
+  "cumulative_reviewed": 1328,
+  "cumulative_duplicates": 4547,
+  "approved_for_automatic_publication": 102,
   "published_in_catalog": 163,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 188,
+  "catalog_import_cursor": 194,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 138,
-      "attempts": 138
+      "successes": 142,
+      "attempts": 142
     },
     {
       "medium": "blogger",
@@ -116,8 +116,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 240,
-      "attempts": 253
+      "successes": 248,
+      "attempts": 261
     },
     {
       "medium": "livedoor",
@@ -126,13 +126,13 @@
     },
     {
       "medium": "note",
-      "successes": 163,
-      "attempts": 163
+      "successes": 165,
+      "attempts": 165
     },
     {
       "medium": "publisher",
-      "successes": 97,
-      "attempts": 322
+      "successes": 98,
+      "attempts": 324
     },
     {
       "medium": "website",
@@ -146,6 +146,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-9281539c01ca82ef",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-21T05:23:40.908375+00:00",
+      "next": "2027-02-04T05:23:40.908375+00:00"
+    },
     {
       "id": "writer-1b13cdb076f9077a",
       "medium": "publisher",
@@ -243,13 +250,6 @@
       "error": "HTTP 404",
       "last": "2026-12-19T15:16:04.693014+00:00",
       "next": "2027-02-02T15:16:04.693014+00:00"
-    },
-    {
-      "id": "writer-96fc7209615bc174",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T15:16:04.693014+00:00",
-      "next": "2027-02-02T15:16:04.693014+00:00"
     }
   ],
   "recent_article_errors": [
@@ -305,7 +305,7 @@
       "author": "writer-58eb4a591e095df3",
       "url": "https://www.cinra.net/article/column-202004-engekishien_gtmnmcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-20T16:49:29.257546+00:00"
+      "next": "2026-12-21T21:29:33.939520+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
@@ -327,13 +327,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 17,
-    "duplicates": 80,
-    "listing_successes": 14,
-    "new_urls_staged": 105,
+    "listing_attempts": 16,
+    "new_urls_staged": 51,
+    "duplicates": 101,
+    "listing_successes": 15,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 1,
+    "metadata_person_candidates": 2,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }

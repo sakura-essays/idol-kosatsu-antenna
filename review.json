@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 6,
       "B": 76,
-      "C": 270
+      "C": 286
     },
     "approved_people": {
       "p-162b485302459a1e9f": 1,
@@ -67,41 +67,41 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-20T21:29:33.939520+00:00",
-  "last_success": "2026-12-20T21:29:33.939520+00:00",
+  "run_at": "2026-12-21T05:23:47.545752+00:00",
+  "last_success": "2026-12-21T05:23:47.545752+00:00",
   "registered_sources": 2504,
   "sources": {
-    "active": 181,
-    "complete": 104,
-    "limited": 43,
+    "active": 184,
+    "complete": 106,
+    "limited": 44,
     "unavailable": 19,
-    "unstarted": 2157
+    "unstarted": 2151
   },
   "articles": {
-    "deferred_pending": 189,
-    "excluded": 866,
+    "deferred_pending": 192,
+    "excluded": 887,
     "pending": 91,
-    "published": 102,
+    "published": 103,
     "recent": 44,
     "redirect": 11,
-    "retry": 206,
-    "staged": 4358,
-    "uncertain": 36
+    "retry": 208,
+    "staged": 4381,
+    "uncertain": 37
   },
-  "cumulative_discovered": 1545,
-  "cumulative_unique_urls_detected": 5903,
-  "cumulative_reviewed": 1328,
-  "cumulative_duplicates": 4446,
-  "approved_for_automatic_publication": 102,
+  "cumulative_discovered": 1573,
+  "cumulative_unique_urls_detected": 5954,
+  "cumulative_reviewed": 1354,
+  "cumulative_duplicates": 4547,
+  "approved_for_automatic_publication": 103,
   "published_in_catalog": 163,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 188,
+  "catalog_import_cursor": 194,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 138,
-      "attempts": 138
+      "successes": 142,
+      "attempts": 142
     },
     {
       "medium": "blogger",
@@ -115,8 +115,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 240,
-      "attempts": 253
+      "successes": 248,
+      "attempts": 261
     },
     {
       "medium": "livedoor",
@@ -125,13 +125,13 @@
     },
     {
       "medium": "note",
-      "successes": 163,
-      "attempts": 163
+      "successes": 165,
+      "attempts": 165
     },
     {
       "medium": "publisher",
-      "successes": 97,
-      "attempts": 322
+      "successes": 98,
+      "attempts": 324
     },
     {
       "medium": "website",
@@ -145,6 +145,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-9281539c01ca82ef",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-21T05:23:40.908375+00:00",
+      "next": "2027-02-04T05:23:40.908375+00:00"
+    },
     {
       "id": "writer-1b13cdb076f9077a",
       "medium": "publisher",
@@ -242,13 +249,6 @@
       "error": "HTTP 404",
       "last": "2026-12-19T15:16:04.693014+00:00",
       "next": "2027-02-02T15:16:04.693014+00:00"
-    },
-    {
-      "id": "writer-96fc7209615bc174",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T15:16:04.693014+00:00",
-      "next": "2027-02-02T15:16:04.693014+00:00"
     }
   ],
   "recent_article_errors": [
@@ -274,31 +274,31 @@
       "author": "writer-2fac9748aef611ba",
       "url": "https://realsound.jp/2015/02/post-2443.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/06/post-213225.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/07/post-220200.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/09/post-245149.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2019/07/post-385965.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T04:49:29.257546+00:00"
+      "next": "2026-12-23T05:23:47.545752+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
@@ -328,13 +328,12 @@
     "central_person_candidates": 0,
     "unavailable": 30,
     "reviewed": 26,
+    "excluded": 21,
+    "person_C": 16,
     "pending": 0,
-    "deferred_pending": 4,
-    "person_B": 2,
-    "excluded": 16,
-    "person_C": 15,
-    "published": 4,
-    "uncertain": 2,
+    "deferred_pending": 3,
+    "uncertain": 1,
+    "published": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
