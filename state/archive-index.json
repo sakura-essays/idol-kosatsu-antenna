@@ -135,7 +135,7 @@
   },
   "chihiro-blues": {
     "excluded": 10,
-    "pending": 87,
+    "pending": 89,
     "published": 8,
     "group:negicco": 5,
     "group:ryutist": 2,
@@ -258,7 +258,7 @@
     "group:ske48": 23,
     "group:stu48": 19,
     "group:timelesz": 4,
-    "pending": 48,
+    "pending": 47,
     "group:akb48": 5,
     "group:nmb48": 4,
     "group:sakurazaka46": 2,
@@ -267,6 +267,7 @@
     "person:p-ae0f8612c4d5120b63": 1,
     "person:p-006c8068f43ad0f1e7": 1,
     "excluded": 2,
+    "archive": 1,
     "group:milk": 1,
     "group:smap": 1
   },
@@ -510,7 +511,7 @@
     "group:ngt48": 1,
     "person:p-6975932c456bb1372f": 1,
     "person_published": 1,
-    "pending": 7
+    "pending": 8
   },
   "large_zephyr846": {
     "published": 12,
@@ -644,14 +645,14 @@
     "published": 6,
     "group:fruits-zipper": 1,
     "group:sweet-steady": 3,
-    "pending": 66,
+    "pending": 65,
     "group:king-prince": 2,
     "group:more-star": 1,
     "group:smap": 1,
     "group:timelesz": 1,
     "person:takeuchi-mariya": 1,
     "person_published": 1,
-    "excluded": 11
+    "excluded": 12
   },
   "haraharakamone": {
     "published": 1,
@@ -793,7 +794,7 @@
   "easy_skink7537": {
     "published": 13,
     "group:beyooooonds": 2,
-    "pending": 15,
+    "pending": 16,
     "group:angerme": 3,
     "group:hello-project": 4,
     "group:juice": 3,
@@ -971,7 +972,7 @@
   "nm1984": {
     "published": 1,
     "group:philosophy-dance": 1,
-    "pending": 47,
+    "pending": 48,
     "excluded": 5
   },
   "mya_shota": {
@@ -1431,7 +1432,7 @@
     "person:inoue-haruka": 1,
     "person_published": 2,
     "group:hello-project": 7,
-    "pending": 14,
+    "pending": 13,
     "group:key-to-lit": 6,
     "group:angerme": 5,
     "group:kinki": 1,
@@ -1442,6 +1443,7 @@
     "group:beyooooonds": 1,
     "group:c-ute": 1,
     "excluded": 1,
+    "archive": 1,
     "group:smap": 1,
     "archive_published": 1
   },
@@ -1601,7 +1603,7 @@
     "group:kobushi": 2,
     "group:fujimoto-miki": 1,
     "group:berryz": 5,
-    "pending": 22,
+    "pending": 23,
     "person:tsunku": 2,
     "person_published": 3,
     "group:taiyo-to-ciscomoon": 2,
@@ -1631,10 +1633,10 @@
     "group:nearly-joy": 1
   },
   "inspire_design": {
-    "published": 29,
+    "published": 31,
     "pending": 66,
     "group:stray-kids": 1,
-    "group:nmixx": 1,
+    "group:nmixx": 2,
     "group:nct-dream": 3,
     "group:ateez": 2,
     "group:riize": 1,
@@ -1650,7 +1652,7 @@
     "group:exo": 2,
     "excluded": 16,
     "group:super-junior": 1,
-    "group:bts": 2,
+    "group:bts": 3,
     "group:seventeen": 1,
     "group:aespa": 3,
     "group:awww": 1
@@ -1675,33 +1677,37 @@
     "group:berryz": 1
   },
   "maru_encho": {
-    "published": 18,
-    "group:juice": 13,
-    "group:hello-project": 13,
+    "published": 19,
+    "group:juice": 14,
+    "group:hello-project": 14,
     "group:angerme": 4,
     "group:country-girls": 1,
     "group:ocha-norma": 2,
     "group:rosy-chronicle": 1,
-    "group:beyooooonds": 3,
+    "group:beyooooonds": 4,
     "group:fruits-zipper": 3,
     "pending": 20,
     "group:akb48": 3,
     "group:cutie-street": 1,
-    "group:equal-love": 2,
+    "group:equal-love": 3,
     "group:nogizaka46": 2,
     "group:morning": 2,
-    "group:abe-natsumi": 1,
-    "group:goto-maki": 1,
+    "group:abe-natsumi": 2,
+    "group:goto-maki": 2,
     "group:milk": 1,
     "group:miyamoto-karin": 1,
     "group:nearly-joy": 1,
     "group:nmb48": 1,
     "group:sakurazaka46": 1,
-    "group:sayashi-riho": 1,
+    "group:sayashi-riho": 2,
     "group:ske48": 1,
     "group:snowman": 1,
     "group:berryz": 1,
-    "group:c-ute": 1
+    "group:c-ute": 1,
+    "group:fujimoto-miki": 1,
+    "group:matsuura-aya": 1,
+    "group:momoclo": 1,
+    "group:sato-masaki": 1
   },
   "fond_avocet5022": {
     "published": 6,
@@ -1780,7 +1786,7 @@
   "yuuuuui_ka": {
     "published": 12,
     "group:sixtones": 6,
-    "pending": 30,
+    "pending": 31,
     "group:bullet-train": 1,
     "group:hey-say-jump": 1,
     "group:milk": 2,
@@ -1791,6 +1797,7 @@
     "group:key-to-lit": 1,
     "group:naniwa": 1,
     "excluded": 2,
+    "group:ebidan": 1,
     "group:timelesz": 1
   },
   "r_i_kbu8904": {
@@ -1934,7 +1941,7 @@
   "siragen": {
     "published": 19,
     "group:sakurazaka46": 18,
-    "pending": 31,
+    "pending": 32,
     "group:akb48": 2,
     "group:nogizaka46": 2,
     "person:p-abd89c241724c4bb74": 1,
@@ -2023,7 +2030,7 @@
     "group:shinee": 1,
     "group:snsd": 1,
     "group:tvxq": 1,
-    "pending": 43,
+    "pending": 45,
     "group:arashi": 1,
     "group:super-eight": 1,
     "excluded": 6
@@ -2234,7 +2241,7 @@
     "published": 42,
     "group:milk": 6,
     "group:super-dragon": 1,
-    "pending": 15,
+    "pending": 16,
     "group:akb48": 3,
     "excluded": 3,
     "group:fruits-zipper": 3,
@@ -2276,7 +2283,7 @@
     "published": 3,
     "group:akb48": 1,
     "group:milk": 2,
-    "pending": 29,
+    "pending": 30,
     "excluded": 4
   },
   "ieon_hikutu": {
@@ -2291,7 +2298,7 @@
     "excluded": 1
   },
   "umatarooo": {
-    "published": 3
+    "published": 4
   },
   "auto-076f6926b465515d": {
     "published": 4,
@@ -2327,7 +2334,7 @@
     "published": 6,
     "group:sakurazaka46": 4,
     "excluded": 25,
-    "pending": 44
+    "pending": 46
   },
   "usako_jiguvania": {
     "published": 12,
@@ -2338,7 +2345,7 @@
   "siontomogu": {
     "published": 7,
     "group:passcode": 1,
-    "pending": 7,
+    "pending": 8,
     "group:hana": 1,
     "group:aespa": 1,
     "group:blackpink": 1,
@@ -2385,7 +2392,7 @@
     "group:kasumisou-stella": 4,
     "group:rosy-chronicle": 1,
     "group:appare": 1,
-    "pending": 22,
+    "pending": 23,
     "group:takaneko": 1,
     "group:dramatic-record": 1,
     "group:tohoku": 1,
@@ -2473,8 +2480,8 @@
   "noisettepress": {
     "published": 2,
     "group:be-first": 1,
-    "pending": 34,
-    "excluded": 2
+    "pending": 33,
+    "excluded": 3
   },
   "sakebitaidake": {
     "published": 17,
@@ -2509,7 +2516,7 @@
     "group:perfume": 1,
     "person:p-35bf7a2ee7530c5706": 1,
     "person_published": 1,
-    "pending": 43,
+    "pending": 44,
     "excluded": 3
   },
   "itsumomegane": {
@@ -2565,7 +2572,7 @@
     "group:akb48": 3
   },
   "real_minnow8037": {
-    "pending": 8,
+    "pending": 9,
     "published": 2,
     "group:be-first": 2,
     "group:mazzel": 1,
@@ -2589,9 +2596,9 @@
     "excluded": 2
   },
   "just_serval6877": {
-    "published": 4,
-    "group:number-i": 4,
-    "pending": 43,
+    "published": 5,
+    "group:number-i": 5,
+    "pending": 45,
     "excluded": 3
   },
   "oshilabo269": {
@@ -2682,7 +2689,7 @@
     "group:matsuura-aya": 1,
     "group:not-equal-me": 1,
     "excluded": 3,
-    "archive": 2
+    "archive": 3
   },
   "shika_lumen": {
     "published": 2,
@@ -2763,12 +2770,12 @@
     "published": 8,
     "group:number-i": 6,
     "group:snowman": 2,
-    "pending": 18,
+    "pending": 17,
     "group:timelesz": 1,
     "group:jo1": 1,
     "group:king-prince": 1,
     "group:sixtones": 1,
-    "excluded": 3
+    "excluded": 4
   },
   "symksm1234": {
     "published": 2,
@@ -2842,8 +2849,8 @@
     "pending": 2
   },
   "sora_ao_i": {
-    "published": 21,
-    "group:number-i": 21,
+    "published": 22,
+    "group:number-i": 22,
     "reference": 1,
     "pending": 7,
     "group:arashi": 1,
@@ -2862,7 +2869,7 @@
     "group:kansai-junior": 1,
     "group:kinki": 1,
     "group:west": 3,
-    "pending": 27,
+    "pending": 28,
     "excluded": 2
   },
   "aketarashimeru": {
@@ -2921,7 +2928,7 @@
     "group:sakurazaka46": 4,
     "pending": 33,
     "group:hinatazaka46": 1,
-    "excluded": 5
+    "excluded": 6
   },
   "windwoods1103": {
     "archive": 1,
@@ -3016,7 +3023,7 @@
   "koto_rbif": {
     "published": 4,
     "group:number-i": 3,
-    "pending": 38,
+    "pending": 39,
     "excluded": 4
   },
   "kumon_jidol": {
@@ -3039,11 +3046,11 @@
     "group:aespa": 1,
     "group:ive": 1,
     "group:stray-kids": 4,
-    "pending": 28,
+    "pending": 27,
     "group:enhypen": 1,
     "group:itzy": 1,
     "group:arashi": 1,
-    "excluded": 1,
+    "excluded": 2,
     "group:exo": 1
   },
   "eeee1124": {
@@ -3066,14 +3073,14 @@
     "person:idol-person-6124894913f9f0": 1
   },
   "blass07120919": {
-    "published": 46,
+    "published": 48,
     "group:beyooooonds": 2,
     "group:akb48": 6,
-    "group:equal-love": 2,
+    "group:equal-love": 3,
     "group:fruits-zipper": 5,
-    "group:nogizaka46": 12,
+    "group:nogizaka46": 13,
     "group:tokisen": 1,
-    "pending": 37,
+    "pending": 38,
     "group:takaneko": 1,
     "group:sakurazaka46": 8,
     "group:angerme": 1,
@@ -3170,8 +3177,8 @@
     "group:momoclo": 1
   },
   "auto-7558f7937dcb7eb8": {
-    "published": 27,
-    "group:be-first": 23,
+    "published": 28,
+    "group:be-first": 24,
     "pending": 16,
     "group:mazzel": 5,
     "group:juice": 1,
@@ -3240,7 +3247,7 @@
   "auto-edeef52d2a825b14": {
     "published": 7,
     "group:number-i": 5,
-    "pending": 13,
+    "pending": 14,
     "excluded": 2
   },
   "auto-513cae61d9e9e80b": {
@@ -3263,7 +3270,7 @@
     "group:number-i": 27,
     "pending": 7,
     "group:king-prince": 1,
-    "excluded": 3
+    "excluded": 4
   },
   "auto-f716e740cb5add3b": {
     "published": 2,
@@ -3289,7 +3296,7 @@
     "pending": 29,
     "group:foryou": 1,
     "group:be-first": 1,
-    "excluded": 3
+    "excluded": 5
   },
   "auto-d01cd2d2a8c59ada": {
     "published": 12,
@@ -3397,7 +3404,7 @@
   "auto-29fa81d564c25dd4": {
     "published": 4,
     "group:stray-kids": 4,
-    "pending": 9,
+    "pending": 11,
     "excluded": 3
   },
   "auto-c0365da9f19b5c0c": {
@@ -3409,7 +3416,7 @@
   "auto-105065d3671d1411": {
     "published": 2,
     "group:number-i": 1,
-    "pending": 11,
+    "pending": 13,
     "group:imp": 1
   },
   "auto-7e396f9d08caaca9": {
@@ -3664,7 +3671,7 @@
     "published": 46,
     "group:equal-love": 30,
     "group:not-equal-me": 30,
-    "pending": 27,
+    "pending": 28,
     "group:hkt48": 27,
     "group:akb48": 3,
     "group:hello-project": 11,
@@ -3672,7 +3679,7 @@
     "group:nogizaka46": 1,
     "group:sakurazaka46": 2,
     "group:hinatazaka46": 2,
-    "excluded": 41
+    "excluded": 44
   },
   "auto-6136ad2a8def3a65": {
     "published": 27,
@@ -3699,16 +3706,16 @@
     "group:sato-masaki": 1
   },
   "auto-7735dd1b13cdfcde": {
-    "published": 26,
+    "published": 28,
     "group:berryz": 6,
     "group:beyooooonds": 4,
     "group:c-ute": 6,
     "group:country-girls": 5,
-    "group:hello-project": 10,
+    "group:hello-project": 11,
     "group:juice": 9,
     "group:ocha-norma": 4,
     "group:suzuki-airi": 4,
-    "pending": 71,
+    "pending": 75,
     "group:tsubaki": 2,
     "group:akb48": 1,
     "group:angerme": 1,
@@ -3718,9 +3725,9 @@
     "group:fujimoto-miki": 3,
     "group:goto-maki": 2,
     "group:inaba-manaka": 2,
-    "group:mano-erina": 13,
+    "group:mano-erina": 15,
     "archive": 1,
-    "excluded": 13
+    "excluded": 15
   },
   "auto-710675380cce6186": {
     "excluded": 30
@@ -3788,7 +3795,7 @@
     "group:hello-project": 4,
     "group:juice": 2,
     "excluded": 5,
-    "pending": 15,
+    "pending": 16,
     "group:morning": 6,
     "group:sato-masaki": 1,
     "person:oda-sakura": 1,
@@ -3799,7 +3806,7 @@
     "published": 2,
     "group:hello-project": 2,
     "group:juice": 2,
-    "pending": 28,
+    "pending": 30,
     "excluded": 5
   },
   "auto-967526dfe5aba056": {
@@ -3898,10 +3905,10 @@
     "group:hello-trainees": 3,
     "group:juice": 1,
     "group:rosy-chronicle": 1,
-    "pending": 19,
+    "pending": 20,
     "group:nmb48": 1,
     "group:berryz": 1,
-    "excluded": 2,
+    "excluded": 4,
     "group:hkt48": 1,
     "group:nogizaka46": 1
   },
@@ -4085,7 +4092,8 @@
     "group:nogizaka46": 1,
     "group:not-equal-me": 1,
     "group:sakurazaka46": 1,
-    "pending": 26
+    "pending": 25,
+    "archive": 1
   },
   "midori_akb": {
     "published": 23,
@@ -4153,7 +4161,7 @@
     "published": 13,
     "group:beyooooonds": 7,
     "group:hello-project": 7,
-    "pending": 37,
+    "pending": 38,
     "group:tsubaki": 2,
     "group:juice": 1,
     "excluded": 3,
@@ -4234,8 +4242,8 @@
   "auto-8dbd3383ab361faf": {
     "published": 19,
     "group:bts": 19,
-    "pending": 54,
-    "excluded": 10,
+    "pending": 63,
+    "excluded": 11,
     "group:news": 1,
     "person:roster-bts-7f3cee14f1af": 1,
     "person_published": 1,
@@ -4276,7 +4284,7 @@
   "girly_aesthetics": {
     "published": 2,
     "group:hello-project": 1,
-    "pending": 25,
+    "pending": 26,
     "excluded": 1
   },
   "hajirihiroki": {
@@ -4286,7 +4294,8 @@
   },
   "kqtrm_39": {
     "published": 3,
-    "pending": 10
+    "pending": 10,
+    "archive": 1
   },
   "auto-9ded0ac912e26422": {
     "published": 6,
@@ -4299,7 +4308,7 @@
   },
   "q431aaa": {
     "published": 6,
-    "pending": 66,
+    "pending": 72,
     "group:equal-love": 2
   },
   "auto-5c1592ea532b32be": {
@@ -4328,8 +4337,8 @@
   "auto-1dab8b5e11160185": {
     "published": 18,
     "group:bts": 18,
-    "excluded": 8,
-    "pending": 95
+    "excluded": 9,
+    "pending": 102
   },
   "magic_aster4940": {
     "published": 2,
@@ -4405,13 +4414,13 @@
   "regal_orchid2715": {
     "published": 3,
     "group:cutie-street": 3,
-    "excluded": 10
+    "excluded": 11
   },
   "auto-a27e6a1b040f79e8": {
     "published": 4,
     "group:bts": 4,
     "excluded": 6,
-    "pending": 25
+    "pending": 27
   },
   "oshikatsu_kr": {
     "published": 25,
@@ -4436,7 +4445,7 @@
     "pending": 44,
     "published": 3,
     "group:kis-my-ft2": 1,
-    "excluded": 4
+    "excluded": 5
   },
   "deadlanguage___": {
     "published": 10,
@@ -4445,10 +4454,10 @@
     "person_published": 2
   },
   "auto-004c589018d51495": {
-    "published": 32,
+    "published": 35,
     "group:timelesz": 2,
     "group:equal-love": 1,
-    "pending": 26,
+    "pending": 30,
     "group:txt": 1,
     "group:ebidan": 1,
     "group:milk": 3,
@@ -4459,7 +4468,7 @@
     "group:kinki": 1,
     "group:key-to-lit": 2,
     "group:sixtones": 1,
-    "group:ae-group": 1,
+    "group:ae-group": 2,
     "group:travis-japan": 2,
     "group:mazzel": 1,
     "group:foryou": 1,
@@ -4471,7 +4480,9 @@
     "group:bullet-train": 1,
     "group:snowman": 1,
     "person:mukai-koji": 1,
-    "group:news": 1
+    "group:news": 1,
+    "group:king-prince": 1,
+    "group:naniwa": 1
   },
   "oshikatsu_money": {
     "published": 2,
@@ -4527,7 +4538,7 @@
   "noteaccess": {
     "published": 7,
     "group:nogizaka46": 7,
-    "pending": 69,
+    "pending": 73,
     "excluded": 26,
     "group:7order": 2
   },
@@ -4551,7 +4562,7 @@
     "group:cutie-street": 1
   },
   "auto-41f8a3cd60aa67f2": {
-    "pending": 19,
+    "pending": 20,
     "excluded": 7,
     "published": 1,
     "group:smap": 1
@@ -4581,13 +4592,13 @@
     "archive": 1
   },
   "auto-969a21003a31fa8a": {
-    "pending": 18,
+    "pending": 19,
     "published": 1,
     "group:candy-tune": 1,
     "excluded": 3
   },
   "auto-1f3dbaf1c2d34c23": {
-    "pending": 10,
+    "pending": 12,
     "published": 4,
     "group:bts": 3,
     "excluded": 2
@@ -4603,9 +4614,9 @@
     "group:snsd": 1,
     "group:super-junior": 1,
     "group:zb1": 1,
-    "pending": 44,
+    "pending": 46,
     "group:tvxq": 1,
-    "excluded": 3
+    "excluded": 2
   },
   "ahilfuha": {
     "pending": 26
@@ -4622,10 +4633,10 @@
     "archive": 2
   },
   "auto-45866ad511a0abd1": {
-    "pending": 70,
-    "published": 4,
-    "group:snowman": 1,
-    "excluded": 36,
+    "pending": 77,
+    "published": 5,
+    "group:snowman": 2,
+    "excluded": 38,
     "group:arashi": 1,
     "group:news": 1,
     "group:travis-japan": 1,
@@ -4639,13 +4650,13 @@
     "excluded": 5
   },
   "oh1yeah1111": {
-    "pending": 39,
-    "published": 25,
+    "pending": 41,
+    "published": 26,
     "person:p-ac2f0e64735caaad05": 2,
     "person_published": 6,
     "group:candy-tune": 1,
     "group:cutie-street": 2,
-    "group:fruits-zipper": 4,
+    "group:fruits-zipper": 5,
     "group:more-star": 2,
     "group:sweet-steady": 1,
     "person:p-1d06e40e0ab6a9e1c1": 1,
@@ -4700,7 +4711,7 @@
     "excluded": 1
   },
   "auto-8df5b19ab18120cc": {
-    "pending": 34,
+    "pending": 38,
     "published": 2,
     "excluded": 3
   },
@@ -4725,18 +4736,19 @@
     "person:p-35bf7a2ee7530c5706": 1
   },
   "auto-6f73872dab4fc479": {
-    "pending": 24,
-    "published": 10,
-    "group:akb48": 6,
-    "group:equal-love": 1,
+    "pending": 25,
+    "published": 11,
+    "group:akb48": 7,
+    "group:equal-love": 2,
     "group:stu48": 1,
     "group:hinatazaka46": 1,
     "group:nogizaka46": 1,
     "group:nmb48": 1,
+    "excluded": 1,
     "group:hello-project": 2
   },
   "auto-2e4d1d3f23c1cba4": {
-    "pending": 25,
+    "pending": 28,
     "excluded": 4,
     "published": 1,
     "group:akb48": 1
@@ -4980,13 +4992,13 @@
     "pending": 7
   },
   "idol_information": {
-    "published": 28,
+    "published": 31,
     "group:equal-love": 1,
     "person:p-8ad4db82af41a92ecd": 1,
-    "person_published": 21,
+    "person_published": 24,
     "archive": 19,
     "excluded": 2,
-    "group:nogizaka46": 17,
+    "group:nogizaka46": 20,
     "person:p-1c1c4451d428778cf8": 1,
     "person:p-1b819dc999ec65a4da": 1,
     "person:p-6eb1b695183deb8e20": 1,
@@ -5009,7 +5021,10 @@
     "person:p-426505090d29f7db6f": 1,
     "person:p-4bcd2fe74c431a38fb": 1,
     "group:candy-tune": 1,
-    "person:p-0cd130d4dd6e722974": 1
+    "person:p-0cd130d4dd6e722974": 1,
+    "person:p-6e1075247988c083fe": 1,
+    "person:p-789f571c61e8389dcd": 1,
+    "person:p-163772fceb9e0e03c5": 1
   },
   "cozy_daisy269": {
     "published": 1,
@@ -5317,12 +5332,12 @@
     "published": 5,
     "group:momoclo": 2,
     "group:stardust-promotion": 2,
-    "pending": 14,
+    "pending": 13,
     "group:perfume": 3,
     "group:arashi": 1,
     "group:timelesz": 1,
     "group:travis-japan": 1,
-    "excluded": 1
+    "excluded": 2
   },
   "nmtokage": {
     "pending": 8,
@@ -5361,8 +5376,8 @@
     "group:abc-z": 1
   },
   "auto-497b5afacd928e27": {
-    "excluded": 55,
-    "pending": 67,
+    "excluded": 58,
+    "pending": 64,
     "published": 58,
     "group:smap": 39,
     "person:inagaki-goro": 1,
@@ -5424,7 +5439,8 @@
   "auto-27c12c80a5105eaa": {
     "published": 1,
     "group:hinatazaka46": 1,
-    "archive": 1
+    "archive": 3,
+    "pending": 6
   },
   "mucha_purple012": {
     "published": 1,
@@ -5443,7 +5459,7 @@
     "published": 1,
     "group:be-first": 1,
     "group:mazzel": 1,
-    "pending": 27
+    "pending": 29
   },
   "alice_1126": {
     "pending": 26,
@@ -5474,7 +5490,7 @@
     "excluded": 5
   },
   "huge_rail8641": {
-    "pending": 27,
+    "pending": 28,
     "published": 2,
     "group:aespa": 1
   },
@@ -5505,7 +5521,8 @@
   "auto-ebfc49775f3f696b": {
     "published": 6,
     "group:number-i": 6,
-    "pending": 5
+    "pending": 4,
+    "excluded": 1
   },
   "tkdkroomatochi": {
     "published": 1,
@@ -5585,8 +5602,8 @@
     "person_published": 1
   },
   "novel_oxalis6466": {
-    "published": 28,
-    "group:sakurazaka46": 28,
+    "published": 29,
+    "group:sakurazaka46": 29,
     "pending": 12,
     "person:p-5055887e4b3fc5baf3": 1,
     "person_published": 4,
@@ -5597,7 +5614,7 @@
     "person:p-2cafefa124ea8705f6": 1
   },
   "sign_at_deep": {
-    "pending": 25,
+    "pending": 26,
     "published": 3,
     "group:hinatazaka46": 2,
     "group:sakurazaka46": 2,
@@ -5780,9 +5797,9 @@
     "person:p-2cafefa124ea8705f6": 1
   },
   "light_clover2567": {
-    "pending": 46,
-    "published": 17,
-    "group:sakurazaka46": 16,
+    "pending": 45,
+    "published": 18,
+    "group:sakurazaka46": 17,
     "group:akb48": 1,
     "group:candy-tune": 1,
     "group:ebichu": 1,
@@ -5796,7 +5813,7 @@
     "group:nogizaka46": 1,
     "group:not-equal-me": 1,
     "group:petit-moni": 1,
-    "excluded": 8,
+    "excluded": 10,
     "archive": 1
   },
   "thanks_kissme": {
@@ -5941,7 +5958,7 @@
   "8823film": {
     "published": 80,
     "group:nogizaka46": 77,
-    "pending": 24,
+    "pending": 25,
     "excluded": 42,
     "person:p-3c03374924cd0758f7": 3,
     "person:p-93e056759a8a4698f6": 1,
@@ -6008,7 +6025,7 @@
     "pending": 32,
     "published": 2,
     "group:nogizaka46": 1,
-    "excluded": 3
+    "excluded": 4
   },
   "chat__noir": {
     "published": 2,
@@ -6263,7 +6280,7 @@
     "group:hinatazaka46": 1
   },
   "legit_hare5977": {
-    "pending": 45,
+    "pending": 46,
     "published": 24,
     "group:hinatazaka46": 23,
     "person:akimoto-yasushi": 1,
@@ -6799,12 +6816,12 @@
     "pending": 1
   },
   "archie_archiee": {
-    "pending": 40,
+    "pending": 39,
     "published": 4,
     "group:hinatazaka46": 1,
     "group:nogizaka46": 1,
     "group:sakurazaka46": 1,
-    "excluded": 11
+    "excluded": 12
   },
   "keiichi_kaneko": {
     "published": 20,
@@ -7469,7 +7486,7 @@
     "person_published": 1
   },
   "sung_xing_63": {
-    "pending": 25,
+    "pending": 26,
     "published": 1,
     "group:nogizaka46": 1
   },
@@ -7724,7 +7741,7 @@
     "pending": 1
   },
   "_pironpan": {
-    "pending": 25,
+    "pending": 28,
     "published": 1,
     "group:hinatazaka46": 1
   },
@@ -7734,7 +7751,7 @@
     "group:hinatazaka46": 1
   },
   "yuu_psychedelic": {
-    "pending": 38,
+    "pending": 40,
     "published": 1,
     "group:sakurazaka46": 1,
     "excluded": 5
@@ -8400,7 +8417,7 @@
   "auto-bcdcecc498f879c8": {
     "published": 7,
     "group:angerme": 1,
-    "pending": 37,
+    "pending": 38,
     "excluded": 5,
     "group:ambitious-jr": 1,
     "group:morning": 1
@@ -8486,7 +8503,7 @@
     "archive": 7
   },
   "nihongo109tamaki": {
-    "pending": 32,
+    "pending": 34,
     "published": 1,
     "group:blackpink": 1,
     "group:bts": 1,
@@ -8576,7 +8593,11 @@
     "person:p-162b485302459a1e9f": 1
   },
   "auto-96faae2619897953": {
-    "pending": 33
+    "pending": 33,
+    "published": 1,
+    "group:akb48": 1,
+    "group:ngt48": 1,
+    "archive_published": 1
   },
   "daibudaibutsu": {
     "excluded": 1,
@@ -9204,27 +9225,27 @@
     "excluded": 9
   },
   "starto-f2d63af81f0e5e51": {
-    "pending": 69,
-    "published": 18,
+    "pending": 70,
+    "published": 21,
     "group:tanokin": 3,
-    "group:sixtones": 7,
+    "group:sixtones": 9,
     "group:morning": 1,
-    "group:smap": 3,
-    "group:akb48": 2,
+    "group:smap": 4,
+    "group:akb48": 3,
     "group:hkt48": 2,
-    "group:kat-tun": 2,
-    "group:kinki": 2,
-    "group:kis-my-ft2": 2,
+    "group:kat-tun": 3,
+    "group:kinki": 3,
+    "group:kis-my-ft2": 3,
     "group:nmb48": 2,
     "group:nogizaka46": 2,
-    "group:ske48": 2,
+    "group:ske48": 3,
     "group:snsd": 1,
-    "group:super-eight": 2,
+    "group:super-eight": 3,
     "group:timelesz": 2,
-    "group:tvxq": 1,
+    "group:tvxq": 2,
     "group:west": 2,
-    "group:shibugakitai": 4,
-    "group:shonentai": 4,
+    "group:shibugakitai": 5,
+    "group:shonentai": 5,
     "group:bigbang": 1,
     "group:boys-and-men": 1,
     "group:bts": 1,
@@ -9232,10 +9253,11 @@
     "group:momoclo": 1,
     "group:one-n-only": 1,
     "group:sakurazaka46": 1,
-    "excluded": 17,
-    "group:hikaru-genji": 2,
+    "excluded": 23,
+    "group:hikaru-genji": 3,
     "group:the-good-bye": 1,
-    "group:otokogumi": 1
+    "group:otokogumi": 1,
+    "group:not-equal-me": 1
   },
   "starto-4d394b193fbf024c": {
     "published": 13,
@@ -9250,7 +9272,7 @@
     "pending": 12,
     "group:sixtones": 1,
     "group:kinki": 1,
-    "excluded": 1
+    "excluded": 2
   },
   "starto-a3afb2990ddc652c": {
     "published": 20,
@@ -9916,7 +9938,7 @@
     "person_published": 1
   },
   "denkenanima": {
-    "pending": 35,
+    "pending": 37,
     "published": 2,
     "group:smap": 1,
     "excluded": 6
@@ -9994,7 +10016,7 @@
     "pending": 31,
     "published": 2,
     "group:sixtones": 1,
-    "excluded": 3
+    "excluded": 4
   },
   "hamajine": {
     "pending": 47,
@@ -10269,8 +10291,8 @@
     "group:arashi": 1
   },
   "nao46222": {
-    "pending": 30,
-    "excluded": 10,
+    "pending": 29,
+    "excluded": 11,
     "published": 7,
     "group:akb48": 2,
     "group:arashi": 1,
@@ -10642,7 +10664,7 @@
   },
   "starto-06acff7ea2da8b3e": {
     "excluded": 7,
-    "pending": 39,
+    "pending": 43,
     "published": 3,
     "group:otokogumi": 1
   },
@@ -11492,14 +11514,13 @@
     "group:new-map": 1
   },
   "starto-946f70d59b0dfb0b": {
-    "published": 4,
+    "published": 2,
     "group:abc-z": 1,
-    "group:hihi-jets": 4,
-    "group:junior": 2,
+    "group:hihi-jets": 2,
+    "group:junior": 1,
     "group:sixtones": 1,
     "group:snowman": 1,
-    "excluded": 1,
-    "group:ae-group": 1
+    "excluded": 3
   },
   "starto-969e0ad405556db7": {
     "published": 3,
@@ -12142,11 +12163,11 @@
     "group:mano-erina": 1
   },
   "hello-e610828adb5ccf2a": {
-    "pending": 227,
+    "pending": 217,
     "published": 2,
     "group:morning": 1,
     "group:nmb48": 1,
-    "excluded": 87
+    "excluded": 97
   },
   "1kmpj6": {
     "pending": 14,
@@ -12308,7 +12329,7 @@
     "group:angerme": 2,
     "group:hello-project": 5,
     "group:hello-trainees": 1,
-    "pending": 35,
+    "pending": 37,
     "group:tohoku": 1,
     "group:equal-love": 1,
     "group:fruits-zipper": 1,
@@ -12357,7 +12378,7 @@
   },
   "timelmitei": {
     "pending": 23,
-    "published": 13,
+    "published": 14,
     "group:20th-century": 1,
     "group:ilife": 4,
     "group:v6": 1,
@@ -12414,7 +12435,7 @@
     "pending": 1
   },
   "yamatakenoko0825": {
-    "pending": 21,
+    "pending": 20,
     "published": 9,
     "group:hello-project": 2,
     "group:juice": 3,
@@ -12422,7 +12443,8 @@
     "group:angerme": 1,
     "group:hello-trainees": 1,
     "group:morning": 1,
-    "group:rosy-chronicle": 1
+    "group:rosy-chronicle": 1,
+    "excluded": 1
   },
   "yohe1981": {
     "pending": 25,
@@ -13467,7 +13489,7 @@
     "group:nogizaka46": 1,
     "group:sakurashimeji": 1,
     "group:fruits-zipper": 2,
-    "excluded": 3
+    "excluded": 4
   },
   "sd-0b6d8fb6911c8301": {
     "pending": 8,
@@ -13527,18 +13549,19 @@
     "group:amefurasshi": 1
   },
   "sd-0f0bb63198fdda7f": {
-    "pending": 9,
+    "pending": 8,
     "published": 3,
     "group:sakurashimeji": 1,
     "group:bullet-train": 1,
     "group:ebidan": 1,
-    "group:milk": 1
+    "group:milk": 1,
+    "archive": 1
   },
   "sd-100002db4cca1087": {
-    "pending": 12,
+    "pending": 11,
     "published": 5,
     "group:momoclo": 2,
-    "excluded": 1
+    "excluded": 2
   },
   "sd-10410749ddb80cbe": {
     "published": 10,
@@ -13644,7 +13667,7 @@
     "archive": 4
   },
   "sd-1c13a427a4861593": {
-    "pending": 34,
+    "pending": 35,
     "published": 3,
     "excluded": 6,
     "group:momoclo": 1
@@ -13688,8 +13711,10 @@
   },
   "sd-1fc0249250234986": {
     "pending": 4,
-    "published": 7,
-    "group:genjibu": 6
+    "published": 8,
+    "group:genjibu": 6,
+    "person:ryota-nagano": 1,
+    "person_published": 1
   },
   "sd-20df5c15c4ff2903": {
     "published": 6,
@@ -14193,11 +14218,12 @@
   },
   "sd-5d245a5799af3cc6": {
     "published": 6,
-    "pending": 37,
+    "pending": 36,
     "group:ebichu": 1,
     "group:momoclo": 1,
     "group:team-shachi": 1,
-    "excluded": 3
+    "excluded": 3,
+    "archive": 1
   },
   "sd-5d61c8cee52920db": {
     "pending": 10,
@@ -14445,14 +14471,14 @@
   },
   "sd-779d2f188976dc4b": {
     "pending": 4,
-    "published": 9,
+    "published": 10,
     "group:genjibu": 4,
     "group:mazzel": 3,
-    "group:ebidan": 2,
+    "group:ebidan": 3,
     "group:super-dragon": 1,
     "excluded": 1,
     "group:icex": 1,
-    "group:milk": 1,
+    "group:milk": 2,
     "group:stardust-promotion": 1
   },
   "sd-7815c4bd7d9bf7cf": {
@@ -14498,7 +14524,7 @@
     "group:momoclo": 1
   },
   "sd-7d67752ccbb7e011": {
-    "pending": 35,
+    "pending": 36,
     "published": 1,
     "group:genjibu": 1,
     "group:milk": 1,
@@ -14715,7 +14741,7 @@
     "person:hinata-kashiwagi": 1
   },
   "sd-949024721a53ba42": {
-    "pending": 32,
+    "pending": 31,
     "published": 12,
     "group:ebichu": 3,
     "group:ebidan": 2,
@@ -14726,10 +14752,10 @@
     "group:batten": 1,
     "group:stapla": 1,
     "group:tohoku": 7,
-    "excluded": 5
+    "excluded": 6
   },
   "sd-95212d29c0e904a4": {
-    "pending": 14,
+    "pending": 15,
     "published": 1,
     "group:bullet-train": 1
   },
@@ -14899,10 +14925,10 @@
     "group:tvxq": 1
   },
   "sd-a755c39628d138fa": {
-    "pending": 37,
+    "pending": 36,
     "published": 1,
     "group:bullet-train": 1,
-    "excluded": 6
+    "excluded": 7
   },
   "sd-a95e5fa02df95434": {
     "published": 10,
@@ -15138,11 +15164,11 @@
     "group:snowman": 1
   },
   "sd-cc7d68aa7406eb93": {
-    "pending": 19,
+    "pending": 18,
     "published": 6,
     "group:milk": 6,
     "group:ebidan": 1,
-    "excluded": 4
+    "excluded": 5
   },
   "sd-cf1ecabdb426cd5c": {
     "pending": 19,
@@ -15300,12 +15326,13 @@
     "group:smap": 1
   },
   "sd-e86a5a5e5c2db8b3": {
-    "pending": 36,
+    "pending": 34,
     "published": 8,
     "group:batten": 2,
     "group:hachimitsu-rocket": 1,
-    "excluded": 3,
-    "group:appare": 3
+    "excluded": 4,
+    "group:appare": 3,
+    "archive": 1
   },
   "sd-eedad97df25d9747": {
     "published": 7,
@@ -15976,14 +16003,15 @@
     "person:inagaki-goro": 1,
     "person:kimura-takuya": 1,
     "person_published": 1,
-    "pending": 31,
+    "pending": 35,
     "excluded": 7
   },
   "auto-8fef55cc8d6a5130": {
     "published": 1,
     "person:morohoshi-kazumi": 1,
     "person_published": 1,
-    "pending": 12
+    "pending": 11,
+    "excluded": 1
   },
   "auto-26c0e9d083fc5d71": {
     "published": 2,
@@ -16086,7 +16114,7 @@
     "published": 1,
     "person:kimura-takuya": 1,
     "person_published": 1,
-    "pending": 34,
+    "pending": 35,
     "excluded": 4
   },
   "kokiono": {
@@ -16193,7 +16221,7 @@
     "person:okada-junichi": 1,
     "person_published": 1,
     "pending": 35,
-    "excluded": 6
+    "excluded": 7
   },
   "tr413": {
     "published": 1,
@@ -16240,7 +16268,7 @@
     "published": 4,
     "person:inagaki-goro": 1,
     "person_published": 4,
-    "pending": 36,
+    "pending": 37,
     "person:mitsushima-hikari": 3,
     "excluded": 3
   },
@@ -16364,7 +16392,7 @@
     "published": 3
   },
   "keiko5066": {
-    "pending": 28,
+    "pending": 30,
     "published": 1,
     "excluded": 3
   },
@@ -16817,7 +16845,7 @@
     "group:hello-trainees": 2
   },
   "tojo_mutsumi": {
-    "pending": 13
+    "pending": 15
   },
   "hj00000": {
     "pending": 5,
@@ -16832,7 +16860,7 @@
   },
   "auto-b8b3ec8fa427ea40": {
     "pending": 25,
-    "excluded": 10,
+    "excluded": 13,
     "published": 7,
     "group:hinatazaka46": 1,
     "group:nogizaka46": 2
@@ -16884,13 +16912,13 @@
     "group:juice": 1
   },
   "auto-979d2b450c1820f8": {
-    "pending": 37,
+    "pending": 47,
     "published": 1,
     "group:taiyo-to-ciscomoon": 1,
     "excluded": 32
   },
   "yumeshi058": {
-    "pending": 24,
+    "pending": 25,
     "published": 1,
     "group:akb48": 1,
     "excluded": 1
@@ -16932,7 +16960,7 @@
   },
   "auto-025cd591c0805699": {
     "published": 1,
-    "pending": 42,
+    "pending": 49,
     "excluded": 8
   },
   "kk_moko0627": {
@@ -16956,7 +16984,7 @@
     "group:hello-project": 5,
     "group:hinatazaka46": 6,
     "group:nogizaka46": 15,
-    "pending": 26,
+    "pending": 25,
     "group:snowman": 4,
     "archive": 1,
     "group:candy-tune": 4,
@@ -16966,7 +16994,7 @@
     "group:tokisen": 4,
     "group:sakurazaka46": 4,
     "group:ilife": 3,
-    "excluded": 4,
+    "excluded": 5,
     "group:sweet-steady": 1,
     "group:milk": 3,
     "group:hana": 2,
@@ -17001,18 +17029,20 @@
     "group:milk": 1
   },
   "auto-e76fd35a1f1a4e85": {
-    "pending": 26,
-    "excluded": 26,
-    "published": 15,
-    "group:sixtones": 6,
+    "pending": 30,
+    "excluded": 28,
+    "published": 19,
+    "group:sixtones": 9,
     "group:travis-japan": 3,
     "group:timelesz": 1,
-    "group:bts": 3,
+    "group:bts": 4,
     "group:key-to-lit": 1,
     "group:smap": 1,
     "group:hinatazaka46": 1,
     "group:naniwa": 1,
-    "group:sakurazaka46": 1
+    "group:sakurazaka46": 1,
+    "person:matsumura-hokuto": 1,
+    "person_published": 1
   },
   "miiro1014": {
     "pending": 24,
@@ -17040,7 +17070,7 @@
     "archive_published": 1
   },
   "auto-b8fc736f28d51b7a": {
-    "pending": 11,
+    "pending": 12,
     "published": 11,
     "group:number-i": 11,
     "group:imp": 1
@@ -17074,7 +17104,7 @@
     "group:takoyaki-rainbow": 1
   },
   "wata1943": {
-    "pending": 31,
+    "pending": 33,
     "published": 1,
     "group:snowman": 1,
     "excluded": 5
@@ -17224,9 +17254,9 @@
     "excluded": 1
   },
   "auto-9df4420e1d3a1852": {
-    "pending": 11,
-    "published": 3,
-    "excluded": 1
+    "pending": 12,
+    "published": 4,
+    "excluded": 2
   },
   "kiviak53": {
     "published": 11,
@@ -18069,18 +18099,18 @@
     "pending": 8
   },
   "auto-473c3f914091df5d": {
-    "pending": 16,
-    "published": 2,
-    "group:mazzel": 2,
+    "pending": 17,
+    "published": 3,
+    "group:mazzel": 3,
     "excluded": 3
   },
   "auto-3cd63cade5b2df5a": {
-    "pending": 32,
+    "pending": 33,
     "excluded": 3
   },
   "auto-0a48ce96e35c197a": {
     "excluded": 11,
-    "pending": 18
+    "pending": 20
   },
   "_koshikawa_": {
     "published": 1,
@@ -18107,7 +18137,7 @@
   },
   "auto-bef559cf7f9a7c01": {
     "excluded": 5,
-    "pending": 14,
+    "pending": 16,
     "published": 2,
     "group:hello-project": 2
   },
@@ -18139,14 +18169,16 @@
     "excluded": 1
   },
   "kumi_arekore": {
-    "excluded": 51,
-    "published": 11,
-    "group:bts": 7,
-    "pending": 54,
+    "excluded": 60,
+    "published": 15,
+    "group:bts": 8,
+    "pending": 63,
     "group:seventeen": 2,
-    "archive": 2,
+    "archive": 3,
     "group:kinki": 1,
-    "group:txt": 1
+    "group:txt": 1,
+    "group:exo": 1,
+    "group:enhypen": 1
   },
   "chobico914": {
     "pending": 19,
@@ -18169,15 +18201,15 @@
     "group:nmb48": 1
   },
   "auto-3e0be6556447acdc": {
-    "published": 22,
+    "published": 23,
     "group:rosy-chronicle": 1,
     "person:yamazaki-mei": 4,
     "person_published": 4,
-    "excluded": 12,
+    "excluded": 13,
     "group:akb48": 3,
     "group:mline": 4,
     "group:nearly-joy": 1,
-    "group:hello-project": 2,
+    "group:hello-project": 3,
     "group:angerme": 1,
     "archive": 6,
     "group:petit-moni": 1,
@@ -18233,9 +18265,9 @@
     "group:sakurazaka46": 1
   },
   "itsleerand_0506": {
-    "pending": 25,
+    "pending": 24,
     "published": 1,
-    "excluded": 4
+    "excluded": 5
   },
   "polippy_ske": {
     "pending": 4
@@ -18246,7 +18278,7 @@
     "pending": 10
   },
   "joyous_koala822": {
-    "pending": 30,
+    "pending": 31,
     "published": 2,
     "group:owv": 1,
     "group:aespa": 1,
@@ -18273,7 +18305,7 @@
   },
   "auto-d8a52971ccf2b48e": {
     "pending": 4,
-    "excluded": 27,
+    "excluded": 30,
     "published": 15,
     "group:miyamoto-karin": 1,
     "group:beyooooonds": 10,
@@ -18289,8 +18321,8 @@
     "group:number-i": 3
   },
   "auto-11f56b16af0015b6": {
-    "pending": 12,
-    "excluded": 8,
+    "pending": 14,
+    "excluded": 11,
     "published": 1
   },
   "annms1270": {
@@ -18300,15 +18332,15 @@
     "group:owv": 1
   },
   "auto-6a5e2ddf93e36ba1": {
-    "excluded": 10,
-    "published": 19,
+    "excluded": 12,
+    "published": 21,
     "group:sixtones": 2,
-    "pending": 16,
+    "pending": 17,
     "group:super-eight": 1,
     "group:timelesz": 1,
     "group:kat-tun": 1,
     "person:ueda-tatsuya": 1,
-    "person_published": 6,
+    "person_published": 7,
     "group:morning": 1,
     "person:makino-maria": 1,
     "group:nogizaka46": 1,
@@ -18317,11 +18349,15 @@
     "group:imp": 1,
     "group:abc-z": 1,
     "group:cutie-street": 1,
-    "group:fruits-zipper": 1,
+    "group:fruits-zipper": 2,
     "group:stu48": 1,
     "person:p-f26f259b0351225dc6": 1,
     "person:miyoshi-ayaka": 1,
-    "group:hinatazaka46": 1
+    "group:hinatazaka46": 1,
+    "group:ae-group": 1,
+    "group:foryou": 1,
+    "group:travis-japan": 1,
+    "person:p-69c23fcaa3836e5806": 1
   },
   "semicolon8364": {
     "published": 1,
@@ -18341,8 +18377,8 @@
     "group:snowman": 2
   },
   "auto-a1a8bb7028201eef": {
-    "excluded": 9,
-    "pending": 10,
+    "excluded": 11,
+    "pending": 11,
     "published": 2
   },
   "prime_ixora9727": {
@@ -18353,7 +18389,7 @@
   },
   "oshikatsu_labo": {
     "published": 17,
-    "pending": 10,
+    "pending": 11,
     "group:ebidan": 2,
     "group:bullet-train": 1,
     "group:milk": 2,
@@ -18378,13 +18414,13 @@
     "group:boys-and-men": 1
   },
   "xiyou": {
-    "pending": 25,
+    "pending": 27,
     "published": 1,
     "excluded": 1
   },
   "reiarrive": {
-    "excluded": 3,
-    "pending": 31,
+    "excluded": 6,
+    "pending": 30,
     "published": 1,
     "group:akb48": 1,
     "group:cutie-street": 1,
@@ -18408,11 +18444,12 @@
     "published": 2
   },
   "auto-0db445f3c7841255": {
-    "published": 13,
-    "group:akb48": 12,
-    "excluded": 17,
+    "published": 14,
+    "group:akb48": 13,
+    "excluded": 19,
     "pending": 14,
-    "archive": 2
+    "archive": 2,
+    "group:title-mitei": 1
   },
   "auto-3da94b459cd86f0b": {
     "pending": 6,
@@ -18517,7 +18554,7 @@
     "excluded": 1
   },
   "shima_shima736": {
-    "excluded": 2,
+    "excluded": 3,
     "pending": 25,
     "published": 2,
     "group:genjibu": 1,
@@ -18541,9 +18578,9 @@
     "group:sixtones": 1
   },
   "auto-fa52d5371eaecd0e": {
-    "pending": 12,
-    "published": 1,
-    "group:ske48": 1
+    "pending": 17,
+    "published": 2,
+    "group:ske48": 2
   },
   "kana_yattane": {
     "published": 4,
@@ -18562,7 +18599,7 @@
     "group:nogizaka46": 1
   },
   "myplot_310": {
-    "excluded": 2,
+    "excluded": 4,
     "pending": 27,
     "published": 1
   },
@@ -18593,7 +18630,7 @@
     "pending": 24
   },
   "auto-0eb1417dd01933b0": {
-    "pending": 10,
+    "pending": 11,
     "published": 1,
     "group:bts": 1
   },
@@ -19011,7 +19048,7 @@
   },
   "atelier_pisces": {
     "excluded": 1,
-    "pending": 25,
+    "pending": 26,
     "published": 1,
     "group:kinki": 1
   },
@@ -19329,10 +19366,10 @@
     "group:txt": 1
   },
   "auto-04d3f038d2083d9b": {
-    "published": 14,
-    "group:nmb48": 14,
+    "published": 15,
+    "group:nmb48": 15,
     "excluded": 1,
-    "pending": 4
+    "pending": 5
   },
   "oto_oto0623kana": {
     "pending": 26,
@@ -19709,8 +19746,7 @@
     "group:hikaru-genji": 1
   },
   "work-f50271212ae57de4": {
-    "published": 1,
-    "group:candies": 1
+    "excluded": 1
   },
   "auto-2b56b3e141935d32": {
     "published": 1,
@@ -20170,7 +20206,7 @@
     "pending": 1
   },
   "_xxshampoohatch3": {
-    "pending": 24,
+    "pending": 26,
     "published": 1,
     "group:not-equal-me": 1,
     "group:stu48": 1
@@ -20223,7 +20259,7 @@
     "pending": 9
   },
   "ignitionp": {
-    "pending": 25,
+    "pending": 26,
     "archive": 1
   },
   "tokaipr": {
@@ -20239,7 +20275,7 @@
     "pending": 4
   },
   "auto-f701f18a877d8f46": {
-    "pending": 9,
+    "pending": 12,
     "published": 1,
     "group:kis-my-ft2": 1,
     "group:news": 1,
@@ -20324,8 +20360,8 @@
     "pending": 1
   },
   "auto-00502662258e8ec8": {
-    "pending": 6,
-    "archive": 3,
+    "pending": 5,
+    "archive": 4,
     "published": 1,
     "group:foryou": 1
   },
@@ -20342,8 +20378,8 @@
     "archive": 1
   },
   "15longlong": {
-    "pending": 21,
-    "archive": 2,
+    "pending": 17,
+    "archive": 6,
     "published": 1,
     "group:stray-kids": 1
   },
@@ -20375,8 +20411,8 @@
     "group:gidle": 1
   },
   "oriha0923y": {
-    "pending": 22,
-    "archive": 2,
+    "pending": 21,
+    "archive": 3,
     "published": 1,
     "group:title-mitei": 1
   },
@@ -20385,6 +20421,7 @@
     "pending": 23
   },
   "limber_crab5834": {
-    "archive": 2
+    "archive": 5,
+    "pending": 6
   }
 }

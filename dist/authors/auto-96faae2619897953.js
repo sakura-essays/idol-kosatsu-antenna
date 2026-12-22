@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["41e49b12d88be63f48cc","https://ameblo.jp/bobby-kay/entry-12983201119.html","10月31日②・NGT48イベント…(No.8853)","auto-96faae2619897953","2026-10-31T12:30:16+00:00",["akb48","ngt48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];
