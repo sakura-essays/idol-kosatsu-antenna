@@ -1,38 +1,43 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 8,
-      "B": 92,
-      "C": 295
+      "A": 10,
+      "B": 96,
+      "C": 309
     },
     "approved_people": {
+      "kanazawa-tomoko": 3,
       "p-162b485302459a1e9f": 1,
       "nakamori-akina": 1,
       "p-8d24062570ce576202": 1,
       "matsuura-aya": 1,
       "narita-shoji": 1,
-      "p-1969c9eefe7a561e12": 1,
-      "kanazawa-tomoko": 1
+      "p-1969c9eefe7a561e12": 1
     },
     "audit_sample": {
       "A": [
         {
+          "id": 6046,
+          "title": "金澤朋子ファーストビジュアルフォトブックきたー！",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
+          "id": 6045,
+          "title": "三芳町！(再) ＋金澤朋子バースデーイベント（2018.07.02 東京 代々木・山野ホール）",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
           "id": 6042,
           "title": "金澤朋子さんの子宮内膜症の経過をまとめてみました。",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 6027,
-          "title": "ナギサワカリン／広瀬彩海 ツーマンライブ『Rainy baby blue－雨に打たれて帰るわ－』in 渋谷LOFT9（6/6）",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 5514,
-          "title": "松浦亜弥ファンクラブイベント2008 ＠横浜BLITZ（2008.7.13 Sun）",
           "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
+        {
+          "id": 6360,
+          "title": "“あややのくせに”",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
         {
           "id": 6068,
           "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、三澤紗千香、寺門仁美／「HAPPY! STYLE Communication Circuit 008」(その2)",
@@ -41,11 +46,6 @@
         {
           "id": 6067,
           "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、三澤紗千香、寺門仁美／「HAPPY! STYLE Communication Circuit 008」(その3)",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 6064,
-          "title": "能登有沙、小倉唯、石原夏織、市川利奈、松永真穂、寺門仁美、岩嶋雅奈未／「ハピスタ新年会2012」(その2)",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -61,50 +61,50 @@
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6043,
-          "title": "金澤朋子さんビジュアルフォトブック『tomorrow』好きなとこ書いてみた。",
+          "id": 6044,
+          "title": "金澤朋子さん三芳町広報大使FSK追加販売！",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-22T00:26:17.140811+00:00",
-  "last_success": "2026-12-22T00:26:17.140811+00:00",
-  "registered_sources": 2515,
+  "run_at": "2026-12-22T13:52:34.571709+00:00",
+  "last_success": "2026-12-22T13:52:34.571709+00:00",
+  "registered_sources": 2528,
   "sources": {
-    "active": 192,
-    "complete": 108,
+    "active": 197,
+    "complete": 109,
     "limited": 46,
     "unavailable": 19,
-    "unstarted": 2150
+    "unstarted": 2157
   },
   "articles": {
-    "deferred_pending": 209,
-    "excluded": 896,
+    "deferred_pending": 216,
+    "excluded": 911,
     "pending": 91,
-    "published": 105,
+    "published": 108,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 208,
-    "staged": 4758,
+    "retry": 211,
+    "staged": 4837,
     "uncertain": 37
   },
-  "cumulative_discovered": 1629,
-  "cumulative_unique_urls_detected": 6387,
-  "cumulative_reviewed": 1382,
-  "cumulative_duplicates": 4634,
-  "approved_for_automatic_publication": 105,
-  "published_in_catalog": 176,
+  "cumulative_discovered": 1657,
+  "cumulative_unique_urls_detected": 6494,
+  "cumulative_reviewed": 1407,
+  "cumulative_duplicates": 4680,
+  "approved_for_automatic_publication": 108,
+  "published_in_catalog": 179,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 197,
+  "catalog_import_cursor": 200,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 150,
-      "attempts": 150
+      "successes": 154,
+      "attempts": 154
     },
     {
       "medium": "blogger",
@@ -118,8 +118,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 266,
-      "attempts": 279
+      "successes": 276,
+      "attempts": 289
     },
     {
       "medium": "livedoor",
@@ -128,8 +128,8 @@
     },
     {
       "medium": "note",
-      "successes": 169,
-      "attempts": 169
+      "successes": 172,
+      "attempts": 172
     },
     {
       "medium": "publisher",
@@ -259,13 +259,13 @@
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T17:13:38.640138+00:00"
+      "next": "2026-12-24T00:26:23.389533+00:00"
     },
     {
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-21T17:13:38.640138+00:00"
+      "next": "2026-12-24T00:26:23.389533+00:00"
     },
     {
       "author": "8823film",
@@ -329,13 +329,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 16,
-    "new_urls_staged": 313,
-    "listing_successes": 15,
-    "duplicates": 31,
+    "listing_attempts": 17,
+    "duplicates": 46,
+    "listing_successes": 17,
+    "new_urls_staged": 107,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 6,
+    "metadata_person_candidates": 11,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
