@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4d1fb78e28fdcea34944","https://note.com/heish111/n/n8aa64cbf9501","好きなアーティストでアンビグラムを描いてみたという話","heish111","2026-03-21T09:10:16+00:00",["bts","candy-tune","cutie-street","fruits-zipper","milk","niziu","snowman"],[],[],["ebidan","jp-female","jp-male","kpop","stardust","starto"],[],null,null,null,null,null,null,null,null,"A"]];

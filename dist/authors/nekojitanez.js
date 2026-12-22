@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["818fc0af3fc748823191","https://note.com/nekojitanez/n/nf77c89347b15","昔から知っている歌が、誰かには初めての歌になる。紅白歌合戦の出場者発表から気づく、音楽には世代交代だけでは説明できない時間が流れている｜∴猫舌エンジン","nekojitanez","2026-11-13T08:21:42+00:00",["cutie-street","ebidan","equal-love"],[],[],["ebidan","jp-female","jp-male","stardust"],[],null,null,null,null,null,null,null,null,"A"]];

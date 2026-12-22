@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ba4b3c1fbab5a347c330","https://note.com/tatamionigiri88/n/nb0e96930918e","ゴミめいた世界で生きててえらいよ","tatamionigiri88","2026-11-13T16:07:43+00:00",["ebidan","equal-love","juice","tokisen","travis-japan"],[],[],["ebidan","hello","jp-female","jp-male","stapla","stardust","starto"],[],null,null,null,null,null,null,null,null,"A"]];

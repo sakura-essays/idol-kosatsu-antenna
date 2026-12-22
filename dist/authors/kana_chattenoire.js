@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["14a61759d420df79b527","https://note.com/kana_chattenoire/n/n657e4789f016","MAZZEL 1st One Man Tour 2024 \"Join us in the PARADE\" 感想②","kana_chattenoire","2024-10-21T06:38:44+00:00",["mazzel"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

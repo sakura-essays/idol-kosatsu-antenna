@@ -1,11 +1,11 @@
 {
-  "new_article_candidates": 8,
+  "new_article_candidates": 32,
   "checked": 44,
-  "new_continuous_writers": 1,
-  "last_run": "2026-12-21T06:33:18.741891+00:00",
-  "people": 4375,
-  "searched_people": 73,
-  "unsearched_people": 4302,
+  "new_continuous_writers": 2,
+  "last_run": "2026-12-22T01:14:09.302514+00:00",
+  "people": 4376,
+  "searched_people": 82,
+  "unsearched_people": 4294,
   "groups_in_taxonomy": 404,
   "groups_with_people": 245,
   "roster_coverage": {
@@ -173,7 +173,7 @@
     "foryou": 4,
     "the-good-bye": 3,
     "class-seven": 7,
-    "howzit": 63,
+    "howzit": 64,
     "dream-morning": 5,
     "up-up-girls": 5,
     "3b-junior": 14,
@@ -256,14 +256,14 @@
     "max": 4
   },
   "statuses_cumulative": {
-    "published": 141,
-    "excluded": 447,
-    "pending": 671,
+    "published": 145,
+    "excluded": 466,
+    "pending": 680,
     "duplicate": 68,
     "closed": 3,
     "reference": 1
   },
-  "archives_pending": 77,
+  "archives_pending": 78,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -479,7 +479,7 @@
     {
       "name": "エテポンゲ⊿",
       "url": "https://ameblo.jp/eteponge-stew",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "Plum",
@@ -635,15 +635,20 @@
       "name": "釣ール",
       "url": "https://note.com/dororich_30v",
       "continuous": false
+    },
+    {
+      "name": "放念",
+      "url": "https://note.com/limber_crab5834",
+      "continuous": true
     }
   ],
-  "person_articles_added": 0,
-  "archive_articles_added": 6,
+  "person_articles_added": 2,
+  "archive_articles_added": 2,
   "article_examples": [
     {
-      "url": "https://note.com/ideal_hrt/n/n14eda185ee2e",
-      "title": "賞賛は敵だ。",
-      "published_at": "2026-09-10T12:12:58+00:00",
+      "url": "https://note.com/limber_crab5834/n/n2fd606617d20",
+      "title": "石坂智子さんの作品(楽曲) 雑感-4 アルバムについて",
+      "published_at": "2026-09-15T06:28:16+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -654,29 +659,31 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 4365,
-          "sentence_count": 267,
-          "interpretation_count": 22,
-          "observation_count": 15,
-          "information_count": 0,
-          "generic_reaction_count": 16,
-          "own_analysis_count": 1,
+          "body_length": 4978,
+          "sentence_count": 126,
+          "interpretation_count": 28,
+          "observation_count": 16,
+          "information_count": 4,
+          "generic_reaction_count": 9,
+          "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-21T06:34:05.136158+00:00"
+          "judged_at": "2026-12-22T01:15:32.840635+00:00"
         },
-        "legacy_reason": "promotion_without_comment",
+        "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "88b31489eb4cca6a17284943280ccf004fd2f22a6e2a8e4369983209266c4d4e",
-        "body_hash": "10c13dfa7cdf09bf2550d43968876c2afacacfb165d868cf5f2c4ad31e18c467",
-        "body_length": 4365,
+        "title_hash": "6251ef6d26edb5402b22effb65187031d4ef7d9f75b56a3b1ba8302d819f39ac",
+        "body_hash": "956eea7c36c229eed347024e0a6c33244329b7b0e9127e8c6625a3c034097852",
+        "body_length": 4978,
         "classification": {
           "group_ids": [],
           "category_ids": [
             "culture"
           ],
           "member_ids": [],
-          "person_ids": [],
+          "person_ids": [
+            "historical-20c2e3621fd835b7"
+          ],
           "song_ids": []
         },
         "result": "published",
@@ -688,15 +695,17 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "note.com/ideal_hrt",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
+      "profile": "note.com/limber_crab5834",
+      "first_seen_at": "2026-12-22T01:14:09.302514+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "historical-20c2e3621fd835b7"
+      ]
     },
     {
-      "url": "https://note.com/ideal_hrt/n/nc2b6365418b5",
-      "title": "アイドルとは物語。（=LOVE、M!LK編）",
-      "published_at": "2026-09-06T17:26:11+00:00",
+      "url": "https://note.com/limber_crab5834/n/naac9072336d0",
+      "title": "石坂智子さんの作品(楽曲) 雑感-3 ジャケット、衣装",
+      "published_at": "2026-09-13T06:24:12+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -707,36 +716,91 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 4132,
-          "sentence_count": 166,
-          "interpretation_count": 41,
-          "observation_count": 17,
+          "body_length": 2038,
+          "sentence_count": 50,
+          "interpretation_count": 14,
+          "observation_count": 3,
           "information_count": 0,
-          "generic_reaction_count": 23,
+          "generic_reaction_count": 1,
           "own_analysis_count": 1,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-21T06:34:06.608972+00:00"
+          "judged_at": "2026-12-22T01:15:34.054308+00:00"
         },
-        "legacy_reason": "original_idol_commentary",
+        "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "7a8f75bacfc4c38840b5cec93dfef1b2c906fa1c766e36f1dac8152dc044e948",
-        "body_hash": "930f31212287584070258b1eb48ca1b5095ef64c1963f281a0eea9299a9a815f",
-        "body_length": 4132,
+        "title_hash": "3191d1f3ceae383f03b8f1ebb3209449a4360baa0341c2c3ce8d9faa873ab602",
+        "body_hash": "ce6fe88149f4a29296a30448e9927cf095ed04f8efce4cad76a03b3c445fe0a8",
+        "body_length": 2038,
+        "classification": {
+          "group_ids": [],
+          "category_ids": [
+            "culture"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "historical-20c2e3621fd835b7"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [],
+      "profile": "note.com/limber_crab5834",
+      "first_seen_at": "2026-12-22T01:14:09.302514+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "historical-20c2e3621fd835b7"
+      ]
+    },
+    {
+      "url": "https://note.com/quiet_emu2080/n/nebe5ba1bd4ff",
+      "title": "指原莉乃は、イコラブのメンバーに何を伝えたかったのか。愛が伝わる歌詞ランキングBEST10",
+      "published_at": "2026-11-28T02:26:00+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 10755,
+          "sentence_count": 395,
+          "interpretation_count": 93,
+          "observation_count": 33,
+          "information_count": 29,
+          "generic_reaction_count": 9,
+          "own_analysis_count": 3,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-22T01:15:44.444435+00:00"
+        },
+        "legacy_reason": "original_person_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "aa262a2d64416f64fb0c6a79ec09f036819d3c9c28d7b7d09f41e7c5155af194",
+        "body_hash": "b2857655a1b347a45be61bd3e36ea87eebaa1b28254ca7a73d1810ddb671aad5",
+        "body_length": 10755,
         "classification": {
           "group_ids": [
-            "arashi",
             "equal-love",
-            "milk",
             "not-equal-me"
           ],
           "category_ids": [
-            "jp-female",
-            "jp-male",
-            "starto"
+            "jp-female"
           ],
           "member_ids": [],
-          "person_ids": [],
+          "person_ids": [
+            "p-511b1a9d3fcda005de"
+          ],
           "song_ids": []
         },
         "result": "published",
@@ -748,20 +812,18 @@
         "person_rule": 3
       },
       "group_ids": [
-        "arashi",
         "equal-love",
-        "milk",
         "not-equal-me"
       ],
-      "profile": "note.com/ideal_hrt",
+      "profile": "note.com/quiet_emu2080",
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
       "discovery_channel": "writer-feed",
       "discovery_people": []
     },
     {
-      "url": "https://note.com/quiet_emu2080/n/n011dbaf46fae",
-      "title": "なぜ、指原莉乃は「完成品を渡さない」のか——育てることの設計論と、教える側が深くなる構造",
-      "published_at": "2026-11-29T23:09:48+00:00",
+      "url": "https://ameblo.jp/eteponge-stew/entry-12986536646.html",
+      "title": "日向坂46 Arena Tour「ひなくり2026」東京公演（DAY2）",
+      "published_at": "2026-12-14T09:00:02+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -772,219 +834,28 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 2724,
-          "sentence_count": 91,
-          "interpretation_count": 10,
-          "observation_count": 15,
-          "information_count": 0,
-          "generic_reaction_count": 0,
+          "body_length": 2438,
+          "sentence_count": 77,
+          "interpretation_count": 3,
+          "observation_count": 2,
+          "information_count": 17,
+          "generic_reaction_count": 2,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-21T06:34:08.281318+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "391eee4ecdb33edbaa0bcd01b9a5e0c9bdfe5731ffc94005fc9fcd8cfbb15003",
-        "body_hash": "d8eda8112df85699ac48d4af77a2d2625731f789f6096f1bf316ae7c6427606f",
-        "body_length": 2724,
-        "classification": {
-          "group_ids": [
-            "equal-love",
-            "nearly-joy",
-            "not-equal-me"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-511b1a9d3fcda005de"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love",
-        "nearly-joy",
-        "not-equal-me"
-      ],
-      "profile": "note.com/quiet_emu2080",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/quiet_emu2080/n/n61e77aa3699a",
-      "title": "なぜ「毎日こんなに忙しいのに」1年を思い出せないのか？20年PMが解明した50代からの「時間の絞り値」構造論",
-      "published_at": "2026-11-29T11:10:33+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 7261,
-          "sentence_count": 242,
-          "interpretation_count": 20,
-          "observation_count": 24,
-          "information_count": 5,
-          "generic_reaction_count": 3,
-          "own_analysis_count": 1,
-          "utility_count": 2,
-          "needs_recheck": false,
-          "judged_at": "2026-12-21T06:34:10.981935+00:00"
-        },
-        "legacy_reason": "insufficient_context",
-        "version": "eligibility-3.0",
-        "title_hash": "0d06c70d6cda41372a11e225e717494a68788553818e80a08bb495351f2054dc",
-        "body_hash": "de31521a040c8597cb9f90b05c64dd2fe9785ef624faac660b43a7170089d4f0",
-        "body_length": 7261,
-        "classification": {
-          "group_ids": [
-            "equal-love",
-            "nearly-joy"
-          ],
-          "category_ids": [
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "equal-love",
-        "nearly-joy"
-      ],
-      "profile": "note.com/quiet_emu2080",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/quiet_emu2080/n/n313e02140505",
-      "title": "指原莉乃に『絶対アイドル辞めないで』を歌ってほしい。芸能20周年記念コンサートを勝手に考えてみた——AKB48、HKT48、そしてイコノイジョイ。35曲で描く、あるアイドルの20年。",
-      "published_at": "2026-11-29T08:45:10+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 10567,
-          "sentence_count": 457,
-          "interpretation_count": 45,
-          "observation_count": 15,
-          "information_count": 31,
-          "generic_reaction_count": 13,
-          "own_analysis_count": 1,
-          "utility_count": 6,
-          "needs_recheck": false,
-          "judged_at": "2026-12-21T06:34:12.533272+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "75003f0f50dc16bf9203b2fd6628b928d583222732f5a8b04834f2e96c3bb001",
-        "body_hash": "05462c846f777c2740e58c77d8425506bf309945c0bfe03f4c46614830ac052f",
-        "body_length": 10567,
-        "classification": {
-          "group_ids": [
-            "akb48",
-            "equal-love",
-            "hkt48",
-            "nearly-joy",
-            "not-equal-me"
-          ],
-          "category_ids": [
-            "48",
-            "jp-female"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "p-511b1a9d3fcda005de"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "akb48",
-        "equal-love",
-        "hkt48",
-        "nearly-joy",
-        "not-equal-me"
-      ],
-      "profile": "note.com/quiet_emu2080",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/quiet_emu2080/n/n00dbb58e3033",
-      "title": "声優アイドルから国立競技場、紅白、東京ドームへ。＝LOVEが広げてきた表現の可能性",
-      "published_at": "2026-11-28T23:18:54+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 5564,
-          "sentence_count": 191,
-          "interpretation_count": 32,
-          "observation_count": 15,
-          "information_count": 19,
-          "generic_reaction_count": 3,
-          "own_analysis_count": 2,
-          "utility_count": 1,
-          "needs_recheck": false,
-          "judged_at": "2026-12-21T06:34:12.962588+00:00"
+          "judged_at": "2026-12-22T01:15:44.501654+00:00"
         },
         "legacy_reason": "original_idol_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "85a4ba4450543e2339fdfdd6ff9c7195539fdd15623f0996b3cbd9efb5ac45cd",
-        "body_hash": "2ede2230453373e605ac9422d48a8001d682f6615a101cea3fe57057dad2f27b",
-        "body_length": 5564,
+        "title_hash": "1369de4f9fdb2c7097b60ee14e0c124efb9205dc3bf590f8c92ca0d6ab5e1ec0",
+        "body_hash": "41f128d5030f605effcfdef19c96d861d335f97cb1bc062b151d892986b5d365",
+        "body_length": 2438,
         "classification": {
           "group_ids": [
-            "equal-love",
-            "not-equal-me"
+            "hinatazaka46"
           ],
           "category_ids": [
-            "jp-female"
+            "sakamichi"
           ],
           "member_ids": [],
           "person_ids": [],
@@ -999,52 +870,50 @@
         "person_rule": 3
       },
       "group_ids": [
-        "equal-love",
-        "not-equal-me"
+        "hinatazaka46"
       ],
-      "profile": "note.com/quiet_emu2080",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "profile": "ameblo.jp/eteponge-stew",
+      "first_seen_at": "2026-12-22T01:14:09.302514+00:00",
       "discovery_channel": "writer-feed",
       "discovery_people": []
     }
   ],
-  "new_writer_profiles": [],
-  "new_writers": 0,
+  "new_writer_profiles": [
+    {
+      "name": "放念",
+      "url": "https://note.com/limber_crab5834"
+    }
+  ],
+  "new_writers": 1,
   "errors": {
-    "roster:ValueError": 1,
-    "roster:HTTP 404": 8,
-    "article-link:ValueError": 7,
-    "article-link:RobotsDenied": 5
+    "hatena-bookmark-person:Deferred": 1,
+    "note-person:ValueError": 3,
+    "hatena-bookmark-person:URLError": 6,
+    "hatena-bookmark-person:ValueError": 1
   },
-  "error_count": 21,
+  "error_count": 11,
   "search_channels": {
     "note-person": {
-      "requests": 2,
-      "links": 50
+      "requests": 9,
+      "links": 181
     },
     "ameba-person": {
-      "requests": 2,
-      "links": 60
+      "requests": 6,
+      "links": 137
     },
     "hatena-bookmark-person": {
-      "requests": 1,
-      "links": 0
-    },
-    "hatena-group": {
-      "requests": 1
+      "requests": 2,
+      "links": 16
     }
   },
   "groups_found": {
-    "arashi": 1,
-    "equal-love": 5,
-    "milk": 1,
-    "not-equal-me": 4,
-    "nearly-joy": 3,
-    "akb48": 1,
-    "hkt48": 1
+    "equal-love": 1,
+    "not-equal-me": 1,
+    "hinatazaka46": 1
   },
   "media_found": {
-    "note": 6
+    "note": 3,
+    "ameba": 1
   },
-  "last_success": "2026-12-21T06:33:18.741891+00:00"
+  "last_success": "2026-12-22T01:14:09.302514+00:00"
 }

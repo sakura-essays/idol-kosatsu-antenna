@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["1b9fa21fc0239d238a98","https://note.com/_mitani/n/n6c5002e21141","新規という言葉","_mitani","2026-08-19T12:16:30+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];
