@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["da79cebe3f99783a30a5","https://note.com/sunrisehappylife/n/ne0919f4d0704","眠れない夜に出会った一冊。BTSのRMとVにもゆかりのある『愛しなさい、一度も傷ついたことがないかのように』","sunrisehappylife","2026-12-17T13:53:56+00:00",["bts"],[],[],["kpop"],["member"],null,null,null,["roster-bts-e11066131581"],null,null,null,null,"A"]];

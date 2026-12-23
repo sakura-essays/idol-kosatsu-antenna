@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a2cb0b6ba1d9b6d0cc8f","https://note.com/itacchosann/n/n4987ef88660b","あやひろがアマプラで解禁！！一期全体的な感想　『彩香ちゃんは弘子先輩に恋してる』｜くらゆりさんです。","itacchosann","2026-03-18T23:38:52+00:00",["hinatazaka46"],[],[],["sakamichi"],[],null,null,null,null,null,null,null,null,"B"]];

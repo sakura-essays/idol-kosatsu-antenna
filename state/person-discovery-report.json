@@ -1,11 +1,11 @@
 {
-  "new_article_candidates": 32,
+  "new_article_candidates": 40,
   "checked": 44,
-  "new_continuous_writers": 2,
-  "last_run": "2026-12-22T01:14:09.302514+00:00",
+  "new_continuous_writers": 1,
+  "last_run": "2026-12-23T06:45:29.614628+00:00",
   "people": 4376,
-  "searched_people": 82,
-  "unsearched_people": 4294,
+  "searched_people": 91,
+  "unsearched_people": 4285,
   "groups_in_taxonomy": 404,
   "groups_with_people": 245,
   "roster_coverage": {
@@ -256,14 +256,14 @@
     "max": 4
   },
   "statuses_cumulative": {
-    "published": 145,
-    "excluded": 466,
-    "pending": 680,
-    "duplicate": 68,
+    "published": 148,
+    "excluded": 492,
+    "pending": 689,
+    "duplicate": 70,
     "closed": 3,
     "reference": 1
   },
-  "archives_pending": 78,
+  "archives_pending": 79,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -324,7 +324,7 @@
     {
       "name": "三暁堂",
       "url": "https://note.com/sangyou2009",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "あんぽ柿あちろー",
@@ -640,15 +640,25 @@
       "name": "放念",
       "url": "https://note.com/limber_crab5834",
       "continuous": true
+    },
+    {
+      "name": "横須賀コネクションnote",
+      "url": "https://note.com/yokokone_food",
+      "continuous": false
+    },
+    {
+      "name": "すずめ",
+      "url": "https://note.com/67tones",
+      "continuous": false
     }
   ],
-  "person_articles_added": 2,
-  "archive_articles_added": 2,
+  "person_articles_added": 1,
+  "archive_articles_added": 1,
   "article_examples": [
     {
-      "url": "https://note.com/limber_crab5834/n/n2fd606617d20",
-      "title": "石坂智子さんの作品(楽曲) 雑感-4 アルバムについて",
-      "published_at": "2026-09-15T06:28:16+00:00",
+      "url": "https://note.com/yokokone_food/n/n004c00ac31ef",
+      "title": "本田美奈子.「YOKOSUKAルール」｜横須賀レーベル",
+      "published_at": "2026-12-03T09:33:18+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -659,22 +669,22 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 4978,
-          "sentence_count": 126,
-          "interpretation_count": 28,
-          "observation_count": 16,
-          "information_count": 4,
-          "generic_reaction_count": 9,
+          "body_length": 1117,
+          "sentence_count": 34,
+          "interpretation_count": 1,
+          "observation_count": 1,
+          "information_count": 1,
+          "generic_reaction_count": 3,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-22T01:15:32.840635+00:00"
+          "judged_at": "2026-12-23T06:46:49.551448+00:00"
         },
         "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "6251ef6d26edb5402b22effb65187031d4ef7d9f75b56a3b1ba8302d819f39ac",
-        "body_hash": "956eea7c36c229eed347024e0a6c33244329b7b0e9127e8c6625a3c034097852",
-        "body_length": 4978,
+        "title_hash": "47aafab3eaf5c0e3bea8bd15ce138a30a9ec19736fe6e7e27ac4371000f12dff",
+        "body_hash": "c71a8827da4fd5d2a474a56ed5df2f61715c5467ad989cfe305dec829fcf27e7",
+        "body_length": 1117,
         "classification": {
           "group_ids": [],
           "category_ids": [
@@ -682,7 +692,7 @@
           ],
           "member_ids": [],
           "person_ids": [
-            "historical-20c2e3621fd835b7"
+            "historical-5707ff18fcfab852"
           ],
           "song_ids": []
         },
@@ -695,17 +705,17 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "note.com/limber_crab5834",
-      "first_seen_at": "2026-12-22T01:14:09.302514+00:00",
+      "profile": "note.com/yokokone_food",
+      "first_seen_at": "2026-12-23T06:45:29.614628+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "historical-20c2e3621fd835b7"
+        "historical-5707ff18fcfab852"
       ]
     },
     {
-      "url": "https://note.com/limber_crab5834/n/naac9072336d0",
-      "title": "石坂智子さんの作品(楽曲) 雑感-3 ジャケット、衣装",
-      "published_at": "2026-09-13T06:24:12+00:00",
+      "url": "https://note.com/67tones/n/nbea362685aa4",
+      "title": "Closer MVを無限リピートしてる",
+      "published_at": "2026-11-29T19:08:42+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -716,91 +726,34 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 2038,
-          "sentence_count": 50,
-          "interpretation_count": 14,
-          "observation_count": 3,
-          "information_count": 0,
-          "generic_reaction_count": 1,
-          "own_analysis_count": 1,
+          "body_length": 1921,
+          "sentence_count": 69,
+          "interpretation_count": 5,
+          "observation_count": 7,
+          "information_count": 7,
+          "generic_reaction_count": 4,
+          "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-22T01:15:34.054308+00:00"
+          "judged_at": "2026-12-23T06:46:55.325502+00:00"
         },
-        "legacy_reason": "original_person_commentary",
+        "legacy_reason": "original_idol_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "3191d1f3ceae383f03b8f1ebb3209449a4360baa0341c2c3ce8d9faa873ab602",
-        "body_hash": "ce6fe88149f4a29296a30448e9927cf095ed04f8efce4cad76a03b3c445fe0a8",
-        "body_length": 2038,
-        "classification": {
-          "group_ids": [],
-          "category_ids": [
-            "culture"
-          ],
-          "member_ids": [],
-          "person_ids": [
-            "historical-20c2e3621fd835b7"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [],
-      "profile": "note.com/limber_crab5834",
-      "first_seen_at": "2026-12-22T01:14:09.302514+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "historical-20c2e3621fd835b7"
-      ]
-    },
-    {
-      "url": "https://note.com/quiet_emu2080/n/nebe5ba1bd4ff",
-      "title": "指原莉乃は、イコラブのメンバーに何を伝えたかったのか。愛が伝わる歌詞ランキングBEST10",
-      "published_at": "2026-11-28T02:26:00+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 10755,
-          "sentence_count": 395,
-          "interpretation_count": 93,
-          "observation_count": 33,
-          "information_count": 29,
-          "generic_reaction_count": 9,
-          "own_analysis_count": 3,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-22T01:15:44.444435+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "aa262a2d64416f64fb0c6a79ec09f036819d3c9c28d7b7d09f41e7c5155af194",
-        "body_hash": "b2857655a1b347a45be61bd3e36ea87eebaa1b28254ca7a73d1810ddb671aad5",
-        "body_length": 10755,
+        "title_hash": "903b7c5c0c0506e3a703f9335104f2b30bc85600d7d719579ad6df957415899f",
+        "body_hash": "0de3e9ee164be669d0485bea72587b499a90e0340254dc52e20ae50c06f0dd38",
+        "body_length": 1921,
         "classification": {
           "group_ids": [
-            "equal-love",
-            "not-equal-me"
+            "sixtones"
           ],
           "category_ids": [
-            "jp-female"
+            "starto"
           ],
-          "member_ids": [],
-          "person_ids": [
-            "p-511b1a9d3fcda005de"
+          "member_ids": [
+            "matsumura-hokuto",
+            "tanaka-juri"
           ],
+          "person_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -812,18 +765,17 @@
         "person_rule": 3
       },
       "group_ids": [
-        "equal-love",
-        "not-equal-me"
+        "sixtones"
       ],
-      "profile": "note.com/quiet_emu2080",
+      "profile": "note.com/67tones",
       "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
+      "discovery_channel": "article-link",
       "discovery_people": []
     },
     {
-      "url": "https://ameblo.jp/eteponge-stew/entry-12986536646.html",
-      "title": "日向坂46 Arena Tour「ひなくり2026」東京公演（DAY2）",
-      "published_at": "2026-12-14T09:00:02+00:00",
+      "url": "https://note.com/sangyou2009/n/nf87f0b843425",
+      "title": "太田裕美さんの思い出",
+      "published_at": "2026-11-19T02:40:42+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -834,28 +786,26 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 2438,
-          "sentence_count": 77,
-          "interpretation_count": 3,
-          "observation_count": 2,
-          "information_count": 17,
-          "generic_reaction_count": 2,
+          "body_length": 386,
+          "sentence_count": 24,
+          "interpretation_count": 1,
+          "observation_count": 0,
+          "information_count": 0,
+          "generic_reaction_count": 0,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-22T01:15:44.501654+00:00"
+          "judged_at": "2026-12-23T06:47:03.862846+00:00"
         },
-        "legacy_reason": "original_idol_commentary",
+        "legacy_reason": "insufficient_context",
         "version": "eligibility-3.0",
-        "title_hash": "1369de4f9fdb2c7097b60ee14e0c124efb9205dc3bf590f8c92ca0d6ab5e1ec0",
-        "body_hash": "41f128d5030f605effcfdef19c96d861d335f97cb1bc062b151d892986b5d365",
-        "body_length": 2438,
+        "title_hash": "916e0d11962c08786fb0b70df5f718302dc065ba40784fcbabbba317949a204d",
+        "body_hash": "6b2a59efde6e38f33cb695146bf1954a1fdb7d086b45b8a4b4c0d8e1452026e2",
+        "body_length": 386,
         "classification": {
-          "group_ids": [
-            "hinatazaka46"
-          ],
+          "group_ids": [],
           "category_ids": [
-            "sakamichi"
+            "culture"
           ],
           "member_ids": [],
           "person_ids": [],
@@ -869,51 +819,53 @@
         "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
         "person_rule": 3
       },
-      "group_ids": [
-        "hinatazaka46"
-      ],
-      "profile": "ameblo.jp/eteponge-stew",
-      "first_seen_at": "2026-12-22T01:14:09.302514+00:00",
+      "group_ids": [],
+      "profile": "note.com/sangyou2009",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
       "discovery_channel": "writer-feed",
       "discovery_people": []
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "放念",
-      "url": "https://note.com/limber_crab5834"
+      "name": "すずめ",
+      "url": "https://note.com/67tones"
+    },
+    {
+      "name": "横須賀コネクションnote",
+      "url": "https://note.com/yokokone_food"
     }
   ],
-  "new_writers": 1,
+  "new_writers": 2,
   "errors": {
+    "roster:ValueError": 1,
+    "roster:HTTP 404": 12,
     "hatena-bookmark-person:Deferred": 1,
-    "note-person:ValueError": 3,
-    "hatena-bookmark-person:URLError": 6,
-    "hatena-bookmark-person:ValueError": 1
+    "article-link:ValueError": 4
   },
-  "error_count": 11,
+  "error_count": 18,
   "search_channels": {
     "note-person": {
       "requests": 9,
-      "links": 181
+      "links": 224
     },
     "ameba-person": {
       "requests": 6,
-      "links": 137
+      "links": 114
     },
     "hatena-bookmark-person": {
       "requests": 2,
-      "links": 16
+      "links": 0
+    },
+    "hatena-group": {
+      "requests": 1
     }
   },
   "groups_found": {
-    "equal-love": 1,
-    "not-equal-me": 1,
-    "hinatazaka46": 1
+    "sixtones": 1
   },
   "media_found": {
-    "note": 3,
-    "ameba": 1
+    "note": 3
   },
-  "last_success": "2026-12-22T01:14:09.302514+00:00"
+  "last_success": "2026-12-23T06:45:29.614628+00:00"
 }

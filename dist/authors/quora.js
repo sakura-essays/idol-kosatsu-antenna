@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e47eddd81e368ba038be","https://note.com/quora/n/nfc9922d0f76c","指原莉乃のHKT48から10年。月足天音はFRUITS ZIPPER、音嶋莉沙は＝LOVEで紅白へ","quora","2026-11-13T15:15:11+00:00",["akb48","equal-love","fruits-zipper","hkt48"],[],[],["48","jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

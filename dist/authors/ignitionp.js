@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["63fb34235eefe66bdb48","https://note.com/ignitionp/n/n36460c652830","【売れるマーケ】AKB48をマネしろ！｜佐藤きよあき","ignitionp","2022-02-19T01:58:14+00:00",["akb48","hkt48","jkt48","nmb48","ske48","snh48"],[],[],["48","overseas"],[],null,null,null,null,null,null,null,null,"A"]];

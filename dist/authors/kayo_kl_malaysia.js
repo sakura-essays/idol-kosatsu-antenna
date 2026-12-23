@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["4cfc8be2ee65dd2586c4","https://note.com/kayo_kl_malaysia/n/n2a683cd176a9","KLP48ライブ参戦！アイドルに出会うのがあまりにもおそすぎた","kayo_kl_malaysia","2025-08-17T08:30:37+00:00",["akb48","klp48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"B"]];

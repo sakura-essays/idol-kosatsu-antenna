@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["e9bd456d15b64b2096b7","https://note.com/oricon_news/n/n68e400e88e68","【12月の韓国ドラマ】『花郎＜ファラン＞』『キム秘書はいったい、なぜ？』『ペントハウス』など、CSで放送される注目作品6選","oricon_news","2026-12-16T07:32:37+00:00",["bts","shinee"],[],[],["kpop"],[],null,null,null,null,null,null,null,null,"A"]];

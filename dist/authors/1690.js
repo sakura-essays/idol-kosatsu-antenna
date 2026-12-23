@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9f0cd95b146d961897d4","https://note.com/1690/n/n1068f291be35","#東北アイドル初期衝動について","1690","2026-10-25T15:40:00+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

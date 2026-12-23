@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["48a1ff4b487a945db38b","https://note.com/kuyataka/n/nb4603ba82950","古参にならなかった話～岩田桃夏 編","kuyataka","2025-04-09T10:37:16+00:00",["nmb48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];

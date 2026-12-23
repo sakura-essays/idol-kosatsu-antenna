@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0872e755b7d4eb5f48b4","https://note.com/vernal_el6/n/n3204784e8f9e","オタクという、ちょっと変な生き物について。","vernal_el6","2026-12-10T15:04:57+00:00",["akb48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"B"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["61c646d8dfa316eded0c","https://note.com/limber_crab5834/n/n2fd606617d20","石坂智子さんの作品(楽曲) 雑感-4 アルバムについて","limber_crab5834","2026-09-15T06:28:16+00:00",[],[],[],["culture"],["member"],null,null,null,["historical-20c2e3621fd835b7"],null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["d73f58911e84d462f352","https://note.com/keiichis/n/n9eca593aa9e2","映画『RYUJI 竜二』感想｜柳楽優弥の熱演と、モノクロ正方形の回想に引き込まれた。でも、91分では竜二の心に近づけなかった【ネタバレなし】｜けいいち|映画・オーディオ・ガジェット🎥💻🎧🍔","keiichis","2026-11-01T10:00:00+00:00",["be-first","mazzel"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];
