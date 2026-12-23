@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 12,
-      "B": 120,
-      "C": 367
+      "B": 122,
+      "C": 381
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -36,6 +36,11 @@
       ],
       "B": [
         {
+          "id": 6924,
+          "title": "光井愛佳卒業に際してのいくつかの数字",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 6831,
           "title": "久住小春モーニング娘。卒業",
           "classification": "person_centrality_or_quality_uncertain"
@@ -44,14 +49,14 @@
           "id": 6803,
           "title": "稲葉貴子さんタレント契約終了",
           "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 6789,
-          "title": "安田章大 34歳！",
-          "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 6877,
+          "title": "西城秀樹HIDEKIFESTA2026秋フィルムコンサート参戦",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 6581,
           "title": "後藤真希キャプテン公演 ハロ★プロパーティー２００６／愛知厚生年金会館",
@@ -61,51 +66,46 @@
           "id": 6557,
           "title": "東西ジャニーズJr.100人集結の特番放送決定 村上信五が司会、Sexy Zone・Snow Manら8人が審査員＜ジャニーズJr.CHAMP＞",
           "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 6551,
-          "title": "美 少年・金指一世、最近のドライブ事情を告白 レンタカーで温泉に行くことも",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-23T13:37:00.781060+00:00",
-  "last_success": "2026-12-23T13:37:00.781060+00:00",
+  "run_at": "2026-12-23T22:50:54.626588+00:00",
+  "last_success": "2026-12-23T22:50:54.626588+00:00",
   "registered_sources": 2546,
   "sources": {
-    "active": 210,
-    "complete": 111,
-    "limited": 49,
+    "active": 214,
+    "complete": 112,
+    "limited": 50,
     "unavailable": 19,
-    "unstarted": 2157
+    "unstarted": 2151
   },
   "articles": {
-    "deferred_pending": 248,
-    "excluded": 972,
+    "deferred_pending": 252,
+    "excluded": 989,
     "pending": 91,
-    "published": 115,
+    "published": 116,
     "recent": 44,
     "redirect": 11,
-    "retry": 222,
-    "staged": 5105,
-    "uncertain": 38
+    "retry": 227,
+    "staged": 5172,
+    "uncertain": 39
   },
-  "cumulative_discovered": 1741,
-  "cumulative_unique_urls_detected": 6846,
-  "cumulative_reviewed": 1508,
-  "cumulative_duplicates": 4809,
-  "approved_for_automatic_publication": 115,
-  "published_in_catalog": 182,
+  "cumulative_discovered": 1769,
+  "cumulative_unique_urls_detected": 6941,
+  "cumulative_reviewed": 1531,
+  "cumulative_duplicates": 4904,
+  "approved_for_automatic_publication": 116,
+  "published_in_catalog": 186,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 203,
+  "catalog_import_cursor": 207,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 166,
-      "attempts": 166
+      "successes": 170,
+      "attempts": 170
     },
     {
       "medium": "blogger",
@@ -119,8 +119,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 302,
-      "attempts": 315
+      "successes": 312,
+      "attempts": 325
     },
     {
       "medium": "livedoor",
@@ -129,8 +129,8 @@
     },
     {
       "medium": "note",
-      "successes": 180,
-      "attempts": 180
+      "successes": 183,
+      "attempts": 183
     },
     {
       "medium": "publisher",
@@ -260,7 +260,7 @@
       "author": "starto-946f70d59b0dfb0b",
       "url": "https://otakudesugananika-blog.hatenablog.com/entry/2023/06/22/013922",
       "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-23T17:51:19.396500+00:00"
+      "next": "2026-12-24T22:50:54.626588+00:00"
     },
     {
       "author": "writer-53badcf2b539f9c5",
@@ -278,7 +278,7 @@
       "author": "8823film",
       "url": "https://note.com/8823film/n/n0fc27b457e86",
       "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-23T14:58:13.139139+00:00"
+      "next": "2026-12-27T22:50:54.626588+00:00"
     },
     {
       "author": "writer-2fac9748aef611ba",
@@ -312,9 +312,9 @@
     },
     {
       "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202004-engekishien_gtmnmcl",
+      "url": "https://www.cinra.net/article/column-202004-saveourlife_gtmnmcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T22:58:35.391381+00:00"
+      "next": "2026-12-24T04:50:54.626588+00:00"
     }
   ],
   "note_sitemap": {
@@ -330,16 +330,15 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 30,
-    "reviewed": 26,
+    "unavailable": 33,
+    "reviewed": 23,
     "pending": 0,
-    "deferred_pending": 10,
-    "person_B": 9,
-    "published": 4,
-    "person_A": 1,
-    "person_auto_approved": 1,
-    "excluded": 12,
-    "person_C": 11,
+    "deferred_pending": 4,
+    "person_B": 2,
+    "excluded": 17,
+    "person_C": 14,
+    "published": 1,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }

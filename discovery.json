@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 11,
-      "B": 111,
-      "C": 356
+      "A": 12,
+      "B": 120,
+      "C": 367
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -13,10 +13,16 @@
       "matsuura-aya": 1,
       "narita-shoji": 1,
       "p-1969c9eefe7a561e12": 1,
-      "p-831d7ee2bf570c5468": 1
+      "p-831d7ee2bf570c5468": 1,
+      "inaba-atsuko": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 6802,
+          "title": "稲葉貴子ニューアルバム",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 6555,
           "title": "【美少年】藤井直樹ってどんな人？性格、好きなタイプなどを紹介",
@@ -26,27 +32,22 @@
           "id": 6046,
           "title": "金澤朋子ファーストビジュアルフォトブックきたー！",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 6045,
-          "title": "三芳町！(再) ＋金澤朋子バースデーイベント（2018.07.02 東京 代々木・山野ホール）",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 6682,
-          "title": "突然ですが、末澤誠也くんに担降りしました。",
+          "id": 6831,
+          "title": "久住小春モーニング娘。卒業",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 6681,
-          "title": "仲田拡輝くんへ。",
+          "id": 6803,
+          "title": "稲葉貴子さんタレント契約終了",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 6580,
-          "title": "後藤真希キャプテン公演 ハロ★プロパーティー２００６／愛知厚生年金会館",
+          "id": 6789,
+          "title": "安田章大 34歳！",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -70,42 +71,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-23T13:36:53.747642+00:00",
-  "last_success": "2026-12-23T13:36:53.747642+00:00",
+  "run_at": "2026-12-23T22:50:47.804721+00:00",
+  "last_success": "2026-12-23T22:50:47.804721+00:00",
   "registered_sources": 2546,
   "sources": {
-    "active": 210,
-    "complete": 111,
-    "limited": 49,
+    "active": 214,
+    "complete": 112,
+    "limited": 50,
     "unavailable": 19,
-    "unstarted": 2157
+    "unstarted": 2151
   },
   "articles": {
-    "deferred_pending": 238,
-    "excluded": 960,
+    "deferred_pending": 248,
+    "excluded": 972,
     "pending": 91,
-    "published": 111,
+    "published": 115,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 220,
-    "staged": 5105,
+    "retry": 222,
+    "staged": 5172,
     "uncertain": 38
   },
-  "cumulative_discovered": 1741,
-  "cumulative_unique_urls_detected": 6846,
-  "cumulative_reviewed": 1482,
-  "cumulative_duplicates": 4809,
-  "approved_for_automatic_publication": 111,
-  "published_in_catalog": 182,
+  "cumulative_discovered": 1769,
+  "cumulative_unique_urls_detected": 6941,
+  "cumulative_reviewed": 1508,
+  "cumulative_duplicates": 4904,
+  "approved_for_automatic_publication": 115,
+  "published_in_catalog": 186,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 203,
+  "catalog_import_cursor": 207,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 166,
-      "attempts": 166
+      "successes": 170,
+      "attempts": 170
     },
     {
       "medium": "blogger",
@@ -119,8 +120,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 302,
-      "attempts": 315
+      "successes": 312,
+      "attempts": 325
     },
     {
       "medium": "livedoor",
@@ -129,8 +130,8 @@
     },
     {
       "medium": "note",
-      "successes": 180,
-      "attempts": 180
+      "successes": 183,
+      "attempts": 183
     },
     {
       "medium": "publisher",
@@ -331,12 +332,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 17,
-    "duplicates": 51,
+    "duplicates": 95,
     "listing_successes": 17,
-    "new_urls_staged": 147,
+    "new_urls_staged": 95,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 10,
+    "metadata_person_candidates": 2,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
