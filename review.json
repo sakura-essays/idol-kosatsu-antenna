@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 11,
-      "B": 109,
-      "C": 341
+      "B": 111,
+      "C": 356
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -35,18 +35,18 @@
       ],
       "B": [
         {
+          "id": 6682,
+          "title": "突然ですが、末澤誠也くんに担降りしました。",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 6681,
+          "title": "仲田拡輝くんへ。",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 6580,
           "title": "後藤真希キャプテン公演 ハロ★プロパーティー２００６／愛知厚生年金会館",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 6571,
-          "title": "ごっちん紺最終日＠大阪 最終日",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 6566,
-          "title": "令和に生きる新風世代ことBEYOOOOONDS岡村美波さんのお話",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -70,41 +70,41 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-22T22:58:35.391381+00:00",
-  "last_success": "2026-12-22T22:58:35.391381+00:00",
+  "run_at": "2026-12-23T05:51:19.396500+00:00",
+  "last_success": "2026-12-23T05:51:19.396500+00:00",
   "registered_sources": 2528,
   "sources": {
-    "active": 201,
-    "complete": 109,
+    "active": 205,
+    "complete": 111,
     "limited": 48,
     "unavailable": 19,
-    "unstarted": 2151
+    "unstarted": 2145
   },
   "articles": {
-    "deferred_pending": 232,
-    "excluded": 942,
+    "deferred_pending": 238,
+    "excluded": 960,
     "pending": 91,
-    "published": 110,
+    "published": 111,
     "recent": 44,
     "redirect": 11,
-    "retry": 217,
-    "staged": 4911,
+    "retry": 220,
+    "staged": 4986,
     "uncertain": 38
   },
-  "cumulative_discovered": 1685,
-  "cumulative_unique_urls_detected": 6596,
-  "cumulative_reviewed": 1457,
-  "cumulative_duplicates": 4716,
-  "approved_for_automatic_publication": 110,
-  "published_in_catalog": 180,
+  "cumulative_discovered": 1713,
+  "cumulative_unique_urls_detected": 6699,
+  "cumulative_reviewed": 1482,
+  "cumulative_duplicates": 4758,
+  "approved_for_automatic_publication": 111,
+  "published_in_catalog": 181,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 201,
+  "catalog_import_cursor": 202,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 158,
-      "attempts": 158
+      "successes": 162,
+      "attempts": 162
     },
     {
       "medium": "blogger",
@@ -118,8 +118,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 284,
-      "attempts": 297
+      "successes": 294,
+      "attempts": 307
     },
     {
       "medium": "livedoor",
@@ -128,8 +128,8 @@
     },
     {
       "medium": "note",
-      "successes": 175,
-      "attempts": 175
+      "successes": 177,
+      "attempts": 177
     },
     {
       "medium": "publisher",
@@ -259,7 +259,7 @@
       "author": "starto-946f70d59b0dfb0b",
       "url": "https://otakudesugananika-blog.hatenablog.com/entry/2023/06/22/013922",
       "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-23T04:58:35.391381+00:00"
+      "next": "2026-12-23T17:51:19.396500+00:00"
     },
     {
       "author": "writer-53badcf2b539f9c5",
@@ -283,31 +283,31 @@
       "author": "writer-2fac9748aef611ba",
       "url": "https://realsound.jp/2015/02/post-2443.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-23T05:23:47.545752+00:00"
+      "next": "2026-12-27T05:51:19.396500+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/06/post-213225.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-23T05:23:47.545752+00:00"
+      "next": "2026-12-27T05:51:19.396500+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/07/post-220200.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-23T05:23:47.545752+00:00"
+      "next": "2026-12-27T05:51:19.396500+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2018/09/post-245149.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-23T05:23:47.545752+00:00"
+      "next": "2026-12-27T05:51:19.396500+00:00"
     },
     {
       "author": "writer-a60419020e4e659e",
       "url": "https://realsound.jp/2019/07/post-385965.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-23T05:23:47.545752+00:00"
+      "next": "2026-12-27T05:51:19.396500+00:00"
     },
     {
       "author": "writer-58eb4a591e095df3",
@@ -332,13 +332,11 @@
     "unavailable": 31,
     "reviewed": 25,
     "pending": 0,
-    "deferred_pending": 11,
-    "person_B": 9,
-    "excluded": 13,
+    "deferred_pending": 6,
+    "person_B": 2,
+    "excluded": 18,
     "person_C": 15,
     "published": 1,
-    "person_A": 1,
-    "person_auto_approved": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
