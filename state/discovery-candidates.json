@@ -34293,7 +34293,10 @@
     "first": "2026-11-25T13:58:03.684341+00:00",
     "status": "D",
     "additional_articles": [
-      "https://topics.smt.docomo.ne.jp/article/zak2/entertainment/zak2-AQUURK44PVAAFJW2ZKZATQTUNM?page=1"
+      "https://topics.smt.docomo.ne.jp/article/zak2/entertainment/zak2-AQUURK44PVAAFJW2ZKZATQTUNM?page=1",
+      "https://topics.smt.docomo.ne.jp/article/tbs/entertainment/tbs-3169465",
+      "https://topics.smt.docomo.ne.jp/article/nikkangendai/entertainment/nikkangendai-1274076",
+      "https://topics.smt.docomo.ne.jp/article/sanspo/entertainment/sanspo-_entertainment_geino_ZPKNYQ3MFRG3ZP7B2JWUTZTJQ4"
     ],
     "attempts": 1,
     "last": "2026-12-05T02:11:27.806585+00:00",
@@ -66799,7 +66802,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-02T23:47:35.205777+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://note.com/hinata0514/n/n8194c4bb414e"
+    ]
   },
   "note.com/hot_wolf3427": {
     "id": "hot_wolf3427",
@@ -156638,5 +156644,132 @@
     "additional_articles": [
       "https://note.com/kei_konoha/n/nff0e1a67cf19"
     ]
+  },
+  "ameblo.jp/jboy1009": {
+    "id": "auto-f2d63af81f0e5e51",
+    "url": "https://ameblo.jp/jboy1009",
+    "feed": "https://rssblog.ameba.jp/jboy1009/rss20.xml",
+    "platform": "ameba",
+    "article": "https://ameblo.jp/jboy1009/entry-12951121183.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
+  },
+  "ricky135642tv.hatenablog.com": {
+    "id": "auto-76ca74691f61ebac",
+    "url": "https://ricky135642tv.hatenablog.com",
+    "feed": "https://ricky135642tv.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://ricky135642tv.hatenablog.com/entry/2017/06/19/183531",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://ricky135642tv.hatenablog.com/entry/2017/07/14/221841",
+      "https://ricky135642tv.hatenablog.com/entry/2017/09/29/001102",
+      "https://ricky135642tv.hatenablog.com/entry/2017/11/20/130011",
+      "http://ricky135642tv.hatenablog.com/entry/2017/11/20/130011"
+    ]
+  },
+  "ameblo.jp/blue-blue-blue-keroyon11": {
+    "id": "auto-b991d012bb1fc6a0",
+    "url": "https://ameblo.jp/blue-blue-blue-keroyon11",
+    "feed": "https://rssblog.ameba.jp/blue-blue-blue-keroyon11/rss20.xml",
+    "platform": "ameba",
+    "article": "https://ameblo.jp/blue-blue-blue-keroyon11/entry-12841119061.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
+  },
+  "sirabee.com": {
+    "id": "auto-ac318365eb1a94d0",
+    "url": "https://sirabee.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://sirabee.com/2026/12/23/20163608486/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
+  },
+  "aikansya1111.blog.fc2.com": {
+    "id": "auto-fc8288a1e62f2051",
+    "url": "https://aikansya1111.blog.fc2.com",
+    "feed": null,
+    "platform": "fc2",
+    "article": "http://aikansya1111.blog.fc2.com/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "http://aikansya1111.blog.fc2.com/blog-entry-1660.html",
+      "http://aikansya1111.blog.fc2.com/blog-entry-1567.html"
+    ]
+  },
+  "wkorea.com": {
+    "id": "auto-53a7629b723109ba",
+    "url": "https://www.wkorea.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.wkorea.com/2026/06/23/%EC%97%90%EC%8A%A4%ED%8C%8C-%EC%9C%88%ED%84%B0-%EA%B7%B8-%EC%9D%B4%EC%A0%84%EC%9D%98-%EC%8A%A4%EB%AC%BC-%EB%8B%A4%EC%84%AF-%EA%B9%80%EB%AF%BC%EC%A0%95/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
+  },
+  "note.com/motokids": {
+    "id": "motokids",
+    "url": "https://note.com/motokids",
+    "feed": "https://note.com/motokids/rss",
+    "platform": "note",
+    "article": "https://note.com/motokids/n/n505318eba413",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
+  },
+  "kerc.or.jp": {
+    "id": "auto-30472f8be36c5f72",
+    "url": "https://www.kerc.or.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.kerc.or.jp/report/2024/12/12192024.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
+  },
+  "note.com/takacova": {
+    "id": "takacova",
+    "url": "https://note.com/takacova",
+    "feed": "https://note.com/takacova/rss",
+    "platform": "note",
+    "article": "https://note.com/takacova/n/na8dcee76005f",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-23T23:31:51.143303+00:00",
+    "status": "unverified"
   }
 }

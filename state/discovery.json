@@ -3287,42 +3287,6 @@
   },
   "day": "2026-12-23",
   "dynamic_indexes": {
-    "https://note.com/tag/%E5%A0%82%E6%9C%AC%E5%89%9B?mode=new": {
-      "url": "https://note.com/tag/%E5%A0%82%E6%9C%AC%E5%89%9B?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "堂本剛"
-    },
-    "https://note.com/tag/TOKIO?mode=new": {
-      "url": "https://note.com/tag/TOKIO?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "TOKIO"
-    },
-    "https://note.com/tag/KAT-TUN?mode=new": {
-      "url": "https://note.com/tag/KAT-TUN?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "KAT-TUN"
-    },
-    "https://note.com/tag/%E4%BA%80%E6%A2%A8%E5%92%8C%E4%B9%9F?mode=new": {
-      "url": "https://note.com/tag/%E4%BA%80%E6%A2%A8%E5%92%8C%E4%B9%9F?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "亀梨和也"
-    },
-    "https://note.com/tag/%E7%94%B0%E5%8F%A3%E6%B7%B3%E4%B9%8B%E4%BB%8B?mode=new": {
-      "url": "https://note.com/tag/%E7%94%B0%E5%8F%A3%E6%B7%B3%E4%B9%8B%E4%BB%8B?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "田口淳之介"
-    },
-    "https://note.com/tag/%E4%B8%8A%E7%94%B0%E7%AB%9C%E4%B9%9F?mode=new": {
-      "url": "https://note.com/tag/%E4%B8%8A%E7%94%B0%E7%AB%9C%E4%B9%9F?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "上田竜也"
-    },
     "https://note.com/tag/%E4%B8%AD%E4%B8%B8%E9%9B%84%E4%B8%80?mode=new": {
       "url": "https://note.com/tag/%E4%B8%AD%E4%B8%B8%E9%9B%84%E4%B8%80?mode=new",
       "family": "starto",
@@ -3811,7 +3775,7 @@
     },
     "https://note.com/tag/K-POP?mode=new": {
       "url": "https://note.com/tag/K-POP?mode=new",
-      "family": "culture",
+      "family": "kpop",
       "channel": "note-related-tag",
       "term": "K-POP"
     },
@@ -4186,6 +4150,42 @@
       "family": "hello",
       "channel": "note-related-tag",
       "term": "ビタスイ"
+    },
+    "https://note.com/tag/LIVE?mode=new": {
+      "url": "https://note.com/tag/LIVE?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "LIVE"
+    },
+    "https://note.com/tag/20th%20Century?mode=new": {
+      "url": "https://note.com/tag/20th%20Century?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "20th Century"
+    },
+    "https://note.com/tag/MUSIC?mode=new": {
+      "url": "https://note.com/tag/MUSIC?mode=new",
+      "family": "48",
+      "channel": "note-related-tag",
+      "term": "MUSIC"
+    },
+    "https://note.com/tag/AKB48?mode=new": {
+      "url": "https://note.com/tag/AKB48?mode=new",
+      "family": "48",
+      "channel": "note-related-tag",
+      "term": "AKB48"
+    },
+    "https://note.com/tag/Kis-My-Ft2?mode=new": {
+      "url": "https://note.com/tag/Kis-My-Ft2?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "Kis-My-Ft2"
+    },
+    "https://note.com/tag/Perfume?mode=new": {
+      "url": "https://note.com/tag/Perfume?mode=new",
+      "family": "jp-female",
+      "channel": "note-related-tag",
+      "term": "Perfume"
     }
   }
 }
