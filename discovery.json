@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 12,
-      "B": 122,
-      "C": 397
+      "B": 127,
+      "C": 404
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -36,18 +36,18 @@
       ],
       "B": [
         {
-          "id": 6924,
-          "title": "光井愛佳卒業に際してのいくつかの数字",
+          "id": 7221,
+          "title": "拝啓、20歳の阿部顕嵐さま",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 6831,
-          "title": "久住小春モーニング娘。卒業",
+          "id": 7212,
+          "title": "拝啓、23歳の諸星翔希さま",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 6803,
-          "title": "稲葉貴子さんタレント契約終了",
+          "id": 7211,
+          "title": "拝啓、22歳の森田美勇人さま",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -71,42 +71,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-24T13:42:03.089759+00:00",
-  "last_success": "2026-12-24T13:42:03.089759+00:00",
+  "run_at": "2026-12-24T22:47:01.869755+00:00",
+  "last_success": "2026-12-24T22:47:01.869755+00:00",
   "registered_sources": 2562,
   "sources": {
-    "active": 222,
-    "complete": 114,
-    "limited": 51,
-    "unavailable": 20,
-    "unstarted": 2155
+    "active": 225,
+    "complete": 115,
+    "limited": 52,
+    "unavailable": 21,
+    "unstarted": 2149
   },
   "articles": {
-    "deferred_pending": 255,
-    "excluded": 1007,
+    "deferred_pending": 261,
+    "excluded": 1021,
     "pending": 91,
-    "published": 117,
+    "published": 118,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 232,
-    "staged": 5401,
+    "retry": 239,
+    "staged": 5545,
     "uncertain": 40
   },
-  "cumulative_discovered": 1825,
-  "cumulative_unique_urls_detected": 7226,
-  "cumulative_reviewed": 1554,
-  "cumulative_duplicates": 5043,
-  "approved_for_automatic_publication": 117,
-  "published_in_catalog": 188,
+  "cumulative_discovered": 1853,
+  "cumulative_unique_urls_detected": 7398,
+  "cumulative_reviewed": 1575,
+  "cumulative_duplicates": 5072,
+  "approved_for_automatic_publication": 118,
+  "published_in_catalog": 189,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 209,
+  "catalog_import_cursor": 210,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 178,
-      "attempts": 178
+      "successes": 182,
+      "attempts": 182
     },
     {
       "medium": "blogger",
@@ -120,8 +120,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 324,
-      "attempts": 337
+      "successes": 328,
+      "attempts": 341
     },
     {
       "medium": "livedoor",
@@ -130,13 +130,13 @@
     },
     {
       "medium": "note",
-      "successes": 190,
-      "attempts": 190
+      "successes": 194,
+      "attempts": 194
     },
     {
       "medium": "publisher",
-      "successes": 100,
-      "attempts": 328
+      "successes": 101,
+      "attempts": 333
     },
     {
       "medium": "website",
@@ -150,6 +150,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-fb316f1ab0715600",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-24T22:47:01.869755+00:00",
+      "next": "2027-01-07T22:47:01.869755+00:00"
+    },
+    {
+      "id": "writer-82a07b4fd5f9f49f",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-24T22:47:01.869755+00:00",
+      "next": "2026-12-25T04:47:01.869755+00:00"
+    },
     {
       "id": "writer-33d90b90c0c236a8",
       "medium": "publisher",
@@ -240,23 +254,33 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-20T04:49:14.139689+00:00",
       "next": "2027-01-03T04:49:14.139689+00:00"
-    },
-    {
-      "id": "writer-462df2fc6aafe950",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-20T04:49:14.139689+00:00",
-      "next": "2027-01-03T04:49:14.139689+00:00"
-    },
-    {
-      "id": "writer-ae071a71b8349488",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-19T21:11:01.687025+00:00",
-      "next": "2027-01-02T21:11:01.687025+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-cdf522f9204a5570",
+      "url": "https://realsound.jp/2015/04/post-3083.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-24T19:42:12.248042+00:00"
+    },
+    {
+      "author": "writer-cdf522f9204a5570",
+      "url": "https://realsound.jp/2014/08/post-1099.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-24T19:42:12.248042+00:00"
+    },
+    {
+      "author": "writer-cdf522f9204a5570",
+      "url": "https://realsound.jp/2014/08/post-1197.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-24T19:42:12.248042+00:00"
+    },
+    {
+      "author": "writer-cdf522f9204a5570",
+      "url": "https://realsound.jp/2014/10/post-1422.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-24T19:42:12.248042+00:00"
+    },
     {
       "author": "starto-946f70d59b0dfb0b",
       "url": "https://otakudesugananika-blog.hatenablog.com/entry/2023/06/22/013922",
@@ -292,30 +316,6 @@
       "url": "https://realsound.jp/2018/06/post-213225.html",
       "reason": "publisher byline unavailable",
       "next": "2026-12-27T05:51:19.396500+00:00"
-    },
-    {
-      "author": "writer-a60419020e4e659e",
-      "url": "https://realsound.jp/2018/07/post-220200.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-27T05:51:19.396500+00:00"
-    },
-    {
-      "author": "writer-a60419020e4e659e",
-      "url": "https://realsound.jp/2018/09/post-245149.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-27T05:51:19.396500+00:00"
-    },
-    {
-      "author": "writer-a60419020e4e659e",
-      "url": "https://realsound.jp/2019/07/post-385965.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-27T05:51:19.396500+00:00"
-    },
-    {
-      "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202004-2020solidarity_gtmnmcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-24T11:55:36.303980+00:00"
     }
   ],
   "note_sitemap": {
@@ -332,12 +332,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 17,
-    "new_urls_staged": 222,
-    "duplicates": 37,
-    "listing_successes": 15,
+    "new_urls_staged": 172,
+    "listing_successes": 13,
+    "duplicates": 29,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 16,
+    "metadata_person_candidates": 10,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
