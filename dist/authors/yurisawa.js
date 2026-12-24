@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["48e224e1bb7a769c0e9d","https://note.com/yurisawa/n/n4c75d4ddfe14","【遅い】という戦略｜ゆりさわ","yurisawa","2026-10-01T06:00:00+00:00",["equal-love","milk"],[],[],["ebidan","jp-female","jp-male","stardust"],[],null,null,null,null,null,null,null,null,"A"]];

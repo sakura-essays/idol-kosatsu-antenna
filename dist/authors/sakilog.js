@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a26aa5d3b4746bfd7332","https://note.com/sakilog/n/ne051bb5a53e9","ZB1のソウルコンに行ったオタクが2ヶ月の時を経て重量級の思いを語る","sakilog","2025-12-01T14:11:24+00:00",["zb1"],[],[],["kpop"],[],null,null,null,null,null,null,null,null,"A"]];

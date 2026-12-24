@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7e41d1223e0bf58baca1","https://note.com/omo_omo/n/ne3d963cc3ac7","『青春有你2』 注目の練習生9人をピックアップ（後編）","omo_omo","2020-05-23T04:56:00+00:00",["blackpink","snh48","twice"],[],[],["kpop","overseas"],[],null,null,null,null,null,null,null,null,"A"]];

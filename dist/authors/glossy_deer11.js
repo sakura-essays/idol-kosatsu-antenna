@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["27d9dee723fa4de30073","https://note.com/glossy_deer11/n/nc8655d3c6bb5","学校に行けなかった私が、推しの音楽に救われ夢を見つけた話","glossy_deer11","2026-11-02T01:47:50+00:00",["hana"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9283b0f582422c2913a0","https://note.com/67tones/n/nbea362685aa4","Closer MVを無限リピートしてる","67tones","2026-11-29T19:08:42+00:00",["sixtones"],["matsumura-hokuto","tanaka-juri"],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];
