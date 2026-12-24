@@ -78963,7 +78963,8 @@
     "additional_articles": [
       "https://www.chunichi.co.jp/article/1062729",
       "https://www.chunichi.co.jp/article/1349706",
-      "https://www.chunichi.co.jp/article/1351110"
+      "https://www.chunichi.co.jp/article/1351110",
+      "http://www.chunichi.co.jp/chuspo/article/entertainment/news/CK2014022302000158.html"
     ]
   },
   "sakigake.jp": {
@@ -79903,7 +79904,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-12-10T03:40:22.337326+00:00",
-    "name": "🌊"
+    "name": "🌊",
+    "additional_articles": [
+      "https://note.com/9_aya/n/n8cb4184abf20"
+    ]
   },
   "note.com/kotokoto_710": {
     "id": "kotokoto_710",
@@ -160712,6 +160716,19 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-24T15:22:08.316579+00:00",
+    "status": "unverified"
+  },
+  "ameblo.jp/aki-toyonaga": {
+    "id": "auto-9cf47e4c5be52b2a",
+    "url": "https://ameblo.jp/aki-toyonaga",
+    "feed": "https://rssblog.ameba.jp/aki-toyonaga/rss20.xml",
+    "platform": "ameba",
+    "article": "https://ameblo.jp/aki-toyonaga/entry-12988345702.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-24T19:15:47.659697+00:00",
     "status": "unverified"
   }
 }
