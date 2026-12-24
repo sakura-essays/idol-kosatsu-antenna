@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 12,
       "B": 122,
-      "C": 381
+      "C": 397
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -71,42 +71,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-24T05:55:29.242880+00:00",
-  "last_success": "2026-12-24T05:55:29.242880+00:00",
-  "registered_sources": 2546,
+  "run_at": "2026-12-24T13:42:03.089759+00:00",
+  "last_success": "2026-12-24T13:42:03.089759+00:00",
+  "registered_sources": 2562,
   "sources": {
-    "active": 219,
-    "complete": 112,
-    "limited": 50,
+    "active": 222,
+    "complete": 114,
+    "limited": 51,
     "unavailable": 20,
-    "unstarted": 2145
+    "unstarted": 2155
   },
   "articles": {
-    "deferred_pending": 252,
-    "excluded": 989,
+    "deferred_pending": 255,
+    "excluded": 1007,
     "pending": 91,
-    "published": 116,
+    "published": 117,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 227,
-    "staged": 5207,
-    "uncertain": 39
+    "retry": 232,
+    "staged": 5401,
+    "uncertain": 40
   },
-  "cumulative_discovered": 1797,
-  "cumulative_unique_urls_detected": 7004,
-  "cumulative_reviewed": 1531,
-  "cumulative_duplicates": 5006,
-  "approved_for_automatic_publication": 116,
-  "published_in_catalog": 187,
+  "cumulative_discovered": 1825,
+  "cumulative_unique_urls_detected": 7226,
+  "cumulative_reviewed": 1554,
+  "cumulative_duplicates": 5043,
+  "approved_for_automatic_publication": 117,
+  "published_in_catalog": 188,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 208,
+  "catalog_import_cursor": 209,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 174,
-      "attempts": 174
+      "successes": 178,
+      "attempts": 178
     },
     {
       "medium": "blogger",
@@ -120,23 +120,23 @@
     },
     {
       "medium": "hatena",
-      "successes": 320,
-      "attempts": 333
+      "successes": 324,
+      "attempts": 337
     },
     {
       "medium": "livedoor",
-      "successes": 4,
-      "attempts": 6
+      "successes": 6,
+      "attempts": 8
     },
     {
       "medium": "note",
-      "successes": 187,
-      "attempts": 187
+      "successes": 190,
+      "attempts": 190
     },
     {
       "medium": "publisher",
-      "successes": 98,
-      "attempts": 324
+      "successes": 100,
+      "attempts": 328
     },
     {
       "medium": "website",
@@ -150,6 +150,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-33d90b90c0c236a8",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-24T13:42:03.089759+00:00",
+      "next": "2027-02-07T13:42:03.089759+00:00"
+    },
+    {
+      "id": "writer-cdf522f9204a5570",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-24T13:42:03.089759+00:00",
+      "next": "2027-02-07T13:42:03.089759+00:00"
+    },
     {
       "id": "hello-807deff824340dd8",
       "medium": "website",
@@ -240,20 +254,6 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-19T21:11:01.687025+00:00",
       "next": "2027-01-02T21:11:01.687025+00:00"
-    },
-    {
-      "id": "starto-eb13a9a728aa7c8e",
-      "medium": "website",
-      "error": "HTTP 403",
-      "last": "2026-12-19T16:57:00.861880+00:00",
-      "next": "2027-01-02T16:57:00.861880+00:00"
-    },
-    {
-      "id": "writer-c6a9c0a56561648f",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-19T16:57:00.861880+00:00",
-      "next": "2027-02-02T16:57:00.861880+00:00"
     }
   ],
   "recent_article_errors": [
@@ -267,13 +267,13 @@
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T00:26:23.389533+00:00"
+      "next": "2026-12-28T05:55:36.303980+00:00"
     },
     {
       "author": "writer-53badcf2b539f9c5",
       "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T00:26:23.389533+00:00"
+      "next": "2026-12-28T05:55:36.303980+00:00"
     },
     {
       "author": "8823film",
@@ -313,9 +313,9 @@
     },
     {
       "author": "writer-58eb4a591e095df3",
-      "url": "https://www.cinra.net/article/column-202004-saveourlife_gtmnmcl",
+      "url": "https://www.cinra.net/article/column-202004-2020solidarity_gtmnmcl",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T04:50:54.626588+00:00"
+      "next": "2026-12-24T11:55:36.303980+00:00"
     }
   ],
   "note_sitemap": {
@@ -331,13 +331,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 18,
-    "new_urls_staged": 63,
-    "duplicates": 102,
-    "listing_successes": 16,
+    "listing_attempts": 17,
+    "new_urls_staged": 222,
+    "duplicates": 37,
+    "listing_successes": 15,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 0,
+    "metadata_person_candidates": 16,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
