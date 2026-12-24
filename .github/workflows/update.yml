@@ -56,13 +56,17 @@ jobs:
 
           sources = json.loads(Path('config/sources.json').read_text())
           state = json.loads(Path('state/feeds.json').read_text())
+          print(f"health_needed={'yes' if not Path('state/update-health.json').is_file() else 'no'}")
           new_feeds = any(source.get('enabled') and source.get('feed') and
                           not state.get(source['id'], {}).get('checked_at') for source in sources)
           print(f"new_feeds={'yes' if new_feeds else 'no'}")
           PY
       - name: Collect feeds, discover authors and recheck articles
-        if: (github.event_name != 'push' && github.event_name != 'workflow_run') || steps.migration.outputs.needed == 'yes' || steps.migration.outputs.new_feeds == 'yes'
-        run: python scripts/collect.py
+        id: collect
+        if: (github.event_name != 'push' && github.event_name != 'workflow_run') || steps.migration.outputs.needed == 'yes' || steps.migration.outputs.new_feeds == 'yes' || steps.migration.outputs.health_needed == 'yes'
+        run: |
+          python scripts/collect.py
+          echo "completed_at=$(python -c 'from datetime import datetime, timezone; print(datetime.now(timezone.utc).isoformat())')" >> "$GITHUB_OUTPUT"
       - name: Check person discovery state
         id: person_discovery
         run: |
@@ -96,6 +100,11 @@ jobs:
             echo "::warning::Archive import or build failed; retrying with the RSS catalog"
             env -u AUTHOR_ARCHIVE_DATABASE python scripts/build.py
           fi
+      - name: Record collection and release health
+        env:
+          RSS_RESULT: ${{ steps.collect.outcome }}
+          RSS_COMPLETED_AT: ${{ steps.collect.outputs.completed_at }}
+        run: python scripts/update_health.py record
       - name: Persist cumulative metadata
         run: |
           git config user.name 'github-actions[bot]'
@@ -129,3 +138,6 @@ jobs:
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
           timeout: 240000
+      - name: Verify live site matches the release
+        timeout-minutes: 3
+        run: python scripts/update_health.py verify
