@@ -1,0 +1,38 @@
+{
+  "feed_counts": {
+    "deferred": 627,
+    "failed": 1,
+    "observed": 1457,
+    "successful": 829
+  },
+  "generated_at": "2026-12-24T15:35:59.592225+00:00",
+  "last_collection_result": "success",
+  "last_observed_status_at": "2026-12-24T15:22:08.316579+00:00",
+  "last_rss_attempted_at": "2026-12-24T15:22:08.316579+00:00",
+  "last_rss_completed_at": "2026-12-24T15:34:30.166402+00:00",
+  "last_rss_success_at": "2026-12-24T15:34:30.166402+00:00",
+  "mode": "collect",
+  "public_files_sha256": {
+    "app.js": "b46803aac2bb26d86655da24cdb039c6f41c74d9f18ac2db07d7f9f44cbbc1c4",
+    "archive-data/articles-0febb14e041b56ef.js": "0febb14e041b56efc3596eee7028011ea5791911223199f0c88a1bd246846d11",
+    "archive-data/articles-2c32d0c8c194f943.js": "2c32d0c8c194f943103683b9ddd32ae4b7145b7b55d89feebad983bb7fc3aa37",
+    "archive-data/articles-459175fd1dddfa4a.js": "459175fd1dddfa4a1d26ac916c31c2ce2ef17d34d578ac9df04c9b0773d2e284",
+    "archive-data/articles-9cdd5e3cee58d0f0.js": "9cdd5e3cee58d0f0b710bc231346e41bc7410c62af8874b2f4896b5c7a1b8d8f",
+    "archive-data/articles-ac80fbcbf43e5d0b.js": "ac80fbcbf43e5d0bc1ec1c102e85583210b28344db87dc6d932d0d209565f93d",
+    "archive-data/articles-da35ad195ff9617e.js": "da35ad195ff9617ed3f8d93d81f3336376d63402c5fcc11d30c0f8adaa80f7a8",
+    "archive-data/articles-ee96c9b436e61bad.js": "ee96c9b436e61badfc0699b603e7fb2aa65a8f6db640145e6eec028f7d83d78c",
+    "archive-data/articles-fdbd4c3fc5077e25.js": "fdbd4c3fc5077e25b7c19db0bde260c30d421d38045ad3b5811b98a12a22965c",
+    "core.js": "1f04c2f0e255335b7abfc09d82f55dba178a88f1f320b76e2c82eb1bf732a326",
+    "data.js": "29ba8a5d74f11a222a3cc6359775ca8e17df6df4c4e1a4282551ba9c55e01186",
+    "index.html": "643712670dd09a9cfe8e46a7538d3f8eb5853df9ec308ccc332e60fdfc462d89",
+    "style.css": "d249b7891695c090d39728fc97df59dc29e69557e629d8daad34f8f0057400fb"
+  },
+  "publication_verification_jobs_url": "https://api.github.com/repos/sakura-essays/idol-kosatsu-antenna/actions/runs/51613605738/attempts/1/jobs",
+  "rss_reason": "Partial feed errors or no usable collection",
+  "rss_status": "degraded",
+  "run_attempt": "1",
+  "run_id": "51613605738",
+  "schema_version": 1,
+  "target_enabled_feeds": 1680,
+  "trigger": "push"
+}

@@ -3371,12 +3371,6 @@
   },
   "day": "2026-12-24",
   "dynamic_indexes": {
-    "https://note.com/tag/%E7%8F%BE%E5%A0%B4%E6%84%9F%E6%83%B3?mode=new": {
-      "url": "https://note.com/tag/%E7%8F%BE%E5%A0%B4%E6%84%9F%E6%83%B3?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "現場感想"
-    },
     "https://note.com/tag/memo?mode=new": {
       "url": "https://note.com/tag/memo?mode=new",
       "family": "hello",
@@ -4270,6 +4264,12 @@
       "family": "starto",
       "channel": "note-related-tag",
       "term": "櫻井翔"
+    },
+    "https://note.com/tag/DJ%E6%A9%9F%E6%9D%90?mode=new": {
+      "url": "https://note.com/tag/DJ%E6%A9%9F%E6%9D%90?mode=new",
+      "family": "sakamichi",
+      "channel": "note-related-tag",
+      "term": "DJ機材"
     }
   }
 }

@@ -39500,7 +39500,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-12-11T15:47:52.532876+00:00",
-    "name": "まけいぬてりちゃん"
+    "name": "まけいぬてりちゃん",
+    "additional_articles": [
+      "https://note.com/m_k_i_n_u_/n/n45fc0a9c0e44"
+    ]
   },
   "note.com/t_shimazaki": {
     "id": "t_shimazaki",
@@ -43173,7 +43176,8 @@
     "additional_articles": [
       "https://note.com/tojo_mutsumi/n/n25f26ecf61a9",
       "https://note.com/tojo_mutsumi/n/n23c3dc5714e9",
-      "https://note.com/tojo_mutsumi/n/nc17614420a39"
+      "https://note.com/tojo_mutsumi/n/nc17614420a39",
+      "https://note.com/tojo_mutsumi/n/nf79dec125744"
     ],
     "attempts": 1,
     "last": "2026-12-06T07:56:19.419743+00:00",
@@ -44222,7 +44226,8 @@
     "status": "duplicate",
     "additional_articles": [
       "https://note.com/vast_daisy3427/n/n957aae78929c",
-      "https://note.com/vast_daisy3427/n/n91c157d3e340"
+      "https://note.com/vast_daisy3427/n/n91c157d3e340",
+      "https://note.com/vast_daisy3427/n/n454a8b1c941c"
     ]
   },
   "iza.ne.jp": {
@@ -67039,7 +67044,12 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-02T23:47:35.205777+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://note.com/tyoroid/n/n21171c91819d",
+      "https://note.com/tyoroid/n/n1a8f612c3ca7",
+      "https://note.com/tyoroid/n/ncd816d31020e"
+    ]
   },
   "note.com/keiichi_kaneko": {
     "id": "keiichi_kaneko",
@@ -110603,7 +110613,8 @@
     "status": "duplicate",
     "additional_articles": [
       "https://note.com/gambaranai_3/n/nba2258852756",
-      "https://note.com/gambaranai_3/n/n7a84fcff6614"
+      "https://note.com/gambaranai_3/n/n7a84fcff6614",
+      "https://note.com/gambaranai_3/n/nf79911deec0f"
     ]
   },
   "110kin.doorblog.jp": {
@@ -116660,7 +116671,10 @@
     "channel": "note-tag",
     "index": "ITZY",
     "first": "2026-12-14T14:55:41.351573+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://note.com/rasen_noboru/n/nb7c3606a4174"
+    ]
   },
   "note.com/anemone260311": {
     "id": "anemone260311",
@@ -149852,7 +149866,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-21T16:15:01.083663+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://globis.jp/article/8143"
+    ]
   },
   "kitakyu-u.ac.jp": {
     "id": "auto-5913c2ffa244834d",
@@ -160656,6 +160673,45 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-24T06:44:18.349031+00:00",
+    "status": "unverified"
+  },
+  "waseda-ad.com": {
+    "id": "auto-4efbb59373f8eaac",
+    "url": "https://www.waseda-ad.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "http://www.waseda-ad.com/archives/news/wasfes2013/fashion/",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-24T15:22:08.316579+00:00",
+    "status": "unverified"
+  },
+  "miruwz7.blog.jp": {
+    "id": "auto-3d769cccdcd31e38",
+    "url": "https://miruwz7.blog.jp",
+    "feed": null,
+    "platform": "livedoor",
+    "article": "https://miruwz7.blog.jp/archives/31079417.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-24T15:22:08.316579+00:00",
+    "status": "unverified"
+  },
+  "dentsu.co.jp": {
+    "id": "auto-5f0d3ad6a1f3eac3",
+    "url": "https://www.dentsu.co.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.dentsu.co.jp/news/release/2026/0305-011003.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-24T15:22:08.316579+00:00",
     "status": "unverified"
   }
 }
