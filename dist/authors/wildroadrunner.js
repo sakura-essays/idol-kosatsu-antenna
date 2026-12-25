@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["61cc7a8f476797d55706","https://note.com/wildroadrunner/n/n0fd8a9924362","【悲報】紅白で見たい歌手、まさかの全滅。｜ＷＩＬＤＲＯＡＤＲＵＮＮＥＲ","wildroadrunner","2026-11-27T04:54:03+00:00",["niziu"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

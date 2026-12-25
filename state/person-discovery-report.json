@@ -1,12 +1,13 @@
 {
   "new_article_candidates": 40,
   "checked": 44,
-  "last_run": "2026-12-24T06:57:32.730993+00:00",
-  "people": 4376,
-  "searched_people": 100,
-  "unsearched_people": 4276,
+  "new_continuous_writers": 1,
+  "last_run": "2026-12-25T07:12:02.818558+00:00",
+  "people": 4952,
+  "searched_people": 109,
+  "unsearched_people": 4843,
   "groups_in_taxonomy": 404,
-  "groups_with_people": 245,
+  "groups_with_people": 248,
   "roster_coverage": {
     "akb48": 418,
     "sixtones": 6,
@@ -222,6 +223,9 @@
     "ion-idol": 2,
     "pacchi": 4,
     "lyrical-school": 1,
+    "battle-boys": 192,
+    "ebi-sendai": 192,
+    "ebidan": 192,
     "hiromi-go": 1,
     "toma-ikuta": 1,
     "shunsuke-kazama": 1,
@@ -255,14 +259,14 @@
     "max": 4
   },
   "statuses_cumulative": {
-    "published": 150,
-    "excluded": 523,
-    "pending": 696,
+    "published": 155,
+    "excluded": 551,
+    "pending": 703,
     "duplicate": 70,
     "closed": 3,
     "reference": 1
   },
-  "archives_pending": 79,
+  "archives_pending": 80,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -518,7 +522,7 @@
     {
       "name": "あちゃみ",
       "url": "https://ameblo.jp/achami-workingholiday",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "しがない大学生の推し活戦記【巨人・AKB48等】（プロ野球新聞KAZU 2nd)",
@@ -659,41 +663,51 @@
       "name": "二階堂フミヲ",
       "url": "https://ameblo.jp/thedarkageofidols",
       "continuous": false
+    },
+    {
+      "name": "つなめると",
+      "url": "https://note.com/chu7melyu10",
+      "continuous": false
+    },
+    {
+      "name": "TOMOさんの戯言（TomoSan.Diary）",
+      "url": "https://tomo3diary.com",
+      "continuous": false
     }
   ],
   "person_articles_added": 2,
-  "archive_articles_added": 0,
+  "archive_articles_added": 3,
   "article_examples": [
     {
-      "url": "https://mantan-web.jp/article/20240830dog00m200045000c.html",
-      "title": "でんぱ組.inc：“最初で最後”の夢のアニサマ　“大切な友人”黒崎真音さんの「メモリーズ・ラスト」披露　成瀬瑛美も特別出演",
-      "published_at": "2024-08-30T10:34:00+00:00",
+      "url": "https://note.com/chu7melyu10/n/n1c2ca9013e73",
+      "title": "清竜人FRIENDS(大阪公演)のリアルタイム激短イントロ感想",
+      "published_at": "2026-11-21T12:41:27+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
           "version": "editorial-1.0",
-          "class": "A",
+          "class": "B",
           "relevance": "related",
           "eligibility": "yes",
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 916,
-          "sentence_count": 15,
-          "interpretation_count": 1,
-          "observation_count": 0,
-          "information_count": 3,
-          "generic_reaction_count": 1,
-          "own_analysis_count": 1,
+          "body_length": 623,
+          "sentence_count": 26,
+          "interpretation_count": 3,
+          "observation_count": 2,
+          "information_count": 0,
+          "generic_reaction_count": 3,
+          "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-24T06:58:39.268628+00:00"
+          "judged_at": "2026-12-25T07:13:06.828127+00:00"
         },
         "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "854a32901e029133a6cae68bdfe04bf3257c32c1194347be79bc5c51b95c9eb4",
-        "body_hash": "702c05f2398ec06a7f9950c946d421409f8831b5db87c4471b141469d920826d",
-        "body_length": 916,
+        "title_hash": "2d2523a69bdcd323f5635fb23c78a95e8112a3ad8be7cd02f1f5b2b782d94421",
+        "body_hash": "0331cd68bb183c36a968893b738edb9ebec54215da8726f8e3101c25a414456d",
+        "body_length": 623,
         "classification": {
           "group_ids": [],
           "category_ids": [
@@ -701,7 +715,7 @@
           ],
           "member_ids": [],
           "person_ids": [
-            "historical-4b2f9c167c9f3479"
+            "historical-8482614b0a68589a"
           ],
           "song_ids": []
         },
@@ -714,17 +728,17 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "mantan-web.jp",
-      "first_seen_at": "2026-12-24T06:57:32.730993+00:00",
-      "discovery_channel": "hatena-bookmark-person",
+      "profile": "note.com/chu7melyu10",
+      "first_seen_at": "2026-12-25T07:12:02.818558+00:00",
+      "discovery_channel": "note-person",
       "discovery_people": [
-        "historical-4b2f9c167c9f3479"
+        "historical-8482614b0a68589a"
       ]
     },
     {
-      "url": "https://ameblo.jp/thedarkageofidols/entry-12978032044.html",
-      "title": "ViVA!とは？TPDのアイドル色を担った市井由理・穴井夕子・八木田麻衣",
-      "published_at": "2026-09-08T02:44:50+00:00",
+      "url": "https://tomo3diary.com/entry/nonsense-minakohonda-80idol",
+      "title": "好きだった80年代アイドルソングを思い出す...。本田美奈子.さん編【TOMOさんの戯言】",
+      "published_at": "2025-02-21T16:33:00+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -735,22 +749,22 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 3335,
-          "sentence_count": 171,
-          "interpretation_count": 6,
-          "observation_count": 5,
-          "information_count": 10,
-          "generic_reaction_count": 3,
-          "own_analysis_count": 1,
+          "body_length": 2677,
+          "sentence_count": 99,
+          "interpretation_count": 4,
+          "observation_count": 2,
+          "information_count": 13,
+          "generic_reaction_count": 20,
+          "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-24T06:58:42.386292+00:00"
+          "judged_at": "2026-12-25T07:13:07.769487+00:00"
         },
         "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "97681acff7dc1af5ab3ae401fb76275629d7a4d4e65b66b51ad9a9c98dfee39c",
-        "body_hash": "4e7e539a1f910c93ab68df61a4e347f53bea4dd0b38592bc2c9d8ee9b1f76dc3",
-        "body_length": 3335,
+        "title_hash": "fdf5eec2f84d60cb28c35e3df975fa458b444c34fe8dcf5b2964b08634ceafc7",
+        "body_hash": "76d4b6635f3519fc8092bfd16c33a24284cc3a7f20661ed2942c4ed2c54e4ce5",
+        "body_length": 2677,
         "classification": {
           "group_ids": [],
           "category_ids": [
@@ -758,7 +772,7 @@
           ],
           "member_ids": [],
           "person_ids": [
-            "historical-6def1ed4975b4856"
+            "historical-5707ff18fcfab852"
           ],
           "song_ids": []
         },
@@ -771,52 +785,248 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "ameblo.jp/thedarkageofidols",
-      "first_seen_at": "2026-12-24T06:57:32.730993+00:00",
-      "discovery_channel": "ameba-person",
+      "profile": "tomo3diary.com",
+      "first_seen_at": "2026-12-25T07:12:02.818558+00:00",
+      "discovery_channel": "hatena-bookmark-person",
       "discovery_people": [
-        "historical-6def1ed4975b4856"
+        "historical-5707ff18fcfab852"
       ]
+    },
+    {
+      "url": "https://ameblo.jp/achami-workingholiday/entry-12981124063.html",
+      "title": "夜の音〜亀梨和也編〜",
+      "published_at": "2026-10-10T01:00:01+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 1529,
+          "sentence_count": 42,
+          "interpretation_count": 7,
+          "observation_count": 0,
+          "information_count": 1,
+          "generic_reaction_count": 5,
+          "own_analysis_count": 1,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-25T07:13:19.420461+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "4ce2a053f89d9efb4de217d298eda92ed19932bab42523eab89b15c5fd604fa1",
+        "body_hash": "d6aa88b5a0fe447a0a58f4ce86314663b53f2be9fd2d2638e2ca4131c4f96822",
+        "body_length": 1529,
+        "classification": {
+          "group_ids": [
+            "kat-tun",
+            "timelesz"
+          ],
+          "category_ids": [
+            "starto"
+          ],
+          "member_ids": [
+            "kamenashi-kazuya",
+            "akanishi-jin"
+          ],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "kat-tun",
+        "timelesz"
+      ],
+      "profile": "ameblo.jp/achami-workingholiday",
+      "first_seen_at": "2026-12-25T07:12:02.818558+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/achami-workingholiday/entry-12980382021.html",
+      "title": "timelesz 一連の騒動について",
+      "published_at": "2026-10-02T12:21:35+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 2400,
+          "sentence_count": 63,
+          "interpretation_count": 13,
+          "observation_count": 0,
+          "information_count": 0,
+          "generic_reaction_count": 4,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-25T07:13:20.371460+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "f901d6f4a62044c1054c198ec82e4e9766de57204f4bf732348c3de50afdd01c",
+        "body_hash": "94a832b7916dfb60cae32b8ff2fa33f600d3a2903c8202dfbf1f1ab9ee9c4799",
+        "body_length": 2400,
+        "classification": {
+          "group_ids": [
+            "jo1",
+            "timelesz"
+          ],
+          "category_ids": [
+            "jp-male",
+            "starto"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "jo1",
+        "timelesz"
+      ],
+      "profile": "ameblo.jp/achami-workingholiday",
+      "first_seen_at": "2026-12-25T07:12:02.818558+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/achami-workingholiday/entry-12980184994.html",
+      "title": "近年のSNSでの自由すぎる発信について",
+      "published_at": "2026-09-30T12:51:16+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 2495,
+          "sentence_count": 58,
+          "interpretation_count": 14,
+          "observation_count": 0,
+          "information_count": 1,
+          "generic_reaction_count": 3,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-25T07:13:21.046632+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "5a2ce809abd3a0d9223c6b7ca431f0bb40fbfcc1cc46e03e090c80ce38310f7d",
+        "body_hash": "57d25e37ce3ab1bb8b83cb80b1665c67d5500f47319b8e4e00f61928500a7811",
+        "body_length": 2495,
+        "classification": {
+          "group_ids": [
+            "jo1",
+            "snowman"
+          ],
+          "category_ids": [
+            "jp-male",
+            "starto"
+          ],
+          "member_ids": [
+            "fukazawa-tatsuya",
+            "watanabe-shota"
+          ],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "jo1",
+        "snowman"
+      ],
+      "profile": "ameblo.jp/achami-workingholiday",
+      "first_seen_at": "2026-12-25T07:12:02.818558+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "二階堂フミヲ",
-      "url": "https://ameblo.jp/thedarkageofidols"
+      "name": "つなめると",
+      "url": "https://note.com/chu7melyu10"
     },
     {
-      "name": "株式会社MANTAN",
-      "url": "https://mantan-web.jp"
+      "name": "TOMOさんの戯言（TomoSan.Diary）",
+      "url": "https://tomo3diary.com"
     }
   ],
   "new_writers": 2,
   "errors": {
     "roster:ValueError": 1,
-    "roster:HTTP 404": 12,
-    "hatena-bookmark-person:Deferred": 1
+    "roster:HTTP 404": 16,
+    "hatena-bookmark-person:Deferred": 1,
+    "hatena-bookmark-person:URLError": 1,
+    "hatena-bookmark-person:gaierror": 1,
+    "hatena-bookmark-person:HTTP 405": 1,
+    "note-person:ValueError": 1,
+    "article-link:ValueError": 4
   },
-  "error_count": 14,
+  "error_count": 26,
   "search_channels": {
     "note-person": {
       "requests": 9,
-      "links": 290
+      "links": 252
     },
     "ameba-person": {
       "requests": 6,
-      "links": 157
+      "links": 158
     },
     "hatena-bookmark-person": {
       "requests": 2,
-      "links": 2
+      "links": 6
     },
     "hatena-group": {
       "requests": 1
     }
   },
-  "groups_found": {},
-  "media_found": {
-    "blog": 1,
-    "ameba": 1
+  "groups_found": {
+    "kat-tun": 1,
+    "timelesz": 2,
+    "jo1": 2,
+    "snowman": 1
   },
-  "last_success": "2026-12-24T06:57:32.730993+00:00"
+  "media_found": {
+    "note": 1,
+    "blog": 1,
+    "ameba": 3
+  },
+  "last_success": "2026-12-25T07:12:02.818558+00:00"
 }

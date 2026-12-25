@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["cfd16c9a608e385af3ed","https://note.com/tallsnow/n/n2d6f470d0fbd","＃230 【2026紅白】「なんでこの人が？」「あの人は？」出場歌手のモヤモヤが3分で消える“読み解き方”","tallsnow","2026-11-14T18:33:47+00:00",["ebidan","equal-love","hana","stardust-promotion"],[],[],["culture","ebidan","jp-female","jp-male","stardust"],[],null,null,null,null,null,null,null,null,"A"]];

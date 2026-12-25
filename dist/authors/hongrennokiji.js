@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["52258be8211ba423960f","https://note.com/hongrennokiji/n/nb87338366487","毎秒悲鳴が上がる”””爆美顔”””祭り――初めてINKIGAYO LIVE in TOKYOに行きました感想","hongrennokiji","2026-09-26T03:13:34+00:00",["andteam","be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

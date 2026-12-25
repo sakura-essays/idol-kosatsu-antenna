@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8d8f2ab129c041978618","https://note.com/iq_press/n/n5cb30248617d","LinQ13期新メンバー発表についての解説と考察","iq_press","2026-11-12T13:28:48+00:00",["linq"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"B"]];

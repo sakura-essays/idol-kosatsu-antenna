@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a8b3b396d73971af9b9a","https://note.com/clean_2319/n/n3b487763f914","選抜予想の反省 in AKB48 10thアルバム","clean_2319","2024-10-06T16:23:30+00:00",["akb48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];

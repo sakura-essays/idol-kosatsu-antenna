@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c4b5797922eea8bc99f8","https://ameblo.jp/thedarkageofidols/entry-12978032044.html","ViVA!とは？TPDのアイドル色を担った市井由理・穴井夕子・八木田麻衣","auto-db936d7fedee3109","2026-09-08T02:44:50+00:00",[],[],[],["culture"],["member"],null,null,null,["historical-6def1ed4975b4856"],null,null,null,null,"A"]];

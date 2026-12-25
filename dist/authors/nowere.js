@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ebbaa3f42163c0b16a80","https://note.com/nowere/n/n728bfd027381","XGの新曲","nowere","2026-11-17T00:16:58+00:00",["xg"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

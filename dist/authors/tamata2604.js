@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["6e98508fee848c3b10c4","https://note.com/tamata2604/n/n9d5b22324690","B.O.L.T「The LAST」","tamata2604","2023-04-17T07:50:42+00:00",["momoclo","rockajaponica"],[],[],["jp-female","stapla","stardust"],[],null,null,null,null,null,null,null,null,"A"]];
