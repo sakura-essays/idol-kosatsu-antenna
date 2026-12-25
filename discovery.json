@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 12,
-      "B": 127,
-      "C": 404
+      "A": 13,
+      "B": 131,
+      "C": 414
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -11,6 +11,7 @@
       "nakamori-akina": 1,
       "p-8d24062570ce576202": 1,
       "matsuura-aya": 1,
+      "okada-junichi": 1,
       "narita-shoji": 1,
       "p-1969c9eefe7a561e12": 1,
       "p-831d7ee2bf570c5468": 1,
@@ -18,6 +19,11 @@
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 7381,
+          "title": "岡田准一さんの結婚発表で思ったこと、変わることと変わらないこと。",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 6802,
           "title": "稲葉貴子ニューアルバム",
@@ -27,27 +33,22 @@
           "id": 6555,
           "title": "【美少年】藤井直樹ってどんな人？性格、好きなタイプなどを紹介",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 6046,
-          "title": "金澤朋子ファーストビジュアルフォトブックきたー！",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 7221,
-          "title": "拝啓、20歳の阿部顕嵐さま",
+          "id": 7395,
+          "title": "長野博さんの結婚発表で思ったこと",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7212,
-          "title": "拝啓、23歳の諸星翔希さま",
+          "id": 7387,
+          "title": "井ノ原快彦のファンサで彼女とその周辺一帯が撃ち抜かれた件",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7211,
-          "title": "拝啓、22歳の森田美勇人さま",
+          "id": 7372,
+          "title": "20周年から25周年までの活動をまとめてみた ー坂本昌行編ー",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -71,33 +72,33 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-24T22:47:01.869755+00:00",
-  "last_success": "2026-12-24T22:47:01.869755+00:00",
+  "run_at": "2026-12-25T05:49:56.965112+00:00",
+  "last_success": "2026-12-25T05:49:56.965112+00:00",
   "registered_sources": 2562,
   "sources": {
-    "active": 225,
-    "complete": 115,
+    "active": 228,
+    "complete": 118,
     "limited": 52,
     "unavailable": 21,
-    "unstarted": 2149
+    "unstarted": 2143
   },
   "articles": {
-    "deferred_pending": 261,
-    "excluded": 1021,
+    "deferred_pending": 267,
+    "excluded": 1037,
     "pending": 91,
-    "published": 118,
+    "published": 121,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 239,
-    "staged": 5545,
+    "retry": 242,
+    "staged": 5752,
     "uncertain": 40
   },
-  "cumulative_discovered": 1853,
-  "cumulative_unique_urls_detected": 7398,
-  "cumulative_reviewed": 1575,
-  "cumulative_duplicates": 5072,
-  "approved_for_automatic_publication": 118,
+  "cumulative_discovered": 1881,
+  "cumulative_unique_urls_detected": 7633,
+  "cumulative_reviewed": 1600,
+  "cumulative_duplicates": 5134,
+  "approved_for_automatic_publication": 121,
   "published_in_catalog": 189,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
@@ -105,8 +106,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 182,
-      "attempts": 182
+      "successes": 186,
+      "attempts": 186
     },
     {
       "medium": "blogger",
@@ -120,8 +121,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 328,
-      "attempts": 341
+      "successes": 334,
+      "attempts": 347
     },
     {
       "medium": "livedoor",
@@ -130,13 +131,13 @@
     },
     {
       "medium": "note",
-      "successes": 194,
-      "attempts": 194
+      "successes": 198,
+      "attempts": 198
     },
     {
       "medium": "publisher",
-      "successes": 101,
-      "attempts": 333
+      "successes": 103,
+      "attempts": 336
     },
     {
       "medium": "website",
@@ -150,6 +151,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-75cdd672beadcfac",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-25T05:49:56.965112+00:00",
+      "next": "2027-02-08T05:49:56.965112+00:00"
+    },
     {
       "id": "writer-fb316f1ab0715600",
       "medium": "publisher",
@@ -247,13 +255,6 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-20T12:00:26.096179+00:00",
       "next": "2026-12-20T18:00:26.096179+00:00"
-    },
-    {
-      "id": "writer-b8051864ecdcd06b",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-20T04:49:14.139689+00:00",
-      "next": "2027-01-03T04:49:14.139689+00:00"
     }
   ],
   "recent_article_errors": [
@@ -261,25 +262,25 @@
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2015/04/post-3083.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T19:42:12.248042+00:00"
+      "next": "2026-12-25T10:47:09.891948+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/08/post-1099.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T19:42:12.248042+00:00"
+      "next": "2026-12-25T10:47:09.891948+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/08/post-1197.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T19:42:12.248042+00:00"
+      "next": "2026-12-25T10:47:09.891948+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/10/post-1422.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-24T19:42:12.248042+00:00"
+      "next": "2026-12-25T10:47:09.891948+00:00"
     },
     {
       "author": "starto-946f70d59b0dfb0b",
@@ -332,12 +333,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 17,
-    "new_urls_staged": 172,
-    "listing_successes": 13,
-    "duplicates": 29,
+    "new_urls_staged": 235,
+    "listing_successes": 16,
+    "duplicates": 62,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 10,
+    "metadata_person_candidates": 3,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
