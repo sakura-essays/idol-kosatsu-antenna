@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 13,
-      "B": 139,
-      "C": 435
+      "B": 157,
+      "C": 443
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -37,18 +37,18 @@
       ],
       "B": [
         {
+          "id": 7900,
+          "title": "やわらかい薔薇を踏む /目黒蓮くんのブログに寄せて",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 7898,
+          "title": "真冬のその指先の温度～滝沢歌舞伎ZERO 目黒蓮くんお誕生日公演によせて～",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 7676,
           "title": "業務スーパーを食す三宅健くんをゆるりと見ながら、なぜか仕事について考えた－「健ちゃんの食卓」",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 7669,
-          "title": "「後輩ながら尊敬できる」三宅健くんにそう言わせる滝沢秀明社長とは",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 7667,
-          "title": "振られた後にやるべきこと、2007年の三宅健くんと2025年の復縁のプロが同じことを言っていた",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -59,55 +59,55 @@
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6877,
-          "title": "西城秀樹HIDEKIFESTA2026秋フィルムコンサート参戦",
+          "id": 6994,
+          "title": "キンプリ・高橋海人「生きていて良かった」 脱退発表後、初の公の場",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6581,
-          "title": "後藤真希キャプテン公演 ハロ★プロパーティー２００６／愛知厚生年金会館",
+          "id": 6991,
+          "title": "二宮和也、菊池風磨らが総出でロケ！ 豪華ゲストが参戦する『ニノさん』2時間SP放送決定",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-25T13:34:53.601316+00:00",
-  "last_success": "2026-12-25T13:34:53.601316+00:00",
+  "run_at": "2026-12-25T22:47:33.193386+00:00",
+  "last_success": "2026-12-25T22:47:33.193386+00:00",
   "registered_sources": 2577,
   "sources": {
-    "active": 231,
-    "complete": 120,
+    "active": 236,
+    "complete": 121,
     "limited": 53,
     "unavailable": 21,
-    "unstarted": 2152
+    "unstarted": 2146
   },
   "articles": {
-    "deferred_pending": 279,
-    "excluded": 1073,
+    "deferred_pending": 299,
+    "excluded": 1081,
     "pending": 91,
     "published": 121,
     "recent": 44,
     "redirect": 11,
     "reference": 1,
     "retry": 249,
-    "staged": 5879,
+    "staged": 5982,
     "uncertain": 40
   },
-  "cumulative_discovered": 1909,
-  "cumulative_unique_urls_detected": 7788,
-  "cumulative_reviewed": 1649,
-  "cumulative_duplicates": 5203,
+  "cumulative_discovered": 1937,
+  "cumulative_unique_urls_detected": 7919,
+  "cumulative_reviewed": 1677,
+  "cumulative_duplicates": 5286,
   "approved_for_automatic_publication": 121,
   "published_in_catalog": 192,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 213,
+  "catalog_import_cursor": 214,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 190,
-      "attempts": 190
+      "successes": 194,
+      "attempts": 194
     },
     {
       "medium": "blogger",
@@ -121,8 +121,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 340,
-      "attempts": 353
+      "successes": 346,
+      "attempts": 359
     },
     {
       "medium": "livedoor",
@@ -131,8 +131,8 @@
     },
     {
       "medium": "note",
-      "successes": 202,
-      "attempts": 202
+      "successes": 205,
+      "attempts": 205
     },
     {
       "medium": "publisher",
@@ -141,8 +141,8 @@
     },
     {
       "medium": "website",
-      "successes": 5,
-      "attempts": 16
+      "successes": 9,
+      "attempts": 20
     },
     {
       "medium": "wordpress",
@@ -262,13 +262,13 @@
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1604.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T19:34:53.601316+00:00"
+      "next": "2026-12-26T10:47:33.193386+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1795.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T19:34:53.601316+00:00"
+      "next": "2026-12-26T10:47:33.193386+00:00"
     },
     {
       "author": "writer-75cdd672beadcfac",
@@ -332,14 +332,13 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 30,
-    "reviewed": 26,
-    "excluded": 17,
+    "unavailable": 28,
+    "reviewed": 28,
+    "excluded": 8,
     "pending": 0,
-    "deferred_pending": 8,
-    "person_B": 8,
-    "reference": 1,
-    "person_C": 7,
+    "deferred_pending": 20,
+    "person_B": 18,
+    "person_C": 8,
     "sources_with_listing_or_sitemap": 0
   }
 }

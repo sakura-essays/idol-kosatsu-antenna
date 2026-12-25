@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 13,
-      "B": 131,
-      "C": 428
+      "B": 139,
+      "C": 435
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -37,22 +37,27 @@
       ],
       "B": [
         {
-          "id": 7395,
-          "title": "長野博さんの結婚発表で思ったこと",
+          "id": 7676,
+          "title": "業務スーパーを食す三宅健くんをゆるりと見ながら、なぜか仕事について考えた－「健ちゃんの食卓」",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7387,
-          "title": "井ノ原快彦のファンサで彼女とその周辺一帯が撃ち抜かれた件",
+          "id": 7669,
+          "title": "「後輩ながら尊敬できる」三宅健くんにそう言わせる滝沢秀明社長とは",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7372,
-          "title": "20周年から25周年までの活動をまとめてみた ー坂本昌行編ー",
+          "id": 7667,
+          "title": "振られた後にやるべきこと、2007年の三宅健くんと2025年の復縁のプロが同じことを言っていた",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 7666,
+          "title": "アイドルが歌舞伎に惹かれる理由－三宅健くんの20年前の雑誌インタビュー",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 6877,
           "title": "西城秀樹HIDEKIFESTA2026秋フィルムコンサート参戦",
@@ -62,52 +67,48 @@
           "id": 6581,
           "title": "後藤真希キャプテン公演 ハロ★プロパーティー２００６／愛知厚生年金会館",
           "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 6557,
-          "title": "東西ジャニーズJr.100人集結の特番放送決定 村上信五が司会、Sexy Zone・Snow Manら8人が審査員＜ジャニーズJr.CHAMP＞",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-25T13:34:44.033813+00:00",
-  "last_success": "2026-12-25T13:34:44.033813+00:00",
+  "run_at": "2026-12-25T22:47:26.041172+00:00",
+  "last_success": "2026-12-25T22:47:26.041172+00:00",
   "registered_sources": 2577,
   "sources": {
-    "active": 231,
-    "complete": 120,
+    "active": 236,
+    "complete": 121,
     "limited": 53,
     "unavailable": 21,
-    "unstarted": 2152
+    "unstarted": 2146
   },
   "articles": {
-    "deferred_pending": 271,
-    "excluded": 1056,
+    "deferred_pending": 279,
+    "excluded": 1073,
     "pending": 91,
     "published": 121,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
-    "retry": 247,
-    "staged": 5879,
+    "reference": 1,
+    "retry": 249,
+    "staged": 5982,
     "uncertain": 40
   },
-  "cumulative_discovered": 1909,
-  "cumulative_unique_urls_detected": 7788,
-  "cumulative_reviewed": 1623,
-  "cumulative_duplicates": 5203,
+  "cumulative_discovered": 1937,
+  "cumulative_unique_urls_detected": 7919,
+  "cumulative_reviewed": 1649,
+  "cumulative_duplicates": 5286,
   "approved_for_automatic_publication": 121,
   "published_in_catalog": 192,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 213,
+  "catalog_import_cursor": 214,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 190,
-      "attempts": 190
+      "successes": 194,
+      "attempts": 194
     },
     {
       "medium": "blogger",
@@ -121,8 +122,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 340,
-      "attempts": 353
+      "successes": 346,
+      "attempts": 359
     },
     {
       "medium": "livedoor",
@@ -131,8 +132,8 @@
     },
     {
       "medium": "note",
-      "successes": 202,
-      "attempts": 202
+      "successes": 205,
+      "attempts": 205
     },
     {
       "medium": "publisher",
@@ -141,8 +142,8 @@
     },
     {
       "medium": "website",
-      "successes": 5,
-      "attempts": 16
+      "successes": 9,
+      "attempts": 20
     },
     {
       "medium": "wordpress",
@@ -259,34 +260,46 @@
   ],
   "recent_article_errors": [
     {
+      "author": "writer-dbf1335cf41366a1",
+      "url": "https://realsound.jp/movie/2016/05/post-1604.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-25T19:34:53.601316+00:00"
+    },
+    {
+      "author": "writer-dbf1335cf41366a1",
+      "url": "https://realsound.jp/movie/2016/05/post-1795.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-25T19:34:53.601316+00:00"
+    },
+    {
       "author": "writer-75cdd672beadcfac",
       "url": "https://www.cinra.net/article/review-20150805-nakaimasahiro",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T11:50:03.339184+00:00"
+      "next": "2026-12-26T01:34:53.601316+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2015/04/post-3083.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T10:47:09.891948+00:00"
+      "next": "2026-12-26T13:34:53.601316+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/08/post-1099.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T10:47:09.891948+00:00"
+      "next": "2026-12-26T13:34:53.601316+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/08/post-1197.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T10:47:09.891948+00:00"
+      "next": "2026-12-26T13:34:53.601316+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/10/post-1422.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T10:47:09.891948+00:00"
+      "next": "2026-12-26T13:34:53.601316+00:00"
     },
     {
       "author": "starto-946f70d59b0dfb0b",
@@ -305,18 +318,6 @@
       "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
       "reason": "publisher byline unavailable",
       "next": "2026-12-28T05:55:36.303980+00:00"
-    },
-    {
-      "author": "8823film",
-      "url": "https://note.com/8823film/n/n0fc27b457e86",
-      "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-27T22:50:54.626588+00:00"
-    },
-    {
-      "author": "writer-2fac9748aef611ba",
-      "url": "https://realsound.jp/2015/02/post-2443.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-27T05:51:19.396500+00:00"
     }
   ],
   "note_sitemap": {
@@ -332,10 +333,10 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 18,
-    "new_urls_staged": 155,
-    "listing_successes": 16,
-    "duplicates": 69,
+    "listing_attempts": 17,
+    "new_urls_staged": 131,
+    "listing_successes": 17,
+    "duplicates": 83,
     "sources_attempted": 9,
     "discovered": 28,
     "metadata_person_candidates": 21,
