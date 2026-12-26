@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 13,
-      "B": 139,
-      "C": 435
+      "B": 157,
+      "C": 443
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -37,18 +37,18 @@
       ],
       "B": [
         {
+          "id": 7900,
+          "title": "やわらかい薔薇を踏む /目黒蓮くんのブログに寄せて",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 7898,
+          "title": "真冬のその指先の温度～滝沢歌舞伎ZERO 目黒蓮くんお誕生日公演によせて～",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 7676,
           "title": "業務スーパーを食す三宅健くんをゆるりと見ながら、なぜか仕事について考えた－「健ちゃんの食卓」",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 7669,
-          "title": "「後輩ながら尊敬できる」三宅健くんにそう言わせる滝沢秀明社長とは",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 7667,
-          "title": "振られた後にやるべきこと、2007年の三宅健くんと2025年の復縁のプロが同じことを言っていた",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -59,32 +59,32 @@
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6877,
-          "title": "西城秀樹HIDEKIFESTA2026秋フィルムコンサート参戦",
+          "id": 6994,
+          "title": "キンプリ・高橋海人「生きていて良かった」 脱退発表後、初の公の場",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6581,
-          "title": "後藤真希キャプテン公演 ハロ★プロパーティー２００６／愛知厚生年金会館",
+          "id": 6991,
+          "title": "二宮和也、菊池風磨らが総出でロケ！ 豪華ゲストが参戦する『ニノさん』2時間SP放送決定",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-25T22:47:26.041172+00:00",
-  "last_success": "2026-12-25T22:47:26.041172+00:00",
+  "run_at": "2026-12-26T05:42:47.050007+00:00",
+  "last_success": "2026-12-26T05:42:47.050007+00:00",
   "registered_sources": 2577,
   "sources": {
-    "active": 236,
-    "complete": 121,
+    "active": 241,
+    "complete": 122,
     "limited": 53,
     "unavailable": 21,
-    "unstarted": 2146
+    "unstarted": 2140
   },
   "articles": {
-    "deferred_pending": 279,
-    "excluded": 1073,
+    "deferred_pending": 299,
+    "excluded": 1081,
     "pending": 91,
     "published": 121,
     "queued": 28,
@@ -92,13 +92,13 @@
     "redirect": 11,
     "reference": 1,
     "retry": 249,
-    "staged": 5982,
+    "staged": 6116,
     "uncertain": 40
   },
-  "cumulative_discovered": 1937,
-  "cumulative_unique_urls_detected": 7919,
-  "cumulative_reviewed": 1649,
-  "cumulative_duplicates": 5286,
+  "cumulative_discovered": 1965,
+  "cumulative_unique_urls_detected": 8081,
+  "cumulative_reviewed": 1677,
+  "cumulative_duplicates": 5408,
   "approved_for_automatic_publication": 121,
   "published_in_catalog": 192,
   "pending_in_central_queue": 120,
@@ -107,8 +107,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 194,
-      "attempts": 194
+      "successes": 198,
+      "attempts": 198
     },
     {
       "medium": "blogger",
@@ -122,8 +122,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 346,
-      "attempts": 359
+      "successes": 350,
+      "attempts": 363
     },
     {
       "medium": "livedoor",
@@ -132,18 +132,18 @@
     },
     {
       "medium": "note",
-      "successes": 205,
-      "attempts": 205
+      "successes": 209,
+      "attempts": 209
     },
     {
       "medium": "publisher",
-      "successes": 105,
-      "attempts": 340
+      "successes": 106,
+      "attempts": 344
     },
     {
       "medium": "website",
-      "successes": 9,
-      "attempts": 20
+      "successes": 11,
+      "attempts": 22
     },
     {
       "medium": "wordpress",
@@ -152,6 +152,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-548be0f466722b2f",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-26T05:42:47.050007+00:00",
+      "next": "2026-12-26T11:42:47.050007+00:00"
+    },
+    {
+      "id": "writer-4dd8e02dd55a069e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-26T05:42:47.050007+00:00",
+      "next": "2027-02-09T05:42:47.050007+00:00"
+    },
     {
       "id": "writer-dbf1335cf41366a1",
       "medium": "publisher",
@@ -242,20 +256,6 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-20T21:29:25.873709+00:00",
       "next": "2026-12-21T03:29:25.873709+00:00"
-    },
-    {
-      "id": "writer-fa9b14e0f8601e37",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-20T17:13:28.185470+00:00",
-      "next": "2027-02-03T17:13:28.185470+00:00"
-    },
-    {
-      "id": "auto-2f026d846db3efe5",
-      "medium": "livedoor",
-      "error": "cross-publisher redirect",
-      "last": "2026-12-20T12:00:26.096179+00:00",
-      "next": "2026-12-20T18:00:26.096179+00:00"
     }
   ],
   "recent_article_errors": [
@@ -263,13 +263,13 @@
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1604.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T19:34:53.601316+00:00"
+      "next": "2026-12-26T10:47:33.193386+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1795.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-25T19:34:53.601316+00:00"
+      "next": "2026-12-26T10:47:33.193386+00:00"
     },
     {
       "author": "writer-75cdd672beadcfac",
@@ -333,13 +333,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 17,
-    "new_urls_staged": 131,
-    "listing_successes": 17,
-    "duplicates": 83,
+    "listing_attempts": 18,
+    "duplicates": 122,
+    "listing_successes": 15,
+    "new_urls_staged": 162,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 21,
+    "metadata_person_candidates": 12,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }

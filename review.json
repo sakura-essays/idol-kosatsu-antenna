@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 13,
-      "B": 157,
-      "C": 443
+      "B": 164,
+      "C": 451
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -37,68 +37,68 @@
       ],
       "B": [
         {
-          "id": 7900,
-          "title": "やわらかい薔薇を踏む /目黒蓮くんのブログに寄せて",
+          "id": 8067,
+          "title": "三宅健さんがつくるアートとアイドルの世界線",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7898,
-          "title": "真冬のその指先の温度～滝沢歌舞伎ZERO 目黒蓮くんお誕生日公演によせて～",
+          "id": 8011,
+          "title": "吉田兄弟、未唯mie、鼓童が和の響きで2027年の到来を祝う!　ビルボードライブでしか見られない注目公演を紹介",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7676,
-          "title": "業務スーパーを食す三宅健くんをゆるりと見ながら、なぜか仕事について考えた－「健ちゃんの食卓」",
+          "id": 7979,
+          "title": "ROX66『Side By Side』少年隊・植草克秀と井上ヨシマサの新ユニット　“PGF”の再録など永遠の少年感を宿した歌が眩しい",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 7982,
+          "title": "SHOW-WA『タイムマシンはいらない』秋元康がプロデュースする男性6人組の初アルバムはグループサウンズ meets ムード歌謡!",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 7666,
           "title": "アイドルが歌舞伎に惹かれる理由－三宅健くんの20年前の雑誌インタビュー",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6994,
-          "title": "キンプリ・高橋海人「生きていて良かった」 脱退発表後、初の公の場",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 6991,
-          "title": "二宮和也、菊池風磨らが総出でロケ！ 豪華ゲストが参戦する『ニノさん』2時間SP放送決定",
+          "id": 7002,
+          "title": "二宮和也、嵐の活動休止前は「止まってる暇がなかった」苦労明かす「応援してくれた人が…」",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-25T22:47:33.193386+00:00",
-  "last_success": "2026-12-25T22:47:33.193386+00:00",
+  "run_at": "2026-12-26T05:42:55.183748+00:00",
+  "last_success": "2026-12-26T05:42:55.183748+00:00",
   "registered_sources": 2577,
   "sources": {
-    "active": 236,
-    "complete": 121,
+    "active": 241,
+    "complete": 122,
     "limited": 53,
     "unavailable": 21,
-    "unstarted": 2146
+    "unstarted": 2140
   },
   "articles": {
-    "deferred_pending": 299,
-    "excluded": 1081,
+    "deferred_pending": 306,
+    "excluded": 1096,
     "pending": 91,
-    "published": 121,
+    "published": 122,
     "recent": 44,
     "redirect": 11,
     "reference": 1,
-    "retry": 249,
-    "staged": 5982,
+    "retry": 254,
+    "staged": 6116,
     "uncertain": 40
   },
-  "cumulative_discovered": 1937,
-  "cumulative_unique_urls_detected": 7919,
-  "cumulative_reviewed": 1677,
-  "cumulative_duplicates": 5286,
-  "approved_for_automatic_publication": 121,
+  "cumulative_discovered": 1965,
+  "cumulative_unique_urls_detected": 8081,
+  "cumulative_reviewed": 1700,
+  "cumulative_duplicates": 5408,
+  "approved_for_automatic_publication": 122,
   "published_in_catalog": 192,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
@@ -106,8 +106,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 194,
-      "attempts": 194
+      "successes": 198,
+      "attempts": 198
     },
     {
       "medium": "blogger",
@@ -121,8 +121,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 346,
-      "attempts": 359
+      "successes": 350,
+      "attempts": 363
     },
     {
       "medium": "livedoor",
@@ -131,18 +131,18 @@
     },
     {
       "medium": "note",
-      "successes": 205,
-      "attempts": 205
+      "successes": 209,
+      "attempts": 209
     },
     {
       "medium": "publisher",
-      "successes": 105,
-      "attempts": 340
+      "successes": 106,
+      "attempts": 344
     },
     {
       "medium": "website",
-      "successes": 9,
-      "attempts": 20
+      "successes": 11,
+      "attempts": 22
     },
     {
       "medium": "wordpress",
@@ -151,6 +151,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-548be0f466722b2f",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-26T05:42:47.050007+00:00",
+      "next": "2026-12-26T11:42:47.050007+00:00"
+    },
+    {
+      "id": "writer-4dd8e02dd55a069e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-26T05:42:47.050007+00:00",
+      "next": "2027-02-09T05:42:47.050007+00:00"
+    },
     {
       "id": "writer-dbf1335cf41366a1",
       "medium": "publisher",
@@ -241,23 +255,15 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-20T21:29:25.873709+00:00",
       "next": "2026-12-21T03:29:25.873709+00:00"
-    },
-    {
-      "id": "writer-fa9b14e0f8601e37",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-20T17:13:28.185470+00:00",
-      "next": "2027-02-03T17:13:28.185470+00:00"
-    },
-    {
-      "id": "auto-2f026d846db3efe5",
-      "medium": "livedoor",
-      "error": "cross-publisher redirect",
-      "last": "2026-12-20T12:00:26.096179+00:00",
-      "next": "2026-12-20T18:00:26.096179+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-4dd8e02dd55a069e",
+      "url": "https://mikiki.tokyo.jp/articles/-/47012",
+      "reason": "multiple article authors",
+      "next": "2026-12-26T11:42:55.183748+00:00"
+    },
     {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1604.html",
@@ -274,7 +280,7 @@
       "author": "writer-75cdd672beadcfac",
       "url": "https://www.cinra.net/article/review-20150805-nakaimasahiro",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T01:34:53.601316+00:00"
+      "next": "2026-12-27T05:42:55.183748+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
@@ -311,12 +317,6 @@
       "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
       "reason": "publisher byline unavailable",
       "next": "2026-12-28T05:55:36.303980+00:00"
-    },
-    {
-      "author": "writer-53badcf2b539f9c5",
-      "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T05:55:36.303980+00:00"
     }
   ],
   "note_sitemap": {
@@ -332,13 +332,14 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 28,
-    "reviewed": 28,
-    "excluded": 8,
+    "unavailable": 33,
+    "reviewed": 23,
     "pending": 0,
-    "deferred_pending": 20,
-    "person_B": 18,
+    "deferred_pending": 7,
+    "person_B": 7,
+    "excluded": 15,
     "person_C": 8,
+    "published": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
