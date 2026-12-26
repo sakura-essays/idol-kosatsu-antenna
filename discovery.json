@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 13,
-      "B": 157,
-      "C": 443
+      "B": 164,
+      "C": 451
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -37,78 +37,78 @@
       ],
       "B": [
         {
-          "id": 7900,
-          "title": "やわらかい薔薇を踏む /目黒蓮くんのブログに寄せて",
+          "id": 8067,
+          "title": "三宅健さんがつくるアートとアイドルの世界線",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7898,
-          "title": "真冬のその指先の温度～滝沢歌舞伎ZERO 目黒蓮くんお誕生日公演によせて～",
+          "id": 8011,
+          "title": "吉田兄弟、未唯mie、鼓童が和の響きで2027年の到来を祝う!　ビルボードライブでしか見られない注目公演を紹介",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7676,
-          "title": "業務スーパーを食す三宅健くんをゆるりと見ながら、なぜか仕事について考えた－「健ちゃんの食卓」",
+          "id": 7979,
+          "title": "ROX66『Side By Side』少年隊・植草克秀と井上ヨシマサの新ユニット　“PGF”の再録など永遠の少年感を宿した歌が眩しい",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 7982,
+          "title": "SHOW-WA『タイムマシンはいらない』秋元康がプロデュースする男性6人組の初アルバムはグループサウンズ meets ムード歌謡!",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 7666,
           "title": "アイドルが歌舞伎に惹かれる理由－三宅健くんの20年前の雑誌インタビュー",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 6994,
-          "title": "キンプリ・高橋海人「生きていて良かった」 脱退発表後、初の公の場",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 6991,
-          "title": "二宮和也、菊池風磨らが総出でロケ！ 豪華ゲストが参戦する『ニノさん』2時間SP放送決定",
+          "id": 7002,
+          "title": "二宮和也、嵐の活動休止前は「止まってる暇がなかった」苦労明かす「応援してくれた人が…」",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-26T05:42:47.050007+00:00",
-  "last_success": "2026-12-26T05:42:47.050007+00:00",
-  "registered_sources": 2577,
+  "run_at": "2026-12-26T12:52:07.497521+00:00",
+  "last_success": "2026-12-26T12:52:07.497521+00:00",
+  "registered_sources": 2590,
   "sources": {
-    "active": 241,
-    "complete": 122,
-    "limited": 53,
+    "active": 245,
+    "complete": 123,
+    "limited": 54,
     "unavailable": 21,
-    "unstarted": 2140
+    "unstarted": 2147
   },
   "articles": {
-    "deferred_pending": 299,
-    "excluded": 1081,
+    "deferred_pending": 306,
+    "excluded": 1096,
     "pending": 91,
-    "published": 121,
+    "published": 122,
     "queued": 28,
     "recent": 44,
     "redirect": 11,
     "reference": 1,
-    "retry": 249,
-    "staged": 6116,
+    "retry": 254,
+    "staged": 6212,
     "uncertain": 40
   },
-  "cumulative_discovered": 1965,
-  "cumulative_unique_urls_detected": 8081,
-  "cumulative_reviewed": 1677,
-  "cumulative_duplicates": 5408,
-  "approved_for_automatic_publication": 121,
-  "published_in_catalog": 192,
+  "cumulative_discovered": 1993,
+  "cumulative_unique_urls_detected": 8205,
+  "cumulative_reviewed": 1700,
+  "cumulative_duplicates": 5471,
+  "approved_for_automatic_publication": 122,
+  "published_in_catalog": 193,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 214,
+  "catalog_import_cursor": 215,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 198,
-      "attempts": 198
+      "successes": 202,
+      "attempts": 202
     },
     {
       "medium": "blogger",
@@ -122,8 +122,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 350,
-      "attempts": 363
+      "successes": 358,
+      "attempts": 371
     },
     {
       "medium": "livedoor",
@@ -132,8 +132,8 @@
     },
     {
       "medium": "note",
-      "successes": 209,
-      "attempts": 209
+      "successes": 211,
+      "attempts": 211
     },
     {
       "medium": "publisher",
@@ -142,8 +142,8 @@
     },
     {
       "medium": "website",
-      "successes": 11,
-      "attempts": 22
+      "successes": 13,
+      "attempts": 24
     },
     {
       "medium": "wordpress",
@@ -260,6 +260,12 @@
   ],
   "recent_article_errors": [
     {
+      "author": "writer-4dd8e02dd55a069e",
+      "url": "https://mikiki.tokyo.jp/articles/-/47012",
+      "reason": "multiple article authors",
+      "next": "2026-12-26T11:42:55.183748+00:00"
+    },
+    {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1604.html",
       "reason": "publisher byline unavailable",
@@ -275,7 +281,7 @@
       "author": "writer-75cdd672beadcfac",
       "url": "https://www.cinra.net/article/review-20150805-nakaimasahiro",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T01:34:53.601316+00:00"
+      "next": "2026-12-27T05:42:55.183748+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
@@ -312,12 +318,6 @@
       "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
       "reason": "publisher byline unavailable",
       "next": "2026-12-28T05:55:36.303980+00:00"
-    },
-    {
-      "author": "writer-53badcf2b539f9c5",
-      "url": "https://www.cinra.net/article/202310-kyriemusic_kawrkcl",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T05:55:36.303980+00:00"
     }
   ],
   "note_sitemap": {
@@ -333,13 +333,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 18,
-    "duplicates": 122,
-    "listing_successes": 15,
-    "new_urls_staged": 162,
+    "listing_attempts": 16,
+    "duplicates": 63,
+    "listing_successes": 16,
+    "new_urls_staged": 124,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 12,
+    "metadata_person_candidates": 6,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }

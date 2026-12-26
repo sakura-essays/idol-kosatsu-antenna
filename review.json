@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 13,
-      "B": 164,
-      "C": 451
+      "A": 15,
+      "B": 168,
+      "C": 461
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -15,40 +15,42 @@
       "narita-shoji": 1,
       "p-1969c9eefe7a561e12": 1,
       "p-831d7ee2bf570c5468": 1,
-      "inaba-atsuko": 1
+      "inaba-atsuko": 1,
+      "p-7371819e5ecdf01794": 1,
+      "p-9f1b71dda422a8768d": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 8139,
+          "title": "えもいわれぬ佐野文哉",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 7381,
           "title": "岡田准一さんの結婚発表で思ったこと、変わることと変わらないこと。",
           "classification": "attributed_concrete_person_analysis"
         },
         {
-          "id": 6802,
-          "title": "稲葉貴子ニューアルバム",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 6555,
-          "title": "【美少年】藤井直樹ってどんな人？性格、好きなタイプなどを紹介",
+          "id": 7010,
+          "title": "作間龍斗【HiHi Jets】クールビューティーな末っ子！",
           "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 8067,
-          "title": "三宅健さんがつくるアートとアイドルの世界線",
+          "id": 8170,
+          "title": "梅田えりか19歳",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8011,
-          "title": "吉田兄弟、未唯mie、鼓童が和の響きで2027年の到来を祝う!　ビルボードライブでしか見られない注目公演を紹介",
+          "id": 8144,
+          "title": "アイドル豆原一成を見届けたい",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 7979,
-          "title": "ROX66『Side By Side』少年隊・植草克秀と井上ヨシマサの新ユニット　“PGF”の再録など永遠の少年感を宿した歌が眩しい",
+          "id": 8140,
+          "title": "高校を卒業する豆原一成へ贈る言葉",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -59,55 +61,55 @@
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 7666,
-          "title": "アイドルが歌舞伎に惹かれる理由－三宅健くんの20年前の雑誌インタビュー",
+          "id": 7740,
+          "title": "HiHi Jets髙橋優斗、ジャニーさんからもらった大切な言葉明かす「一番大事にしてるぐらいの」",
           "classification": "non_commentary_or_reference"
         },
         {
-          "id": 7002,
-          "title": "二宮和也、嵐の活動休止前は「止まってる暇がなかった」苦労明かす「応援してくれた人が…」",
+          "id": 7666,
+          "title": "アイドルが歌舞伎に惹かれる理由－三宅健くんの20年前の雑誌インタビュー",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-26T05:42:55.183748+00:00",
-  "last_success": "2026-12-26T05:42:55.183748+00:00",
-  "registered_sources": 2577,
+  "run_at": "2026-12-26T12:52:14.450882+00:00",
+  "last_success": "2026-12-26T12:52:14.450882+00:00",
+  "registered_sources": 2590,
   "sources": {
-    "active": 241,
-    "complete": 122,
-    "limited": 53,
+    "active": 245,
+    "complete": 123,
+    "limited": 54,
     "unavailable": 21,
-    "unstarted": 2140
+    "unstarted": 2147
   },
   "articles": {
-    "deferred_pending": 306,
-    "excluded": 1096,
+    "deferred_pending": 312,
+    "excluded": 1111,
     "pending": 91,
-    "published": 122,
+    "published": 125,
     "recent": 44,
     "redirect": 11,
     "reference": 1,
-    "retry": 254,
-    "staged": 6116,
+    "retry": 258,
+    "staged": 6212,
     "uncertain": 40
   },
-  "cumulative_discovered": 1965,
-  "cumulative_unique_urls_detected": 8081,
-  "cumulative_reviewed": 1700,
-  "cumulative_duplicates": 5408,
-  "approved_for_automatic_publication": 122,
-  "published_in_catalog": 192,
+  "cumulative_discovered": 1993,
+  "cumulative_unique_urls_detected": 8205,
+  "cumulative_reviewed": 1724,
+  "cumulative_duplicates": 5471,
+  "approved_for_automatic_publication": 125,
+  "published_in_catalog": 193,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 214,
+  "catalog_import_cursor": 215,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 198,
-      "attempts": 198
+      "successes": 202,
+      "attempts": 202
     },
     {
       "medium": "blogger",
@@ -121,8 +123,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 350,
-      "attempts": 363
+      "successes": 358,
+      "attempts": 371
     },
     {
       "medium": "livedoor",
@@ -131,8 +133,8 @@
     },
     {
       "medium": "note",
-      "successes": 209,
-      "attempts": 209
+      "successes": 211,
+      "attempts": 211
     },
     {
       "medium": "publisher",
@@ -141,8 +143,8 @@
     },
     {
       "medium": "website",
-      "successes": 11,
-      "attempts": 22
+      "successes": 13,
+      "attempts": 24
     },
     {
       "medium": "wordpress",
@@ -262,19 +264,19 @@
       "author": "writer-4dd8e02dd55a069e",
       "url": "https://mikiki.tokyo.jp/articles/-/47012",
       "reason": "multiple article authors",
-      "next": "2026-12-26T11:42:55.183748+00:00"
+      "next": "2026-12-27T00:52:14.450882+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1604.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T10:47:33.193386+00:00"
+      "next": "2026-12-27T12:52:14.450882+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1795.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T10:47:33.193386+00:00"
+      "next": "2026-12-27T12:52:14.450882+00:00"
     },
     {
       "author": "writer-75cdd672beadcfac",
@@ -332,14 +334,16 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 33,
-    "reviewed": 23,
+    "unavailable": 32,
+    "reviewed": 24,
     "pending": 0,
-    "deferred_pending": 7,
-    "person_B": 7,
+    "deferred_pending": 6,
+    "person_B": 4,
+    "published": 3,
+    "person_A": 2,
+    "person_auto_approved": 2,
     "excluded": 15,
-    "person_C": 8,
-    "published": 1,
+    "person_C": 10,
     "sources_with_listing_or_sitemap": 0
   }
 }
