@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["0eebac7ce85a7be9b96d","https://sun-ra47.hatenadiary.org/entry/20100220/p1","サクラップとマイノリティ","arashi-993583f3ce29a550","2010-02-20",["arashi"],[],[],["starto"],["member","music","performance"],null,null,null,["sakurai-sho"]]];
+window.ANTENNA.authorArticles=[["0eebac7ce85a7be9b96d","https://sun-ra47.hatenadiary.org/entry/20100220/p1","サクラップとマイノリティ","arashi-993583f3ce29a550","2010-02-20",["arashi"],[],[],["starto"],["member","music","performance"],null,null,null,["sakurai-sho"],null,null,null,null,"A"]];
