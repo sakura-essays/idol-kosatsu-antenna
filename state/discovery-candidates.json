@@ -34844,7 +34844,8 @@
     "status": "D",
     "additional_articles": [
       "https://news.infoseek.co.jp/article/oshiraku_32254/",
-      "https://news.infoseek.co.jp/article/hochi_20261209-OHT1T51331/"
+      "https://news.infoseek.co.jp/article/hochi_20261209-OHT1T51331/",
+      "https://news.infoseek.co.jp/article/sponichin_20261227_0032/"
     ],
     "attempts": 1,
     "last": "2026-12-13T04:54:55.138128+00:00",
@@ -46917,7 +46918,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-12-09T12:00:18.302865+00:00",
-    "name": "ワタ | 読書と勉強とその他諸々"
+    "name": "ワタ | 読書と勉強とその他諸々",
+    "additional_articles": [
+      "https://note.com/wata1943/n/n2fc04f91dc6b"
+    ]
   },
   "note.com/xshibuxshibux": {
     "id": "xshibuxshibux",
@@ -66647,7 +66651,10 @@
     "first": "2026-12-02T23:47:35.205777+00:00",
     "status": "duplicate",
     "additional_articles": [
-      "https://tkfuji.hatenablog.com/entry/2026/08/18/100000"
+      "https://tkfuji.hatenablog.com/entry/2026/08/18/100000",
+      "https://tkfuji.hatenablog.com/entry/2025/05/12/185500",
+      "https://tkfuji.hatenablog.com/entry/2025/05/15/183000",
+      "https://tkfuji.hatenablog.com/entry/2025/06/03/232000"
     ]
   },
   "asu-travel.hatenablog.com": {
@@ -68890,7 +68897,11 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-12-20T05:40:04.580122+00:00",
-    "name": "ノート君"
+    "name": "ノート君",
+    "additional_articles": [
+      "https://note.com/george_sadaqa/n/nce535531f4c2",
+      "https://note.com/george_sadaqa/n/ne4591ba572aa"
+    ]
   },
   "note.com/risu_risu_risu3": {
     "id": "risu_risu_risu3",
@@ -126248,7 +126259,8 @@
     "first": "2026-12-16T08:50:49.488503+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://www.itmedia.co.jp/mobile/articles/0602/20/news082.html"
+      "https://www.itmedia.co.jp/mobile/articles/0602/20/news082.html",
+      "http://www.itmedia.co.jp/lifestyle/articles/0412/20/news021.html"
     ]
   },
   "akb48.seesaa.net": {
@@ -131284,7 +131296,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-17T06:38:04.635663+00:00",
-    "status": "unverified"
+    "status": "unverified",
+    "additional_articles": [
+      "https://www.n-monitor.co.jp/2026/12/03/3279"
+    ]
   },
   "starnewskorea.com": {
     "id": "auto-59a1749fd062d076",
@@ -168746,6 +168761,203 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-26T13:45:37.532098+00:00",
+    "status": "unverified"
+  },
+  "the-smap.hatenablog.com": {
+    "id": "auto-b18aab768dae13e6",
+    "url": "https://the-smap.hatenablog.com",
+    "feed": "https://the-smap.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "http://the-smap.hatenablog.com/entry/2016/12/21/000000",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified"
+  },
+  "tk46.hatenablog.com": {
+    "id": "auto-e6c3e5258af93ad6",
+    "url": "https://tk46.hatenablog.com",
+    "feed": "https://tk46.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "http://tk46.hatenablog.com/entry/2015/05/11/132648",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "http://tk46.hatenablog.com/entry/2015/06/01/190118",
+      "http://tk46.hatenablog.com/entry/2015/08/24/015746",
+      "http://tk46.hatenablog.com/entry/2015/09/03/011332",
+      "http://tk46.hatenablog.com/entry/2015/10/24/004250"
+    ]
+  },
+  "tmmrytyt-repo.hatenablog.jp": {
+    "id": "auto-77898777c5bc8c9b",
+    "url": "https://tmmrytyt-repo.hatenablog.jp",
+    "feed": "https://tmmrytyt-repo.hatenablog.jp/feed",
+    "platform": "hatena",
+    "article": "http://tmmrytyt-repo.hatenablog.jp/entry/2019/07/27/130048",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified"
+  },
+  "ameblo.jp/natsuyaki-miyabi-blog": {
+    "id": "auto-0ed77d029ee24d9e",
+    "url": "https://ameblo.jp/natsuyaki-miyabi-blog",
+    "feed": "https://rssblog.ameba.jp/natsuyaki-miyabi-blog/rss20.xml",
+    "platform": "ameba",
+    "article": "http://ameblo.jp/natsuyaki-miyabi-blog/entry-11433431657.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified"
+  },
+  "tokyu8795.hatenablog.jp": {
+    "id": "auto-b46e3cd9a192cfb7",
+    "url": "https://tokyu8795.hatenablog.jp",
+    "feed": "https://tokyu8795.hatenablog.jp/feed",
+    "platform": "hatena",
+    "article": "https://tokyu8795.hatenablog.jp/entry/2019/10/18/233000",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://tokyu8795.hatenablog.jp/entry/2020/01/22/233000",
+      "https://tokyu8795.hatenablog.jp/entry/2020/12/19/233000"
+    ]
+  },
+  "tondemodd.hatenablog.com": {
+    "id": "auto-e41018d576e97c5c",
+    "url": "https://tondemodd.hatenablog.com",
+    "feed": "https://tondemodd.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://tondemodd.hatenablog.com/entry/2017/06/03/000750",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://tondemodd.hatenablog.com/entry/2017/06/07/144038"
+    ]
+  },
+  "toshixxx.hatenadiary.jp": {
+    "id": "auto-0464a123b955cca4",
+    "url": "https://toshixxx.hatenadiary.jp",
+    "feed": "https://toshixxx.hatenadiary.jp/feed",
+    "platform": "hatena",
+    "article": "https://toshixxx.hatenadiary.jp/entry/2017/11/04/043000",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified"
+  },
+  "toufux.hatenablog.com": {
+    "id": "auto-a877ad6a9425a810",
+    "url": "https://toufux.hatenablog.com",
+    "feed": "https://toufux.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "http://toufux.hatenablog.com/entry/2014/10/11/000000",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "http://toufux.hatenablog.com/entry/2014/10/07/204802",
+      "http://toufux.hatenablog.com/entry/2014/10/08/193143"
+    ]
+  },
+  "colorful2891.hatenablog.com": {
+    "id": "auto-ea6ede79e3ad833d",
+    "url": "https://colorful2891.hatenablog.com",
+    "feed": "https://colorful2891.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "http://colorful2891.hatenablog.com/entry/2016/06/15/173636",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified"
+  },
+  "tt1x216.hatenablog.com": {
+    "id": "auto-2577987ab7f5514a",
+    "url": "https://tt1x216.hatenablog.com",
+    "feed": "https://tt1x216.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://tt1x216.hatenablog.com/entry/2015/02/13/192951",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "http://tt1x216.hatenablog.com/entry/2015/09/20/214645",
+      "http://tt1x216.hatenablog.com/entry/2015/05/17/085325",
+      "http://tt1x216.hatenablog.com/entry/2015/09/20/214540"
+    ]
+  },
+  "tunabook03.hatenablog.com": {
+    "id": "auto-cf1325ae840e3659",
+    "url": "https://tunabook03.hatenablog.com",
+    "feed": "https://tunabook03.hatenablog.com/feed",
+    "platform": "hatena",
+    "article": "https://tunabook03.hatenablog.com/entry/2020/06/13/200000",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://tunabook03.hatenablog.com/entry/2018/10/17/202224",
+      "https://tunabook03.hatenablog.com/entry/2018/09/09/200054",
+      "https://tunabook03.hatenablog.com/entry/2020/08/05/000232",
+      "https://tunabook03.hatenablog.com/entry/2020/08/30/200000"
+    ]
+  },
+  "note.com/nabe_chan_life": {
+    "id": "nabe_chan_life",
+    "url": "https://note.com/nabe_chan_life",
+    "feed": "https://note.com/nabe_chan_life/rss",
+    "platform": "note",
+    "article": "https://note.com/nabe_chan_life/n/n6773333ea5d5",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
+    "status": "unverified"
+  },
+  "xportsnews.com": {
+    "id": "auto-a58a7142ac26ffb3",
+    "url": "https://www.xportsnews.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://www.xportsnews.com/article/2136036",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-26T22:26:31.279804+00:00",
     "status": "unverified"
   }
 }
