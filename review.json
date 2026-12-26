@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 15,
-      "B": 168,
-      "C": 461
+      "B": 170,
+      "C": 466
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -39,22 +39,27 @@
       ],
       "B": [
         {
+          "id": 8321,
+          "title": "月刊加護亜依",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
+          "id": 8320,
+          "title": "後藤真希再出発",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 8170,
           "title": "梅田えりか19歳",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 8144,
-          "title": "アイドル豆原一成を見届けたい",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 8140,
-          "title": "高校を卒業する豆原一成へ贈る言葉",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 8313,
+          "title": "前田敦子のコメントの違和感",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 7982,
           "title": "SHOW-WA『タイムマシンはいらない』秋元康がプロデュースする男性6人組の初アルバムはグループサウンズ meets ムード歌謡!",
@@ -64,52 +69,47 @@
           "id": 7740,
           "title": "HiHi Jets髙橋優斗、ジャニーさんからもらった大切な言葉明かす「一番大事にしてるぐらいの」",
           "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 7666,
-          "title": "アイドルが歌舞伎に惹かれる理由－三宅健くんの20年前の雑誌インタビュー",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-26T12:52:14.450882+00:00",
-  "last_success": "2026-12-26T12:52:14.450882+00:00",
+  "run_at": "2026-12-26T21:42:40.855190+00:00",
+  "last_success": "2026-12-26T21:42:40.855190+00:00",
   "registered_sources": 2590,
   "sources": {
-    "active": 245,
-    "complete": 123,
-    "limited": 54,
+    "active": 247,
+    "complete": 126,
+    "limited": 55,
     "unavailable": 21,
-    "unstarted": 2147
+    "unstarted": 2141
   },
   "articles": {
-    "deferred_pending": 312,
-    "excluded": 1111,
+    "deferred_pending": 315,
+    "excluded": 1131,
     "pending": 91,
-    "published": 125,
+    "published": 126,
     "recent": 44,
-    "redirect": 11,
+    "redirect": 12,
     "reference": 1,
-    "retry": 258,
-    "staged": 6212,
+    "retry": 261,
+    "staged": 6313,
     "uncertain": 40
   },
-  "cumulative_discovered": 1993,
-  "cumulative_unique_urls_detected": 8205,
-  "cumulative_reviewed": 1724,
-  "cumulative_duplicates": 5471,
-  "approved_for_automatic_publication": 125,
-  "published_in_catalog": 193,
+  "cumulative_discovered": 2021,
+  "cumulative_unique_urls_detected": 8334,
+  "cumulative_reviewed": 1748,
+  "cumulative_duplicates": 5561,
+  "approved_for_automatic_publication": 126,
+  "published_in_catalog": 196,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 215,
+  "catalog_import_cursor": 218,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 202,
-      "attempts": 202
+      "successes": 206,
+      "attempts": 206
     },
     {
       "medium": "blogger",
@@ -123,8 +123,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 358,
-      "attempts": 371
+      "successes": 364,
+      "attempts": 377
     },
     {
       "medium": "livedoor",
@@ -133,13 +133,13 @@
     },
     {
       "medium": "note",
-      "successes": 211,
-      "attempts": 211
+      "successes": 213,
+      "attempts": 213
     },
     {
       "medium": "publisher",
-      "successes": 106,
-      "attempts": 344
+      "successes": 108,
+      "attempts": 348
     },
     {
       "medium": "website",
@@ -153,6 +153,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-8f2941dbca48989e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-26T21:42:34.645536+00:00",
+      "next": "2027-02-09T21:42:34.645536+00:00"
+    },
+    {
+      "id": "writer-af392a9e877315a3",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-26T21:42:34.645536+00:00",
+      "next": "2027-02-09T21:42:34.645536+00:00"
+    },
     {
       "id": "writer-548be0f466722b2f",
       "medium": "publisher",
@@ -243,20 +257,6 @@
       "error": "HTTP 404",
       "last": "2026-12-21T05:23:40.908375+00:00",
       "next": "2027-02-04T05:23:40.908375+00:00"
-    },
-    {
-      "id": "writer-1b13cdb076f9077a",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-20T21:29:25.873709+00:00",
-      "next": "2027-02-03T21:29:25.873709+00:00"
-    },
-    {
-      "id": "writer-ab891ce48cf986ce",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-20T21:29:25.873709+00:00",
-      "next": "2026-12-21T03:29:25.873709+00:00"
     }
   ],
   "recent_article_errors": [
@@ -288,25 +288,25 @@
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2015/04/post-3083.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T13:34:53.601316+00:00"
+      "next": "2026-12-28T21:42:40.855190+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/08/post-1099.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T13:34:53.601316+00:00"
+      "next": "2026-12-28T21:42:40.855190+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/08/post-1197.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T13:34:53.601316+00:00"
+      "next": "2026-12-28T21:42:40.855190+00:00"
     },
     {
       "author": "writer-cdf522f9204a5570",
       "url": "https://realsound.jp/2014/10/post-1422.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-26T13:34:53.601316+00:00"
+      "next": "2026-12-28T21:42:40.855190+00:00"
     },
     {
       "author": "starto-946f70d59b0dfb0b",
@@ -334,16 +334,16 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 32,
+    "unavailable": 31,
     "reviewed": 24,
+    "excluded": 20,
+    "person_C": 5,
     "pending": 0,
-    "deferred_pending": 6,
-    "person_B": 4,
-    "published": 3,
-    "person_A": 2,
-    "person_auto_approved": 2,
-    "excluded": 15,
-    "person_C": 10,
+    "deferred_pending": 3,
+    "person_B": 2,
+    "new_urls_staged": 1,
+    "redirect": 1,
+    "published": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
