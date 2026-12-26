@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["43604074ea660f09c43d","https://note.com/weekly_china/n/nc728d0d1aedf","外国人練習生は中華アイドル業界を再活性することができるのか","weekly_china","2021-02-17T15:53:11+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

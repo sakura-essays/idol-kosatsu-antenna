@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["9ab644ae64a957acfc17","https://note.com/ameniwa/n/n8dd148d66a4b","未だに納得のいかないPlastic Treeの「ネオヴィジュアル系」扱いについて","ameniwa","2025-12-10T13:05:51+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];

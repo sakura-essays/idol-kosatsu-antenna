@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8d266ccf102fc1627386","https://note.com/chu7melyu10/n/n1c2ca9013e73","清竜人FRIENDS(大阪公演)のリアルタイム激短イントロ感想","chu7melyu10","2026-11-21T12:41:27+00:00",[],[],[],["culture"],["member"],null,null,null,["historical-8482614b0a68589a"],null,null,null,null,"B"]];
