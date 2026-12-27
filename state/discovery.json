@@ -3623,66 +3623,6 @@
   },
   "day": "2026-12-27",
   "dynamic_indexes": {
-    "https://note.com/tag/%E3%81%84%E3%81%9A%E3%81%93%E3%81%AD%E3%81%93?mode=new": {
-      "url": "https://note.com/tag/%E3%81%84%E3%81%9A%E3%81%93%E3%81%AD%E3%81%93?mode=new",
-      "family": "culture",
-      "channel": "note-related-tag",
-      "term": "いずこねこ"
-    },
-    "https://note.com/tag/IDOL?mode=new": {
-      "url": "https://note.com/tag/IDOL?mode=new",
-      "family": "jp-female",
-      "channel": "note-related-tag",
-      "term": "IDOL"
-    },
-    "https://note.com/tag/TGS?mode=new": {
-      "url": "https://note.com/tag/TGS?mode=new",
-      "family": "jp-female",
-      "channel": "note-related-tag",
-      "term": "TGS"
-    },
-    "https://note.com/tag/J%E3%81%AE%E4%B8%96%E7%95%8C?mode=new": {
-      "url": "https://note.com/tag/J%E3%81%AE%E4%B8%96%E7%95%8C?mode=new",
-      "family": "culture",
-      "channel": "note-related-tag",
-      "term": "Jの世界"
-    },
-    "https://note.com/tag/Eight?mode=new": {
-      "url": "https://note.com/tag/Eight?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "Eight"
-    },
-    "https://note.com/tag/TOKIO%20LIVE?mode=new": {
-      "url": "https://note.com/tag/TOKIO%20LIVE?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "TOKIO LIVE"
-    },
-    "https://note.com/tag/Hey%21%20Say%21%20JUMP?mode=new": {
-      "url": "https://note.com/tag/Hey%21%20Say%21%20JUMP?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "Hey! Say! JUMP"
-    },
-    "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=new": {
-      "url": "https://note.com/tag/%E6%AC%85%E5%9D%8246?mode=new",
-      "family": "sakamichi",
-      "channel": "note-related-tag",
-      "term": "欅坂46"
-    },
-    "https://note.com/tag/%E5%80%8B%E5%88%A5%E6%8F%A1%E6%89%8B%E4%BC%9A?mode=new": {
-      "url": "https://note.com/tag/%E5%80%8B%E5%88%A5%E6%8F%A1%E6%89%8B%E4%BC%9A?mode=new",
-      "family": "sakamichi",
-      "channel": "note-related-tag",
-      "term": "個別握手会"
-    },
-    "https://note.com/tag/LIVE%20?mode=new": {
-      "url": "https://note.com/tag/LIVE%20?mode=new",
-      "family": "sakamichi",
-      "channel": "note-related-tag",
-      "term": "LIVE "
-    },
     "https://note.com/tag/%E5%B9%B3%E6%89%8B%E5%8F%8B%E6%A2%A8%E5%A5%88?mode=new": {
       "url": "https://note.com/tag/%E5%B9%B3%E6%89%8B%E5%8F%8B%E6%A2%A8%E5%A5%88?mode=new",
       "family": "sakamichi",
@@ -3823,7 +3763,7 @@
     },
     "https://note.com/tag/%E4%B9%83%E6%9C%A8%E5%9D%8246?mode=new": {
       "url": "https://note.com/tag/%E4%B9%83%E6%9C%A8%E5%9D%8246?mode=new",
-      "family": "sakamichi",
+      "family": "hello",
       "channel": "note-related-tag",
       "term": "乃木坂46"
     },
@@ -4393,13 +4333,13 @@
     },
     "https://note.com/tag/K-POP?mode=new": {
       "url": "https://note.com/tag/K-POP?mode=new",
-      "family": "starto",
+      "family": "kpop",
       "channel": "note-related-tag",
       "term": "K-POP"
     },
     "https://note.com/tag/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88?mode=new": {
       "url": "https://note.com/tag/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88?mode=new",
-      "family": "48",
+      "family": "hello",
       "channel": "note-related-tag",
       "term": "イベント"
     },
@@ -4423,7 +4363,7 @@
     },
     "https://note.com/tag/%E7%8F%BE%E5%A0%B4%E3%83%AC%E3%83%9D?mode=new": {
       "url": "https://note.com/tag/%E7%8F%BE%E5%A0%B4%E3%83%AC%E3%83%9D?mode=new",
-      "family": "starto",
+      "family": "hello",
       "channel": "note-related-tag",
       "term": "現場レポ"
     },
@@ -4522,6 +4462,66 @@
       "family": "culture",
       "channel": "note-related-tag",
       "term": "キャラクター"
+    },
+    "https://note.com/tag/%E7%A7%92%E5%88%BB%E3%81%BF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC?mode=new": {
+      "url": "https://note.com/tag/%E7%A7%92%E5%88%BB%E3%81%BF%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "秒刻みレビュー"
+    },
+    "https://note.com/tag/%E3%81%93%E3%81%B6%E3%81%97%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC?mode=new": {
+      "url": "https://note.com/tag/%E3%81%93%E3%81%B6%E3%81%97%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "こぶしファクトリー"
+    },
+    "https://note.com/tag/%E3%81%A4%E3%81%B0%E3%81%8D%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC?mode=new": {
+      "url": "https://note.com/tag/%E3%81%A4%E3%81%B0%E3%81%8D%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%AA%E3%83%BC?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "つばきファクトリー"
+    },
+    "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%97%E3%83%AD%E7%A0%94%E4%BF%AE%E7%94%9F?mode=new": {
+      "url": "https://note.com/tag/%E3%83%8F%E3%83%AD%E3%83%97%E3%83%AD%E7%A0%94%E4%BF%AE%E7%94%9F?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "ハロプロ研修生"
+    },
+    "https://note.com/tag/Juice%3DJuice?mode=new": {
+      "url": "https://note.com/tag/Juice%3DJuice?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "Juice=Juice"
+    },
+    "https://note.com/tag/%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AF%E3%83%AC%E3%82%B9?mode=new": {
+      "url": "https://note.com/tag/%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AF%E3%83%AC%E3%82%B9?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "ピンククレス"
+    },
+    "https://note.com/tag/%E5%92%8C%E7%94%B0%E5%BD%A9%E8%8A%B1?mode=new": {
+      "url": "https://note.com/tag/%E5%92%8C%E7%94%B0%E5%BD%A9%E8%8A%B1?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "和田彩花"
+    },
+    "https://note.com/tag/Hello%21Project?mode=new": {
+      "url": "https://note.com/tag/Hello%21Project?mode=new",
+      "family": "hello",
+      "channel": "note-related-tag",
+      "term": "Hello!Project"
+    },
+    "https://note.com/tag/%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4?mode=new": {
+      "url": "https://note.com/tag/%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "エッセイ"
+    },
+    "https://note.com/tag/%E6%88%91%E3%81%8C%E5%AE%B6%E3%81%AE%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB%E3%81%A8%E6%96%99%E7%90%86?mode=new": {
+      "url": "https://note.com/tag/%E6%88%91%E3%81%8C%E5%AE%B6%E3%81%AE%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB%E3%81%A8%E6%96%99%E7%90%86?mode=new",
+      "family": "starto",
+      "channel": "note-related-tag",
+      "term": "我が家の日常生活と料理"
     }
   }
 }
