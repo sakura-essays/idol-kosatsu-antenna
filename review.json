@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 15,
-      "B": 170,
-      "C": 466
+      "B": 172,
+      "C": 477
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -56,6 +56,11 @@
       ],
       "C": [
         {
+          "id": 8346,
+          "title": "「結婚するなら彼女だと決めて」19歳で夫から“猛アタック”、ドラマ主演で高校退学、中森明菜と大人気作に…60歳になった安田成美の「無双時代」",
+          "classification": "non_commentary_or_reference"
+        },
+        {
           "id": 8313,
           "title": "前田敦子のコメントの違和感",
           "classification": "non_commentary_or_reference"
@@ -64,52 +69,47 @@
           "id": 7982,
           "title": "SHOW-WA『タイムマシンはいらない』秋元康がプロデュースする男性6人組の初アルバムはグループサウンズ meets ムード歌謡!",
           "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 7740,
-          "title": "HiHi Jets髙橋優斗、ジャニーさんからもらった大切な言葉明かす「一番大事にしてるぐらいの」",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-26T21:42:40.855190+00:00",
-  "last_success": "2026-12-26T21:42:40.855190+00:00",
+  "run_at": "2026-12-27T05:32:48.288315+00:00",
+  "last_success": "2026-12-27T05:32:48.288315+00:00",
   "registered_sources": 2590,
   "sources": {
-    "active": 247,
-    "complete": 126,
+    "active": 249,
+    "complete": 130,
     "limited": 55,
     "unavailable": 21,
-    "unstarted": 2141
+    "unstarted": 2135
   },
   "articles": {
-    "deferred_pending": 315,
-    "excluded": 1131,
+    "deferred_pending": 319,
+    "excluded": 1151,
     "pending": 91,
-    "published": 126,
+    "published": 127,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 261,
-    "staged": 6313,
-    "uncertain": 40
+    "retry": 263,
+    "staged": 6390,
+    "uncertain": 41
   },
-  "cumulative_discovered": 2021,
-  "cumulative_unique_urls_detected": 8334,
-  "cumulative_reviewed": 1748,
-  "cumulative_duplicates": 5561,
-  "approved_for_automatic_publication": 126,
-  "published_in_catalog": 196,
+  "cumulative_discovered": 2049,
+  "cumulative_unique_urls_detected": 8439,
+  "cumulative_reviewed": 1774,
+  "cumulative_duplicates": 5646,
+  "approved_for_automatic_publication": 127,
+  "published_in_catalog": 197,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 218,
+  "catalog_import_cursor": 219,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 206,
-      "attempts": 206
+      "successes": 210,
+      "attempts": 210
     },
     {
       "medium": "blogger",
@@ -123,8 +123,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 364,
-      "attempts": 377
+      "successes": 368,
+      "attempts": 381
     },
     {
       "medium": "livedoor",
@@ -133,13 +133,13 @@
     },
     {
       "medium": "note",
-      "successes": 213,
-      "attempts": 213
+      "successes": 215,
+      "attempts": 215
     },
     {
       "medium": "publisher",
-      "successes": 108,
-      "attempts": 348
+      "successes": 111,
+      "attempts": 353
     },
     {
       "medium": "website",
@@ -153,6 +153,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-ab899bf9ce651fe8",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-27T05:32:38.717671+00:00",
+      "next": "2027-02-10T05:32:38.717671+00:00"
+    },
+    {
+      "id": "writer-7f50b9a4f7c0fcf8",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-27T05:32:38.717671+00:00",
+      "next": "2026-12-27T05:32:38.717671+00:00"
+    },
     {
       "id": "writer-8f2941dbca48989e",
       "medium": "publisher",
@@ -243,20 +257,6 @@
       "error": "HTTP 404",
       "last": "2026-12-22T22:58:28.548415+00:00",
       "next": "2026-12-22T22:58:28.548415+00:00"
-    },
-    {
-      "id": "archive-2fc834b25e2d6874",
-      "medium": "fc2",
-      "error": "cross-publisher redirect",
-      "last": "2026-12-22T00:26:17.140811+00:00",
-      "next": "2026-12-22T00:26:17.140811+00:00"
-    },
-    {
-      "id": "writer-9281539c01ca82ef",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-21T05:23:40.908375+00:00",
-      "next": "2027-02-04T05:23:40.908375+00:00"
     }
   ],
   "recent_article_errors": [
@@ -264,7 +264,7 @@
       "author": "writer-4dd8e02dd55a069e",
       "url": "https://mikiki.tokyo.jp/articles/-/47012",
       "reason": "multiple article authors",
-      "next": "2026-12-27T00:52:14.450882+00:00"
+      "next": "2026-12-28T05:32:48.288315+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
@@ -334,16 +334,15 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 31,
-    "reviewed": 24,
+    "unavailable": 30,
+    "reviewed": 26,
     "excluded": 20,
-    "person_C": 5,
-    "pending": 0,
-    "deferred_pending": 3,
-    "person_B": 2,
-    "new_urls_staged": 1,
-    "redirect": 1,
+    "person_C": 11,
     "published": 1,
+    "pending": 0,
+    "deferred_pending": 4,
+    "person_B": 2,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
