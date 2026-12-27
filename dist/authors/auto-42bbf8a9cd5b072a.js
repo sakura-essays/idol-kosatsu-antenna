@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["88b1ce8e021037925a5b","https://ameblo.jp/akaaka000030323/entry-12987624292.html","ジェジュンとBIABANGと♡追記①②あり","auto-42bbf8a9cd5b072a","2026-12-21T01:02:18+00:00",["bigbang","bts"],[],[],["kpop"],[],null,null,null,null,null,null,null,null,"A"]];

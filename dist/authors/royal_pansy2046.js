@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0e016c7d8f8ebc5881a9","https://note.com/royal_pansy2046/n/n947dfdb482d7","【リメイク版】✨堀江由衣『原神』ファルザン声優の凄み！息遣いに宿る神髄を熱く語る🎧","royal_pansy2046","2026-12-17T23:59:43+00:00",[],[],[],["culture"],["member"],null,null,null,["historical-ac71102677f66f6f"],null,null,null,null,"B"]];
