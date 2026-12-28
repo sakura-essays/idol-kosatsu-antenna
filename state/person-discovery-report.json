@@ -2,10 +2,10 @@
   "new_article_candidates": 40,
   "checked": 44,
   "new_continuous_writers": 1,
-  "last_run": "2026-12-27T06:47:58.003062+00:00",
+  "last_run": "2026-12-28T07:37:45.520776+00:00",
   "people": 4955,
-  "searched_people": 127,
-  "unsearched_people": 4828,
+  "searched_people": 136,
+  "unsearched_people": 4819,
   "groups_in_taxonomy": 404,
   "groups_with_people": 248,
   "roster_coverage": {
@@ -259,14 +259,14 @@
     "max": 4
   },
   "statuses_cumulative": {
-    "published": 161,
-    "excluded": 609,
-    "pending": 717,
-    "duplicate": 72,
+    "published": 169,
+    "excluded": 629,
+    "pending": 725,
+    "duplicate": 76,
     "closed": 3,
     "reference": 1
   },
-  "archives_pending": 82,
+  "archives_pending": 83,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -557,7 +557,7 @@
     {
       "name": "bobby-k",
       "url": "https://ameblo.jp/bobby-kay",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "ラジオネーム : だいぶ強い良い大仏 (だいぶ強い大仏)",
@@ -683,15 +683,20 @@
       "name": "よしき",
       "url": "https://note.com/yos310akb48",
       "continuous": false
+    },
+    {
+      "name": "gyuuxxxの日記",
+      "url": "https://gyuuxxx.hatenablog.com",
+      "continuous": false
     }
   ],
   "person_articles_added": 0,
-  "archive_articles_added": 5,
+  "archive_articles_added": 7,
   "article_examples": [
     {
-      "url": "https://note.com/yos310akb48/n/necaa7117537f",
-      "title": "はじめまして｜20代後半、改めてAKB48にハマりました",
-      "published_at": "2026-11-29T14:15:32+00:00",
+      "url": "https://gyuuxxx.hatenablog.com/entry/2026/12/18/142613",
+      "title": "2026年の記録",
+      "published_at": "2026-12-18T05:26:13+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -702,34 +707,32 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 1257,
-          "sentence_count": 27,
-          "interpretation_count": 2,
-          "observation_count": 3,
-          "information_count": 1,
-          "generic_reaction_count": 7,
+          "body_length": 8922,
+          "sentence_count": 386,
+          "interpretation_count": 10,
+          "observation_count": 7,
+          "information_count": 18,
+          "generic_reaction_count": 54,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-27T06:49:11.067440+00:00"
+          "judged_at": "2026-12-28T07:38:54.102264+00:00"
         },
         "legacy_reason": "original_idol_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "bd76a1f629b7c40db9234d5831c7fd99fa0cb6ff0f0af23f78ae218bc2f41289",
-        "body_hash": "51f8e74fa3fa425d4c2c9bf37861e23b5ac952e3651fd8f611b1fb3dc154bb12",
-        "body_length": 1257,
+        "title_hash": "da1f2825a95469176cc65811594ae406d2c499f6d69550981cc9272c8d73e0b4",
+        "body_hash": "eae627afbd059df1221d6a96236805b770b2f8e7c9c8db58b37e09a462a85d20",
+        "body_length": 8922,
         "classification": {
           "group_ids": [
-            "akb48",
-            "ngt48",
-            "nogizaka46"
+            "ebidan",
+            "genjibu"
           ],
           "category_ids": [
-            "48",
-            "sakamichi"
+            "jp-male"
           ],
           "member_ids": [
-            "nishino-nanase"
+            "kosaku-koizumi"
           ],
           "person_ids": [],
           "song_ids": []
@@ -743,19 +746,18 @@
         "person_rule": 3
       },
       "group_ids": [
-        "akb48",
-        "ngt48",
-        "nogizaka46"
+        "ebidan",
+        "genjibu"
       ],
-      "profile": "note.com/yos310akb48",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
+      "profile": "gyuuxxx.hatenablog.com",
+      "first_seen_at": "2026-12-28T07:37:45.520776+00:00",
+      "discovery_channel": "hatena-group",
       "discovery_people": []
     },
     {
-      "url": "https://note.com/proper_zinnia714/n/nd3a57fa20068",
-      "title": "それぞれの孤独",
-      "published_at": "2026-11-29T17:31:33+00:00",
+      "url": "https://note.com/proper_zinnia714/n/n3f799254baae",
+      "title": "誰かじゃない、SixTONESのままで",
+      "published_at": "2026-11-08T13:05:37+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -766,136 +768,22 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 206,
-          "sentence_count": 2,
-          "interpretation_count": 1,
-          "observation_count": 1,
-          "information_count": 0,
-          "generic_reaction_count": 0,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-27T06:49:11.651740+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "1e1a0b0dcd76ffa7a584f4e0433b3408c5fd3e53a3f80ff2c9461897a7481726",
-        "body_hash": "7993fb2114d5aff1cbe7448c3996962d3654292089fc06c3f94c72e44aadb045",
-        "body_length": 206,
-        "classification": {
-          "group_ids": [],
-          "category_ids": [
-            "culture"
-          ],
-          "member_ids": [],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [],
-      "profile": "note.com/proper_zinnia714",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/proper_zinnia714/n/n315f1b46a0b5",
-      "title": "I'MMA HEAD。SixTONESが次の景色を見せてくれる",
-      "published_at": "2026-11-28T04:18:03+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1052,
-          "sentence_count": 31,
-          "interpretation_count": 1,
+          "body_length": 885,
+          "sentence_count": 10,
+          "interpretation_count": 3,
           "observation_count": 0,
           "information_count": 0,
-          "generic_reaction_count": 0,
-          "own_analysis_count": 0,
+          "generic_reaction_count": 3,
+          "own_analysis_count": 2,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-27T06:49:13.855683+00:00"
+          "judged_at": "2026-12-28T07:38:56.131234+00:00"
         },
         "legacy_reason": "original_idol_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "e90af743c693822b4c2e3d0951eb374972c372c251bd1a7fc66910e5cd036037",
-        "body_hash": "614cd46e9ace3a698035d83e86408fd63817a190c39fe344b6ef515d0e10eba4",
-        "body_length": 1052,
-        "classification": {
-          "group_ids": [
-            "sixtones",
-            "smap"
-          ],
-          "category_ids": [
-            "starto"
-          ],
-          "member_ids": [
-            "jesse"
-          ],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sixtones",
-        "smap"
-      ],
-      "profile": "note.com/proper_zinnia714",
-      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/proper_zinnia714/n/n2bb6c9b24aaf",
-      "title": "好き、をガソリンにもう一度",
-      "published_at": "2026-11-10T15:17:23+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1007,
-          "sentence_count": 27,
-          "interpretation_count": 2,
-          "observation_count": 0,
-          "information_count": 1,
-          "generic_reaction_count": 11,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-27T06:49:16.591108+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "4ffefcf50f77a0b9202dd0fb1e96040f826df71d476cd0c3571e0100d253e365",
-        "body_hash": "6f352f784ff294b4b4168260455f304083f6286d616db17b66e249e344793674",
-        "body_length": 1007,
+        "title_hash": "ba59707ca8c2b7a898aabcdd8ead94038f1625f4206e5d614c9d3e4f6286260b",
+        "body_hash": "bea68998c7458346c041d1d70717c3c1b116f4d03a64960e1a81ee041104c28d",
+        "body_length": 885,
         "classification": {
           "group_ids": [
             "sixtones"
@@ -924,9 +812,9 @@
       "discovery_people": []
     },
     {
-      "url": "https://note.com/proper_zinnia714/n/n863991fd1126",
-      "title": "私のいちばんの処方箋",
-      "published_at": "2026-11-09T11:45:18+00:00",
+      "url": "https://ameblo.jp/bobby-kay/entry-12988545726.html",
+      "title": "12月26日・ボクシング・デー…(No.8913)",
+      "published_at": "2026-12-26T04:00:20+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -937,22 +825,84 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 419,
-          "sentence_count": 12,
+          "body_length": 5471,
+          "sentence_count": 341,
+          "interpretation_count": 3,
+          "observation_count": 0,
+          "information_count": 41,
+          "generic_reaction_count": 6,
+          "own_analysis_count": 0,
+          "utility_count": 3,
+          "needs_recheck": false,
+          "judged_at": "2026-12-28T07:38:58.155421+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "c61ed3f3428bacb3b5a3ba157a4dfef52a859ce2348584e84f53726434915c78",
+        "body_hash": "d647dd8ced502947cffb49fd26c2f8860246aff819ef7b514061b819ca490dfa",
+        "body_length": 5471,
+        "classification": {
+          "group_ids": [
+            "akb48",
+            "hinatazaka46",
+            "ske48"
+          ],
+          "category_ids": [
+            "48",
+            "sakamichi"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "akb48",
+        "hinatazaka46",
+        "ske48"
+      ],
+      "profile": "ameblo.jp/bobby-kay",
+      "first_seen_at": "2026-12-27T06:47:58.003062+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/proper_zinnia714/n/n3e5cdfe1686a",
+      "title": "24時間テレビのよるに",
+      "published_at": "2026-08-30T17:50:26+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 389,
+          "sentence_count": 10,
           "interpretation_count": 1,
           "observation_count": 0,
-          "information_count": 2,
-          "generic_reaction_count": 3,
+          "information_count": 1,
+          "generic_reaction_count": 0,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-27T06:49:17.217196+00:00"
+          "judged_at": "2026-12-28T07:38:58.730655+00:00"
         },
         "legacy_reason": "original_idol_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "602b80d5cd3a546c85ecc2338a30290d8b2665b61557eeb79989de4afa527668",
-        "body_hash": "f061d4488d1a964f720879297a6bf8fc4b423d7b6c7cb7e615cc0538b9a9b219",
-        "body_length": 419,
+        "title_hash": "85e517c7c59a763979044301a02cd20eb7c63731c5b0215af708c73196f0a8c3",
+        "body_hash": "722cb9158f147d9dbf6072fe18fe90a1d20d2cdb2bbb85663cac063cb92514ff",
+        "body_length": 389,
         "classification": {
           "group_ids": [
             "sixtones"
@@ -961,6 +911,246 @@
             "starto"
           ],
           "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sixtones"
+      ],
+      "profile": "note.com/proper_zinnia714",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/proper_zinnia714/n/n4e3157ae6e63",
+      "title": "誰にも完全には触れられない場所",
+      "published_at": "2026-08-24T11:57:55+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 506,
+          "sentence_count": 14,
+          "interpretation_count": 4,
+          "observation_count": 0,
+          "information_count": 0,
+          "generic_reaction_count": 0,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-28T07:39:00.091174+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "4c9096056718972c79d45d317e93c2370ff68391dabefed652f7657a59ceb56c",
+        "body_hash": "039614b184d2501b65507b279c5d3c925169b02d02a83211d6c286c4a304ba34",
+        "body_length": 506,
+        "classification": {
+          "group_ids": [
+            "sixtones"
+          ],
+          "category_ids": [
+            "starto"
+          ],
+          "member_ids": [
+            "matsumura-hokuto"
+          ],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sixtones"
+      ],
+      "profile": "note.com/proper_zinnia714",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/proper_zinnia714/n/n817853dee1f2",
+      "title": "いちばんのSixTONESファンは、もしかしたら彼ら自身なのかもしれない",
+      "published_at": "2026-07-22T08:33:13+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 918,
+          "sentence_count": 32,
+          "interpretation_count": 4,
+          "observation_count": 2,
+          "information_count": 0,
+          "generic_reaction_count": 7,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-28T07:39:01.966798+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "be4cea5a61eaea4e31db36618a3409a3383560e4421521b782debb523af0af09",
+        "body_hash": "cd9ecfef7a51ed462009fe4ebea71b4660172719a7581d4d181acb6520321ee3",
+        "body_length": 918,
+        "classification": {
+          "group_ids": [
+            "sixtones"
+          ],
+          "category_ids": [
+            "starto"
+          ],
+          "member_ids": [
+            "jesse",
+            "tanaka-juri"
+          ],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "sixtones"
+      ],
+      "profile": "note.com/proper_zinnia714",
+      "first_seen_at": "2026-11-30T08:19:11.382713+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://ameblo.jp/bobby-kay/entry-12987969580.html",
+      "title": "12月20日・FMヨコハマ開局記念日…(No.8907)",
+      "published_at": "2026-12-20T06:30:22+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 5281,
+          "sentence_count": 325,
+          "interpretation_count": 2,
+          "observation_count": 1,
+          "information_count": 42,
+          "generic_reaction_count": 5,
+          "own_analysis_count": 0,
+          "utility_count": 4,
+          "needs_recheck": false,
+          "judged_at": "2026-12-28T07:39:02.661432+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "d75d7ee0ac6a34f9ffd8f98718da8d51d1816badf9102b920209f815edd6ec76",
+        "body_hash": "08d338de0fad0127d22ce282485e739911a80f9265a3d28f188e7901b5bcbe42",
+        "body_length": 5281,
+        "classification": {
+          "group_ids": [
+            "kaijin",
+            "tokisen"
+          ],
+          "category_ids": [
+            "jp-female"
+          ],
+          "member_ids": [
+            "kanami-tsujino",
+            "aki-suda"
+          ],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "kaijin",
+        "tokisen"
+      ],
+      "profile": "ameblo.jp/bobby-kay",
+      "first_seen_at": "2026-12-27T06:47:58.003062+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/proper_zinnia714/n/n5e5837bcf38e",
+      "title": "狂気でも、純愛でも。ー『告白』と「マイオンリー」が描く雪村爽太の“想い”",
+      "published_at": "2026-07-22T07:50:14+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 891,
+          "sentence_count": 28,
+          "interpretation_count": 7,
+          "observation_count": 1,
+          "information_count": 0,
+          "generic_reaction_count": 1,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-28T07:39:02.683145+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "3e805454b90d0ec9a0f2fe1af034c4540ed90c732050da0fbdf0cf4e72001428",
+        "body_hash": "a8f4d11a333a52c37518082fa0a16bbdce4b25a8936f2502f4413ce586fc4c22",
+        "body_length": 891,
+        "classification": {
+          "group_ids": [
+            "sixtones"
+          ],
+          "category_ids": [
+            "starto"
+          ],
+          "member_ids": [
+            "matsumura-hokuto"
+          ],
           "person_ids": [],
           "song_ids": []
         },
@@ -983,45 +1173,50 @@
   ],
   "new_writer_profiles": [
     {
-      "name": "よしき",
-      "url": "https://note.com/yos310akb48"
+      "name": "gyuuxxxの日記",
+      "url": "https://gyuuxxx.hatenablog.com"
     }
   ],
   "new_writers": 1,
   "errors": {
-    "roster:ValueError": 1,
-    "roster:HTTP 404": 7,
+    "roster:ValueError": 2,
+    "roster:HTTP 404": 14,
     "hatena-bookmark-person:Deferred": 1,
-    "hatena-bookmark-person:ValueError": 1,
-    "hatena-bookmark-person:URLError": 1
+    "article-link:ValueError": 2,
+    "article-link:RobotsDenied": 2
   },
-  "error_count": 11,
+  "error_count": 21,
   "search_channels": {
     "note-person": {
       "requests": 9,
-      "links": 187
+      "links": 217
     },
     "ameba-person": {
       "requests": 6,
-      "links": 148
+      "links": 151
     },
     "hatena-bookmark-person": {
       "requests": 2,
-      "links": 5
+      "links": 0
     },
     "hatena-group": {
       "requests": 1
     }
   },
   "groups_found": {
+    "ebidan": 1,
+    "genjibu": 1,
+    "sixtones": 5,
     "akb48": 1,
-    "ngt48": 1,
-    "nogizaka46": 1,
-    "sixtones": 3,
-    "smap": 1
+    "hinatazaka46": 1,
+    "ske48": 1,
+    "kaijin": 1,
+    "tokisen": 1
   },
   "media_found": {
-    "note": 5
+    "hatena": 1,
+    "note": 5,
+    "ameba": 2
   },
-  "last_success": "2026-12-27T06:47:58.003062+00:00"
+  "last_success": "2026-12-28T07:37:45.520776+00:00"
 }

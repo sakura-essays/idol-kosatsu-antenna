@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["710ccba3219703d8209d","https://note.com/kohanai_sakura/n/na3af3ed5cf8f","つばきファクトリーの新アルバム『4th -daybreak-』について","kohanai_sakura","2026-12-05T06:02:06+00:00",["angerme","beyooooonds","tsubaki"],["hoshibe-sho"],[],["hello"],[],null,null,null,null,null,null,null,null,"A"]];

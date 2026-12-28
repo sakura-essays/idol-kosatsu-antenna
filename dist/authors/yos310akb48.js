@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["46422e2fbb39f3902f0f","https://note.com/yos310akb48/n/necaa7117537f","はじめまして｜20代後半、改めてAKB48にハマりました","yos310akb48","2026-11-29T14:15:32+00:00",["akb48","ngt48","nogizaka46"],["nishino-nanase"],[],["48","sakamichi"],[],null,null,null,null,null,null,null,null,"A"]];

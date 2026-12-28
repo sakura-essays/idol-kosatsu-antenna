@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["75ba8afc67f8e0a2a7da","https://note.com/zep4/n/n6b523c8dfd85","今年の漢字2026は「嵐」ーー誰が選ぶ?決め方と応募の仕組みを調べてみた","zep4","2026-12-19T10:47:42+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"A"]];
