@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 16,
+      "A": 17,
       "B": 189,
-      "C": 495
+      "C": 498
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -17,10 +17,16 @@
       "p-831d7ee2bf570c5468": 1,
       "inaba-atsuko": 1,
       "p-7371819e5ecdf01794": 1,
-      "p-9f1b71dda422a8768d": 1
+      "p-9f1b71dda422a8768d": 1,
+      "historical-1e84ebd6233338cf": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 8842,
+          "title": "森高千里の「ユートピア」を聴いて理想郷というものについて考えてみた",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 8645,
           "title": "平手友梨奈は今どんな表情をしているのか――いくつものサウンドやキャラクターが重なり合う1stアルバム『無表情な表情』徹底レビュー",
@@ -29,11 +35,6 @@
         {
           "id": 8139,
           "title": "えもいわれぬ佐野文哉",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 7381,
-          "title": "岡田准一さんの結婚発表で思ったこと、変わることと変わらないこと。",
           "classification": "attributed_concrete_person_analysis"
         }
       ],
@@ -74,33 +75,33 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-27T22:08:23.271302+00:00",
-  "last_success": "2026-12-27T22:08:23.271302+00:00",
+  "run_at": "2026-12-28T06:07:03.797419+00:00",
+  "last_success": "2026-12-28T06:07:03.797419+00:00",
   "registered_sources": 2605,
   "sources": {
-    "active": 255,
-    "complete": 134,
-    "limited": 57,
+    "active": 257,
+    "complete": 136,
+    "limited": 59,
     "unavailable": 21,
-    "unstarted": 2138
+    "unstarted": 2132
   },
   "articles": {
     "deferred_pending": 342,
-    "excluded": 1179,
+    "excluded": 1197,
     "pending": 91,
-    "published": 127,
+    "published": 129,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 268,
-    "staged": 6618,
+    "retry": 276,
+    "staged": 6718,
     "uncertain": 41
   },
-  "cumulative_discovered": 2105,
-  "cumulative_unique_urls_detected": 8723,
-  "cumulative_reviewed": 1825,
-  "cumulative_duplicates": 5822,
-  "approved_for_automatic_publication": 127,
+  "cumulative_discovered": 2133,
+  "cumulative_unique_urls_detected": 8851,
+  "cumulative_reviewed": 1845,
+  "cumulative_duplicates": 5851,
+  "approved_for_automatic_publication": 129,
   "published_in_catalog": 198,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
@@ -108,8 +109,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 218,
-      "attempts": 218
+      "successes": 222,
+      "attempts": 222
     },
     {
       "medium": "blogger",
@@ -123,8 +124,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 380,
-      "attempts": 393
+      "successes": 384,
+      "attempts": 397
     },
     {
       "medium": "livedoor",
@@ -133,18 +134,18 @@
     },
     {
       "medium": "note",
-      "successes": 221,
-      "attempts": 221
+      "successes": 223,
+      "attempts": 223
     },
     {
       "medium": "publisher",
-      "successes": 114,
-      "attempts": 358
+      "successes": 116,
+      "attempts": 362
     },
     {
       "medium": "website",
-      "successes": 13,
-      "attempts": 24
+      "successes": 15,
+      "attempts": 26
     },
     {
       "medium": "wordpress",
@@ -153,6 +154,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-315a93ff13852f15",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-28T06:06:54.872432+00:00",
+      "next": "2027-02-11T06:06:54.872432+00:00"
+    },
+    {
+      "id": "writer-5cd0bcbff4f67657",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-28T06:06:54.872432+00:00",
+      "next": "2027-02-11T06:06:54.872432+00:00"
+    },
     {
       "id": "writer-d55b96361218af1c",
       "medium": "publisher",
@@ -243,28 +258,56 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-24T22:47:01.869755+00:00",
       "next": "2026-12-25T04:47:01.869755+00:00"
-    },
-    {
-      "id": "writer-33d90b90c0c236a8",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-24T13:42:03.089759+00:00",
-      "next": "2027-02-07T13:42:03.089759+00:00"
-    },
-    {
-      "id": "writer-cdf522f9204a5570",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-24T13:42:03.089759+00:00",
-      "next": "2027-02-07T13:42:03.089759+00:00"
     }
   ],
   "recent_article_errors": [
     {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20261228-5615737/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20261228-5615860/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20261228-5615808/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20180422-620404/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20191026-914926/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20200531-1045926/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
+      "author": "writer-5cd0bcbff4f67657",
+      "url": "https://news.mynavi.jp/article/20200329-1006428/",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-28T12:07:03.797419+00:00"
+    },
+    {
       "author": "writer-4dd8e02dd55a069e",
       "url": "https://mikiki.tokyo.jp/articles/-/47012",
       "reason": "multiple article authors",
-      "next": "2026-12-28T05:32:48.288315+00:00"
+      "next": "2026-12-30T06:07:03.797419+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
@@ -277,48 +320,6 @@
       "url": "https://realsound.jp/movie/2016/05/post-1795.html",
       "reason": "publisher byline unavailable",
       "next": "2026-12-29T13:02:19.773556+00:00"
-    },
-    {
-      "author": "writer-75cdd672beadcfac",
-      "url": "https://www.cinra.net/article/review-20150805-nakaimasahiro",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-29T13:02:19.773556+00:00"
-    },
-    {
-      "author": "writer-cdf522f9204a5570",
-      "url": "https://realsound.jp/2015/04/post-3083.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T21:42:40.855190+00:00"
-    },
-    {
-      "author": "writer-cdf522f9204a5570",
-      "url": "https://realsound.jp/2014/08/post-1099.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T21:42:40.855190+00:00"
-    },
-    {
-      "author": "writer-cdf522f9204a5570",
-      "url": "https://realsound.jp/2014/08/post-1197.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T21:42:40.855190+00:00"
-    },
-    {
-      "author": "writer-cdf522f9204a5570",
-      "url": "https://realsound.jp/2014/10/post-1422.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T21:42:40.855190+00:00"
-    },
-    {
-      "author": "starto-946f70d59b0dfb0b",
-      "url": "https://otakudesugananika-blog.hatenablog.com/entry/2023/06/22/013922",
-      "reason": "original title, publication date or public body unavailable",
-      "next": "2026-12-31T13:02:19.773556+00:00"
-    },
-    {
-      "author": "writer-53badcf2b539f9c5",
-      "url": "https://www.cinra.net/article/interview-202102-ainatheend_gtmnm",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-28T05:55:36.303980+00:00"
     }
   ],
   "note_sitemap": {
@@ -334,14 +335,13 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 31,
-    "reviewed": 25,
-    "pending": 0,
-    "deferred_pending": 10,
+    "unavailable": 36,
+    "reviewed": 20,
+    "published": 2,
     "person_A": 1,
-    "person_B": 5,
-    "excluded": 15,
-    "person_C": 12,
+    "person_auto_approved": 1,
+    "excluded": 18,
+    "person_C": 3,
     "sources_with_listing_or_sitemap": 0
   }
 }

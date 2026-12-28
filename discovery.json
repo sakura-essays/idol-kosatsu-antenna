@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 15,
-      "B": 184,
-      "C": 483
+      "A": 16,
+      "B": 189,
+      "C": 495
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -22,6 +22,11 @@
     "audit_sample": {
       "A": [
         {
+          "id": 8645,
+          "title": "平手友梨奈は今どんな表情をしているのか――いくつものサウンドやキャラクターが重なり合う1stアルバム『無表情な表情』徹底レビュー",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
           "id": 8139,
           "title": "えもいわれぬ佐野文哉",
           "classification": "attributed_concrete_person_analysis"
@@ -30,27 +35,22 @@
           "id": 7381,
           "title": "岡田准一さんの結婚発表で思ったこと、変わることと変わらないこと。",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 7010,
-          "title": "作間龍斗【HiHi Jets】クールビューティーな末っ子！",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 8594,
-          "title": "フォトグラファー前田こころの第一歩",
+          "id": 8706,
+          "title": "Switch Movie Fes.2013前田敦子セレクション『雨に唄えば』",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8587,
-          "title": "松原ユリヤを応援しています",
+          "id": 8693,
+          "title": "「炎立つ」に見る新しい三宅健",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8578,
-          "title": "【Number_i 平野紫耀 世界1位の衝撃🌟】「Netizens Choice Magazine」って一体どんなメディアなの⁉️その舞台裏とメディアとしての真価を徹底解説❗",
+          "id": 8690,
+          "title": "罪深き男、堂本光一さん~SHOCK育ちのヲタクの幸福とその弊害(気づいた時には手遅れ)~",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -74,33 +74,33 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-27T22:08:15.539627+00:00",
-  "last_success": "2026-12-27T22:08:15.539627+00:00",
+  "run_at": "2026-12-28T06:06:54.872432+00:00",
+  "last_success": "2026-12-28T06:06:54.872432+00:00",
   "registered_sources": 2605,
   "sources": {
-    "active": 255,
-    "complete": 134,
-    "limited": 57,
+    "active": 257,
+    "complete": 136,
+    "limited": 59,
     "unavailable": 21,
-    "unstarted": 2138
+    "unstarted": 2132
   },
   "articles": {
-    "deferred_pending": 332,
-    "excluded": 1164,
+    "deferred_pending": 342,
+    "excluded": 1179,
     "pending": 91,
     "published": 127,
     "queued": 28,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 265,
-    "staged": 6618,
+    "retry": 268,
+    "staged": 6718,
     "uncertain": 41
   },
-  "cumulative_discovered": 2105,
-  "cumulative_unique_urls_detected": 8723,
-  "cumulative_reviewed": 1800,
-  "cumulative_duplicates": 5822,
+  "cumulative_discovered": 2133,
+  "cumulative_unique_urls_detected": 8851,
+  "cumulative_reviewed": 1825,
+  "cumulative_duplicates": 5851,
   "approved_for_automatic_publication": 127,
   "published_in_catalog": 198,
   "pending_in_central_queue": 120,
@@ -109,8 +109,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 218,
-      "attempts": 218
+      "successes": 222,
+      "attempts": 222
     },
     {
       "medium": "blogger",
@@ -124,8 +124,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 380,
-      "attempts": 393
+      "successes": 384,
+      "attempts": 397
     },
     {
       "medium": "livedoor",
@@ -134,18 +134,18 @@
     },
     {
       "medium": "note",
-      "successes": 221,
-      "attempts": 221
+      "successes": 223,
+      "attempts": 223
     },
     {
       "medium": "publisher",
-      "successes": 114,
-      "attempts": 358
+      "successes": 116,
+      "attempts": 362
     },
     {
       "medium": "website",
-      "successes": 13,
-      "attempts": 24
+      "successes": 15,
+      "attempts": 26
     },
     {
       "medium": "wordpress",
@@ -154,6 +154,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-315a93ff13852f15",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-28T06:06:54.872432+00:00",
+      "next": "2027-02-11T06:06:54.872432+00:00"
+    },
+    {
+      "id": "writer-5cd0bcbff4f67657",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-28T06:06:54.872432+00:00",
+      "next": "2027-02-11T06:06:54.872432+00:00"
+    },
     {
       "id": "writer-d55b96361218af1c",
       "medium": "publisher",
@@ -244,20 +258,6 @@
       "error": "public listing yielded no recognizable article or archive links",
       "last": "2026-12-24T22:47:01.869755+00:00",
       "next": "2026-12-25T04:47:01.869755+00:00"
-    },
-    {
-      "id": "writer-33d90b90c0c236a8",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-24T13:42:03.089759+00:00",
-      "next": "2027-02-07T13:42:03.089759+00:00"
-    },
-    {
-      "id": "writer-cdf522f9204a5570",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-24T13:42:03.089759+00:00",
-      "next": "2027-02-07T13:42:03.089759+00:00"
     }
   ],
   "recent_article_errors": [
@@ -336,12 +336,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 16,
-    "new_urls_staged": 117,
-    "duplicates": 65,
-    "listing_successes": 15,
+    "new_urls_staged": 128,
+    "listing_successes": 14,
+    "duplicates": 29,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 6,
+    "metadata_person_candidates": 17,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
