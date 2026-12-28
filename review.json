@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 17,
-      "B": 189,
-      "C": 498
+      "A": 18,
+      "B": 203,
+      "C": 502
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -18,10 +18,16 @@
       "inaba-atsuko": 1,
       "p-7371819e5ecdf01794": 1,
       "p-9f1b71dda422a8768d": 1,
-      "historical-1e84ebd6233338cf": 1
+      "historical-1e84ebd6233338cf": 1,
+      "yara-tomoyuki": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 8912,
+          "title": "2019/3/8 屋良朝幸主演Broadway Showcase VOL. 3 ミュージカル「Red Hot and COLE」ジャニーズのダンス番長屋良くんが両足に別人格を宿らせた驚異のダンス",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 8842,
           "title": "森高千里の「ユートピア」を聴いて理想郷というものについて考えてみた",
@@ -31,27 +37,22 @@
           "id": 8645,
           "title": "平手友梨奈は今どんな表情をしているのか――いくつものサウンドやキャラクターが重なり合う1stアルバム『無表情な表情』徹底レビュー",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 8139,
-          "title": "えもいわれぬ佐野文哉",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 8706,
-          "title": "Switch Movie Fes.2013前田敦子セレクション『雨に唄えば』",
+          "id": 8923,
+          "title": "8/26夜関西ジャニーズJr.出演『明日を駆ける 少年たち』全曲網羅レポ ショータイムの新曲が爪痕残しまくり。嶋崎斗亜君、西村拓哉君、岡﨑彪太郎君、大西風雅君、當間琉巧君の推され具合が気になりすぎ。",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8693,
-          "title": "「炎立つ」に見る新しい三宅健",
+          "id": 8921,
+          "title": "10/5宮近海斗、七五三掛龍也、中村海人出演『いまを生きる』ブレザー、ダッフルコートをまとうキラキラDKのトラジャさん達",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8690,
-          "title": "罪深き男、堂本光一さん~SHOCK育ちのヲタクの幸福とその弊害(気づいた時には手遅れ)~",
+          "id": 8919,
+          "title": "12/2安井謙太郎・森田美勇人主演『ニート・ニート・ニート』Love-tuneと重なる物語。謙ちゃん、美勇人君の新しい一歩を応援したくなる一本",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -75,42 +76,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-28T06:07:03.797419+00:00",
-  "last_success": "2026-12-28T06:07:03.797419+00:00",
-  "registered_sources": 2605,
+  "run_at": "2026-12-28T16:24:06.732321+00:00",
+  "last_success": "2026-12-28T16:24:06.732321+00:00",
+  "registered_sources": 2617,
   "sources": {
-    "active": 257,
+    "active": 261,
     "complete": 136,
-    "limited": 59,
-    "unavailable": 21,
-    "unstarted": 2132
+    "limited": 60,
+    "unavailable": 22,
+    "unstarted": 2138
   },
   "articles": {
-    "deferred_pending": 342,
-    "excluded": 1197,
+    "deferred_pending": 357,
+    "excluded": 1204,
     "pending": 91,
-    "published": 129,
+    "published": 131,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 276,
-    "staged": 6718,
+    "retry": 280,
+    "staged": 6792,
     "uncertain": 41
   },
-  "cumulative_discovered": 2133,
-  "cumulative_unique_urls_detected": 8851,
-  "cumulative_reviewed": 1845,
-  "cumulative_duplicates": 5851,
-  "approved_for_automatic_publication": 129,
-  "published_in_catalog": 198,
+  "cumulative_discovered": 2161,
+  "cumulative_unique_urls_detected": 8953,
+  "cumulative_reviewed": 1869,
+  "cumulative_duplicates": 5889,
+  "approved_for_automatic_publication": 131,
+  "published_in_catalog": 200,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 220,
+  "catalog_import_cursor": 222,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 222,
-      "attempts": 222
+      "successes": 226,
+      "attempts": 226
     },
     {
       "medium": "blogger",
@@ -124,8 +125,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 384,
-      "attempts": 397
+      "successes": 390,
+      "attempts": 403
     },
     {
       "medium": "livedoor",
@@ -134,8 +135,8 @@
     },
     {
       "medium": "note",
-      "successes": 223,
-      "attempts": 223
+      "successes": 226,
+      "attempts": 227
     },
     {
       "medium": "publisher",
@@ -145,7 +146,7 @@
     {
       "medium": "website",
       "successes": 15,
-      "attempts": 26
+      "attempts": 28
     },
     {
       "medium": "wordpress",
@@ -154,6 +155,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "starto-7f24e0451eba9188",
+      "medium": "website",
+      "error": "HTTP 403",
+      "last": "2026-12-28T16:23:59.789906+00:00",
+      "next": "2027-01-11T16:23:59.789906+00:00"
+    },
+    {
+      "id": "writer-32e49c31e7e61e08",
+      "medium": "note",
+      "error": "cross-publisher redirect",
+      "last": "2026-12-28T16:23:59.789906+00:00",
+      "next": "2026-12-28T22:23:59.789906+00:00"
+    },
     {
       "id": "writer-315a93ff13852f15",
       "medium": "publisher",
@@ -244,20 +259,6 @@
       "error": "HTTP 404",
       "last": "2026-12-25T05:49:56.965112+00:00",
       "next": "2027-02-08T05:49:56.965112+00:00"
-    },
-    {
-      "id": "writer-fb316f1ab0715600",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-24T22:47:01.869755+00:00",
-      "next": "2027-01-07T22:47:01.869755+00:00"
-    },
-    {
-      "id": "writer-82a07b4fd5f9f49f",
-      "medium": "publisher",
-      "error": "public listing yielded no recognizable article or archive links",
-      "last": "2026-12-24T22:47:01.869755+00:00",
-      "next": "2026-12-25T04:47:01.869755+00:00"
     }
   ],
   "recent_article_errors": [
@@ -265,43 +266,43 @@
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20261228-5615737/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20261228-5615860/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20261228-5615808/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20180422-620404/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20191026-914926/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20200531-1045926/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20200329-1006428/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-28T12:07:03.797419+00:00"
+      "next": "2026-12-29T04:24:06.732321+00:00"
     },
     {
       "author": "writer-4dd8e02dd55a069e",
@@ -335,13 +336,16 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 36,
-    "reviewed": 20,
+    "unavailable": 32,
+    "reviewed": 24,
+    "pending": 0,
+    "deferred_pending": 15,
+    "person_B": 14,
     "published": 2,
     "person_A": 1,
     "person_auto_approved": 1,
-    "excluded": 18,
-    "person_C": 3,
+    "excluded": 7,
+    "person_C": 4,
     "sources_with_listing_or_sitemap": 0
   }
 }
