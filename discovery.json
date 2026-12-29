@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 18,
-      "B": 203,
-      "C": 502
+      "A": 19,
+      "B": 207,
+      "C": 514
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -12,6 +12,7 @@
       "p-8d24062570ce576202": 1,
       "matsuura-aya": 1,
       "okada-junichi": 1,
+      "shibutani-subaru": 1,
       "narita-shoji": 1,
       "p-1969c9eefe7a561e12": 1,
       "p-831d7ee2bf570c5468": 1,
@@ -24,6 +25,11 @@
     "audit_sample": {
       "A": [
         {
+          "id": 9013,
+          "title": "買ってよかった！「渋谷すばる LIVE TOUR 2016 歌」",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
           "id": 8912,
           "title": "2019/3/8 屋良朝幸主演Broadway Showcase VOL. 3 ミュージカル「Red Hot and COLE」ジャニーズのダンス番長屋良くんが両足に別人格を宿らせた驚異のダンス",
           "classification": "attributed_concrete_person_analysis"
@@ -32,27 +38,22 @@
           "id": 8842,
           "title": "森高千里の「ユートピア」を聴いて理想郷というものについて考えてみた",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 8645,
-          "title": "平手友梨奈は今どんな表情をしているのか――いくつものサウンドやキャラクターが重なり合う1stアルバム『無表情な表情』徹底レビュー",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 8923,
-          "title": "8/26夜関西ジャニーズJr.出演『明日を駆ける 少年たち』全曲網羅レポ ショータイムの新曲が爪痕残しまくり。嶋崎斗亜君、西村拓哉君、岡﨑彪太郎君、大西風雅君、當間琉巧君の推され具合が気になりすぎ。",
+          "id": 9020,
+          "title": "井ノ原快彦に失恋し続ける",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8921,
-          "title": "10/5宮近海斗、七五三掛龍也、中村海人出演『いまを生きる』ブレザー、ダッフルコートをまとうキラキラDKのトラジャさん達",
+          "id": 9011,
+          "title": "36歳になった渋谷すばるさんへ",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 8919,
-          "title": "12/2安井謙太郎・森田美勇人主演『ニート・ニート・ニート』Love-tuneと重なる物語。謙ちゃん、美勇人君の新しい一歩を応援したくなる一本",
+          "id": 9010,
+          "title": "私にとって「渋谷すばる」とは、",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -76,43 +77,43 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-29T01:46:58.281759+00:00",
-  "last_success": "2026-12-29T01:46:58.281759+00:00",
-  "registered_sources": 2617,
+  "run_at": "2026-12-29T14:54:27.041895+00:00",
+  "last_success": "2026-12-29T14:54:27.041895+00:00",
+  "registered_sources": 2634,
   "sources": {
-    "active": 265,
-    "complete": 137,
+    "active": 266,
+    "complete": 142,
     "limited": 61,
     "unavailable": 22,
-    "unstarted": 2132
+    "unstarted": 2143
   },
   "articles": {
-    "deferred_pending": 357,
-    "excluded": 1204,
+    "deferred_pending": 362,
+    "excluded": 1218,
     "pending": 91,
-    "published": 131,
+    "published": 136,
     "queued": 28,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 280,
-    "staged": 6836,
-    "uncertain": 41
+    "retry": 282,
+    "staged": 7009,
+    "uncertain": 43
   },
-  "cumulative_discovered": 2189,
-  "cumulative_unique_urls_detected": 9025,
-  "cumulative_reviewed": 1869,
-  "cumulative_duplicates": 5971,
-  "approved_for_automatic_publication": 131,
-  "published_in_catalog": 202,
+  "cumulative_discovered": 2217,
+  "cumulative_unique_urls_detected": 9226,
+  "cumulative_reviewed": 1895,
+  "cumulative_duplicates": 6017,
+  "approved_for_automatic_publication": 136,
+  "published_in_catalog": 207,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 224,
+  "catalog_import_cursor": 229,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 230,
-      "attempts": 230
+      "successes": 234,
+      "attempts": 234
     },
     {
       "medium": "blogger",
@@ -126,8 +127,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 394,
-      "attempts": 407
+      "successes": 398,
+      "attempts": 411
     },
     {
       "medium": "livedoor",
@@ -136,13 +137,13 @@
     },
     {
       "medium": "note",
-      "successes": 228,
-      "attempts": 229
+      "successes": 230,
+      "attempts": 231
     },
     {
       "medium": "publisher",
-      "successes": 118,
-      "attempts": 368
+      "successes": 121,
+      "attempts": 374
     },
     {
       "medium": "website",
@@ -156,6 +157,27 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-64ee56935a23c510",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-29T14:54:27.041895+00:00",
+      "next": "2027-02-12T14:54:27.041895+00:00"
+    },
+    {
+      "id": "writer-5ea31eadc2d6068d",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-29T14:54:27.041895+00:00",
+      "next": "2027-02-12T14:54:27.041895+00:00"
+    },
+    {
+      "id": "writer-de446b60244e09f2",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-29T14:54:27.041895+00:00",
+      "next": "2027-02-12T14:54:27.041895+00:00"
+    },
     {
       "id": "writer-4ef32148bdc6f4b2",
       "medium": "publisher",
@@ -239,27 +261,6 @@
       "error": "HTTP 404",
       "last": "2026-12-26T21:42:34.645536+00:00",
       "next": "2027-02-09T21:42:34.645536+00:00"
-    },
-    {
-      "id": "writer-af392a9e877315a3",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-26T21:42:34.645536+00:00",
-      "next": "2027-02-09T21:42:34.645536+00:00"
-    },
-    {
-      "id": "writer-548be0f466722b2f",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-26T05:42:47.050007+00:00",
-      "next": "2026-12-26T11:42:47.050007+00:00"
-    },
-    {
-      "id": "writer-4dd8e02dd55a069e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-26T05:42:47.050007+00:00",
-      "next": "2027-02-09T05:42:47.050007+00:00"
     }
   ],
   "recent_article_errors": [
@@ -338,12 +339,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 16,
-    "duplicates": 82,
-    "listing_successes": 12,
-    "new_urls_staged": 72,
+    "new_urls_staged": 201,
+    "duplicates": 46,
+    "listing_successes": 13,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 4,
+    "metadata_person_candidates": 21,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }

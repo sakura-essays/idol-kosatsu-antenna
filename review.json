@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 19,
-      "B": 207,
-      "C": 514
+      "B": 208,
+      "C": 515
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -42,6 +42,11 @@
       ],
       "B": [
         {
+          "id": 9223,
+          "title": "Party Rockets 渡邉幸愛卒業ライブ",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
+        {
           "id": 9020,
           "title": "井ノ原快彦に失恋し続ける",
           "classification": "person_centrality_or_quality_uncertain"
@@ -49,11 +54,6 @@
         {
           "id": 9011,
           "title": "36歳になった渋谷すばるさんへ",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 9010,
-          "title": "私にとって「渋谷すばる」とは、",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -77,42 +77,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-29T01:47:08.110319+00:00",
-  "last_success": "2026-12-29T01:47:08.110319+00:00",
-  "registered_sources": 2617,
+  "run_at": "2026-12-29T14:54:36.613100+00:00",
+  "last_success": "2026-12-29T14:54:36.613100+00:00",
+  "registered_sources": 2634,
   "sources": {
-    "active": 265,
-    "complete": 137,
+    "active": 266,
+    "complete": 142,
     "limited": 61,
     "unavailable": 22,
-    "unstarted": 2132
+    "unstarted": 2143
   },
   "articles": {
-    "deferred_pending": 362,
-    "excluded": 1218,
+    "deferred_pending": 363,
+    "excluded": 1245,
     "pending": 91,
     "published": 136,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
     "retry": 282,
-    "staged": 6836,
+    "staged": 7009,
     "uncertain": 43
   },
-  "cumulative_discovered": 2189,
-  "cumulative_unique_urls_detected": 9025,
-  "cumulative_reviewed": 1895,
-  "cumulative_duplicates": 5971,
+  "cumulative_discovered": 2217,
+  "cumulative_unique_urls_detected": 9226,
+  "cumulative_reviewed": 1923,
+  "cumulative_duplicates": 6017,
   "approved_for_automatic_publication": 136,
-  "published_in_catalog": 202,
+  "published_in_catalog": 207,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 224,
+  "catalog_import_cursor": 229,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 230,
-      "attempts": 230
+      "successes": 234,
+      "attempts": 234
     },
     {
       "medium": "blogger",
@@ -126,8 +126,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 394,
-      "attempts": 407
+      "successes": 398,
+      "attempts": 411
     },
     {
       "medium": "livedoor",
@@ -136,13 +136,13 @@
     },
     {
       "medium": "note",
-      "successes": 228,
-      "attempts": 229
+      "successes": 230,
+      "attempts": 231
     },
     {
       "medium": "publisher",
-      "successes": 118,
-      "attempts": 368
+      "successes": 121,
+      "attempts": 374
     },
     {
       "medium": "website",
@@ -156,6 +156,27 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-64ee56935a23c510",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-29T14:54:27.041895+00:00",
+      "next": "2027-02-12T14:54:27.041895+00:00"
+    },
+    {
+      "id": "writer-5ea31eadc2d6068d",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-29T14:54:27.041895+00:00",
+      "next": "2027-02-12T14:54:27.041895+00:00"
+    },
+    {
+      "id": "writer-de446b60244e09f2",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-29T14:54:27.041895+00:00",
+      "next": "2027-02-12T14:54:27.041895+00:00"
+    },
     {
       "id": "writer-4ef32148bdc6f4b2",
       "medium": "publisher",
@@ -239,27 +260,6 @@
       "error": "HTTP 404",
       "last": "2026-12-26T21:42:34.645536+00:00",
       "next": "2027-02-09T21:42:34.645536+00:00"
-    },
-    {
-      "id": "writer-af392a9e877315a3",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-26T21:42:34.645536+00:00",
-      "next": "2027-02-09T21:42:34.645536+00:00"
-    },
-    {
-      "id": "writer-548be0f466722b2f",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-26T05:42:47.050007+00:00",
-      "next": "2026-12-26T11:42:47.050007+00:00"
-    },
-    {
-      "id": "writer-4dd8e02dd55a069e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-26T05:42:47.050007+00:00",
-      "next": "2027-02-09T05:42:47.050007+00:00"
     }
   ],
   "recent_article_errors": [
@@ -267,43 +267,43 @@
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20261228-5615737/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20261228-5615860/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20261228-5615808/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20180422-620404/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20191026-914926/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20200531-1045926/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-5cd0bcbff4f67657",
       "url": "https://news.mynavi.jp/article/20200329-1006428/",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T04:24:06.732321+00:00"
+      "next": "2026-12-30T14:54:36.613100+00:00"
     },
     {
       "author": "writer-4dd8e02dd55a069e",
@@ -315,13 +315,13 @@
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1604.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T13:02:19.773556+00:00"
+      "next": "2027-01-02T14:54:36.613100+00:00"
     },
     {
       "author": "writer-dbf1335cf41366a1",
       "url": "https://realsound.jp/movie/2016/05/post-1795.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-29T13:02:19.773556+00:00"
+      "next": "2027-01-02T14:54:36.613100+00:00"
     }
   ],
   "note_sitemap": {
@@ -337,17 +337,13 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 30,
-    "reviewed": 26,
+    "unavailable": 28,
+    "reviewed": 28,
+    "excluded": 27,
     "pending": 0,
-    "deferred_pending": 5,
-    "person_B": 4,
-    "published": 5,
-    "person_A": 1,
-    "person_auto_approved": 1,
-    "excluded": 14,
-    "person_C": 12,
-    "uncertain": 2,
+    "deferred_pending": 1,
+    "person_B": 1,
+    "person_C": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
