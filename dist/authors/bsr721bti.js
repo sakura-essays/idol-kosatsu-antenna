@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["951b5155868c5d206a80","https://note.com/bsr721bti/n/n62697fcd7fc0","2026/9/21(月)FEST. INAZUMA2026 DAY3レポ","bsr721bti","2026-11-07T07:50:55+00:00",["owv"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"B"]];

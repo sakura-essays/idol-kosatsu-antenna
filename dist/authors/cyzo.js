@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ada5bcb2f14458639a51","https://note.com/cyzo/n/nd92d591cd476","乃木坂よりもキンプリよりもバズってる！――“中国芸能界”が大変革を迎える！空前絶後のアイドルブーム狂想曲｜サイゾー","cyzo","2019-07-24T06:00:00+00:00",["king-prince"],[],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

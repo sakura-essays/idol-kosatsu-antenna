@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["edfc5c9394dae15751f9","https://note.com/chuan5150/n/nc893086c7ce0","【新潟発】実はスゴい！？注目したい新潟の楽曲派アイドルユニットについて｜chuan","chuan5150","2025-08-07T04:41:20+00:00",["negicco","ryutist"],[],[],["jp-female"],[],null,null,null,null,null,null,null,null,"A"]];

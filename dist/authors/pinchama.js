@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["915ff7794fd92a98fb01","https://note.com/pinchama/n/nccf190b18432","BE:FIRSTに歌ってほしい洋楽集","pinchama","2025-11-23T13:26:35+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];
