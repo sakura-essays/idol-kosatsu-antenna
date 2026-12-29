@@ -1,1 +1,1 @@
-window.ANTENNA.authorArticles=[["0a4314d27627e0e4e67d","https://note.com/encantadora_m/n/nb19884a92122","BTS好きな曲","encantadora_m","2026-11-13T13:08:10+00:00",["bts"],[],[],["kpop"],[]]];
+window.ANTENNA.authorArticles=[["2bb7487647cfdbdab693","https://note.com/encantadora_m/n/n5ee1cb721fd2","【読書記録】フェイク・マッスル","encantadora_m","2026-12-29T11:17:39+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"B"],["0a4314d27627e0e4e67d","https://note.com/encantadora_m/n/nb19884a92122","BTS好きな曲","encantadora_m","2026-11-13T13:08:10+00:00",["bts"],[],[],["kpop"],[]]];

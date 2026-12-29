@@ -12677,7 +12677,8 @@
     "first": "2026-11-25T04:03:28.555680+00:00",
     "status": "duplicate",
     "additional_articles": [
-      "https://note.com/watashitouta/n/nb545910f725b"
+      "https://note.com/watashitouta/n/nb545910f725b",
+      "https://note.com/watashitouta/n/nddf2807ed517"
     ]
   },
   "note.com/dapper_allium186": {
@@ -131837,7 +131838,8 @@
     "first": "2026-12-17T06:38:04.635663+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://www.starnewskorea.com/star/2026/11/24/2026112418405952110"
+      "https://www.starnewskorea.com/star/2026/11/24/2026112418405952110",
+      "https://www.starnewskorea.com/music/2010/12/15/2010121513530465925"
     ]
   },
   "huurai0.hatenablog.com": {
@@ -153531,7 +153533,10 @@
     "channel": "note-tag",
     "index": "V6",
     "first": "2026-12-22T01:00:50.650304+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://note.com/oshimasetsuko/n/n895486539827"
+    ]
   },
   "note.com/g_s_f": {
     "id": "g_s_f",
@@ -169665,7 +169670,8 @@
     "first": "2026-12-26T22:26:31.279804+00:00",
     "status": "unverified",
     "additional_articles": [
-      "https://www.xportsnews.com/article/2193015"
+      "https://www.xportsnews.com/article/2193015",
+      "https://www.xportsnews.com/article/1010384/"
     ]
   },
   "note.com/kaichan_4649": {
@@ -180524,6 +180530,45 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-29T07:41:55.885694+00:00",
+    "status": "unverified"
+  },
+  "note.com/forgiveness1": {
+    "id": "forgiveness1",
+    "url": "https://note.com/forgiveness1",
+    "feed": "https://note.com/forgiveness1/rss",
+    "platform": "note",
+    "article": "https://note.com/forgiveness1/n/nb500214a734e",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-29T20:29:28.151747+00:00",
+    "status": "unverified"
+  },
+  "ch.yes24.com": {
+    "id": "auto-d8dbf598be404a64",
+    "url": "https://ch.yes24.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://ch.yes24.com/article/details/16910",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-29T20:29:28.151747+00:00",
+    "status": "unverified"
+  },
+  "note.com/tac_life": {
+    "id": "tac_life",
+    "url": "https://note.com/tac_life",
+    "feed": "https://note.com/tac_life/rss",
+    "platform": "note",
+    "article": "https://note.com/tac_life/n/n5c4620521744",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2026-12-29T20:29:28.151747+00:00",
     "status": "unverified"
   }
 }
