@@ -112,7 +112,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-30T07:25:42.739496+00:00"
+        "judged_at": "2026-12-30T21:15:55.898290+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -154,7 +154,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-30T07:34:00.904461+00:00",
+      "decided_at": "2026-12-30T21:24:09.152358+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -218,6 +218,87 @@
     },
     "archive_released_on": "2026-12-19",
     "site_added_at": "2026-12-19T11:39:03.689956+00:00"
+  },
+  {
+    "url": "https://note.com/ohisama__yossy/n/n38b4415043c6",
+    "title": "森本茉莉さんとの18枚目ミーグリ",
+    "author_id": "ohisama__yossy",
+    "published_at": "2026-10-04T10:29:36+00:00",
+    "origin": "rss",
+    "first_seen_at": "2026-12-02T23:47:35.205777+00:00",
+    "auto_evidence": {
+      "editorial": {
+        "version": "editorial-1.0",
+        "class": "A",
+        "relevance": "related",
+        "eligibility": "yes",
+        "rule": "contextual_interpretation",
+        "confidence": "moderate",
+        "body_status": "rss_excerpt",
+        "body_length": 167,
+        "sentence_count": 5,
+        "interpretation_count": 2,
+        "observation_count": 0,
+        "information_count": 0,
+        "generic_reaction_count": 0,
+        "own_analysis_count": 0,
+        "utility_count": 0,
+        "needs_recheck": true,
+        "judged_at": "2026-12-30T21:17:34.342781+00:00"
+      },
+      "legacy_reason": "original_idol_commentary",
+      "version": "eligibility-3.0",
+      "title_hash": "15055064c58bf916c7b1ae0cd5934cf184841e01f1d0e814e1fe494379cc9374",
+      "body_hash": "dbcd07f66547546ca4a3efbe4dc2db32d6e6295bf5bedc7b9f58513952e4b2b2",
+      "body_length": 169,
+      "classification": {
+        "group_ids": [],
+        "category_ids": [
+          "culture"
+        ],
+        "member_ids": [],
+        "person_ids": [],
+        "song_ids": []
+      },
+      "result": "published",
+      "reason": "contextual_interpretation",
+      "origin": "rss",
+      "truncated": true,
+      "person_subject_rule": 2,
+      "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08"
+    },
+    "id": "942aa53de52564259d09",
+    "status": "pending",
+    "reason": "確認後のタイトル変更・再確認待ち",
+    "group_ids": [],
+    "member_ids": [],
+    "song_ids": [],
+    "category_ids": [],
+    "topic_ids": [],
+    "auto_candidate": "published",
+    "site_added_at": "2026-12-02T23:47:35.205777+00:00",
+    "decision": {
+      "result": "pending",
+      "method": "human",
+      "reason": "確認後のタイトル変更・再確認待ち",
+      "decided_at": "2026-12-30T21:18:56.779884+00:00",
+      "rule_version": "eligibility-3.0"
+    },
+    "migration_cohort": "new",
+    "editorial": {
+      "version": "editorial-1.0",
+      "class": "A",
+      "rule": "contextual_interpretation",
+      "body_status": "rss_excerpt",
+      "needs_recheck": true,
+      "legacy_visible": false
+    },
+    "title_changed": true,
+    "pre_editorial_status": {
+      "status": "published",
+      "reason": "元記事を確認・掲載承認済み",
+      "method": "human"
+    }
   },
   {
     "url": "https://dokuzetunoryuugi.hatenablog.com/entry/west-kaisan-5nin",
@@ -300,7 +381,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-30T07:34:10.701014+00:00",
+      "decided_at": "2026-12-30T21:24:18.924200+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
@@ -345,7 +426,7 @@
         "own_analysis_count": 0,
         "utility_count": 0,
         "needs_recheck": true,
-        "judged_at": "2026-12-29T20:32:30.837705+00:00"
+        "judged_at": "2026-12-30T21:11:59.813934+00:00"
       },
       "legacy_reason": "original_idol_commentary",
       "version": "eligibility-3.0",
@@ -474,7 +555,7 @@
       "result": "pending",
       "method": "human",
       "reason": "管理者による保留・除外",
-      "decided_at": "2026-12-30T07:34:27.714018+00:00",
+      "decided_at": "2026-12-30T21:24:35.730265+00:00",
       "rule_version": "eligibility-3.0"
     },
     "migration_cohort": "new",
