@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 19,
-      "B": 208,
-      "C": 515
+      "A": 20,
+      "B": 211,
+      "C": 521
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -13,6 +13,7 @@
       "matsuura-aya": 1,
       "okada-junichi": 1,
       "shibutani-subaru": 1,
+      "hirai-miyo": 1,
       "narita-shoji": 1,
       "p-1969c9eefe7a561e12": 1,
       "p-831d7ee2bf570c5468": 1,
@@ -25,6 +26,11 @@
     "audit_sample": {
       "A": [
         {
+          "id": 9265,
+          "title": "平井美葉バースデーイベント2026",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
           "id": 9013,
           "title": "買ってよかった！「渋谷すばる LIVE TOUR 2016 歌」",
           "classification": "attributed_concrete_person_analysis"
@@ -33,27 +39,22 @@
           "id": 8912,
           "title": "2019/3/8 屋良朝幸主演Broadway Showcase VOL. 3 ミュージカル「Red Hot and COLE」ジャニーズのダンス番長屋良くんが両足に別人格を宿らせた驚異のダンス",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 8842,
-          "title": "森高千里の「ユートピア」を聴いて理想郷というものについて考えてみた",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 9223,
-          "title": "Party Rockets 渡邉幸愛卒業ライブ",
+          "id": 9316,
+          "title": "平井美葉と振り返るハロプロの25年",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 9020,
-          "title": "井ノ原快彦に失恋し続ける",
+          "id": 9314,
+          "title": "平井美葉バースデーイベント2023",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 9011,
-          "title": "36歳になった渋谷すばるさんへ",
+          "id": 9311,
+          "title": "弓桁朱琴へと続く？「赤」の後日談",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -77,34 +78,34 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-29T23:28:42.649355+00:00",
-  "last_success": "2026-12-29T23:28:42.649355+00:00",
+  "run_at": "2026-12-30T06:05:34.010383+00:00",
+  "last_success": "2026-12-30T06:05:34.010383+00:00",
   "registered_sources": 2634,
   "sources": {
-    "active": 269,
-    "complete": 144,
+    "active": 271,
+    "complete": 148,
     "limited": 62,
     "unavailable": 22,
-    "unstarted": 2137
+    "unstarted": 2131
   },
   "articles": {
-    "deferred_pending": 363,
-    "excluded": 1245,
+    "deferred_pending": 367,
+    "excluded": 1266,
     "pending": 91,
-    "published": 136,
+    "published": 137,
     "queued": 28,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 282,
-    "staged": 7073,
-    "uncertain": 43
+    "retry": 283,
+    "staged": 7184,
+    "uncertain": 44
   },
-  "cumulative_discovered": 2245,
-  "cumulative_unique_urls_detected": 9318,
-  "cumulative_reviewed": 1923,
-  "cumulative_duplicates": 6104,
-  "approved_for_automatic_publication": 136,
+  "cumulative_discovered": 2273,
+  "cumulative_unique_urls_detected": 9457,
+  "cumulative_reviewed": 1950,
+  "cumulative_duplicates": 6201,
+  "approved_for_automatic_publication": 137,
   "published_in_catalog": 207,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
@@ -112,8 +113,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 238,
-      "attempts": 238
+      "successes": 242,
+      "attempts": 242
     },
     {
       "medium": "blogger",
@@ -127,8 +128,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 402,
-      "attempts": 415
+      "successes": 406,
+      "attempts": 419
     },
     {
       "medium": "livedoor",
@@ -137,13 +138,13 @@
     },
     {
       "medium": "note",
-      "successes": 233,
-      "attempts": 234
+      "successes": 236,
+      "attempts": 237
     },
     {
       "medium": "publisher",
-      "successes": 123,
-      "attempts": 378
+      "successes": 126,
+      "attempts": 384
     },
     {
       "medium": "website",
@@ -157,6 +158,27 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-db177e9dfb6a8080",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-30T06:05:34.010383+00:00",
+      "next": "2027-02-13T06:05:34.010383+00:00"
+    },
+    {
+      "id": "writer-8dca528eacd5740b",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-30T06:05:34.010383+00:00",
+      "next": "2027-02-13T06:05:34.010383+00:00"
+    },
+    {
+      "id": "writer-b20a4d40d8b6432b",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-30T06:05:34.010383+00:00",
+      "next": "2027-02-13T06:05:34.010383+00:00"
+    },
     {
       "id": "writer-874e5b34ceefd2c8",
       "medium": "publisher",
@@ -240,27 +262,6 @@
       "error": "HTTP 404",
       "last": "2026-12-28T06:06:54.872432+00:00",
       "next": "2027-02-11T06:06:54.872432+00:00"
-    },
-    {
-      "id": "writer-d55b96361218af1c",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-27T22:08:15.539627+00:00",
-      "next": "2027-02-10T22:08:15.539627+00:00"
-    },
-    {
-      "id": "writer-67ea8f60f9f019b8",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-27T13:02:08.087697+00:00",
-      "next": "2027-02-10T13:02:08.087697+00:00"
-    },
-    {
-      "id": "writer-ab899bf9ce651fe8",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-27T05:32:38.717671+00:00",
-      "next": "2027-02-10T05:32:38.717671+00:00"
     }
   ],
   "recent_article_errors": [
@@ -339,12 +340,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 17,
-    "new_urls_staged": 92,
+    "duplicates": 97,
     "listing_successes": 14,
-    "duplicates": 87,
+    "new_urls_staged": 139,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 14,
+    "metadata_person_candidates": 21,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
