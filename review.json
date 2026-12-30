@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 20,
       "B": 211,
-      "C": 522
+      "C": 527
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -60,61 +60,61 @@
       ],
       "C": [
         {
+          "id": 9472,
+          "title": "【目黒蓮公称185cm】日本人男性の身長階層図180cm〜189cm「高身長」領域妄想分析",
+          "classification": "non_commentary_or_reference"
+        },
+        {
+          "id": 9464,
+          "title": "身長170cmの男性芸能人・アニメキャラ一覧で主人公の証説を検証｜長友佑都、前園真聖",
+          "classification": "no_established_person_subject"
+        },
+        {
           "id": 8346,
           "title": "「結婚するなら彼女だと決めて」19歳で夫から“猛アタック”、ドラマ主演で高校退学、中森明菜と大人気作に…60歳になった安田成美の「無双時代」",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 8313,
-          "title": "前田敦子のコメントの違和感",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 7982,
-          "title": "SHOW-WA『タイムマシンはいらない』秋元康がプロデュースする男性6人組の初アルバムはグループサウンズ meets ムード歌謡!",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-30T06:06:08.227793+00:00",
-  "last_success": "2026-12-30T06:06:08.227793+00:00",
-  "registered_sources": 2634,
+  "run_at": "2026-12-30T14:08:47.034544+00:00",
+  "last_success": "2026-12-30T14:08:47.034544+00:00",
+  "registered_sources": 2648,
   "sources": {
-    "active": 271,
-    "complete": 148,
+    "active": 273,
+    "complete": 152,
     "limited": 62,
     "unavailable": 22,
-    "unstarted": 2131
+    "unstarted": 2139
   },
   "articles": {
-    "deferred_pending": 367,
-    "excluded": 1276,
+    "deferred_pending": 369,
+    "excluded": 1292,
     "pending": 91,
     "published": 137,
-    "queued": 5,
+    "queued": 12,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 296,
-    "staged": 7184,
+    "retry": 299,
+    "staged": 7234,
     "uncertain": 44
   },
-  "cumulative_discovered": 2273,
-  "cumulative_unique_urls_detected": 9457,
-  "cumulative_reviewed": 1960,
-  "cumulative_duplicates": 6201,
+  "cumulative_discovered": 2301,
+  "cumulative_unique_urls_detected": 9535,
+  "cumulative_reviewed": 1978,
+  "cumulative_duplicates": 6328,
   "approved_for_automatic_publication": 137,
-  "published_in_catalog": 207,
+  "published_in_catalog": 208,
   "pending_in_central_queue": 120,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 229,
+  "catalog_import_cursor": 230,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 242,
-      "attempts": 242
+      "successes": 246,
+      "attempts": 246
     },
     {
       "medium": "blogger",
@@ -128,8 +128,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 406,
-      "attempts": 419
+      "successes": 410,
+      "attempts": 423
     },
     {
       "medium": "livedoor",
@@ -138,13 +138,13 @@
     },
     {
       "medium": "note",
-      "successes": 236,
-      "attempts": 237
+      "successes": 238,
+      "attempts": 239
     },
     {
       "medium": "publisher",
-      "successes": 126,
-      "attempts": 384
+      "successes": 129,
+      "attempts": 390
     },
     {
       "medium": "website",
@@ -158,6 +158,27 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-1c16db217bc1af37",
+      "medium": "publisher",
+      "error": "invalid or oversized sitemap",
+      "last": "2026-12-30T14:07:41.319107+00:00",
+      "next": "2026-12-31T02:07:41.319107+00:00"
+    },
+    {
+      "id": "writer-ff64a59f0ac9f754",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-30T14:07:41.319107+00:00",
+      "next": "2027-02-13T14:07:41.319107+00:00"
+    },
+    {
+      "id": "writer-e75fea46e1b5d0ad",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-30T14:07:41.319107+00:00",
+      "next": "2027-02-13T14:07:41.319107+00:00"
+    },
     {
       "id": "writer-db177e9dfb6a8080",
       "medium": "publisher",
@@ -241,89 +262,68 @@
       "error": "HTTP 403",
       "last": "2026-12-28T16:23:59.789906+00:00",
       "next": "2027-01-11T16:23:59.789906+00:00"
-    },
-    {
-      "id": "writer-32e49c31e7e61e08",
-      "medium": "note",
-      "error": "cross-publisher redirect",
-      "last": "2026-12-28T16:23:59.789906+00:00",
-      "next": "2026-12-28T22:23:59.789906+00:00"
-    },
-    {
-      "id": "writer-315a93ff13852f15",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-28T06:06:54.872432+00:00",
-      "next": "2027-02-11T06:06:54.872432+00:00"
-    },
-    {
-      "id": "writer-5cd0bcbff4f67657",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-28T06:06:54.872432+00:00",
-      "next": "2027-02-11T06:06:54.872432+00:00"
     }
   ],
   "recent_article_errors": [
     {
+      "author": "writer-e75fea46e1b5d0ad",
+      "url": "https://realsound.jp/movie/2018/08/post-240415.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-30T20:08:47.034544+00:00"
+    },
+    {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/110s27e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/114s28e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/117s29e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/121s30e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/135s34e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/164s42e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/186s47e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/194s49e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-b20a4d40d8b6432b",
       "url": "https://realsound.jp/tech/2019/12/post-454842.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-30T12:06:08.227793+00:00"
-    },
-    {
-      "author": "writer-b20a4d40d8b6432b",
-      "url": "https://realsound.jp/tech/2019/12/post-472127.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     }
   ],
   "note_sitemap": {
@@ -339,10 +339,12 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 41,
-    "reviewed": 10,
-    "excluded": 10,
-    "person_C": 1,
+    "unavailable": 26,
+    "reviewed": 18,
+    "excluded": 16,
+    "person_C": 5,
+    "pending": 0,
+    "deferred_pending": 2,
     "sources_with_listing_or_sitemap": 0
   }
 }
