@@ -9,7 +9,7 @@ from contextlib import closing
 from pathlib import Path
 
 from catalog import owned
-from feed import canonical, read, write
+from feed import article_state_exists, canonical, iter_article_rows, read, write
 
 
 def url_digest(url):
@@ -65,18 +65,8 @@ class CatalogIndex:
         if path.is_file() and path.stat().st_size:
             self.file = path.open('rb')
             self.mapping = mmap.mmap(self.file.fileno(), 0, access=mmap.ACCESS_READ)
-        elif (root / 'state/articles.json').exists():
-            # Bootstrap older checkouts. The persisted format is one object per line.
-            with (root / 'state/articles.json').open(encoding='utf-8') as stream:
-                first = stream.readline()
-                second = stream.readline()
-                if first.strip() == '[' and second.lstrip().startswith('{') and len(second) > 2:
-                    from itertools import chain
-                    rows = (json.loads(line.rstrip().removesuffix(',')) for line in chain([second], stream)
-                            if line.lstrip().startswith('{'))
-                    self._bootstrap(rows)
-                else:
-                    self._bootstrap(json.loads(first + second + stream.read()))
+        elif article_state_exists(root / 'state/articles.json'):
+            self._bootstrap(iter_article_rows(root / 'state/articles.json'))
 
     def _bootstrap(self, rows):
         stats = collections.defaultdict(collections.Counter)

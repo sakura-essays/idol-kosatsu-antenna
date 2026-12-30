@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 from archive_catalog import record_body_key
 from catalog import norm
-from feed import ROOT, canonical, read
+from feed import ROOT, canonical, iter_article_rows, read
 from network import Deferred, PublicNetwork
 
 FLIGHT = re.compile(r'<script(?: [^>]*)?>self\.__next_f\.push\((.*?)\)</script>', re.S)
@@ -81,22 +81,18 @@ def existing_snapshot():
     counts = collections.Counter()
     authors = collections.defaultdict(set)
     oldest = collections.Counter()
-    with (ROOT/'state/articles.json').open(encoding='utf8') as stream:
-        for line in stream:
-            if not line.startswith('{'):
-                continue
-            row = json.loads(line.rstrip().removesuffix(','))
-            url = canonical(row['url'])
-            urls.add(url)
-            if match := ARTICLE.fullmatch(url):
-                keys.add(match[0].rsplit('/', 1)[-1])
-            if key := record_body_key(row):
-                fingerprints.add(key)
-            if row.get('status') == 'published':
-                for g in row.get('group_ids', ()):
-                    counts[g] += 1
-                    authors[g].add(row['author_id'])
-                    oldest[g] += (row.get('published_at') or '')[:4] < '2020'
+    for row in iter_article_rows(ROOT/'state/articles.json'):
+        url = canonical(row['url'])
+        urls.add(url)
+        if match := ARTICLE.fullmatch(url):
+            keys.add(match[0].rsplit('/', 1)[-1])
+        if key := record_body_key(row):
+            fingerprints.add(key)
+        if row.get('status') == 'published':
+            for g in row.get('group_ids', ()):
+                counts[g] += 1
+                authors[g].add(row['author_id'])
+                oldest[g] += (row.get('published_at') or '')[:4] < '2020'
     for name in ('manual_articles', 'moderation', 'editorial-review'):
         rows = read(ROOT/f'config/{name}.json', [])
         values = (rows if name == 'editorial-review' else

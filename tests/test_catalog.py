@@ -52,13 +52,41 @@ class CatalogTests(unittest.TestCase):
     self.assertEqual(run(),2)
    after=read(p/'state/articles.json',[]);self.assertEqual({a['url'] for a in initial},{a['url'] for a in after});self.assertTrue(all(a['status']=='published' for a in after))
  def test_article_state_compact_roundtrip(self):
+  import gzip
+  from feed import write,iter_article_rows
+  with tempfile.TemporaryDirectory() as tmp:
+   path=pathlib.Path(tmp)/'state'/'articles.json';path.parent.mkdir()
+   rows=[{'title':'記事','editorial':{'class':'A'},'metadata':{'score':3,'flags':[True,None]}},{'title':'別記事'}]
+   path.write_text(json.dumps(rows,ensure_ascii=False,indent=2),encoding='utf-8')
+   self.assertEqual(read(path,[]),rows)
+   write(path,rows)
+   self.assertFalse(path.exists())
+   compressed=path.with_suffix('.json.gz')
+   before=compressed.read_bytes()
+   self.assertEqual(read(path,[]),rows)
+   self.assertEqual(list(iter_article_rows(path)),rows)
+   self.assertEqual(len(gzip.decompress(before).decode().splitlines()),4)
+   write(path,rows)
+   self.assertEqual(compressed.read_bytes(),before)
+   write(path,[])
+   self.assertEqual(read(path,[]),[])
+ def test_article_state_corruption_does_not_silently_reset(self):
+  import gzip
+  from feed import iter_article_rows
+  with tempfile.TemporaryDirectory() as tmp:
+   path=pathlib.Path(tmp)/'state'/'articles.json';path.parent.mkdir()
+   path.write_text('[{"title":"legacy"}]')
+   path.with_suffix('.json.gz').write_bytes(gzip.compress(b'[\n{"title":"new"}\n'))
+   with self.assertRaises(ValueError):list(iter_article_rows(path))
+   with self.assertRaises(ValueError):read(path,[])
+ def test_article_state_failed_write_preserves_legacy(self):
   from feed import write
   with tempfile.TemporaryDirectory() as tmp:
-   path=pathlib.Path(tmp)/'state'/'articles.json'
-   rows=[{'title':'記事','editorial':{'class':'A'}},{'title':'別記事'}]
-   write(path,rows)
-   self.assertEqual(read(path,[]),rows)
-   self.assertEqual(len(path.read_text().splitlines()),4)
+   path=pathlib.Path(tmp)/'state'/'articles.json';path.parent.mkdir()
+   path.write_text('[{"title":"legacy"}]')
+   with self.assertRaises(TypeError):write(path,[{'invalid': object()}])
+   self.assertEqual(read(path,[]),[{'title':'legacy'}])
+   self.assertFalse(path.with_suffix('.json.gz.tmp').exists())
  def test_publication_has_valid_identifiers(self):
   rows,_,_=load_catalog();self.assertEqual(len({a['url'] for a in rows}),len(rows))
   for a in rows:

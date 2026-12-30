@@ -32,7 +32,7 @@ python scripts/build.py
 |`config/group-colors.json`|表示用のグループ色、旧名の色、女性・男性・横断の絞り込み用設定|
 |`config/pickups.json`|本文を読み選考したURLと紹介文。初期は空|
 |`config/candidates.json`|初期候補。公開フィードと記事を再判定|
-|`state/articles.json`|蓄積メタデータ。本文は含めない|
+|`state/articles.json.gz`|蓄積メタデータ（可逆gzip圧縮）。本文は含めない。旧JSONは自動移行|
 |`state/review.json`|明示的な手動確認案件|
 |`state/status.json`|直近の取得成否|
 |`web/`|画面編集元|

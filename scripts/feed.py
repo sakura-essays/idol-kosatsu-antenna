@@ -1,5 +1,5 @@
 """Feed utilities adapted from Sakura Essay Antenna (MIT); metadata only."""
-import datetime as dt, email.utils, html, http.client, ipaddress, json, pathlib, re, socket, unicodedata
+import datetime as dt, email.utils, html, http.client, ipaddress, gzip, json, pathlib, re, socket, unicodedata
 import urllib.request, urllib.error, urllib.parse, urllib.robotparser
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -8,25 +8,81 @@ UTC=dt.timezone.utc
 UA='IdolEssayAntenna/1.0 (+https://sakura-essays.github.io/idol-kosatsu-antenna/)'
 LIMIT=4_000_000
 
+def _article_state(path):
+    return path.name == 'articles.json' and path.parent.name == 'state'
+
+def _compressed_state(path):
+    return path.with_suffix(path.suffix + '.gz')
+
+def article_state_exists(path):
+    return _compressed_state(path).is_file() or path.is_file()
+
+def iter_article_rows(path):
+    """Read the lossless compact catalog, including pre-migration JSON."""
+    compressed = _compressed_state(path)
+    opener = gzip.open if compressed.is_file() else open
+    filename = compressed if compressed.is_file() else path
+    with opener(filename, 'rt', encoding='utf-8') as stream:
+        first = stream.readline()
+        second = stream.readline()
+        # The current format has exactly one compact object per line.
+        if first.strip() == '[' and second.startswith('{'):
+            from itertools import chain
+            previous_comma = None
+            for line in chain([second], stream):
+                line = line.rstrip()
+                if line == ']':
+                    if previous_comma or stream.read().strip():
+                        raise ValueError('Invalid catalog terminator')
+                    return
+                if previous_comma is False or not line.startswith('{'):
+                    raise ValueError('Invalid compact catalog row')
+                previous_comma = line.endswith(',')
+                row = json.loads(line.removesuffix(','))
+                if not isinstance(row, dict):
+                    raise ValueError('Invalid catalog row')
+                yield row
+            raise ValueError('Missing catalog terminator')
+        else:
+            rows = json.loads(first + second + stream.read())
+            if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+                raise ValueError('Expected an array of article objects')
+            yield from rows
+
 def read(path, default):
+    if _article_state(path):
+        return list(iter_article_rows(path)) if article_state_exists(path) else default
     return json.loads(path.read_text(encoding='utf-8')) if path.exists() else default
 
 def write(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp=path.with_suffix(path.suffix+'.tmp')
-    if path.name=='articles.json' and path.parent.name=='state' and isinstance(data,list):
-        # One article per line, still an ordinary JSON array. Avoid exceeding
-        # GitHub's per-file size limit as versioned decision metadata grows.
-        with temp.open('w',encoding='utf-8') as stream:
-            stream.write('[\n')
-            for i,row in enumerate(data):
-                if i:
-                    stream.write(',\n')
-                stream.write(json.dumps(row,ensure_ascii=False,separators=(',',':')))
-            stream.write('\n]\n')
+    if _article_state(path) and isinstance(data, list):
+        # Deterministic gzip preserves every metadata field. Replace only after
+        # the complete compressed snapshot is written; then remove legacy JSON.
+        compressed = _compressed_state(path)
+        temp = compressed.with_suffix(compressed.suffix + '.tmp')
+        try:
+            with temp.open('wb') as raw:
+                with gzip.GzipFile(filename='', fileobj=raw, mode='wb', mtime=0, compresslevel=6) as stream:
+                    stream.write(b'[\n')
+                    for i, row in enumerate(data):
+                        if i:
+                            stream.write(b',\n')
+                        stream.write(json.dumps(row,ensure_ascii=False,separators=(',',':')).encode('utf-8'))
+                    stream.write(b'\n]\n')
+            if temp.stat().st_size >= 90 * 1024 * 1024:
+                raise ValueError('Compressed article state reached 90 MiB; split before publishing')
+            compressed_size = temp.stat().st_size
+            if compressed_size >= 70 * 1024 * 1024:
+                print(f'::warning::Compressed article state is {compressed_size / 1024**2:.1f} MiB; plan sharding')
+            temp.replace(compressed)
+            path.unlink(missing_ok=True)
+        finally:
+            temp.unlink(missing_ok=True)
     else:
+        temp=path.with_suffix(path.suffix+'.tmp')
         temp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    temp.replace(path)
+        temp.replace(path)
 
 class Text(HTMLParser):
     def __init__(self): super().__init__(); self.parts=[];self.links=[];self.skip=0

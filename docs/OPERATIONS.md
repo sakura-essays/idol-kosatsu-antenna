@@ -49,7 +49,7 @@ noteの記事URLは共有・マガジン等のクエリを除去して正規化�
 
 `config/sources.json` の `publication_mode` は eligible / standard（新規の既定） / cautious / stopped。いずれも記事単位の関連性・創作判定を通す。standard は一般的な題名や混在日記を保留し、eligible は本文の強い主題根拠があればこの追加保留を解除できる。cautious はタイトルにも主題と考察・感想の形式を要求。自動昇格は行わない。旧 article_policy は履歴として残すが新しい判定では publication_mode を使う。
 
-`config/publication.json` の enabled=false で自動公開のみ停止できる。手動判断は独立して維持。自動非掲載は削除ではなく state/articles.json に記録する。復活は moderation.json に通常の確認済み承認を書く。
+`config/publication.json` の enabled=false で自動公開のみ停止できる。手動判断は独立して維持。自動非掲載は削除ではなく state/articles.json.gz に無損失圧縮して記録する。復活は moderation.json に通常の確認済み承認を書く。
 
 初回移行時点の全URLを backlog_urls に固定。過去記事は判定が published でも released_urls に入れるまで確認待ち。新着は同じ記事判定を通って自動公開。`python scripts/rejudge.py` でドライラン結果・無作為20件ずつ（固定シード）・書き手別/グループ別の候補件数を出す。元記事を照合し、検証したURLを released_urls に追加して段階移行する。件数上限が毎回動いて公開記事が入れ替わる方式ではない。
 
