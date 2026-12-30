@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 20,
-      "B": 211,
-      "C": 527
+      "B": 212,
+      "C": 545
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -78,43 +78,43 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-30T14:08:47.034544+00:00",
-  "last_success": "2026-12-30T14:08:47.034544+00:00",
+  "run_at": "2026-12-30T23:31:54.598944+00:00",
+  "last_success": "2026-12-30T23:31:54.598944+00:00",
   "registered_sources": 2648,
   "sources": {
-    "active": 273,
-    "complete": 152,
-    "limited": 62,
+    "active": 277,
+    "complete": 153,
+    "limited": 63,
     "unavailable": 22,
-    "unstarted": 2139
+    "unstarted": 2133
   },
   "articles": {
-    "deferred_pending": 369,
-    "excluded": 1292,
+    "deferred_pending": 373,
+    "excluded": 1310,
     "pending": 91,
-    "published": 137,
-    "queued": 12,
+    "published": 140,
+    "queued": 4,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 299,
-    "staged": 7234,
-    "uncertain": 44
+    "retry": 309,
+    "staged": 7329,
+    "uncertain": 45
   },
-  "cumulative_discovered": 2301,
-  "cumulative_unique_urls_detected": 9535,
-  "cumulative_reviewed": 1978,
-  "cumulative_duplicates": 6328,
-  "approved_for_automatic_publication": 137,
+  "cumulative_discovered": 2329,
+  "cumulative_unique_urls_detected": 9658,
+  "cumulative_reviewed": 2004,
+  "cumulative_duplicates": 6380,
+  "approved_for_automatic_publication": 140,
   "published_in_catalog": 208,
-  "pending_in_central_queue": 120,
+  "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
   "catalog_import_cursor": 230,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 246,
-      "attempts": 246
+      "successes": 250,
+      "attempts": 250
     },
     {
       "medium": "blogger",
@@ -128,8 +128,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 410,
-      "attempts": 423
+      "successes": 414,
+      "attempts": 427
     },
     {
       "medium": "livedoor",
@@ -138,18 +138,18 @@
     },
     {
       "medium": "note",
-      "successes": 238,
-      "attempts": 239
+      "successes": 240,
+      "attempts": 241
     },
     {
       "medium": "publisher",
-      "successes": 129,
-      "attempts": 390
+      "successes": 131,
+      "attempts": 393
     },
     {
       "medium": "website",
-      "successes": 15,
-      "attempts": 28
+      "successes": 16,
+      "attempts": 30
     },
     {
       "medium": "wordpress",
@@ -158,6 +158,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-42410286f4895c1a",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-30T23:31:30.346030+00:00",
+      "next": "2026-12-31T11:31:30.346030+00:00"
+    },
+    {
+      "id": "arashi-8465d2c713ea2eeb",
+      "medium": "website",
+      "error": "HTTP 404",
+      "last": "2026-12-30T23:31:30.346030+00:00",
+      "next": "2026-12-30T23:31:30.346030+00:00"
+    },
     {
       "id": "writer-1c16db217bc1af37",
       "medium": "publisher",
@@ -248,20 +262,6 @@
       "error": "HTTP 404",
       "last": "2026-12-29T01:46:58.281759+00:00",
       "next": "2026-12-29T01:46:58.281759+00:00"
-    },
-    {
-      "id": "writer-4cc045298743eb6e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-29T01:46:58.281759+00:00",
-      "next": "2026-12-29T07:46:58.281759+00:00"
-    },
-    {
-      "id": "starto-7f24e0451eba9188",
-      "medium": "website",
-      "error": "HTTP 403",
-      "last": "2026-12-28T16:23:59.789906+00:00",
-      "next": "2027-01-11T16:23:59.789906+00:00"
     }
   ],
   "recent_article_errors": [
@@ -269,60 +269,60 @@
       "author": "writer-e75fea46e1b5d0ad",
       "url": "https://realsound.jp/movie/2018/08/post-240415.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-30T20:08:47.034544+00:00"
+      "next": "2026-12-31T11:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/68s16e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/71s17e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/75s18e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/84s20e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/89s21e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/97s23e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/101s24e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/106s26e.htm",
+      "reason": "original article URL unverified",
+      "next": "2026-12-31T05:31:54.598944+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/110s27e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/114s28e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/117s29e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/121s30e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/135s34e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/164s42e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/186s47e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/194s49e.htm",
-      "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
-    },
-    {
-      "author": "writer-b20a4d40d8b6432b",
-      "url": "https://realsound.jp/tech/2019/12/post-454842.html",
-      "reason": "publisher byline unavailable",
       "next": "2026-12-31T02:08:47.034544+00:00"
     }
   ],
@@ -340,11 +340,14 @@
   "this_run": {
     "central_person_candidates": 0,
     "unavailable": 26,
-    "reviewed": 18,
-    "excluded": 16,
-    "person_C": 5,
+    "reviewed": 26,
+    "excluded": 18,
+    "person_C": 18,
     "pending": 0,
-    "deferred_pending": 2,
+    "deferred_pending": 4,
+    "published": 3,
+    "person_B": 1,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }

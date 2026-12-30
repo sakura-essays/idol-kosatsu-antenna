@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 20,
       "B": 211,
-      "C": 522
+      "C": 527
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -60,61 +60,61 @@
       ],
       "C": [
         {
+          "id": 9472,
+          "title": "【目黒蓮公称185cm】日本人男性の身長階層図180cm〜189cm「高身長」領域妄想分析",
+          "classification": "non_commentary_or_reference"
+        },
+        {
+          "id": 9464,
+          "title": "身長170cmの男性芸能人・アニメキャラ一覧で主人公の証説を検証｜長友佑都、前園真聖",
+          "classification": "no_established_person_subject"
+        },
+        {
           "id": 8346,
           "title": "「結婚するなら彼女だと決めて」19歳で夫から“猛アタック”、ドラマ主演で高校退学、中森明菜と大人気作に…60歳になった安田成美の「無双時代」",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 8313,
-          "title": "前田敦子のコメントの違和感",
-          "classification": "non_commentary_or_reference"
-        },
-        {
-          "id": 7982,
-          "title": "SHOW-WA『タイムマシンはいらない』秋元康がプロデュースする男性6人組の初アルバムはグループサウンズ meets ムード歌謡!",
           "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-30T14:07:41.319107+00:00",
-  "last_success": "2026-12-30T14:07:41.319107+00:00",
+  "run_at": "2026-12-30T23:31:30.346030+00:00",
+  "last_success": "2026-12-30T23:31:30.346030+00:00",
   "registered_sources": 2648,
   "sources": {
-    "active": 273,
-    "complete": 152,
-    "limited": 62,
+    "active": 277,
+    "complete": 153,
+    "limited": 63,
     "unavailable": 22,
-    "unstarted": 2139
+    "unstarted": 2133
   },
   "articles": {
-    "deferred_pending": 367,
-    "excluded": 1276,
+    "deferred_pending": 369,
+    "excluded": 1292,
     "pending": 91,
     "published": 137,
-    "queued": 33,
+    "queued": 40,
     "recent": 44,
     "redirect": 12,
     "reference": 1,
-    "retry": 296,
-    "staged": 7234,
+    "retry": 299,
+    "staged": 7329,
     "uncertain": 44
   },
-  "cumulative_discovered": 2301,
-  "cumulative_unique_urls_detected": 9535,
-  "cumulative_reviewed": 1960,
-  "cumulative_duplicates": 6328,
+  "cumulative_discovered": 2329,
+  "cumulative_unique_urls_detected": 9658,
+  "cumulative_reviewed": 1978,
+  "cumulative_duplicates": 6380,
   "approved_for_automatic_publication": 137,
   "published_in_catalog": 208,
-  "pending_in_central_queue": 120,
+  "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
   "catalog_import_cursor": 230,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 246,
-      "attempts": 246
+      "successes": 250,
+      "attempts": 250
     },
     {
       "medium": "blogger",
@@ -128,8 +128,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 410,
-      "attempts": 423
+      "successes": 414,
+      "attempts": 427
     },
     {
       "medium": "livedoor",
@@ -138,18 +138,18 @@
     },
     {
       "medium": "note",
-      "successes": 238,
-      "attempts": 239
+      "successes": 240,
+      "attempts": 241
     },
     {
       "medium": "publisher",
-      "successes": 129,
-      "attempts": 390
+      "successes": 131,
+      "attempts": 393
     },
     {
       "medium": "website",
-      "successes": 15,
-      "attempts": 28
+      "successes": 16,
+      "attempts": 30
     },
     {
       "medium": "wordpress",
@@ -158,6 +158,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-42410286f4895c1a",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-30T23:31:30.346030+00:00",
+      "next": "2026-12-31T11:31:30.346030+00:00"
+    },
+    {
+      "id": "arashi-8465d2c713ea2eeb",
+      "medium": "website",
+      "error": "HTTP 404",
+      "last": "2026-12-30T23:31:30.346030+00:00",
+      "next": "2026-12-30T23:31:30.346030+00:00"
+    },
     {
       "id": "writer-1c16db217bc1af37",
       "medium": "publisher",
@@ -248,82 +262,68 @@
       "error": "HTTP 404",
       "last": "2026-12-29T01:46:58.281759+00:00",
       "next": "2026-12-29T01:46:58.281759+00:00"
-    },
-    {
-      "id": "writer-4cc045298743eb6e",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-29T01:46:58.281759+00:00",
-      "next": "2026-12-29T07:46:58.281759+00:00"
-    },
-    {
-      "id": "starto-7f24e0451eba9188",
-      "medium": "website",
-      "error": "HTTP 403",
-      "last": "2026-12-28T16:23:59.789906+00:00",
-      "next": "2027-01-11T16:23:59.789906+00:00"
     }
   ],
   "recent_article_errors": [
     {
+      "author": "writer-e75fea46e1b5d0ad",
+      "url": "https://realsound.jp/movie/2018/08/post-240415.html",
+      "reason": "publisher byline unavailable",
+      "next": "2026-12-30T20:08:47.034544+00:00"
+    },
+    {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/110s27e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/114s28e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/117s29e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/121s30e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/135s34e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/164s42e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/186s47e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/194s49e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     },
     {
       "author": "writer-b20a4d40d8b6432b",
       "url": "https://realsound.jp/tech/2019/12/post-454842.html",
       "reason": "publisher byline unavailable",
-      "next": "2026-12-30T12:06:08.227793+00:00"
-    },
-    {
-      "author": "writer-b20a4d40d8b6432b",
-      "url": "https://realsound.jp/tech/2019/12/post-472127.html",
-      "reason": "publisher byline unavailable",
-      "next": "2026-12-30T12:06:08.227793+00:00"
+      "next": "2026-12-31T02:08:47.034544+00:00"
     }
   ],
   "note_sitemap": {
@@ -339,13 +339,13 @@
   },
   "this_run": {
     "sources_selected": 9,
-    "listing_attempts": 16,
-    "duplicates": 127,
+    "listing_attempts": 15,
+    "new_urls_staged": 123,
     "listing_successes": 13,
-    "new_urls_staged": 78,
+    "duplicates": 52,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 18,
+    "metadata_person_candidates": 0,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
