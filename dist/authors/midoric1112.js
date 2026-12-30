@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["8b8c753d7501af2245fb","https://note.com/midoric1112/n/nb6865f6eb1cf","ライブに行けなくて寂しいから、日髙竜太くんの弾き語り動画で心をひたひたにする","midoric1112","2020-11-27T12:00:47+00:00",[],[],[],["culture"],["member"],null,null,null,["idol-person-ca11d8dc4caf44"],null,null,null,null,"A"]];

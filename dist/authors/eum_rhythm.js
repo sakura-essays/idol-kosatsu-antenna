@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["0759e694471c3bc0e71c","https://note.com/eum_rhythm/n/ne8d2bc824a61","もう一度、LDHに惹かれた日。きっかけは、小波津志の歌声だった──","eum_rhythm","2025-04-29T08:37:25+00:00",["snowman"],[],[],["starto"],["member"],null,null,null,["idol-person-5fe0b87a026ecf"],null,null,null,null,"A"]];

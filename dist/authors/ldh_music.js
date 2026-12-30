@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["337ae4fc24d414c0a308","https://note.com/ldh_music/n/n6cfd89f3c4c3","【BALLISTIK BOYZ】深堀未来が語る「ツマトリソウ」制作秘話！","ldh_music","2026-12-24T08:01:03+00:00",[],[],[],["culture"],["member"],null,null,null,["idol-person-7e54134ba13039"],null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["5e915c0f793323c3e7bf","https://note.com/crisp_moose89/n/ndcb2070e49d5","Hey! Say! JUMPが教えてくれた。推し活！それは生き活！！","crisp_moose89","2026-11-12T12:55:44+00:00",["hey-say-jump"],["yamada-ryosuke"],[],["starto"],[],null,null,null,null,null,null,null,null,"A"]];

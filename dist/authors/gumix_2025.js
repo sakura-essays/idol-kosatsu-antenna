@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["fdbfecc9e4c57b13310e","https://note.com/gumix_2025/n/n013fdd5ea7da","50代、好きなことをあきらめない。mokaの挑戦記録","gumix_2025","2026-10-27T14:39:39+00:00",["kis-my-ft2","seventeen"],["kitayama-hiromitsu"],[],["kpop","starto"],[],null,null,null,null,null,null,null,null,"A"]];

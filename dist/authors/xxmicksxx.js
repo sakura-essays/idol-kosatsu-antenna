@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["a649c6175d4192fe3e26","https://note.com/xxmicksxx/n/nba6ff45955c3","はじめて深堀未来くんに会ったときの話。","xxmicksxx","2021-09-13T13:54:43+00:00",[],[],[],["culture"],["member"],null,null,null,["idol-person-7e54134ba13039"],null,null,null,null,"A"]];
