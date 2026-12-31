@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 20,
-      "B": 213,
-      "C": 572
+      "A": 21,
+      "B": 219,
+      "C": 582
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -20,11 +20,17 @@
       "inaba-atsuko": 1,
       "p-7371819e5ecdf01794": 1,
       "p-9f1b71dda422a8768d": 1,
+      "hara-yoshitaka": 1,
       "historical-1e84ebd6233338cf": 1,
       "yara-tomoyuki": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 9898,
+          "title": "timelesz 原嘉孝のジュニア時代を『素顔4』まで巻き戻してたどる。「心の火」をともし続けたジュニアの時間",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 9265,
           "title": "平井美葉バースデーイベント2026",
@@ -34,31 +40,31 @@
           "id": 9013,
           "title": "買ってよかった！「渋谷すばる LIVE TOUR 2016 歌」",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 8912,
-          "title": "2019/3/8 屋良朝幸主演Broadway Showcase VOL. 3 ミュージカル「Red Hot and COLE」ジャニーズのダンス番長屋良くんが両足に別人格を宿らせた驚異のダンス",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 9316,
-          "title": "平井美葉と振り返るハロプロの25年",
+          "id": 9967,
+          "title": "選挙特番を録画するヲタになるとはー小山慶一郎ー",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 9314,
-          "title": "平井美葉バースデーイベント2023",
+          "id": 9966,
+          "title": "世界の勝ち組第1位は山口達也の奥さん",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 9311,
-          "title": "弓桁朱琴へと続く？「赤」の後日談",
+          "id": 9964,
+          "title": "堂本光一さんに学ぶブスの方程式",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
       "C": [
+        {
+          "id": 9956,
+          "title": "こぶしイベント！上國料ご褒美ソロ！モー娘。'16生物のお時間、研修生リハーサル映像！、モー娘。'16新メンバーお披露目！ MC：竹内朱莉・小野瑞歩【ハロ！ステ#199】",
+          "classification": "non_commentary_or_reference"
+        },
         {
           "id": 9472,
           "title": "【目黒蓮公称185cm】日本人男性の身長階層図180cm〜189cm「高身長」領域妄想分析",
@@ -68,44 +74,38 @@
           "id": 9464,
           "title": "身長170cmの男性芸能人・アニメキャラ一覧で主人公の証説を検証｜長友佑都、前園真聖",
           "classification": "no_established_person_subject"
-        },
-        {
-          "id": 8346,
-          "title": "「結婚するなら彼女だと決めて」19歳で夫から“猛アタック”、ドラマ主演で高校退学、中森明菜と大人気作に…60歳になった安田成美の「無双時代」",
-          "classification": "non_commentary_or_reference"
         }
       ]
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-31T14:21:41.809633+00:00",
-  "last_success": "2026-12-31T14:21:41.809633+00:00",
+  "run_at": "2026-12-31T23:28:03.109880+00:00",
+  "last_success": "2026-12-31T23:28:03.109880+00:00",
   "registered_sources": 2658,
   "sources": {
-    "active": 284,
-    "complete": 158,
-    "limited": 63,
+    "active": 288,
+    "complete": 159,
+    "limited": 64,
     "unavailable": 22,
-    "unstarted": 2131
+    "unstarted": 2125
   },
   "articles": {
-    "deferred_pending": 379,
-    "excluded": 1341,
+    "deferred_pending": 387,
+    "excluded": 1353,
     "pending": 91,
-    "published": 142,
-    "queued": 4,
-    "recent": 46,
+    "published": 144,
+    "recent": 49,
     "redirect": 22,
     "reference": 1,
-    "retry": 313,
-    "staged": 7481,
-    "uncertain": 46
+    "retry": 319,
+    "staged": 7554,
+    "uncertain": 47
   },
-  "cumulative_discovered": 2385,
-  "cumulative_unique_urls_detected": 9866,
-  "cumulative_reviewed": 2046,
-  "cumulative_duplicates": 6480,
-  "approved_for_automatic_publication": 142,
+  "cumulative_discovered": 2413,
+  "cumulative_unique_urls_detected": 9967,
+  "cumulative_reviewed": 2072,
+  "cumulative_duplicates": 6529,
+  "approved_for_automatic_publication": 144,
   "published_in_catalog": 213,
   "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
@@ -113,8 +113,8 @@
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 258,
-      "attempts": 258
+      "successes": 262,
+      "attempts": 262
     },
     {
       "medium": "blogger",
@@ -128,23 +128,23 @@
     },
     {
       "medium": "hatena",
-      "successes": 424,
-      "attempts": 437
+      "successes": 428,
+      "attempts": 441
     },
     {
       "medium": "livedoor",
-      "successes": 8,
-      "attempts": 10
+      "successes": 10,
+      "attempts": 12
     },
     {
       "medium": "note",
-      "successes": 244,
-      "attempts": 245
+      "successes": 247,
+      "attempts": 248
     },
     {
       "medium": "publisher",
       "successes": 135,
-      "attempts": 399
+      "attempts": 402
     },
     {
       "medium": "website",
@@ -158,6 +158,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-0c2f12aa3e2f67b1",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-31T23:27:55.930721+00:00",
+      "next": "2027-01-01T11:27:55.930721+00:00"
+    },
+    {
+      "id": "writer-4cc50dcac62d758e",
+      "medium": "publisher",
+      "error": "public listing yielded no recognizable article or archive links",
+      "last": "2026-12-31T23:27:55.930721+00:00",
+      "next": "2027-01-01T11:27:55.930721+00:00"
+    },
     {
       "id": "arashi-ff89abc1b0af6fa6",
       "medium": "website",
@@ -248,20 +262,6 @@
       "error": "HTTP 404",
       "last": "2026-12-29T23:28:42.649355+00:00",
       "next": "2027-02-12T23:28:42.649355+00:00"
-    },
-    {
-      "id": "writer-64ee56935a23c510",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-29T14:54:27.041895+00:00",
-      "next": "2027-02-12T14:54:27.041895+00:00"
-    },
-    {
-      "id": "writer-5ea31eadc2d6068d",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-29T14:54:27.041895+00:00",
-      "next": "2027-02-12T14:54:27.041895+00:00"
     }
   ],
   "recent_article_errors": [
@@ -270,6 +270,18 @@
       "url": "https://realsound.jp/movie/2018/08/post-240415.html",
       "reason": "publisher byline unavailable",
       "next": "2027-01-01T14:21:41.809633+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/51s12e.htm",
+      "reason": "original article URL unverified",
+      "next": "2027-01-01T05:28:03.109880+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/63s15e.htm",
+      "reason": "original article URL unverified",
+      "next": "2027-01-01T05:28:03.109880+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -291,6 +303,12 @@
     },
     {
       "author": "writer-db177e9dfb6a8080",
+      "url": "https://www.scramble-egg.com/column/80s19e.htm",
+      "reason": "original article URL unverified",
+      "next": "2027-01-01T05:28:03.109880+00:00"
+    },
+    {
+      "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/84s20e.htm",
       "reason": "original article URL unverified",
       "next": "2027-01-01T02:21:41.809633+00:00"
@@ -306,24 +324,6 @@
       "url": "https://www.scramble-egg.com/column/97s23e.htm",
       "reason": "original article URL unverified",
       "next": "2027-01-01T02:21:41.809633+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/101s24e.htm",
-      "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/106s26e.htm",
-      "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/110s27e.htm",
-      "reason": "original article URL unverified",
-      "next": "2027-01-01T06:05:15.160259+00:00"
     }
   ],
   "note_sitemap": {
@@ -339,15 +339,18 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 26,
-    "new_urls_staged": 10,
-    "reviewed": 16,
-    "redirect": 10,
-    "excluded": 13,
-    "person_C": 10,
+    "unavailable": 30,
+    "reviewed": 26,
     "pending": 0,
-    "deferred_pending": 3,
-    "person_B": 1,
+    "deferred_pending": 8,
+    "person_B": 6,
+    "recent": 3,
+    "excluded": 12,
+    "person_C": 10,
+    "published": 2,
+    "person_A": 1,
+    "person_auto_approved": 1,
+    "uncertain": 1,
     "sources_with_listing_or_sitemap": 0
   }
 }
