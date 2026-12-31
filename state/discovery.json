@@ -3876,30 +3876,6 @@
   },
   "day": "2026-12-31",
   "dynamic_indexes": {
-    "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%BC%E3%82%BA%E4%BA%8B%E5%8B%99%E6%89%80?mode=new": {
-      "url": "https://note.com/tag/%E3%82%B8%E3%83%A3%E3%83%8B%E3%83%BC%E3%82%BA%E4%BA%8B%E5%8B%99%E6%89%80?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "ジャニーズ事務所"
-    },
-    "https://note.com/tag/%E3%81%8A%E9%9A%A3%E3%81%AE%E4%BA%8B%E5%8B%99%E6%89%80?mode=new": {
-      "url": "https://note.com/tag/%E3%81%8A%E9%9A%A3%E3%81%AE%E4%BA%8B%E5%8B%99%E6%89%80?mode=new",
-      "family": "starto",
-      "channel": "note-related-tag",
-      "term": "お隣の事務所"
-    },
-    "https://note.com/tag/event?mode=new": {
-      "url": "https://note.com/tag/event?mode=new",
-      "family": "jp-female",
-      "channel": "note-related-tag",
-      "term": "event"
-    },
-    "https://note.com/tag/idol?mode=new": {
-      "url": "https://note.com/tag/idol?mode=new",
-      "family": "sakamichi",
-      "channel": "note-related-tag",
-      "term": "idol"
-    },
     "https://note.com/tag/column?mode=new": {
       "url": "https://note.com/tag/column?mode=new",
       "family": "48",
@@ -4454,7 +4430,7 @@
     },
     "https://note.com/tag/%E5%8F%B0%E6%B9%BE%E6%97%85%E8%A1%8C?mode=new": {
       "url": "https://note.com/tag/%E5%8F%B0%E6%B9%BE%E6%97%85%E8%A1%8C?mode=new",
-      "family": "kpop",
+      "family": "bmsg",
       "channel": "note-related-tag",
       "term": "台湾旅行"
     },
@@ -4640,7 +4616,7 @@
     },
     "https://note.com/tag/%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88?mode=new": {
       "url": "https://note.com/tag/%E3%82%A2%E3%83%BC%E3%83%86%E3%82%A3%E3%82%B9%E3%83%88?mode=new",
-      "family": "jp-female",
+      "family": "sakamichi",
       "channel": "note-related-tag",
       "term": "アーティスト"
     },
@@ -4775,6 +4751,30 @@
       "family": "jp-male",
       "channel": "note-related-tag",
       "term": "energy"
+    },
+    "https://note.com/tag/LDH?mode=new": {
+      "url": "https://note.com/tag/LDH?mode=new",
+      "family": "bmsg",
+      "channel": "note-related-tag",
+      "term": "LDH"
+    },
+    "https://note.com/tag/%E4%BD%90%E8%97%A4%E4%BA%8C%E6%9C%97?mode=new": {
+      "url": "https://note.com/tag/%E4%BD%90%E8%97%A4%E4%BA%8C%E6%9C%97?mode=new",
+      "family": "bmsg",
+      "channel": "note-related-tag",
+      "term": "佐藤二朗"
+    },
+    "https://note.com/tag/%E6%9F%84%E6%9C%AC%E6%98%8E?mode=new": {
+      "url": "https://note.com/tag/%E6%9F%84%E6%9C%AC%E6%98%8E?mode=new",
+      "family": "bmsg",
+      "channel": "note-related-tag",
+      "term": "柄本明"
+    },
+    "https://note.com/tag/%E8%88%9E%E5%8F%B0%E6%8C%A8%E6%8B%B6?mode=new": {
+      "url": "https://note.com/tag/%E8%88%9E%E5%8F%B0%E6%8C%A8%E6%8B%B6?mode=new",
+      "family": "bmsg",
+      "channel": "note-related-tag",
+      "term": "舞台挨拶"
     }
   }
 }
