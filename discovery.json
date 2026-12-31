@@ -3,7 +3,7 @@
     "cumulative": {
       "A": 20,
       "B": 212,
-      "C": 545
+      "C": 562
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -78,43 +78,43 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2026-12-31T06:05:06.860090+00:00",
-  "last_success": "2026-12-31T06:05:06.860090+00:00",
-  "registered_sources": 2648,
+  "run_at": "2026-12-31T14:21:31.906520+00:00",
+  "last_success": "2026-12-31T14:21:31.906520+00:00",
+  "registered_sources": 2658,
   "sources": {
-    "active": 281,
-    "complete": 155,
+    "active": 284,
+    "complete": 158,
     "limited": 63,
     "unavailable": 22,
-    "unstarted": 2127
+    "unstarted": 2131
   },
   "articles": {
-    "deferred_pending": 373,
-    "excluded": 1310,
+    "deferred_pending": 376,
+    "excluded": 1328,
     "pending": 91,
-    "published": 140,
+    "published": 142,
     "queued": 32,
-    "recent": 44,
+    "recent": 46,
     "redirect": 12,
     "reference": 1,
-    "retry": 309,
-    "staged": 7440,
-    "uncertain": 45
+    "retry": 311,
+    "staged": 7471,
+    "uncertain": 46
   },
-  "cumulative_discovered": 2357,
-  "cumulative_unique_urls_detected": 9797,
-  "cumulative_reviewed": 2004,
-  "cumulative_duplicates": 6430,
-  "approved_for_automatic_publication": 140,
-  "published_in_catalog": 208,
+  "cumulative_discovered": 2385,
+  "cumulative_unique_urls_detected": 9856,
+  "cumulative_reviewed": 2030,
+  "cumulative_duplicates": 6480,
+  "approved_for_automatic_publication": 142,
+  "published_in_catalog": 213,
   "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 230,
+  "catalog_import_cursor": 235,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 254,
-      "attempts": 254
+      "successes": 258,
+      "attempts": 258
     },
     {
       "medium": "blogger",
@@ -128,8 +128,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 420,
-      "attempts": 433
+      "successes": 424,
+      "attempts": 437
     },
     {
       "medium": "livedoor",
@@ -138,18 +138,18 @@
     },
     {
       "medium": "note",
-      "successes": 242,
-      "attempts": 243
+      "successes": 244,
+      "attempts": 245
     },
     {
       "medium": "publisher",
-      "successes": 133,
-      "attempts": 396
+      "successes": 135,
+      "attempts": 399
     },
     {
       "medium": "website",
-      "successes": 16,
-      "attempts": 30
+      "successes": 17,
+      "attempts": 32
     },
     {
       "medium": "wordpress",
@@ -158,6 +158,20 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "arashi-ff89abc1b0af6fa6",
+      "medium": "website",
+      "error": "HTTP 404",
+      "last": "2026-12-31T14:21:31.906520+00:00",
+      "next": "2026-12-31T14:21:31.906520+00:00"
+    },
+    {
+      "id": "writer-54f436317d8e930e",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2026-12-31T14:21:31.906520+00:00",
+      "next": "2026-12-31T14:21:31.906520+00:00"
+    },
     {
       "id": "writer-8634ccb833f3f720",
       "medium": "publisher",
@@ -248,20 +262,6 @@
       "error": "HTTP 404",
       "last": "2026-12-29T14:54:27.041895+00:00",
       "next": "2027-02-12T14:54:27.041895+00:00"
-    },
-    {
-      "id": "writer-de446b60244e09f2",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-29T14:54:27.041895+00:00",
-      "next": "2027-02-12T14:54:27.041895+00:00"
-    },
-    {
-      "id": "writer-4ef32148bdc6f4b2",
-      "medium": "publisher",
-      "error": "invalid or oversized sitemap",
-      "last": "2026-12-29T01:46:58.281759+00:00",
-      "next": "2026-12-29T07:46:58.281759+00:00"
     }
   ],
   "recent_article_errors": [
@@ -323,7 +323,7 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/110s27e.htm",
       "reason": "original article URL unverified",
-      "next": "2026-12-31T02:08:47.034544+00:00"
+      "next": "2027-01-01T06:05:15.160259+00:00"
     }
   ],
   "note_sitemap": {
@@ -340,12 +340,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 15,
-    "new_urls_staged": 139,
+    "listing_successes": 13,
+    "new_urls_staged": 59,
     "duplicates": 50,
-    "listing_successes": 14,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 2,
+    "metadata_person_candidates": 10,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
