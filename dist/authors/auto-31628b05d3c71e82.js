@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["7871700d42ea945dad41","https://ameblo.jp/kirari-vip/entry-12988938033.html","2026年ありがとうございました","auto-31628b05d3c71e82","2026-12-30T02:08:27+00:00",["bigbang","shinee"],[],[],["kpop"],[],null,null,null,null,null,null,null,null,"A"]];

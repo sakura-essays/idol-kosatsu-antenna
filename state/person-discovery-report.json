@@ -1,11 +1,11 @@
 {
   "new_article_candidates": 40,
   "checked": 44,
-  "new_continuous_writers": 2,
-  "last_run": "2026-12-30T07:32:22.199087+00:00",
+  "new_continuous_writers": 1,
+  "last_run": "2026-12-31T07:35:12.174657+00:00",
   "people": 4955,
-  "searched_people": 154,
-  "unsearched_people": 4801,
+  "searched_people": 163,
+  "unsearched_people": 4792,
   "groups_in_taxonomy": 404,
   "groups_with_people": 248,
   "roster_coverage": {
@@ -259,14 +259,14 @@
     "max": 4
   },
   "statuses_cumulative": {
-    "published": 178,
-    "excluded": 671,
-    "closed": 471,
+    "published": 181,
+    "excluded": 697,
+    "closed": 477,
     "duplicate": 77,
     "reference": 1,
-    "pending": 285
+    "pending": 290
   },
-  "archives_pending": 86,
+  "archives_pending": 87,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -392,7 +392,7 @@
     {
       "name": "とも太郎",
       "url": "https://note.com/tomo72",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "キノ",
@@ -708,15 +708,85 @@
       "name": "翠",
       "url": "https://note.com/midoric1112",
       "continuous": false
+    },
+    {
+      "name": "雪見だいふく",
+      "url": "https://miohaco.hatenablog.com",
+      "continuous": false
+    },
+    {
+      "name": "mika imai",
+      "url": "https://note.com/glcutem",
+      "continuous": false
     }
   ],
   "person_articles_added": 1,
-  "archive_articles_added": 3,
+  "archive_articles_added": 1,
   "article_examples": [
     {
-      "url": "https://note.com/midoric1112/n/nb6865f6eb1cf",
-      "title": "ライブに行けなくて寂しいから、日髙竜太くんの弾き語り動画で心をひたひたにする",
-      "published_at": "2020-11-27T12:00:47+00:00",
+      "url": "https://miohaco.hatenablog.com/entry/2026/12/31/163553",
+      "title": "26年もうちょっと振り返り",
+      "published_at": "2026-12-31T07:35:53+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "B",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 1067,
+          "sentence_count": 32,
+          "interpretation_count": 2,
+          "observation_count": 0,
+          "information_count": 0,
+          "generic_reaction_count": 5,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-31T07:36:22.335981+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "248f9b5d1067614433185b37412645c55559010d1ce44f87bd7d29de45d2b1fd",
+        "body_hash": "1fbaa835fca9f2f3b5c605ebd7d591f6c93c52c99f5252be91020800a1fa907e",
+        "body_length": 1067,
+        "classification": {
+          "group_ids": [
+            "ebidan",
+            "timelesz"
+          ],
+          "category_ids": [
+            "jp-male",
+            "starto"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "ebidan",
+        "timelesz"
+      ],
+      "profile": "miohaco.hatenablog.com",
+      "first_seen_at": "2026-12-31T07:35:12.174657+00:00",
+      "discovery_channel": "hatena-group",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/glcutem/n/n330a3da4e104",
+      "title": "私とダンス〜私たち世代は井森美幸さんのダンスを笑えない〜",
+      "published_at": "2026-10-05T00:19:22+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -727,31 +797,90 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 7467,
-          "sentence_count": 281,
-          "interpretation_count": 24,
-          "observation_count": 12,
-          "information_count": 14,
-          "generic_reaction_count": 67,
+          "body_length": 1463,
+          "sentence_count": 41,
+          "interpretation_count": 6,
+          "observation_count": 3,
+          "information_count": 0,
+          "generic_reaction_count": 5,
           "own_analysis_count": 4,
-          "utility_count": 1,
+          "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-30T07:33:33.074899+00:00"
+          "judged_at": "2026-12-31T07:36:21.555527+00:00"
         },
         "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "42003531f436bf2edf46813c02b3c54bf0f552ba6c00319421d58fcc8b914020",
-        "body_hash": "bc3a66ed9eecfc606ee2eb135c4d039b47b006abb5e4172443f2f6fb133b8538",
-        "body_length": 7467,
+        "title_hash": "c031863ac9d3e5776382701fb049bad736e3e8aa7f93d5c0107ccf4dcbde0630",
+        "body_hash": "4c9e1a5000634dab0e68f6ce09c9e29f73070f504412999440dd914dae4e3a93",
+        "body_length": 1463,
+        "classification": {
+          "group_ids": [
+            "hello-project"
+          ],
+          "category_ids": [
+            "hello"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "imori-miyuki"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "hello-project"
+      ],
+      "profile": "note.com/glcutem",
+      "first_seen_at": "2026-12-31T07:35:12.174657+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "imori-miyuki"
+      ]
+    },
+    {
+      "url": "https://note.com/tomo72/n/n8fd2a5b2b561",
+      "title": "アイドルのエンタメも気分で楽しみたい",
+      "published_at": "2026-11-23T23:55:30+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 1120,
+          "sentence_count": 53,
+          "interpretation_count": 5,
+          "observation_count": 1,
+          "information_count": 0,
+          "generic_reaction_count": 2,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2026-12-31T07:36:36.702734+00:00"
+        },
+        "legacy_reason": "original_idol_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "ffb607576be2c26fac95ab187e6217f72857a3c74f62da1f240077aef3098a96",
+        "body_hash": "112310e9ffe08e4578287e86813730da6796c28eec894115bbb5dfc6efcc90a7",
+        "body_length": 1120,
         "classification": {
           "group_ids": [],
           "category_ids": [
             "culture"
           ],
           "member_ids": [],
-          "person_ids": [
-            "idol-person-ca11d8dc4caf44"
-          ],
+          "person_ids": [],
           "song_ids": []
         },
         "result": "published",
@@ -763,236 +892,58 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "note.com/midoric1112",
-      "first_seen_at": "2026-12-30T07:32:22.199087+00:00",
-      "discovery_channel": "note-person",
-      "discovery_people": [
-        "idol-person-ca11d8dc4caf44"
-      ]
-    },
-    {
-      "url": "https://note.com/ideal_mink6941/n/n472127b45786",
-      "title": "本当に突然ですが、松村北斗について語りたい",
-      "published_at": "2026-09-16T17:31:20+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1367,
-          "sentence_count": 38,
-          "interpretation_count": 6,
-          "observation_count": 5,
-          "information_count": 0,
-          "generic_reaction_count": 1,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-30T07:33:38.408246+00:00"
-        },
-        "legacy_reason": "original_person_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "db101ddb73a8df176d83db5627ce84a620ca715c9fd720cb3871a4c5eb0fb94f",
-        "body_hash": "cc998a06313e3bc3d8ce54c9389a2eb62ed8f008b5a4e0ad219cbb8587d47e90",
-        "body_length": 1367,
-        "classification": {
-          "group_ids": [
-            "sixtones"
-          ],
-          "category_ids": [
-            "starto"
-          ],
-          "member_ids": [
-            "matsumura-hokuto"
-          ],
-          "person_ids": [
-            "matsumura-hokuto"
-          ],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "sixtones"
-      ],
-      "profile": "note.com/ideal_mink6941",
-      "first_seen_at": "2026-12-02T03:07:12.812192+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yaneuranobass/n/n6148076e5744",
-      "title": "11月の振り返り。",
-      "published_at": "2026-11-27T08:34:20+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "B",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1260,
-          "sentence_count": 29,
-          "interpretation_count": 2,
-          "observation_count": 3,
-          "information_count": 7,
-          "generic_reaction_count": 2,
-          "own_analysis_count": 0,
-          "utility_count": 1,
-          "needs_recheck": false,
-          "judged_at": "2026-12-30T07:33:39.977781+00:00"
-        },
-        "legacy_reason": "original_idol_commentary",
-        "version": "eligibility-3.0",
-        "title_hash": "8ec37363b53e8e08153d347fb81ccbff802478087aaaebdef1f89d54cc4913c2",
-        "body_hash": "5145fd1bdf57fb7b79cfb1c80ae144caeb29c7f05c81ec6eb0a23da89eeac780",
-        "body_length": 1260,
-        "classification": {
-          "group_ids": [
-            "ini",
-            "sixtones"
-          ],
-          "category_ids": [
-            "jp-male",
-            "starto"
-          ],
-          "member_ids": [
-            "matsumura-hokuto"
-          ],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "ini",
-        "sixtones"
-      ],
-      "profile": "note.com/yaneuranobass",
-      "first_seen_at": "2026-12-03T03:25:58.839038+00:00",
-      "discovery_channel": "writer-feed",
-      "discovery_people": []
-    },
-    {
-      "url": "https://note.com/yaneuranobass/n/n027a4abad94e",
-      "title": "溢れ出した想いつのるだけで。",
-      "published_at": "2026-11-19T06:22:54+00:00",
-      "origin": "person",
-      "page_evidence": {
-        "editorial": {
-          "version": "editorial-1.0",
-          "class": "A",
-          "relevance": "related",
-          "eligibility": "yes",
-          "rule": "contextual_interpretation",
-          "confidence": "high",
-          "body_status": "public_body",
-          "body_length": 1014,
-          "sentence_count": 20,
-          "interpretation_count": 2,
-          "observation_count": 1,
-          "information_count": 0,
-          "generic_reaction_count": 4,
-          "own_analysis_count": 0,
-          "utility_count": 0,
-          "needs_recheck": false,
-          "judged_at": "2026-12-30T07:33:41.870960+00:00"
-        },
-        "legacy_reason": "insufficient_context",
-        "version": "eligibility-3.0",
-        "title_hash": "9ee8a67ae4b34bd2a3d9c95bbec3b435ce2885f5228e0a7ee67364f0edc39522",
-        "body_hash": "8d8335c49ede6ef33c741bf52acca98d393e3bf02f1e9a6914a053f9ef40a19e",
-        "body_length": 1014,
-        "classification": {
-          "group_ids": [
-            "ini",
-            "sixtones"
-          ],
-          "category_ids": [
-            "jp-male",
-            "starto"
-          ],
-          "member_ids": [
-            "matsumura-hokuto",
-            "tanaka-juri"
-          ],
-          "person_ids": [],
-          "song_ids": []
-        },
-        "result": "published",
-        "reason": "contextual_interpretation",
-        "origin": "page",
-        "truncated": false,
-        "person_subject_rule": 2,
-        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
-        "person_rule": 3
-      },
-      "group_ids": [
-        "ini",
-        "sixtones"
-      ],
-      "profile": "note.com/yaneuranobass",
-      "first_seen_at": "2026-12-03T03:25:58.839038+00:00",
+      "profile": "note.com/tomo72",
+      "first_seen_at": "2026-12-08T02:46:16.866593+00:00",
       "discovery_channel": "writer-feed",
       "discovery_people": []
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "翠",
-      "url": "https://note.com/midoric1112"
+      "name": "雪見だいふく",
+      "url": "https://miohaco.hatenablog.com"
+    },
+    {
+      "name": "mika imai",
+      "url": "https://note.com/glcutem"
     }
   ],
-  "new_writers": 1,
+  "new_writers": 2,
   "errors": {
-    "roster:HTTP 404": 7,
+    "roster:ValueError": 1,
+    "roster:HTTP 404": 8,
     "hatena-bookmark-person:Deferred": 1,
     "hatena-bookmark-person:ValueError": 1,
-    "hatena-bookmark-person:URLError": 1,
-    "ameba-person:ValueError": 1,
-    "article-link:RobotsDenied": 4
+    "hatena-bookmark-person:HTTP 403": 1,
+    "article-link:ValueError": 4,
+    "article-link:RobotsDenied": 2
   },
-  "error_count": 15,
+  "error_count": 18,
   "search_channels": {
     "note-person": {
       "requests": 9,
-      "links": 238
+      "links": 278
     },
     "ameba-person": {
       "requests": 6,
-      "links": 177
+      "links": 104
     },
     "hatena-bookmark-person": {
       "requests": 2,
-      "links": 4
+      "links": 2
+    },
+    "hatena-group": {
+      "requests": 1
     }
   },
   "groups_found": {
-    "sixtones": 3,
-    "ini": 2
+    "ebidan": 1,
+    "timelesz": 1,
+    "hello-project": 1
   },
   "media_found": {
-    "note": 4
+    "hatena": 1,
+    "note": 2
   },
-  "last_success": "2026-12-30T07:32:22.199087+00:00"
+  "last_success": "2026-12-31T07:35:12.174657+00:00"
 }

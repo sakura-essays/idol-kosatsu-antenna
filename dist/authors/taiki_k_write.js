@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["c56178e57fe7dd8014cc","https://note.com/taiki_k_write/n/n0c77d464918f","『音楽と髭達2026』でBE:FIRST「BRUCE WAYNE」に衝撃を受けた","taiki_k_write","2026-08-31T09:45:44+00:00",["be-first"],[],[],["jp-male"],[],null,null,null,null,null,null,null,null,"A"]];

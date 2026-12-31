@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["484b14cca9197419f5f0","https://note.com/shionori_1216/n/n64896b05cc3f","好きな曲5選〜思想編〜","shionori_1216","2026-11-30T16:42:44+00:00",["ebichu","equal-love","not-equal-me","tokisen"],[],[],["jp-female","stapla","stardust"],[],null,null,null,null,null,null,null,null,"A"]];

@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["da0bf904214c6eee6b4d","https://note.com/shiba710/n/ne0826990b71a","「MUSIC AWARDS JAPAN」ノミネート発表会に登壇してきました｜柴 那典","shiba710","2025-04-18T08:23:39+00:00",["aespa","fruits-zipper","number-i","xg"],[],[],["jp-female","jp-male","kpop"],[],null,null,null,null,null,null,null,null,"A"]];
