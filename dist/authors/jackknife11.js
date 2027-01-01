@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["369a66c6d73483582f38","https://note.com/jackknife11/n/n8f6adb3b6ad6","僕のハートは引っ越しできない","jackknife11","2026-12-30T21:12:14+00:00",["akb48"],[],[],["48"],[],null,null,null,null,null,null,null,null,"A"]];

@@ -1,11 +1,11 @@
 {
   "new_article_candidates": 40,
   "checked": 44,
-  "new_continuous_writers": 1,
-  "last_run": "2026-12-31T07:35:12.174657+00:00",
-  "people": 4955,
-  "searched_people": 163,
-  "unsearched_people": 4792,
+  "new_continuous_writers": 2,
+  "last_run": "2027-01-01T07:52:22.342360+00:00",
+  "people": 4958,
+  "searched_people": 173,
+  "unsearched_people": 4785,
   "groups_in_taxonomy": 404,
   "groups_with_people": 248,
   "roster_coverage": {
@@ -109,7 +109,7 @@
     "ilife": 2,
     "yosugala": 4,
     "appare": 9,
-    "linq": 43,
+    "linq": 46,
     "fishbowl": 10,
     "ringwanderung": 7,
     "title-mitei": 8,
@@ -259,14 +259,14 @@
     "max": 4
   },
   "statuses_cumulative": {
-    "published": 181,
-    "excluded": 697,
-    "closed": 477,
+    "published": 187,
+    "excluded": 720,
+    "closed": 481,
     "duplicate": 77,
     "reference": 1,
-    "pending": 290
+    "pending": 297
   },
-  "archives_pending": 87,
+  "archives_pending": 91,
   "articles_reconfirmed": 0,
   "verified_person_writers": [
     {
@@ -452,12 +452,12 @@
     {
       "name": "いぶち",
       "url": "https://note.com/a2y_n1e7",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "ぴよ寧",
       "url": "https://note.com/piyone",
-      "continuous": false
+      "continuous": true
     },
     {
       "name": "はらぺこロドリゲス",
@@ -718,48 +718,142 @@
       "name": "mika imai",
       "url": "https://note.com/glcutem",
       "continuous": false
+    },
+    {
+      "name": "iz*oneとアイドル",
+      "url": "https://note.com/charm_knot4107",
+      "continuous": false
+    },
+    {
+      "name": "風に吹かれて",
+      "url": "https://noritama33.hatenablog.com",
+      "continuous": false
+    },
+    {
+      "name": "ゼネコン設備職の気づき",
+      "url": "https://note.com/jpss4691",
+      "continuous": false
+    },
+    {
+      "name": "たわごと、たわわ",
+      "url": "https://tawagototawawa.hatenablog.com",
+      "continuous": false
     }
   ],
-  "person_articles_added": 1,
-  "archive_articles_added": 1,
+  "person_articles_added": 2,
+  "archive_articles_added": 2,
   "article_examples": [
     {
-      "url": "https://miohaco.hatenablog.com/entry/2026/12/31/163553",
-      "title": "26年もうちょっと振り返り",
-      "published_at": "2026-12-31T07:35:53+00:00",
+      "url": "https://note.com/charm_knot4107/n/n22ee93376395",
+      "title": "第4回：【アイドルの『プロデュース論』】プロデューサー木村ミサの眼差し──元アイドルだから見抜けた「使い捨てにしない」運営思想",
+      "published_at": "2026-12-01T21:52:49+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
           "version": "editorial-1.0",
-          "class": "B",
+          "class": "A",
           "relevance": "related",
           "eligibility": "yes",
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 1067,
-          "sentence_count": 32,
-          "interpretation_count": 2,
-          "observation_count": 0,
+          "body_length": 6522,
+          "sentence_count": 103,
+          "interpretation_count": 20,
+          "observation_count": 8,
           "information_count": 0,
           "generic_reaction_count": 5,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-31T07:36:22.335981+00:00"
+          "judged_at": "2027-01-01T07:53:29.475805+00:00"
+        },
+        "legacy_reason": "original_person_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "205e618e4e4d771b8ee7097537893b4b43630611c79e3259ce9b0481eb9bc3aa",
+        "body_hash": "9d65dbc512f94f5b7ce10b97cfc9d883c7b8ec89e142446135e61f6891e4daf7",
+        "body_length": 6522,
+        "classification": {
+          "group_ids": [
+            "akb48",
+            "candy-tune",
+            "cutie-street",
+            "equal-love",
+            "fruits-zipper",
+            "hkt48",
+            "sweet-steady",
+            "tokisen"
+          ],
+          "category_ids": [
+            "48",
+            "jp-female"
+          ],
+          "member_ids": [],
+          "person_ids": [
+            "kimura-misa"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "akb48",
+        "candy-tune",
+        "cutie-street",
+        "equal-love",
+        "fruits-zipper",
+        "hkt48",
+        "sweet-steady",
+        "tokisen"
+      ],
+      "profile": "note.com/charm_knot4107",
+      "first_seen_at": "2027-01-01T07:52:22.342360+00:00",
+      "discovery_channel": "note-person",
+      "discovery_people": [
+        "kimura-misa"
+      ]
+    },
+    {
+      "url": "https://noritama33.hatenablog.com/entry/2027/01/01/130851",
+      "title": "2027年が始まっていた",
+      "published_at": "2027-01-01T04:08:51+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 970,
+          "sentence_count": 50,
+          "interpretation_count": 2,
+          "observation_count": 2,
+          "information_count": 3,
+          "generic_reaction_count": 2,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2027-01-01T07:53:30.569712+00:00"
         },
         "legacy_reason": "original_idol_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "248f9b5d1067614433185b37412645c55559010d1ce44f87bd7d29de45d2b1fd",
-        "body_hash": "1fbaa835fca9f2f3b5c605ebd7d591f6c93c52c99f5252be91020800a1fa907e",
-        "body_length": 1067,
+        "title_hash": "3700eef749da5d19b91f405d5817f051f19dc6a5f65548be323eb078b7105545",
+        "body_hash": "fa4e69616dfc67f7dcce66228a5137d959f754fea36601cfff11d75a1dd8aa5f",
+        "body_length": 970,
         "classification": {
           "group_ids": [
-            "ebidan",
-            "timelesz"
+            "super-eight"
           ],
           "category_ids": [
-            "jp-male",
             "starto"
           ],
           "member_ids": [],
@@ -775,18 +869,17 @@
         "person_rule": 3
       },
       "group_ids": [
-        "ebidan",
-        "timelesz"
+        "super-eight"
       ],
-      "profile": "miohaco.hatenablog.com",
-      "first_seen_at": "2026-12-31T07:35:12.174657+00:00",
+      "profile": "noritama33.hatenablog.com",
+      "first_seen_at": "2027-01-01T07:52:22.342360+00:00",
       "discovery_channel": "hatena-group",
       "discovery_people": []
     },
     {
-      "url": "https://note.com/glcutem/n/n330a3da4e104",
-      "title": "私とダンス〜私たち世代は井森美幸さんのダンスを笑えない〜",
-      "published_at": "2026-10-05T00:19:22+00:00",
+      "url": "https://note.com/jpss4691/n/n6517eaf50540",
+      "title": "きゃりーぱみゅぱみゅから15年。なぜ「カワラボ」は次々とヒットを生み出せるのか？――中川悠介と木村ミサ、2人の才能を見抜く力",
+      "published_at": "2026-11-23T07:35:22+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -797,32 +890,38 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 1463,
-          "sentence_count": 41,
-          "interpretation_count": 6,
-          "observation_count": 3,
-          "information_count": 0,
-          "generic_reaction_count": 5,
-          "own_analysis_count": 4,
-          "utility_count": 0,
+          "body_length": 10227,
+          "sentence_count": 282,
+          "interpretation_count": 58,
+          "observation_count": 17,
+          "information_count": 22,
+          "generic_reaction_count": 9,
+          "own_analysis_count": 0,
+          "utility_count": 1,
           "needs_recheck": false,
-          "judged_at": "2026-12-31T07:36:21.555527+00:00"
+          "judged_at": "2027-01-01T07:53:29.835126+00:00"
         },
         "legacy_reason": "original_person_commentary",
         "version": "eligibility-3.0",
-        "title_hash": "c031863ac9d3e5776382701fb049bad736e3e8aa7f93d5c0107ccf4dcbde0630",
-        "body_hash": "4c9e1a5000634dab0e68f6ce09c9e29f73070f504412999440dd914dae4e3a93",
-        "body_length": 1463,
+        "title_hash": "781236cd6b1c287bbddc5a9f4c1ac7b1b8a428cad2bd12e80b62ec0aeb049b09",
+        "body_hash": "9b4b74acffacc753065dce4d14e1eff68ff97dc5622a9b62bcf7c84cd12f837d",
+        "body_length": 10227,
         "classification": {
           "group_ids": [
-            "hello-project"
+            "akb48",
+            "candy-tune",
+            "cutie-street",
+            "fruits-zipper",
+            "more-star",
+            "sweet-steady"
           ],
           "category_ids": [
-            "hello"
+            "48",
+            "jp-female"
           ],
           "member_ids": [],
           "person_ids": [
-            "imori-miyuki"
+            "kimura-misa"
           ],
           "song_ids": []
         },
@@ -835,19 +934,24 @@
         "person_rule": 3
       },
       "group_ids": [
-        "hello-project"
+        "akb48",
+        "candy-tune",
+        "cutie-street",
+        "fruits-zipper",
+        "more-star",
+        "sweet-steady"
       ],
-      "profile": "note.com/glcutem",
-      "first_seen_at": "2026-12-31T07:35:12.174657+00:00",
+      "profile": "note.com/jpss4691",
+      "first_seen_at": "2027-01-01T07:52:22.342360+00:00",
       "discovery_channel": "note-person",
       "discovery_people": [
-        "imori-miyuki"
+        "kimura-misa"
       ]
     },
     {
-      "url": "https://note.com/tomo72/n/n8fd2a5b2b561",
-      "title": "アイドルのエンタメも気分で楽しみたい",
-      "published_at": "2026-11-23T23:55:30+00:00",
+      "url": "https://tawagototawawa.hatenablog.com/entry/2027/01/01/111351",
+      "title": "CDTVライブ！ライブ！年越しカウントダウンFes.★",
+      "published_at": "2027-01-01T02:13:51+00:00",
       "origin": "person",
       "page_evidence": {
         "editorial": {
@@ -858,22 +962,79 @@
           "rule": "contextual_interpretation",
           "confidence": "high",
           "body_status": "public_body",
-          "body_length": 1120,
-          "sentence_count": 53,
-          "interpretation_count": 5,
-          "observation_count": 1,
-          "information_count": 0,
+          "body_length": 532,
+          "sentence_count": 25,
+          "interpretation_count": 2,
+          "observation_count": 3,
+          "information_count": 2,
+          "generic_reaction_count": 3,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2027-01-01T07:53:31.033842+00:00"
+        },
+        "legacy_reason": "insufficient_context",
+        "version": "eligibility-3.0",
+        "title_hash": "49a056ef9bd20339846040d2235a1070c71954ba248a3131cbcee0e1edcc9a2b",
+        "body_hash": "c052f7f750bcda505d1dd4e79a7729bcd97280559c1be3b50d6c2bb02c37fe9c",
+        "body_length": 532,
+        "classification": {
+          "group_ids": [
+            "milk"
+          ],
+          "category_ids": [
+            "jp-male"
+          ],
+          "member_ids": [],
+          "person_ids": [],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "milk"
+      ],
+      "profile": "tawagototawawa.hatenablog.com",
+      "first_seen_at": "2027-01-01T07:52:22.342360+00:00",
+      "discovery_channel": "hatena-group",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/a2y_n1e7/n/n72b55af4ab95",
+      "title": "文寧に捧げるセレナーデ",
+      "published_at": "2026-05-15T13:45:12+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 1183,
+          "sentence_count": 24,
+          "interpretation_count": 2,
+          "observation_count": 0,
+          "information_count": 3,
           "generic_reaction_count": 2,
           "own_analysis_count": 0,
           "utility_count": 0,
           "needs_recheck": false,
-          "judged_at": "2026-12-31T07:36:36.702734+00:00"
+          "judged_at": "2027-01-01T07:53:39.178367+00:00"
         },
-        "legacy_reason": "original_idol_commentary",
+        "legacy_reason": "insufficient_context",
         "version": "eligibility-3.0",
-        "title_hash": "ffb607576be2c26fac95ab187e6217f72857a3c74f62da1f240077aef3098a96",
-        "body_hash": "112310e9ffe08e4578287e86813730da6796c28eec894115bbb5dfc6efcc90a7",
-        "body_length": 1120,
+        "title_hash": "d133a533044beb372acc9a0878f5fe83985dbf3add6a23edf1a828e5f3ea29d5",
+        "body_hash": "182b69afe9f9eb867c0dfec1c33bd5080395254f7b3f251f25f73c90ebf024b4",
+        "body_length": 1183,
         "classification": {
           "group_ids": [],
           "category_ids": [
@@ -892,58 +1053,140 @@
         "person_rule": 3
       },
       "group_ids": [],
-      "profile": "note.com/tomo72",
-      "first_seen_at": "2026-12-08T02:46:16.866593+00:00",
+      "profile": "note.com/a2y_n1e7",
+      "first_seen_at": "2026-12-15T14:38:56.996495+00:00",
+      "discovery_channel": "writer-feed",
+      "discovery_people": []
+    },
+    {
+      "url": "https://note.com/piyone/n/n8b2169ac008f",
+      "title": "【世界記録】新宿高見文寧20歳誕生日広告巡礼RTA_17分15秒【解説付き】",
+      "published_at": "2025-05-15T14:40:46+00:00",
+      "origin": "person",
+      "page_evidence": {
+        "editorial": {
+          "version": "editorial-1.0",
+          "class": "A",
+          "relevance": "related",
+          "eligibility": "yes",
+          "rule": "contextual_interpretation",
+          "confidence": "high",
+          "body_status": "public_body",
+          "body_length": 4225,
+          "sentence_count": 145,
+          "interpretation_count": 2,
+          "observation_count": 2,
+          "information_count": 32,
+          "generic_reaction_count": 5,
+          "own_analysis_count": 0,
+          "utility_count": 0,
+          "needs_recheck": false,
+          "judged_at": "2027-01-01T07:53:41.574470+00:00"
+        },
+        "legacy_reason": "original_person_commentary",
+        "version": "eligibility-3.0",
+        "title_hash": "8e8aa1fe65ac32c741acc05bb02669a089ea03f1979500bab430737dc3d8c283",
+        "body_hash": "f783e1ea67ffef8c587ad666f2c75b77ab44c12da7272bd2a51fc784b807e54c",
+        "body_length": 4225,
+        "classification": {
+          "group_ids": [
+            "arashi",
+            "me-i"
+          ],
+          "category_ids": [
+            "jp-female",
+            "starto"
+          ],
+          "member_ids": [
+            "takami-ayane"
+          ],
+          "person_ids": [
+            "takami-ayane"
+          ],
+          "song_ids": []
+        },
+        "result": "published",
+        "reason": "contextual_interpretation",
+        "origin": "page",
+        "truncated": false,
+        "person_subject_rule": 2,
+        "taxonomy_hash": "dadca517ea9a480935620a589eeb4334fe1a66ab3f5e19541c24e803c4683e08",
+        "person_rule": 3
+      },
+      "group_ids": [
+        "arashi",
+        "me-i"
+      ],
+      "profile": "note.com/piyone",
+      "first_seen_at": "2026-12-16T08:17:44.653024+00:00",
       "discovery_channel": "writer-feed",
       "discovery_people": []
     }
   ],
   "new_writer_profiles": [
     {
-      "name": "雪見だいふく",
-      "url": "https://miohaco.hatenablog.com"
+      "name": "風に吹かれて",
+      "url": "https://noritama33.hatenablog.com"
     },
     {
-      "name": "mika imai",
-      "url": "https://note.com/glcutem"
+      "name": "iz*oneとアイドル",
+      "url": "https://note.com/charm_knot4107"
+    },
+    {
+      "name": "ゼネコン設備職の気づき",
+      "url": "https://note.com/jpss4691"
+    },
+    {
+      "name": "たわごと、たわわ",
+      "url": "https://tawagototawawa.hatenablog.com"
     }
   ],
-  "new_writers": 2,
+  "new_writers": 4,
   "errors": {
-    "roster:ValueError": 1,
+    "roster:ValueError": 2,
     "roster:HTTP 404": 8,
     "hatena-bookmark-person:Deferred": 1,
-    "hatena-bookmark-person:ValueError": 1,
-    "hatena-bookmark-person:HTTP 403": 1,
+    "note-person:ValueError": 1,
     "article-link:ValueError": 4,
-    "article-link:RobotsDenied": 2
+    "writer-feed:HTTP 404": 2,
+    "writer-feed:ValueError": 2
   },
-  "error_count": 18,
+  "error_count": 20,
   "search_channels": {
     "note-person": {
       "requests": 9,
-      "links": 278
+      "links": 233
     },
     "ameba-person": {
       "requests": 6,
-      "links": 104
+      "links": 79
     },
     "hatena-bookmark-person": {
       "requests": 2,
-      "links": 2
+      "links": 0
     },
     "hatena-group": {
       "requests": 1
     }
   },
   "groups_found": {
-    "ebidan": 1,
-    "timelesz": 1,
-    "hello-project": 1
+    "akb48": 2,
+    "candy-tune": 2,
+    "cutie-street": 2,
+    "equal-love": 1,
+    "fruits-zipper": 2,
+    "hkt48": 1,
+    "sweet-steady": 2,
+    "tokisen": 1,
+    "super-eight": 1,
+    "more-star": 1,
+    "milk": 1,
+    "arashi": 1,
+    "me-i": 1
   },
   "media_found": {
-    "hatena": 1,
-    "note": 2
+    "note": 4,
+    "hatena": 2
   },
-  "last_success": "2026-12-31T07:35:12.174657+00:00"
+  "last_success": "2027-01-01T07:52:22.342360+00:00"
 }

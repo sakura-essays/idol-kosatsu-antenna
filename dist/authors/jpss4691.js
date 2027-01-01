@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["ba6b928d62a39a00beef","https://note.com/jpss4691/n/n6517eaf50540","きゃりーぱみゅぱみゅから15年。なぜ「カワラボ」は次々とヒットを生み出せるのか？――中川悠介と木村ミサ、2人の才能を見抜く力","jpss4691","2026-11-23T07:35:22+00:00",["akb48","candy-tune","cutie-street","fruits-zipper","more-star","sweet-steady"],[],[],["48","jp-female"],["member"],null,null,null,["kimura-misa"],null,null,null,null,"A"]];
