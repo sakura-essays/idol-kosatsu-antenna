@@ -1483,7 +1483,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:18:53.839718+00:00",
-    "name": "827yanのブログ"
+    "name": "827yanのブログ",
+    "additional_articles": [
+      "https://ameblo.jp/827yan/entry-12568298392.html"
+    ]
   },
   "sonakason.hatenablog.com": {
     "id": "auto-508036dcce75efac",
@@ -4493,7 +4496,10 @@
     "last": "2026-11-25T04:18:53.839718+00:00",
     "name": "あの（´(ｪ)｀）こもだわら君命名の女の子ツアー",
     "additional_articles": [
-      "https://ameblo.jp/sb9024/entry-12985946626.html"
+      "https://ameblo.jp/sb9024/entry-12985946626.html",
+      "https://ameblo.jp/sb9024/entry-12957050818.html",
+      "https://ameblo.jp/sb9024/entry-12984886621.html",
+      "https://ameblo.jp/sb9024/entry-12979816906.html"
     ]
   },
   "ameblo.jp/mizumiki-2020": {
@@ -11741,7 +11747,8 @@
     "additional_articles": [
       "https://note.com/softabyss/n/ncdfe6b0749e5",
       "https://note.com/softabyss/n/naf3687dc15e2",
-      "https://note.com/softabyss/n/n3fb844c435fb"
+      "https://note.com/softabyss/n/n3fb844c435fb",
+      "https://note.com/softabyss/n/ncf00fb9cafbb"
     ],
     "attempts": 1,
     "last": "2026-11-25T04:03:28.555680+00:00",
@@ -26389,7 +26396,10 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:24:16.929772+00:00",
-    "name": "Rくん"
+    "name": "Rくん",
+    "additional_articles": [
+      "https://note.com/proper_snail4944/n/ndb9491451529"
+    ]
   },
   "note.com/juicy_auk554": {
     "id": "juicy_auk554",
@@ -32088,7 +32098,13 @@
     "status": "registered",
     "attempts": 1,
     "last": "2026-11-25T04:24:16.929772+00:00",
-    "name": "オタクと言うにはおこがましい"
+    "name": "オタクと言うにはおこがましい",
+    "additional_articles": [
+      "https://ameblo.jp/sara-ota/entry-12935123885.html",
+      "https://ameblo.jp/sara-ota/entry-12935732881.html",
+      "https://ameblo.jp/sara-ota/entry-12936099129.html",
+      "https://ameblo.jp/sara-ota/entry-12939594608.html"
+    ]
   },
   "ameblo.jp/smile-kumicho": {
     "id": "auto-38d693857a748cb0",
@@ -68163,7 +68179,8 @@
     "first": "2026-12-02T23:47:35.205777+00:00",
     "status": "duplicate",
     "additional_articles": [
-      "https://note.com/guzen_sakura46/n/n4ce1a6377991"
+      "https://note.com/guzen_sakura46/n/n4ce1a6377991",
+      "https://note.com/guzen_sakura46/n/n2183cf3fa78c"
     ]
   },
   "note.com/cozy_poppy3166": {
@@ -123590,7 +123607,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-15T14:26:45.297799+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://note.com/piyone/n/n7caa79949cda"
+    ]
   },
   "note.com/otakusoukoe": {
     "id": "otakusoukoe",
@@ -158592,7 +158612,10 @@
     "channel": "article-link",
     "index": "",
     "first": "2026-12-23T23:31:51.143303+00:00",
-    "status": "duplicate"
+    "status": "duplicate",
+    "additional_articles": [
+      "https://ameblo.jp/jboy1009/entry-12952018054.html"
+    ]
   },
   "ricky135642tv.hatenablog.com": {
     "id": "auto-76ca74691f61ebac",
@@ -191543,6 +191566,113 @@
     "channel": "article-link",
     "index": "",
     "first": "2027-01-01T07:39:37.534612+00:00",
+    "status": "unverified"
+  },
+  "webzine.asahipress.com": {
+    "id": "auto-f561c82ca2682d7e",
+    "url": "https://webzine.asahipress.com",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://webzine.asahipress.com/posts/2037",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified"
+  },
+  "monthly.p.pia.jp": {
+    "id": "auto-50c3d7b46fcd38d5",
+    "url": "https://monthly.p.pia.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://monthly.p.pia.jp/article/82/index.html",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified",
+    "additional_articles": [
+      "https://monthly.p.pia.jp/article/82/index.html?page=4"
+    ]
+  },
+  "goetheweb.jp": {
+    "id": "auto-49ebb0e51f51c774",
+    "url": "https://goetheweb.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://goetheweb.jp/person/article/20240724-karin-fujiyoshi-2?heading=4",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified"
+  },
+  "tokyo-calendar.jp": {
+    "id": "auto-adfe9558de8c2476",
+    "url": "https://tokyo-calendar.jp",
+    "feed": null,
+    "platform": "blog",
+    "article": "https://tokyo-calendar.jp/article/29957",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified"
+  },
+  "note.com/tentoitoha": {
+    "id": "tentoitoha",
+    "url": "https://note.com/tentoitoha",
+    "feed": "https://note.com/tentoitoha/rss",
+    "platform": "note",
+    "article": "https://note.com/tentoitoha/n/n01343acbe36c",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified"
+  },
+  "note.com/megenai2020": {
+    "id": "megenai2020",
+    "url": "https://note.com/megenai2020",
+    "feed": "https://note.com/megenai2020/rss",
+    "platform": "note",
+    "article": "https://note.com/megenai2020/n/nd8dab6357cd7",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified"
+  },
+  "note.com/chimi_maninani": {
+    "id": "chimi_maninani",
+    "url": "https://note.com/chimi_maninani",
+    "feed": "https://note.com/chimi_maninani/rss",
+    "platform": "note",
+    "article": "https://note.com/chimi_maninani/n/nd3d652561f2d",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
+    "status": "unverified"
+  },
+  "note.com/min10green": {
+    "id": "min10green",
+    "url": "https://note.com/min10green",
+    "feed": "https://note.com/min10green/rss",
+    "platform": "note",
+    "article": "https://note.com/min10green/n/nb10d9584369b",
+    "title": "",
+    "family": "",
+    "channel": "article-link",
+    "index": "",
+    "first": "2027-01-01T20:30:38.958613+00:00",
     "status": "unverified"
   }
 }
