@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 21,
-      "B": 219,
-      "C": 582
+      "A": 22,
+      "B": 220,
+      "C": 592
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -21,11 +21,17 @@
       "p-7371819e5ecdf01794": 1,
       "p-9f1b71dda422a8768d": 1,
       "hara-yoshitaka": 1,
+      "p-5626248c5cc2056e51": 1,
       "historical-1e84ebd6233338cf": 1,
       "yara-tomoyuki": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 9987,
+          "title": "B&ZAI『First Beat』で見た橋本涼の覚悟。“フロントマン”として魅せたすべて",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 9898,
           "title": "timelesz 原嘉孝のジュニア時代を『素顔4』まで巻き戻してたどる。「心の火」をともし続けたジュニアの時間",
@@ -35,14 +41,14 @@
           "id": 9265,
           "title": "平井美葉バースデーイベント2026",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 9013,
-          "title": "買ってよかった！「渋谷すばる LIVE TOUR 2016 歌」",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
+        {
+          "id": 9982,
+          "title": "髙地優吾は、秋が来る前に秋の匂いがわかるらしい。",
+          "classification": "person_centrality_or_quality_uncertain"
+        },
         {
           "id": 9967,
           "title": "選挙特番を録画するヲタになるとはー小山慶一郎ー",
@@ -51,11 +57,6 @@
         {
           "id": 9966,
           "title": "世界の勝ち組第1位は山口達也の奥さん",
-          "classification": "person_centrality_or_quality_uncertain"
-        },
-        {
-          "id": 9964,
-          "title": "堂本光一さんに学ぶブスの方程式",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -79,43 +80,43 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2027-01-01T06:39:31.562096+00:00",
-  "last_success": "2027-01-01T06:39:31.562096+00:00",
-  "registered_sources": 2658,
+  "run_at": "2027-01-01T19:45:37.944659+00:00",
+  "last_success": "2027-01-01T19:45:37.944659+00:00",
+  "registered_sources": 2676,
   "sources": {
-    "active": 290,
-    "complete": 162,
+    "active": 293,
+    "complete": 164,
     "limited": 65,
-    "unavailable": 22,
-    "unstarted": 2119
+    "unavailable": 23,
+    "unstarted": 2131
   },
   "articles": {
-    "deferred_pending": 387,
-    "excluded": 1353,
+    "deferred_pending": 392,
+    "excluded": 1371,
     "pending": 91,
-    "published": 144,
+    "published": 145,
     "queued": 28,
     "recent": 49,
     "redirect": 22,
     "reference": 1,
-    "retry": 319,
-    "staged": 7595,
-    "uncertain": 47
+    "retry": 322,
+    "staged": 7611,
+    "uncertain": 48
   },
-  "cumulative_discovered": 2441,
-  "cumulative_unique_urls_detected": 10036,
-  "cumulative_reviewed": 2072,
-  "cumulative_duplicates": 6621,
-  "approved_for_automatic_publication": 144,
-  "published_in_catalog": 213,
+  "cumulative_discovered": 2469,
+  "cumulative_unique_urls_detected": 10080,
+  "cumulative_reviewed": 2097,
+  "cumulative_duplicates": 6705,
+  "approved_for_automatic_publication": 145,
+  "published_in_catalog": 216,
   "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 235,
+  "catalog_import_cursor": 238,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 266,
-      "attempts": 266
+      "successes": 270,
+      "attempts": 270
     },
     {
       "medium": "blogger",
@@ -129,8 +130,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 434,
-      "attempts": 447
+      "successes": 442,
+      "attempts": 455
     },
     {
       "medium": "livedoor",
@@ -139,8 +140,8 @@
     },
     {
       "medium": "note",
-      "successes": 249,
-      "attempts": 250
+      "successes": 251,
+      "attempts": 252
     },
     {
       "medium": "publisher",
@@ -150,7 +151,7 @@
     {
       "medium": "website",
       "successes": 17,
-      "attempts": 32
+      "attempts": 34
     },
     {
       "medium": "wordpress",
@@ -159,6 +160,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "starto-38fc8dd3de5cc13d",
+      "medium": "website",
+      "error": "HTTP 403",
+      "last": "2027-01-01T19:45:37.944659+00:00",
+      "next": "2027-01-15T19:45:37.944659+00:00"
+    },
     {
       "id": "writer-4940e41af4e18dc4",
       "medium": "publisher",
@@ -256,16 +264,21 @@
       "error": "HTTP 404",
       "last": "2026-12-30T06:05:34.010383+00:00",
       "next": "2027-02-13T06:05:34.010383+00:00"
-    },
-    {
-      "id": "writer-b20a4d40d8b6432b",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-30T06:05:34.010383+00:00",
-      "next": "2027-02-13T06:05:34.010383+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-4940e41af4e18dc4",
+      "url": "https://realsound.jp/2014/01/post-244.html",
+      "reason": "publisher byline unavailable",
+      "next": "2027-01-01T12:39:41.959509+00:00"
+    },
+    {
+      "author": "writer-4940e41af4e18dc4",
+      "url": "https://realsound.jp/2014/02/post-283.html",
+      "reason": "publisher byline unavailable",
+      "next": "2027-01-01T12:39:41.959509+00:00"
+    },
     {
       "author": "writer-e75fea46e1b5d0ad",
       "url": "https://realsound.jp/movie/2018/08/post-240415.html",
@@ -294,13 +307,13 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/71s17e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
+      "next": "2027-01-02T06:39:41.959509+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/75s18e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
+      "next": "2027-01-02T06:39:41.959509+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -312,19 +325,7 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/84s20e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/89s21e.htm",
-      "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/97s23e.htm",
-      "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
+      "next": "2027-01-02T06:39:41.959509+00:00"
     }
   ],
   "note_sitemap": {
@@ -342,11 +343,11 @@
     "sources_selected": 9,
     "listing_attempts": 16,
     "listing_successes": 14,
-    "new_urls_staged": 69,
-    "duplicates": 92,
+    "duplicates": 84,
+    "new_urls_staged": 44,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 10,
+    "metadata_person_candidates": 4,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }
