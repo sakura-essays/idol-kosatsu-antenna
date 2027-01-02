@@ -1,0 +1,1 @@
+window.ANTENNA.authorArticles=[["83af27493310ebe96f3a","https://note.com/qqfb7z3d/n/n93350ce506a6","『2026年のライブ参戦回数とTICKETBOOKの当選確率を見て、自分でもびっくり🙀しました』","qqfb7z3d","2026-12-30T03:08:52+00:00",[],[],[],["culture"],[],null,null,null,null,null,null,null,null,"B"]];
