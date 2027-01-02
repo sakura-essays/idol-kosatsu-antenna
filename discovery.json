@@ -2,8 +2,8 @@
   "person_focus": {
     "cumulative": {
       "A": 22,
-      "B": 220,
-      "C": 592
+      "B": 223,
+      "C": 607
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -45,18 +45,18 @@
       ],
       "B": [
         {
-          "id": 9982,
-          "title": "髙地優吾は、秋が来る前に秋の匂いがわかるらしい。",
+          "id": 10079,
+          "title": "加藤シゲアキの声がある/君はビターセクシースパイシー",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 9967,
-          "title": "選挙特番を録画するヲタになるとはー小山慶一郎ー",
+          "id": 10067,
+          "title": "存在の必要と不在の不要/人間増田貴久論",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 9966,
-          "title": "世界の勝ち組第1位は山口達也の奥さん",
+          "id": 10064,
+          "title": "信じている、ということ/私と小山慶一郎さんの話",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -80,43 +80,43 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2027-01-01T19:45:37.944659+00:00",
-  "last_success": "2027-01-01T19:45:37.944659+00:00",
+  "run_at": "2027-01-02T05:55:49.923562+00:00",
+  "last_success": "2027-01-02T05:55:49.923562+00:00",
   "registered_sources": 2676,
   "sources": {
-    "active": 293,
-    "complete": 164,
+    "active": 296,
+    "complete": 167,
     "limited": 65,
     "unavailable": 23,
-    "unstarted": 2131
+    "unstarted": 2125
   },
   "articles": {
-    "deferred_pending": 392,
-    "excluded": 1371,
+    "deferred_pending": 397,
+    "excluded": 1386,
     "pending": 91,
-    "published": 145,
+    "published": 148,
     "queued": 28,
-    "recent": 49,
+    "recent": 50,
     "redirect": 22,
     "reference": 1,
-    "retry": 322,
-    "staged": 7611,
-    "uncertain": 48
+    "retry": 325,
+    "staged": 7703,
+    "uncertain": 49
   },
-  "cumulative_discovered": 2469,
-  "cumulative_unique_urls_detected": 10080,
-  "cumulative_reviewed": 2097,
-  "cumulative_duplicates": 6705,
-  "approved_for_automatic_publication": 145,
-  "published_in_catalog": 216,
+  "cumulative_discovered": 2497,
+  "cumulative_unique_urls_detected": 10200,
+  "cumulative_reviewed": 2122,
+  "cumulative_duplicates": 6769,
+  "approved_for_automatic_publication": 148,
+  "published_in_catalog": 219,
   "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 238,
+  "catalog_import_cursor": 241,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 270,
-      "attempts": 270
+      "successes": 274,
+      "attempts": 274
     },
     {
       "medium": "blogger",
@@ -130,8 +130,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 442,
-      "attempts": 455
+      "successes": 448,
+      "attempts": 461
     },
     {
       "medium": "livedoor",
@@ -140,13 +140,13 @@
     },
     {
       "medium": "note",
-      "successes": 251,
-      "attempts": 252
+      "successes": 254,
+      "attempts": 255
     },
     {
       "medium": "publisher",
-      "successes": 137,
-      "attempts": 406
+      "successes": 139,
+      "attempts": 409
     },
     {
       "medium": "website",
@@ -160,6 +160,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-d8192d711c7d63d8",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2027-01-02T05:55:49.923562+00:00",
+      "next": "2027-02-16T05:55:49.923562+00:00"
+    },
     {
       "id": "starto-38fc8dd3de5cc13d",
       "medium": "website",
@@ -257,13 +264,6 @@
       "error": "HTTP 404",
       "last": "2026-12-30T06:05:34.010383+00:00",
       "next": "2027-02-13T06:05:34.010383+00:00"
-    },
-    {
-      "id": "writer-8dca528eacd5740b",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-30T06:05:34.010383+00:00",
-      "next": "2027-02-13T06:05:34.010383+00:00"
     }
   ],
   "recent_article_errors": [
@@ -271,25 +271,25 @@
       "author": "writer-4940e41af4e18dc4",
       "url": "https://realsound.jp/2014/01/post-244.html",
       "reason": "publisher byline unavailable",
-      "next": "2027-01-01T12:39:41.959509+00:00"
+      "next": "2027-01-02T07:45:46.597913+00:00"
     },
     {
       "author": "writer-4940e41af4e18dc4",
       "url": "https://realsound.jp/2014/02/post-283.html",
       "reason": "publisher byline unavailable",
-      "next": "2027-01-01T12:39:41.959509+00:00"
+      "next": "2027-01-02T07:45:46.597913+00:00"
     },
     {
       "author": "writer-e75fea46e1b5d0ad",
       "url": "https://realsound.jp/movie/2018/08/post-240415.html",
       "reason": "publisher byline unavailable",
-      "next": "2027-01-01T14:21:41.809633+00:00"
+      "next": "2027-01-03T19:45:46.597913+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/51s12e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T05:28:03.109880+00:00"
+      "next": "2027-01-02T07:45:46.597913+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -301,7 +301,7 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/68s16e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T02:21:41.809633+00:00"
+      "next": "2027-01-02T19:45:46.597913+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -342,12 +342,12 @@
   "this_run": {
     "sources_selected": 9,
     "listing_attempts": 16,
-    "listing_successes": 14,
-    "duplicates": 84,
-    "new_urls_staged": 44,
+    "listing_successes": 15,
+    "new_urls_staged": 120,
+    "duplicates": 64,
     "sources_attempted": 9,
     "discovered": 28,
-    "metadata_person_candidates": 4,
+    "metadata_person_candidates": 21,
     "metadata_work_candidates": 0,
     "sources_with_listing_or_sitemap": 9
   }

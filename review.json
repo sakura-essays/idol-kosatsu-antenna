@@ -1,9 +1,9 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 22,
-      "B": 223,
-      "C": 607
+      "A": 23,
+      "B": 229,
+      "C": 610
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
@@ -22,11 +22,17 @@
       "p-9f1b71dda422a8768d": 1,
       "hara-yoshitaka": 1,
       "p-5626248c5cc2056e51": 1,
+      "p-bbc8d6515cc4053772": 1,
       "historical-1e84ebd6233338cf": 1,
       "yara-tomoyuki": 1
     },
     "audit_sample": {
       "A": [
+        {
+          "id": 10152,
+          "title": "中村優ちゃん(1)",
+          "classification": "attributed_concrete_person_analysis"
+        },
         {
           "id": 9987,
           "title": "B&ZAI『First Beat』で見た橋本涼の覚悟。“フロントマン”として魅せたすべて",
@@ -36,27 +42,22 @@
           "id": 9898,
           "title": "timelesz 原嘉孝のジュニア時代を『素顔4』まで巻き戻してたどる。「心の火」をともし続けたジュニアの時間",
           "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 9265,
-          "title": "平井美葉バースデーイベント2026",
-          "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 10079,
-          "title": "加藤シゲアキの声がある/君はビターセクシースパイシー",
+          "id": 10151,
+          "title": "中村優ちゃん(2)",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 10067,
-          "title": "存在の必要と不在の不要/人間増田貴久論",
+          "id": 10150,
+          "title": "中村優ちゃん(3)",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 10064,
-          "title": "信じている、ということ/私と小山慶一郎さんの話",
+          "id": 10148,
+          "title": "中村優ちゃん(4)",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -80,42 +81,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2027-01-01T19:45:46.597913+00:00",
-  "last_success": "2027-01-01T19:45:46.597913+00:00",
+  "run_at": "2027-01-02T05:56:00.199378+00:00",
+  "last_success": "2027-01-02T05:56:00.199378+00:00",
   "registered_sources": 2676,
   "sources": {
-    "active": 293,
-    "complete": 164,
+    "active": 296,
+    "complete": 167,
     "limited": 65,
     "unavailable": 23,
-    "unstarted": 2131
+    "unstarted": 2125
   },
   "articles": {
-    "deferred_pending": 397,
-    "excluded": 1386,
+    "deferred_pending": 403,
+    "excluded": 1406,
     "pending": 91,
-    "published": 148,
+    "published": 149,
     "recent": 50,
     "redirect": 22,
     "reference": 1,
-    "retry": 325,
-    "staged": 7611,
+    "retry": 326,
+    "staged": 7703,
     "uncertain": 49
   },
-  "cumulative_discovered": 2469,
-  "cumulative_unique_urls_detected": 10080,
-  "cumulative_reviewed": 2122,
-  "cumulative_duplicates": 6705,
-  "approved_for_automatic_publication": 148,
-  "published_in_catalog": 216,
+  "cumulative_discovered": 2497,
+  "cumulative_unique_urls_detected": 10200,
+  "cumulative_reviewed": 2149,
+  "cumulative_duplicates": 6769,
+  "approved_for_automatic_publication": 149,
+  "published_in_catalog": 219,
   "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 238,
+  "catalog_import_cursor": 241,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 270,
-      "attempts": 270
+      "successes": 274,
+      "attempts": 274
     },
     {
       "medium": "blogger",
@@ -129,8 +130,8 @@
     },
     {
       "medium": "hatena",
-      "successes": 442,
-      "attempts": 455
+      "successes": 448,
+      "attempts": 461
     },
     {
       "medium": "livedoor",
@@ -139,13 +140,13 @@
     },
     {
       "medium": "note",
-      "successes": 251,
-      "attempts": 252
+      "successes": 254,
+      "attempts": 255
     },
     {
       "medium": "publisher",
-      "successes": 137,
-      "attempts": 406
+      "successes": 139,
+      "attempts": 409
     },
     {
       "medium": "website",
@@ -159,6 +160,13 @@
     }
   ],
   "recent_listing_errors": [
+    {
+      "id": "writer-d8192d711c7d63d8",
+      "medium": "publisher",
+      "error": "HTTP 404",
+      "last": "2027-01-02T05:55:49.923562+00:00",
+      "next": "2027-02-16T05:55:49.923562+00:00"
+    },
     {
       "id": "starto-38fc8dd3de5cc13d",
       "medium": "website",
@@ -256,16 +264,15 @@
       "error": "HTTP 404",
       "last": "2026-12-30T06:05:34.010383+00:00",
       "next": "2027-02-13T06:05:34.010383+00:00"
-    },
-    {
-      "id": "writer-8dca528eacd5740b",
-      "medium": "publisher",
-      "error": "HTTP 404",
-      "last": "2026-12-30T06:05:34.010383+00:00",
-      "next": "2027-02-13T06:05:34.010383+00:00"
     }
   ],
   "recent_article_errors": [
+    {
+      "author": "writer-d8192d711c7d63d8",
+      "url": "https://realsound.jp/2019/11/post-450037.html",
+      "reason": "publisher byline unavailable",
+      "next": "2027-01-02T11:56:00.199378+00:00"
+    },
     {
       "author": "writer-4940e41af4e18dc4",
       "url": "https://realsound.jp/2014/01/post-244.html",
@@ -294,7 +301,7 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/63s15e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T05:28:03.109880+00:00"
+      "next": "2027-01-02T17:56:00.199378+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -318,13 +325,7 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/80s19e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-01T05:28:03.109880+00:00"
-    },
-    {
-      "author": "writer-db177e9dfb6a8080",
-      "url": "https://www.scramble-egg.com/column/84s20e.htm",
-      "reason": "original article URL unverified",
-      "next": "2027-01-02T06:39:41.959509+00:00"
+      "next": "2027-01-02T17:56:00.199378+00:00"
     }
   ],
   "note_sitemap": {
@@ -340,16 +341,16 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 27,
-    "reviewed": 25,
+    "unavailable": 29,
+    "reviewed": 27,
+    "excluded": 20,
     "pending": 0,
-    "deferred_pending": 5,
-    "person_B": 3,
-    "recent": 1,
-    "excluded": 15,
-    "person_C": 15,
-    "published": 3,
-    "uncertain": 1,
+    "deferred_pending": 6,
+    "person_B": 6,
+    "published": 1,
+    "person_A": 1,
+    "person_auto_approved": 1,
+    "person_C": 3,
     "sources_with_listing_or_sitemap": 0
   }
 }
