@@ -1,19 +1,20 @@
 {
   "person_focus": {
     "cumulative": {
-      "A": 23,
-      "B": 229,
-      "C": 610
+      "A": 25,
+      "B": 232,
+      "C": 615
     },
     "approved_people": {
       "kanazawa-tomoko": 3,
+      "okada-junichi": 2,
       "p-162b485302459a1e9f": 1,
       "nakamori-akina": 1,
       "p-8d24062570ce576202": 1,
       "matsuura-aya": 1,
-      "okada-junichi": 1,
       "shibutani-subaru": 1,
       "hirai-miyo": 1,
+      "amuro-namie": 1,
       "narita-shoji": 1,
       "p-1969c9eefe7a561e12": 1,
       "p-831d7ee2bf570c5468": 1,
@@ -29,35 +30,35 @@
     "audit_sample": {
       "A": [
         {
+          "id": 10244,
+          "title": "岡田准一さんの結婚について思うこと",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
+          "id": 10231,
+          "title": "安室奈美恵　紹介＆シングルレビュー①（随時更新） : singer garden~歌手の庭~",
+          "classification": "attributed_concrete_person_analysis"
+        },
+        {
           "id": 10152,
           "title": "中村優ちゃん(1)",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 9987,
-          "title": "B&ZAI『First Beat』で見た橋本涼の覚悟。“フロントマン”として魅せたすべて",
-          "classification": "attributed_concrete_person_analysis"
-        },
-        {
-          "id": 9898,
-          "title": "timelesz 原嘉孝のジュニア時代を『素顔4』まで巻き戻してたどる。「心の火」をともし続けたジュニアの時間",
           "classification": "attributed_concrete_person_analysis"
         }
       ],
       "B": [
         {
-          "id": 10151,
-          "title": "中村優ちゃん(2)",
+          "id": 10259,
+          "title": "Summer Paradise 2016 中島健人 #Honey♡Butterfly",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 10150,
-          "title": "中村優ちゃん(3)",
+          "id": 10258,
+          "title": "10/20 全国一斉！Sexy Zone 中島健人の花嫁テストの記録",
           "classification": "person_centrality_or_quality_uncertain"
         },
         {
-          "id": 10148,
-          "title": "中村優ちゃん(4)",
+          "id": 10247,
+          "title": "Summer Paradise 2017 中島健人Mission:K",
           "classification": "person_centrality_or_quality_uncertain"
         }
       ],
@@ -81,42 +82,42 @@
     },
     "ai_reviews": 0
   },
-  "run_at": "2027-01-02T05:56:00.199378+00:00",
-  "last_success": "2027-01-02T05:56:00.199378+00:00",
-  "registered_sources": 2676,
+  "run_at": "2027-01-02T13:30:40.542171+00:00",
+  "last_success": "2027-01-02T13:30:40.542171+00:00",
+  "registered_sources": 2685,
   "sources": {
-    "active": 296,
-    "complete": 167,
+    "active": 300,
+    "complete": 169,
     "limited": 65,
     "unavailable": 23,
-    "unstarted": 2125
+    "unstarted": 2128
   },
   "articles": {
-    "deferred_pending": 403,
-    "excluded": 1406,
+    "deferred_pending": 406,
+    "excluded": 1429,
     "pending": 91,
-    "published": 149,
+    "published": 151,
     "recent": 50,
     "redirect": 22,
     "reference": 1,
     "retry": 326,
-    "staged": 7703,
+    "staged": 7769,
     "uncertain": 49
   },
-  "cumulative_discovered": 2497,
-  "cumulative_unique_urls_detected": 10200,
-  "cumulative_reviewed": 2149,
-  "cumulative_duplicates": 6769,
-  "approved_for_automatic_publication": 149,
-  "published_in_catalog": 219,
+  "cumulative_discovered": 2525,
+  "cumulative_unique_urls_detected": 10294,
+  "cumulative_reviewed": 2177,
+  "cumulative_duplicates": 6853,
+  "approved_for_automatic_publication": 151,
+  "published_in_catalog": 220,
   "pending_in_central_queue": 121,
   "new_pending_budget_remaining": 0,
-  "catalog_import_cursor": 241,
+  "catalog_import_cursor": 242,
   "listing_by_medium": [
     {
       "medium": "ameba",
-      "successes": 274,
-      "attempts": 274
+      "successes": 278,
+      "attempts": 278
     },
     {
       "medium": "blogger",
@@ -130,18 +131,18 @@
     },
     {
       "medium": "hatena",
-      "successes": 448,
-      "attempts": 461
+      "successes": 456,
+      "attempts": 469
     },
     {
       "medium": "livedoor",
-      "successes": 10,
-      "attempts": 12
+      "successes": 12,
+      "attempts": 14
     },
     {
       "medium": "note",
-      "successes": 254,
-      "attempts": 255
+      "successes": 256,
+      "attempts": 257
     },
     {
       "medium": "publisher",
@@ -271,19 +272,19 @@
       "author": "writer-d8192d711c7d63d8",
       "url": "https://realsound.jp/2019/11/post-450037.html",
       "reason": "publisher byline unavailable",
-      "next": "2027-01-02T11:56:00.199378+00:00"
+      "next": "2027-01-03T01:30:40.542171+00:00"
     },
     {
       "author": "writer-4940e41af4e18dc4",
       "url": "https://realsound.jp/2014/01/post-244.html",
       "reason": "publisher byline unavailable",
-      "next": "2027-01-02T07:45:46.597913+00:00"
+      "next": "2027-01-03T13:30:40.542171+00:00"
     },
     {
       "author": "writer-4940e41af4e18dc4",
       "url": "https://realsound.jp/2014/02/post-283.html",
       "reason": "publisher byline unavailable",
-      "next": "2027-01-02T07:45:46.597913+00:00"
+      "next": "2027-01-03T13:30:40.542171+00:00"
     },
     {
       "author": "writer-e75fea46e1b5d0ad",
@@ -295,7 +296,7 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/51s12e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-02T07:45:46.597913+00:00"
+      "next": "2027-01-03T13:30:40.542171+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -313,13 +314,13 @@
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/71s17e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-02T06:39:41.959509+00:00"
+      "next": "2027-01-04T13:30:40.542171+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
       "url": "https://www.scramble-egg.com/column/75s18e.htm",
       "reason": "original article URL unverified",
-      "next": "2027-01-02T06:39:41.959509+00:00"
+      "next": "2027-01-04T13:30:40.542171+00:00"
     },
     {
       "author": "writer-db177e9dfb6a8080",
@@ -341,16 +342,16 @@
   },
   "this_run": {
     "central_person_candidates": 0,
-    "unavailable": 29,
-    "reviewed": 27,
-    "excluded": 20,
+    "unavailable": 28,
+    "reviewed": 28,
+    "excluded": 23,
+    "published": 2,
+    "person_A": 2,
+    "person_auto_approved": 2,
     "pending": 0,
-    "deferred_pending": 6,
-    "person_B": 6,
-    "published": 1,
-    "person_A": 1,
-    "person_auto_approved": 1,
-    "person_C": 3,
+    "deferred_pending": 3,
+    "person_B": 3,
+    "person_C": 5,
     "sources_with_listing_or_sitemap": 0
   }
 }
